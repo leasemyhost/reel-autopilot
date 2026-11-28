@@ -1,0 +1,16 @@
+Tumhari application ki PDF ab 2 minute mein, free AI tools se.
+Gemini chat mein hi PDF, Word aur Excel file banata hai, aur ab chat ke andar edit bhi hoti hai.
+
+Kaise:
+1. Gemini app kholo
+2. Likho: "Meri chhutti ki application banao, PDF mein" + naam, tareekh, wajah
+3. Jawab ke neeche file ka preview aayega. Full screen karke seedha type karo, ya koi line select karke Gemini se dobara likhwao
+4. Download karo ya Google Drive mein save
+
+Trick: haath se likhe notes ki photo daalo aur bolo "iski PDF study guide banao". Dukaan ki rate list Excel file mein bhi aise hi.
+
+Sach: phone app mein abhi sirf PDF edit hoti hai, Word/Excel/Slides edit ke liye gemini.google.com website kholo. AI galti kar sakta hai, bhejne se pehle padho. Aadhaar ya bank number chat mein mat daalo.
+
+Comment mein PDF likho, sabko reply karunga.
+
+#aitools #geminiai #aitoolsforfree #pdfmaker #aihindi
