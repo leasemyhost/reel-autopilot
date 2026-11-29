@@ -1,0 +1,185 @@
+{
+  "id": "2026-11-30-morning",
+  "topic": "Free ChatGPT/Gemini se naukri ka application email (cover letter) 2 minute mein: JD + resume + company naam, exact prompt (150 shabd, subject line), pehli line mein 'kyun sahi ho'; asli trick: bhejne se pehle bracket/placeholder dhoondo (2024 Delhi CEO ne '[mention your key skills]' wala letter share kiya - Business Today); sach: guarantee nahi, jhoothi skill nahi, har company naya email, free limit",
+  "title": "Free AI se naukri email",
+  "hook": "Naukri ka email, 2 minute mein, free",
+  "benefit": "Viewer free ChatGPT ya Gemini pe ek prompt se kisi bhi job ke liye apna application email 2 minute mein likh ke bhej payega, aur wo bracket wali galti nahi karega jo HR turant pakad leta hai",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "ai_kamai",
+  "cover": "HR ko ye [EMAIL] bhejo",
+  "cover_badge": "FREE AI PROMPT",
+  "cover_sub": "2 minute, apply ready",
+  "sources": [
+    "https://chatgpt.com/hi-IN/learn/cover-letter/",
+    "https://www.businesstoday.in/technology/news/story/delhi-ceo-calls-out-chatgpt-crafted-cover-letter-fail-sparking-online-debate-450554-2024-10-18"
+  ],
+  "lines": [
+    {"hi": "नौकरी का ईमेल, दो मिनट में, फ़्री।", "cap": "Naukri ka [Email] 2 minute mein"},
+    {"hi": "बस फ़्री चैटजीपीटी या जेमिनी चाहिए।", "cap": "Bas free [ChatGPT] ya [Gemini]"},
+    {"hi": "और एक ग़लती से बचना है, जो एचआर तुरंत पकड़ लेता है।", "cap": "Aur ek [Galti] se bachna hai"},
+
+    {"hi": "पहले तीन चीज़ें तैयार रखो।", "cap": "Pehle [3] cheezein ready"},
+    {"hi": "जॉब डिस्क्रिप्शन, अपना रिज़्यूमे, और कंपनी का नाम।", "cap": "[JD] resume, company naam"},
+
+    {"hi": "अब चैटजीपीटी खोलो, और ये लिखो।", "cap": "ChatGPT kholo, ye [Likho]"},
+    {"hi": "मेरे रिज़्यूमे से, इस जॉब के लिए एक छोटा ईमेल लिखो।", "cap": "Is job ke liye [Chhota] email"},
+    {"hi": "डेढ़ सौ शब्दों में, सब्जेक्ट लाइन के साथ।", "cap": "[150] shabd + [Subject] line"},
+    {"hi": "नीचे अपना रिज़्यूमे और जॉब डिस्क्रिप्शन पेस्ट कर दो।", "cap": "Resume aur [JD] paste karo"},
+
+    {"hi": "कुछ सेकंड में पूरा ईमेल तैयार।", "cap": "Kuch second mein [Ready]"},
+    {"hi": "सब्जेक्ट में जॉब का नाम, और तुम्हारा नाम।", "cap": "Subject: [Job] + tumhara naam"},
+    {"hi": "पहली लाइन में, तुम इस जॉब के लिए सही क्यों हो।", "cap": "Pehli line: tum [Sahi] kyun"},
+
+    {"hi": "पर असली ट्रिक अब आती है।", "cap": "Par asli [Trick] ab aati hai"},
+    {"hi": "भेजने से पहले, ईमेल में ब्रैकेट ढूँढो।", "cap": "Bhejne se pehle [Bracket] dhoondo"},
+
+    {"hi": "एआई कई बार ख़ाली जगह छोड़ देता है, जैसे यहाँ अपनी स्किल लिखें।", "cap": "AI [Khaali] jagah chhod deta hai"},
+    {"hi": "दो हज़ार चौबीस में, दिल्ली की एक सीईओ को ऐसा ही लेटर मिला।", "cap": "[2024] mein ek CEO ko mila"},
+    {"hi": "उन्होंने उसे सबके सामने पोस्ट कर दिया।", "cap": "Unhone [Post] kar diya"},
+
+    {"hi": "अब सच भी सुनो।", "cap": "Ab [Sach] bhi suno"},
+    {"hi": "ईमेल से नौकरी की गारंटी नहीं, बस बेहतर मौका।", "cap": "[Guarantee] nahi, bas mauka"},
+    {"hi": "जो स्किल तुम्हारे पास नहीं, वो एआई को मत लिखने दो।", "cap": "Jhoothi skill [Mat] likhne do"},
+    {"hi": "हर कंपनी के लिए नया ईमेल, एक ही कॉपी सबको नहीं।", "cap": "Har company [Naya] email"},
+    {"hi": "फ़्री प्लान में लिमिट है, इसलिए सब एक ही मैसेज में दो।", "cap": "Free plan mein [Limit] hai"},
+
+    {"hi": "आज ही एक जॉब चुनो, और ये ईमेल भेजो।", "cap": "Aaj ek job, aaj [Email]"},
+    {"hi": "प्रॉम्प्ट चाहिए? कमेंट में ईमेल लिखो, सबको रिप्लाई करूँगा।", "cap": "Comment karo [EMAIL] sabko reply"}
+  ],
+  "sections": [
+    {
+      "lines": [0, 2],
+      "card": "hero",
+      "params": {
+        "window": "chatgpt · job email",
+        "title": "Naukri Email",
+        "subtitle": "Free AI se, 2 min",
+        "badge": "₹0 · 1 PROMPT",
+        "stat_label": "Likhne ka time",
+        "stat_from": 60,
+        "stat_to": 2,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "minute",
+        "checklist_title": "Bas ye chahiye",
+        "items": [
+          "01  Job description",
+          "02  Tumhara resume",
+          "03  Ek prompt"
+        ],
+        "check_at": "l2+0.2",
+        "phone": {
+          "title": "EMAIL",
+          "subtitle": "HR KO",
+          "cta": "Send",
+          "line": "Free · 2 minute"
+        }
+      }
+    },
+    {
+      "lines": [3, 4],
+      "card": "list_scan",
+      "params": {
+        "window": "apply · checklist",
+        "heading": "Bhejne se pehle",
+        "counter_fmt": "{n}/3 ready",
+        "items": [
+          {"name": "Job description", "from": "Copy", "to": "Ready", "flip_at": "l1+0.3"},
+          {"name": "Tumhara resume", "from": "Copy", "to": "Ready", "flip_at": "l1+1.4"},
+          {"name": "Company ka naam", "from": "Likho", "to": "Ready", "flip_at": "l1+2.6"}
+        ],
+        "search": {"text": "Naukri / LinkedIn", "at": "l0+0.4", "tag": "JD yahan"}
+      }
+    },
+    {
+      "lines": [5, 8],
+      "card": "chat",
+      "params": {
+        "label": "Prompt · copy karo",
+        "contact": "ChatGPT / Gemini",
+        "phone": {"title": "PROMPT", "subtitle": "COPY KARO", "cta": "Send", "line": "Free plan"},
+        "messages": [
+          {"text": "Mere resume se", "mine": true, "at": "l1"},
+          {"text": "is job ka chhota email likho", "mine": true, "at": "l1+1.4"},
+          {"text": "150 shabd + subject line", "mine": true, "at": "l2"},
+          {"text": "[Resume + JD paste]", "mine": true, "at": "l3+0.3"},
+          {"text": "Email ready ✓", "at": "l3+2.4"}
+        ],
+        "stamp": "₹0 ✓"
+      }
+    },
+    {
+      "lines": [9, 11],
+      "card": "terminal",
+      "params": {
+        "label": "Email ready",
+        "window": "gmail · new message",
+        "prompts": [
+          {"text": "Subject: Sales Executive - Rahul", "at": "l1"},
+          {"text": "> Main is role ke liye sahi hoon", "at": "l2"}
+        ],
+        "results": [
+          {"text": "150 shabd", "at": "l2+1.2"},
+          {"text": "Resume attached", "at": "l2+1.6"}
+        ],
+        "cards": [
+          {"title": "Pehli line", "sub": "Tum kyun sahi"},
+          {"chip": "2 MIN", "title": "Bina ghanta lagaye", "sub": "Free AI", "green": true}
+        ]
+      }
+    },
+    {
+      "lines": [12, 13],
+      "card": "big_number",
+      "params": {
+        "label": "Asli trick",
+        "from": 0,
+        "to": 1,
+        "style": "plain",
+        "sub": "1 check bhejne se pehle",
+        "chips": ["Bracket dhoondo", "Khaali jagah", "Naam sahi"]
+      }
+    },
+    {
+      "lines": [14, 16],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Bina check",
+          "lines": ["[apni skill likhein]", "Khaali jagah", "HR ko pata chala"]
+        },
+        "right": {
+          "title": "Check kiya",
+          "lines": ["Asli skill likhi", "Company ka naam", "Ek baar padha"]
+        },
+        "right_at": "l2",
+        "verdict": "Bhejne se pehle padho"
+      }
+    },
+    {
+      "lines": [17, 21],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {"title": "Guarantee", "sub": "Bas mauka"},
+          {"title": "Jhoothi skill", "sub": "Kabhi nahi"},
+          {"title": "Ek copy sabko", "sub": "Har company naya"}
+        ],
+        "final": {"title": "Sach wala email", "sub": "Sab ek message mein", "bar_label": "Sach", "at": "l4"}
+      }
+    },
+    {
+      "lines": [22, 23],
+      "card": "cta",
+      "params": {
+        "keyword": "EMAIL",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo EMAIL",
+        "dm_sub": "Har comment ka reply milega"
+      }
+    }
+  ],
+  "caption": "AI से जॉब ईमेल लिखें: naukri ka application email 2 minute mein, free ChatGPT ya Gemini se.\nJob apply karne ka email, cover letter, sab ek prompt se.\n\n3 cheezein ready rakho: job description, tumhara resume, company ka naam.\n\nPrompt: \"Mere resume se, is job ke liye ek chhota application email likho. 150 shabd, subject line ke saath. Pehli line mein batao main is role ke liye kyun sahi hoon. Jo skill resume mein nahi, wo mat jodo.\" Neeche resume aur JD paste karo.\n\nAsli trick: bhejne se pehle email mein bracket dhoondo. AI kabhi kabhi \"apni skill yahan likhein\" jaisi khaali jagah chhod deta hai. 2024 mein Delhi ki ek CEO ko aisa hi letter mila aur unhone use post kar diya (Business Today).\n\nSach: email se naukri ki guarantee nahi, bas behtar mauka. Har company ke liye naya email. Free plan mein limit hai, sab ek message mein do.\n\nComment mein EMAIL likho, sabko reply karunga.\n\n#aitools #chatgpthindi #jobsearch #coverletter #naukri"
+}
