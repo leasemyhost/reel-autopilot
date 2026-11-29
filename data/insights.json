@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 31,
-    "media_count": 20,
+    "media_count": 21,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -86,6 +86,15 @@
       "posted_at": "2026-11-24T07:28:48.590459Z",
       "permalink": "https://www.instagram.com/reel/DgHawCPhW6l/",
       "error": "GET https://graph.facebook.com/v22.0/18121119812107685/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-11-29-morning",
+      "title": "Gemini se PDF, chat mein edit",
+      "hook": "Tumhari application ab 2 minute mein, free",
+      "topic": "Gemini app (sabhi users) se chat mein hi PDF/Word/Excel file banao + 29 Oct 2026 se chat ke andar preview aur edit (full screen type, text select karke Gemini se badlo), download ya Drive; example chhutti ki application, haath ke notes ki photo se PDF study guide, dukaan rate list Excel; sach: phone pe sirf PDF edit, baaki formats web pe, AI galti, Aadhaar/bank number mat daalo",
+      "posted_at": "2026-11-29T03:27:48.971406Z",
+      "permalink": "https://www.instagram.com/reel/DgT3KkcNISG/",
+      "error": "GET https://graph.facebook.com/v22.0/18133743961827871/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
