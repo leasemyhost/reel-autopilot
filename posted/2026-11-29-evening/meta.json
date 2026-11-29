@@ -1,0 +1,17 @@
+{
+  "title": "Notes se padhai ki website",
+  "topic": "Gemini Notebook (pehle NotebookLM) ka naya interactive sites feature (16 Nov 2026, personal Google account 18+, globally web pe, mobile baad mein, dheere rollout): notebook mein PDF/notes daalo, chat mein 'make me a site' + description likho, site Studio mein, 'Open in a new tab'; example history timeline, clickable periodic table, kaam/deadline tracker; sach: 18+, sirf web, free plan pe usage limit, AI galti, share karne par notebook access/files dikh sakti, personal file mat daalo",
+  "hook": "Tumhare notes ab website banenge. Free",
+  "slot": "evening",
+  "sources": [
+    "https://workspaceupdates.googleblog.com/2026/11/transform-your-notes-and-research-into-dynamic-tools-with-Gemini-Notebook.html",
+    "https://ppc.land/googles-gemini-notebook-turns-notes-and-files-into-sites/",
+    "https://fourweekmba.com/ai-googles-gemini-notebook-builds-sites-free-lovable-pro-25/",
+    "https://producttally.com/news/gemini-notebook-interactive-sites/",
+    "https://jetstream.blog/en/gemini-notebook-interactive-sites-rollout/"
+  ],
+  "id": "2026-11-29-evening",
+  "duration": 82.1,
+  "built_at": "2026-11-29T10:06:31.832223Z",
+  "status": "ready"
+}
