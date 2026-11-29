@@ -80,5 +80,12 @@
   "topic": "Claude 'Install as app' (beta, 24 Nov 2026, Free plan bhi): Claude desktop app (Windows/Mac) mein bolkar tool banao, Share menu > Install as app se asli desktop app; example dukaan bill calculator, padhai timer + notification permission; sach: beta sabko ek saath nahi, phone pe nahi, internet + login, free limit kharch, anjaan app ko Full access nahi",
   "pillar": "chatgpt_claude_tricks",
   "hook": "Tum bolo, Claude app bana dega. Free"
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "evening",
+  "topic": "Gemini Notebook (pehle NotebookLM) interactive sites (16 Nov 2026, personal account 18+, web only, dheere rollout): PDF/notes daalo, chat mein 'make me a site' + timeline, Studio > Open in a new tab; trick clickable periodic table, deadline tracker; sach: 18+, sirf web, free limit, AI galti, share pe files dikh sakti, personal file mat daalo",
+  "pillar": "free_tools",
+  "hook": "Tumhare notes ab website banenge. Free"
  }
 ]

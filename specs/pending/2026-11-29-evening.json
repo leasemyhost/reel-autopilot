@@ -1,0 +1,379 @@
+{
+  "id": "2026-11-29-evening",
+  "topic": "Gemini Notebook (pehle NotebookLM) ka naya interactive sites feature (16 Nov 2026, personal Google account 18+, globally web pe, mobile baad mein, dheere rollout): notebook mein PDF/notes daalo, chat mein 'make me a site' + description likho, site Studio mein, 'Open in a new tab'; example history timeline, clickable periodic table, kaam/deadline tracker; sach: 18+, sirf web, free plan pe usage limit, AI galti, share karne par notebook access/files dikh sakti, personal file mat daalo",
+  "title": "Notes se padhai ki website",
+  "hook": "Tumhare notes ab website banenge. Free",
+  "benefit": "Viewer apne lambe notes/PDF ko free mein ek click-wali padhai website (timeline, periodic table, tracker) bana payega - bina coding, bina paid app ke - aur bore hue bina revision kar payega",
+  "handle": "Jayant Ke Guides",
+  "slot": "evening",
+  "pillar": "free_tools",
+  "cover": "Notes se [WEBSITE]",
+  "cover_badge": "GOOGLE FREE AI",
+  "cover_sub": "Notes daalo, site ready",
+  "sources": [
+    "https://workspaceupdates.googleblog.com/2026/11/transform-your-notes-and-research-into-dynamic-tools-with-Gemini-Notebook.html",
+    "https://ppc.land/googles-gemini-notebook-turns-notes-and-files-into-sites/",
+    "https://fourweekmba.com/ai-googles-gemini-notebook-builds-sites-free-lovable-pro-25/",
+    "https://producttally.com/news/gemini-notebook-interactive-sites/",
+    "https://jetstream.blog/en/gemini-notebook-interactive-sites-rollout/"
+  ],
+  "lines": [
+    {
+      "hi": "तुम्हारे नोट्स अब वेबसाइट बनेंगे। फ़्री।",
+      "cap": "Notes ban jaayenge [Website]"
+    },
+    {
+      "hi": "गूगल के जेमिनी नोटबुक में, नया फ़ीचर आया है।",
+      "cap": "Gemini [Notebook] ka naya feature"
+    },
+    {
+      "hi": "पहले इसका नाम था, नोटबुक एलएम।",
+      "cap": "Pehle naam tha [NotebookLM]"
+    },
+    {
+      "hi": "पहले लंबे नोट्स, बार बार पढ़कर रटने पड़ते थे।",
+      "cap": "Pehle lambe [Notes] ratte"
+    },
+    {
+      "hi": "अब वही नोट्स, क्लिक करने वाली साइट बन जाते हैं।",
+      "cap": "Ab click wali [Site]"
+    },
+    {
+      "hi": "स्टेप वन। कंप्यूटर के ब्राउज़र में, जेमिनी नोटबुक खोलो।",
+      "cap": "[Step] [1:] Browser mein kholo"
+    },
+    {
+      "hi": "नया नोटबुक बनाओ, और अपनी पीडीएफ़ या नोट्स डालो।",
+      "cap": "Apni [PDF] ya notes daalo"
+    },
+    {
+      "hi": "स्टेप टू। चैट में लिखो, मेक मी अ साइट।",
+      "cap": "[Step] [2:] Likho make me a site"
+    },
+    {
+      "hi": "साथ में बताओ क्या चाहिए, जैसे इतिहास के चैप्टर की टाइमलाइन।",
+      "cap": "Jaise history [Timeline]"
+    },
+    {
+      "hi": "थोड़ा रुको, साइट स्टूडियो वाले हिस्से में दिखेगी।",
+      "cap": "Site [Studio] mein dikhegi"
+    },
+    {
+      "hi": "स्टेप थ्री। ओपन इन अ न्यू टैब दबाओ।",
+      "cap": "[Step] [3:] Open in new tab"
+    },
+    {
+      "hi": "अब पूरी स्क्रीन पे, क्लिक करके पढ़ो।",
+      "cap": "Full screen [Click] karke padho"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab aati hai"
+    },
+    {
+      "hi": "साइंस के नोट्स से, क्लिक वाली पीरियोडिक टेबल बनवाओ।",
+      "cap": "Clickable [Periodic] table"
+    },
+    {
+      "hi": "या अपने कामों और डेडलाइन का ट्रैकर।",
+      "cap": "Ya kaam ka [Tracker]"
+    },
+    {
+      "hi": "पढ़ाई बोरिंग पन्ने नहीं, क्लिक वाला खेल लगेगी।",
+      "cap": "Padhai lagegi [Khel]"
+    },
+    {
+      "hi": "अब सच भी सुनो।",
+      "cap": "Ab [Sach] bhi suno"
+    },
+    {
+      "hi": "ये सिर्फ़ अठारह साल से ऊपर वालों के लिए है।",
+      "cap": "Sirf [18+] ke liye"
+    },
+    {
+      "hi": "अभी सिर्फ़ वेब पे है, फ़ोन ऐप में बाद में आएगा।",
+      "cap": "Abhi sirf [Web] pe"
+    },
+    {
+      "hi": "धीरे धीरे आ रहा है, हो सकता है अभी न दिखे।",
+      "cap": "Dheere [Rollout] ho raha"
+    },
+    {
+      "hi": "फ़्री प्लान में, इस्तेमाल की लिमिट भी है।",
+      "cap": "Free mein [Limit] hai"
+    },
+    {
+      "hi": "एआई गलती कर सकता है, ज़रूरी बात किताब से मिलाओ।",
+      "cap": "[Kitaab] se milao"
+    },
+    {
+      "hi": "और शेयर करोगे, तो नोटबुक की फ़ाइलें भी दिख सकती हैं।",
+      "cap": "Share pe [Files] dikh sakti"
+    },
+    {
+      "hi": "इसलिए आधार या कोई पर्सनल फ़ाइल मत डालो।",
+      "cap": "Personal [File] mat daalo"
+    },
+    {
+      "hi": "तुम किस विषय की साइट बनाओगे? कमेंट में नोट्स लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [NOTES] sabko reply"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "gemini notebook · web",
+        "title": "Make me a site",
+        "subtitle": "Gemini Notebook ka naya feature",
+        "badge": "FREE · 18+",
+        "stat_label": "Coding ki lines",
+        "stat_from": 0,
+        "stat_to": 0,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "Bas likho",
+        "checklist_title": "Notes se banega",
+        "items": [
+          "01  Timeline",
+          "02  Clickable table",
+          "03  Tracker"
+        ],
+        "check_at": "l1+0.3",
+        "phone": {
+          "title": "MERI",
+          "subtitle": "STUDY SITE",
+          "cta": "Open in new tab",
+          "line": "Notes se bani"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Lambe notes",
+            "Baar baar ratta",
+            "Bore"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "Click wali site",
+            "Timeline, table",
+            "Free"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Notes se site ready"
+      }
+    },
+    {
+      "lines": [
+        5,
+        8
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Step 1-2 · Likho",
+        "window": "gemini notebook · chat",
+        "prompts": [
+          {
+            "text": "+ History chapter.pdf",
+            "at": "l1+0.6"
+          },
+          {
+            "text": "> make me a site",
+            "at": "l2+1.2"
+          },
+          {
+            "text": "> chapter ki timeline",
+            "at": "l3+0.8"
+          }
+        ],
+        "results": [
+          {
+            "text": "Site ban rahi hai...",
+            "at": "l3+2.2"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Browser mein",
+            "sub": "Abhi sirf web"
+          },
+          {
+            "chip": "₹0",
+            "title": "Free plan",
+            "sub": "Limit ke saath",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        9,
+        11
+      ],
+      "card": "steps",
+      "params": {
+        "window": "gemini notebook · studio",
+        "items": [
+          {
+            "title": "Studio dekho",
+            "sub": "Site yahan aayegi",
+            "at": 0.5
+          },
+          {
+            "title": "Open in new tab",
+            "sub": "Ek click",
+            "at": "l1"
+          },
+          {
+            "title": "Full screen",
+            "sub": "Click karke padho",
+            "at": "l2"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        12,
+        15
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Asli trick",
+        "contact": "Gemini Notebook",
+        "phone": {
+          "title": "PERIODIC",
+          "subtitle": "TABLE",
+          "cta": "Tap element",
+          "line": "Science notes se"
+        },
+        "messages": [
+          {
+            "text": "make me a site: periodic table",
+            "mine": true,
+            "at": "l1"
+          },
+          {
+            "text": "Clickable table ready",
+            "at": "l1+1.8"
+          },
+          {
+            "text": "Ab deadline tracker",
+            "mine": true,
+            "at": "l2"
+          },
+          {
+            "text": "Tracker ready",
+            "at": "l2+1.4"
+          }
+        ],
+        "stamp": "₹0 ✓"
+      }
+    },
+    {
+      "lines": [
+        16,
+        20
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "18 se kam",
+            "sub": "Sirf 18+"
+          },
+          {
+            "title": "Phone app",
+            "sub": "Abhi sirf web"
+          },
+          {
+            "title": "Unlimited",
+            "sub": "Free mein limit"
+          }
+        ],
+        "cross_at": [
+          "l1",
+          "l2",
+          "l4"
+        ],
+        "final": {
+          "title": "Dheere rollout",
+          "sub": "Abhi na dikhe to ruko",
+          "bar_label": "Sach",
+          "at": "l4+1.0"
+        }
+      }
+    },
+    {
+      "lines": [
+        21,
+        23
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "safe raho · checklist",
+        "heading": "Share se pehle",
+        "items": [
+          {
+            "name": "Kitaab se milao",
+            "initial": "1",
+            "from": "Check",
+            "to": "Done",
+            "flip_at": 0.8
+          },
+          {
+            "name": "Files dikh sakti",
+            "initial": "2",
+            "from": "Check",
+            "to": "Done",
+            "flip_at": "l1+0.8"
+          },
+          {
+            "name": "Aadhaar mat daalo",
+            "initial": "3",
+            "from": "Check",
+            "to": "Done",
+            "flip_at": "l2+0.8"
+          }
+        ],
+        "counter_fmt": "{n}/3 safe"
+      }
+    },
+    {
+      "lines": [
+        24,
+        25
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "NOTES",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo NOTES",
+        "dm_sub": "Har comment ka reply milega"
+      }
+    }
+  ],
+  "caption": "Apne padhai ke notes ko free AI website banao, Gemini Notebook (pehle NotebookLM) se.\nGoogle ka naya feature: notes ya PDF daalo, ek line likho, aur click karne wali study site ready.\n\nKaise:\n1. Computer ke browser mein Gemini Notebook kholo\n2. Naya notebook banao, apni PDF ya notes daalo\n3. Chat mein likho: \"make me a site\" aur batao kya chahiye, jaise history chapter ki timeline\n4. Site Studio mein aayegi, \"Open in a new tab\" dabao\n\nTrick: science notes se clickable periodic table, ya apne kaam aur deadline ka tracker.\n\nSach: sirf 18+ ke liye. Abhi sirf web pe, phone app mein baad mein. Rollout dheere ho raha hai, abhi na dikhe to thoda ruko. Free plan mein usage limit hai. AI galti kar sakta hai, zaroori baat kitaab se milao. Share karne par notebook ki files bhi dikh sakti hain, isliye Aadhaar ya personal file mat daalo.\n\nTum kis subject ki site banaoge? Comment mein NOTES likho, sabko reply karunga.\n\n#aitools #notebooklm #aitoolsforfree #studytips #geminiai"
+}
