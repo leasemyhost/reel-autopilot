@@ -10,10 +10,14 @@ Goal: roz 3 reels (har reel 1-2 min) (subah 9, dopahar 1, shaam 7 IST) - views a
    **Topic research** (WebSearch, 4-8 searches): pichhle 48 ghante ke AI/tech news, naye free AI tools,
    Instagram/YouTube India par trending tech topics, aur "online kamai / AI se kaam" angles.
    - Pichhle 30 din ke topics_log se repeat mat karo.
-   - `data/learnings.md` sabse pehle padho. Abhi tak sabse strong: **"FREE AI tool/credits/jugaad + comment keyword"** (5x views).
-   - Pillars (weight): (a) **FREE AI tool / free credits / free alternative** 40%, (b) Claude/ChatGPT/Gemini ka
-     naya feature ya hidden trick 25%, (c) AI se kaam/kamai (realistic, bina guarantee) 20%, (d) AI/tech news jo aam
-     aadmi ko affect kare 15%. Sirf AI/tech niche - personal/food/travel nahi.
+   - `data/learnings.md` sabse pehle padho. Abhi tak sabse strong (29 Nov review): **"AI se banao" - viewer ke haath
+     mein ek final cheez (website, app, resume, document) jo naukri/dukaan/kamai se judi ho** (resume 1.1K, website 903 +
+     4.3K, Claude app 757). "Feature X ab free" announcement reels 5/5 flop (90-131 views).
+   - Pillars (weight, 29 Nov update): (a) **AI se banao / kaam / kamai** - website, app, resume, bill tool, pehla client
+     (realistic, bina guarantee) 40%, (b) Claude/ChatGPT/Gemini ka trick jo ek concrete result de 25%,
+     (c) FREE AI tool / free credits - **sirf tab jab hook mein banne wali cheez ho**, feature announcement nahi 20%,
+     (d) AI/tech news jo aam aadmi ke paise/naukri ko affect kare 15%. Sirf AI/tech niche - personal/food/travel nahi.
+   - Website theme hafte mein 1 baar (naya angle). Narrow audience (sirf students/paid users) aur abstract agent topics kam.
    - "Free" claim tabhi jab official source se verified ho (pricing page, official blog). Limit/condition reel mein bolo.
    - Har fact jo reel mein jaaye, uska source verify karo. Agar pakka nahi to reel mein mat daalo.
 3. **Script** (`.claude/skills/ig-reel` ka process): 3 hooks likho, `hookscore.py` se score, best chuno.
