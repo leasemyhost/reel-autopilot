@@ -1,0 +1,119 @@
+{
+  "id": "2026-11-29-noon",
+  "topic": "Claude ka naya 'Install as app' (beta, 24 Nov 2026, Free plan samet sabhi plans): Claude desktop app (Windows/Mac) mein bola hua tool (artifact) Share menu > Install as app se asli desktop app banta hai, apni window, Start menu/Spotlight; example dukaan bill calculator, padhai timer + notification permission; sach: beta sabko ek saath nahi, phone/web nahi, internet + login chahiye, usage limit kharch, permission padh ke do, Full access anjaan app ko nahi, Anthropic review nahi karta",
+  "title": "Claude se apna desktop app",
+  "hook": "Tum bolo, Claude app bana dega. Free",
+  "benefit": "Viewer bina coding seekhe aur bina developer/software ke paise diye, Claude ke free plan se apni zarurat ka chhota computer app (bill calculator, padhai timer) bolkar banakar apne Windows/Mac pe install kar payega - paisa aur mahino ki coding bachegi",
+  "handle": "Jayant Ke Guides",
+  "slot": "noon",
+  "pillar": "chatgpt_claude_tricks",
+  "cover": "Apna app [FREE] banao",
+  "cover_badge": "CLAUDE NEW TRICK",
+  "cover_sub": "Bolo, app ready",
+  "sources": [
+    "https://www.tomsguide.com/ai/claude/claude-just-got-a-major-update-that-lets-you-build-your-own-desktop-apps-no-coding-required",
+    "https://www.notebookcheck.net/Claude-artifacts-become-desktop-apps-What-full-access-lets-them-do.1459673.0.html",
+    "https://wccftech.com/anthropics-claude-can-now-build-installable-windows-and-mac-apps-without-a-single-line-of-code-even-on-its-free-plan/",
+    "https://windowsforum.com/news/claude-artifacts-become-windows-and-mac-apps-installation-permissions-and-admin-controls.454017/",
+    "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app"
+  ],
+  "lines": [
+    {"hi": "तुम बोलो, क्लॉड ऐप बना देगा। फ़्री।", "cap": "Tum bolo, [Claude] app banayega"},
+    {"hi": "क्लॉड का नया फ़ीचर आया है, इंस्टॉल ऐज़ ऐप।", "cap": "Naya feature: [Install] as App"},
+    {"hi": "अब बोलकर बनाया टूल, कंप्यूटर पे असली ऐप बन जाता है।", "cap": "Tool ban jaata asli [App]"},
+    {"hi": "पहले छोटे से टूल के लिए, डेवलपर को पैसे देने पड़ते थे।", "cap": "Pehle [Developer] ko paise"},
+    {"hi": "या महीनों तक कोडिंग सीखो।", "cap": "Ya mahino [Coding] seekho"},
+    {"hi": "अब बस बोलो, तुम्हें क्या चाहिए।", "cap": "Ab bas [Bolo] kya chahiye"},
+    {"hi": "स्टेप वन। कंप्यूटर पे क्लॉड का डेस्कटॉप ऐप डाउनलोड करो, या अपडेट करो।", "cap": "[Step] [1:] Claude desktop app"},
+    {"hi": "स्टेप टू। लिखो, मेरी दुकान के लिए बिल कैलकुलेटर ऐप बनाओ।", "cap": "[Step] [2:] Bill calculator banao"},
+    {"hi": "चलाकर देखो, कुछ बदलना हो तो क्लॉड को बोल दो।", "cap": "Chalao, [Badlav] bolo"},
+    {"hi": "स्टेप थ्री। शेयर मेन्यू खोलो।", "cap": "[Step] [3:] Share menu kholo"},
+    {"hi": "और इंस्टॉल ऐज़ ऐप दबाओ।", "cap": "[Install] as App dabao"},
+    {"hi": "जो परमिशन माँगे, पढ़कर ही हाँ करो।", "cap": "Permission [Padhkar] haan"},
+    {"hi": "अब ऐप अपनी अलग विंडो में खुलेगा, स्टार्ट मेन्यू या स्पॉटलाइट से।", "cap": "Apni [Window] mein khulega"},
+    {"hi": "पर असली ट्रिक अब आती है।", "cap": "Par asli [Trick] ab aati hai"},
+    {"hi": "बच्चों के लिए पढ़ाई का टाइमर ऐप बनाओ।", "cap": "Padhai ka [Timer] app"},
+    {"hi": "नोटिफ़िकेशन की परमिशन दो, तो टाइम पूरा होते ही याद दिलाएगा।", "cap": "Time pura, [Notification] aayega"},
+    {"hi": "ऐसे ही, अपनी ज़रूरत का कोई भी छोटा टूल।", "cap": "Apni zarurat ka [Tool]"},
+    {"hi": "अब सच भी सुनो।", "cap": "Ab [Sach] bhi suno"},
+    {"hi": "ये अभी बीटा है, सबको एक साथ नहीं दिखेगा।", "cap": "Abhi [Beta] hai"},
+    {"hi": "सिर्फ़ विंडोज़ और मैक पे चलेगा, फ़ोन पे नहीं।", "cap": "Sirf [Windows] aur [Mac]"},
+    {"hi": "ऐप खोलने के लिए, इंटरनेट और क्लॉड लॉगिन चाहिए।", "cap": "[Internet] aur login chahiye"},
+    {"hi": "फ़्री प्लान की लिमिट भी, इसी में ख़र्च होती है।", "cap": "Free [Limit] kharch hoti"},
+    {"hi": "और किसी अनजान ऐप को, फ़ुल एक्सेस कभी मत देना।", "cap": "Anjaan app ko [Full] access nahi"},
+    {"hi": "तुम कौन सा ऐप बनाओगे? कमेंट में ऐप लिखो, सबको रिप्लाई करूँगा।", "cap": "Comment karo [APP] sabko reply"},
+    {"hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।", "cap": "Aise tricks ke liye [Follow] karo"}
+  ],
+  "sections": [
+    {"lines": [0, 2], "card": "hero", "params": {
+      "window": "claude · desktop",
+      "title": "Install as App",
+      "subtitle": "Claude ka naya feature",
+      "badge": "FREE · BETA",
+      "stat_label": "Coding ki lines",
+      "stat_from": 0, "stat_to": 0, "stat_style": "plain", "stat_at": "l1",
+      "stat_chip": "Bas bolo",
+      "checklist_title": "Claude banata hai",
+      "items": ["01  Tumhara tool", "02  Asli app", "03  Apni window"],
+      "check_at": "l1+0.3",
+      "phone": {"title": "MY", "subtitle": "APP", "cta": "Install as app", "line": "Windows · Mac"}
+    }},
+    {"lines": [3, 5], "card": "compare", "params": {
+      "left": {"title": "Pehle", "lines": ["Developer ke paise", "Mahino coding", "Intezaar"]},
+      "right": {"title": "Ab", "lines": ["Free plan", "Bas bolo", "Khud banao"]},
+      "right_at": "l2",
+      "verdict": "Bolo aur app ready"
+    }},
+    {"lines": [6, 8], "card": "terminal", "params": {
+      "label": "Step 1-2 · Bolo",
+      "window": "claude · new chat",
+      "prompts": [
+        {"text": "> Bill calculator app banao", "at": "l1+0.8"},
+        {"text": "+ Total button bada karo", "at": "l2+0.8"}
+      ],
+      "results": [{"text": "App ready, chalake dekho", "at": "l2"}],
+      "cards": [
+        {"title": "Claude desktop", "sub": "Windows · Mac"},
+        {"chip": "₹0", "title": "Free plan", "sub": "Beta feature", "green": true}
+      ]
+    }},
+    {"lines": [9, 12], "card": "steps", "params": {
+      "window": "claude · share",
+      "items": [
+        {"title": "Share menu", "sub": "Bane tool mein", "at": 0.5},
+        {"title": "Install as app", "sub": "Ek click", "at": "l1"},
+        {"title": "Permission padho", "sub": "Phir Allow", "at": "l2"},
+        {"title": "App ready", "sub": "Apni window", "at": "l3"}
+      ]
+    }},
+    {"lines": [13, 16], "card": "chat", "params": {
+      "label": "Asli trick · Timer",
+      "contact": "Claude",
+      "phone": {"title": "PADHAI", "subtitle": "TIMER", "cta": "Start", "line": "25 min"},
+      "messages": [
+        {"text": "Padhai timer app banao", "mine": true, "at": "l1"},
+        {"text": "Timer app ready", "at": "l1+1.6"},
+        {"text": "Allow notifications", "mine": true, "at": "l2"},
+        {"text": "Time pura! Break lo", "at": "l2+2.0"}
+      ],
+      "stamp": "₹0 ✓"
+    }},
+    {"lines": [17, 22], "card": "crosses", "params": {
+      "items": [
+        {"title": "Phone pe", "sub": "Sirf Windows, Mac"},
+        {"title": "Offline", "sub": "Internet + login"},
+        {"title": "Full access", "sub": "Anjaan app ko nahi"}
+      ],
+      "cross_at": ["l2", "l3", "l5"],
+      "final": {"title": "Abhi beta", "sub": "Free limit kharch", "bar_label": "Safe", "at": "l5+1.2"}
+    }},
+    {"lines": [23, 24], "card": "cta", "params": {
+      "keyword": "APP",
+      "name": "Jayant Ke Guides",
+      "initials": "JK",
+      "dm_text": "Comment karo APP",
+      "dm_sub": "Har comment ka reply milega"
+    }}
+  ],
+  "caption": "Tumhara apna computer app, bina coding, Claude AI free plan se.\nClaude ka naya Install as App feature: chat mein bola hua tool ab Windows ya Mac pe asli app ban jaata hai.\n\nKaise:\n1. Computer pe Claude desktop app download ya update karo\n2. Likho: \"Meri dukaan ke liye bill calculator app banao\"\n3. Chalake dekho, kuch badalna ho to Claude ko bolo\n4. Share menu kholo, Install as app dabao, permission padhkar hi Allow karo\n\nTrick: padhai ka timer app banao aur notification ki permission do, time pura hote hi yaad dilayega.\n\nSach: abhi beta hai, sabko ek saath nahi dikhega. Sirf Windows aur Mac, phone pe nahi. App kholne ke liye internet aur Claude login chahiye. Free plan ki limit isi mein kharch hoti hai. Anthropic in apps ko review nahi karta, isliye kisi anjaan app ko Full access mat do.\n\nComment mein APP likho, sabko reply karunga.\n\n#aitools #claudeai #aitoolsforfree #nocode #aihindi"
+}
