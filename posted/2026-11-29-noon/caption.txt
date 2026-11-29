@@ -1,0 +1,16 @@
+Tumhara apna computer app, bina coding, Claude AI free plan se.
+Claude ka naya Install as App feature: chat mein bola hua tool ab Windows ya Mac pe asli app ban jaata hai.
+
+Kaise:
+1. Computer pe Claude desktop app download ya update karo
+2. Likho: "Meri dukaan ke liye bill calculator app banao"
+3. Chalake dekho, kuch badalna ho to Claude ko bolo
+4. Share menu kholo, Install as app dabao, permission padhkar hi Allow karo
+
+Trick: padhai ka timer app banao aur notification ki permission do, time pura hote hi yaad dilayega.
+
+Sach: abhi beta hai, sabko ek saath nahi dikhega. Sirf Windows aur Mac, phone pe nahi. App kholne ke liye internet aur Claude login chahiye. Free plan ki limit isi mein kharch hoti hai. Anthropic in apps ko review nahi karta, isliye kisi anjaan app ko Full access mat do.
+
+Comment mein APP likho, sabko reply karunga.
+
+#aitools #claudeai #aitoolsforfree #nocode #aihindi

@@ -1,0 +1,17 @@
+{
+  "title": "Claude se apna desktop app",
+  "topic": "Claude ka naya 'Install as app' (beta, 24 Nov 2026, Free plan samet sabhi plans): Claude desktop app (Windows/Mac) mein bola hua tool (artifact) Share menu > Install as app se asli desktop app banta hai, apni window, Start menu/Spotlight; example dukaan bill calculator, padhai timer + notification permission; sach: beta sabko ek saath nahi, phone/web nahi, internet + login chahiye, usage limit kharch, permission padh ke do, Full access anjaan app ko nahi, Anthropic review nahi karta",
+  "hook": "Tum bolo, Claude app bana dega. Free",
+  "slot": "noon",
+  "sources": [
+    "https://www.tomsguide.com/ai/claude/claude-just-got-a-major-update-that-lets-you-build-your-own-desktop-apps-no-coding-required",
+    "https://www.notebookcheck.net/Claude-artifacts-become-desktop-apps-What-full-access-lets-them-do.1459673.0.html",
+    "https://wccftech.com/anthropics-claude-can-now-build-installable-windows-and-mac-apps-without-a-single-line-of-code-even-on-its-free-plan/",
+    "https://windowsforum.com/news/claude-artifacts-become-windows-and-mac-apps-installation-permissions-and-admin-controls.454017/",
+    "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app"
+  ],
+  "id": "2026-11-29-noon",
+  "duration": 75.8,
+  "built_at": "2026-11-29T04:04:09.254029Z",
+  "status": "ready"
+}
