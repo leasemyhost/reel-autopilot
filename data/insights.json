@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 31,
-    "media_count": 21,
+    "media_count": 22,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -95,6 +95,15 @@
       "posted_at": "2026-11-29T03:27:48.971406Z",
       "permalink": "https://www.instagram.com/reel/DgT3KkcNISG/",
       "error": "GET https://graph.facebook.com/v22.0/18133743961827871/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-11-29-noon",
+      "title": "Claude se apna desktop app",
+      "hook": "Tum bolo, Claude app bana dega. Free",
+      "topic": "Claude ka naya 'Install as app' (beta, 24 Nov 2026, Free plan samet sabhi plans): Claude desktop app (Windows/Mac) mein bola hua tool (artifact) Share menu > Install as app se asli desktop app banta hai, apni window, Start menu/Spotlight; example dukaan bill calculator, padhai timer + notification permission; sach: beta sabko ek saath nahi, phone/web nahi, internet + login chahiye, usage limit kharch, permission padh ke do, Full access anjaan app ko nahi, Anthropic review nahi karta",
+      "posted_at": "2026-11-29T07:28:17.199843Z",
+      "permalink": "https://www.instagram.com/reel/DgUSqOnofdU/",
+      "error": "GET https://graph.facebook.com/v22.0/17992915931872076/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
