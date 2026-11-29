@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 31,
-    "media_count": 22,
+    "media_count": 23,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -86,6 +86,15 @@
       "posted_at": "2026-11-24T07:28:48.590459Z",
       "permalink": "https://www.instagram.com/reel/DgHawCPhW6l/",
       "error": "GET https://graph.facebook.com/v22.0/18121119812107685/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-11-29-evening",
+      "title": "Notes se padhai ki website",
+      "hook": "Tumhare notes ab website banenge. Free",
+      "topic": "Gemini Notebook (pehle NotebookLM) ka naya interactive sites feature (16 Nov 2026, personal Google account 18+, globally web pe, mobile baad mein, dheere rollout): notebook mein PDF/notes daalo, chat mein 'make me a site' + description likho, site Studio mein, 'Open in a new tab'; example history timeline, clickable periodic table, kaam/deadline tracker; sach: 18+, sirf web, free plan pe usage limit, AI galti, share karne par notebook access/files dikh sakti, personal file mat daalo",
+      "posted_at": "2026-11-29T12:19:45.238944Z",
+      "permalink": "https://www.instagram.com/reel/DgU0BwPRsUt/",
+      "error": "GET https://graph.facebook.com/v22.0/18041312666655949/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     },
     {
       "id": "2026-11-29-morning",
