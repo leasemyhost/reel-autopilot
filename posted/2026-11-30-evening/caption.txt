@@ -1,0 +1,18 @@
+QR मेन्यू कैसे बनाएं: dukaan ka QR menu (digital menu), free Gemini se, bina coding.
+Customer scan kare, rate dekhe, WhatsApp pe order bheje.
+
+Kaise: Gemini app kholo, text box ke neeche Add dabao, Canvas chuno.
+
+Prompt: "Meri chai-nashte ki dukaan ke liye mobile rate list website banao. Upar dukaan ka naam, har item ke aage daam, aur har item pe WhatsApp order button mere number pe."
+
+Order button dabake test karo, WhatsApp mein message taiyaar milega.
+
+QR: Share & export > Share > Copy link. Link Chrome mein kholo, share menu se QR code banao (computer Chrome: More > Cast, save, and share > Create QR code), Download karke print karo.
+
+Daam badla? Gemini ko bolo, phir ek baar scan karke naya daam check karo.
+
+Sach: link Gemini ki website pe khulta hai, pehle dusre phone se scan karke dekho. Link wala koi bhi app ka data dekh sakta hai, isliye customer ka naam-pata mat bharwao. AI galti kar sakta hai, har daam khud milao.
+
+Comment mein MENU likho, sabko reply karunga.
+
+#aitools #geminihindi #aitoolsforfree #qrmenu #smallbusiness

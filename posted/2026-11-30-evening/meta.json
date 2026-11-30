@@ -1,0 +1,16 @@
+{
+  "title": "Dukaan ka QR menu, free",
+  "topic": "Gemini Canvas (free) se dukaan ka QR rate list/menu website: Add > Canvas, exact prompt (dukaan naam, har item daam, har item pe WhatsApp order button - wa.me click to chat), order button test, Share & export > Share > Copy link, Chrome se QR code banao + print karke counter pe; daam badle to bolke badlo + scan se check; sach: link gemini.google.com pe khulta - dusre phone se test, link wala data dekh sakta - customer info mat lo, AI galti - daam khud milao",
+  "hook": "Tumhari dukaan ka QR menu, 10 minute mein, free",
+  "slot": "evening",
+  "sources": [
+    "https://support.google.com/gemini/answer/16047321?hl=en",
+    "https://support.google.com/gemini/answer/16419134?hl=en-GB",
+    "https://support.google.com/chrome/answer/10051760?hl=en",
+    "https://whatsapp.com/faq/en/general/26000030"
+  ],
+  "id": "2026-11-30-evening",
+  "duration": 71.8,
+  "built_at": "2026-11-30T10:04:51.370167Z",
+  "status": "ready"
+}
