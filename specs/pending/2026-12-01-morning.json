@@ -1,0 +1,362 @@
+{
+  "id": "2026-12-01-morning",
+  "topic": "Free Gemini Live (Android + iPhone, Hindi bhi) se phone par mock HR interview: Gemini app > Live button, exact prompt (job ka naam, HR ban ke ek-ek sawaal, 'apne baare mein batao' se shuru, feedback end mein), jawab bolke do; asli trick: 'interview khatam' bolke feedback lo (kya achha, kya kami, behtar jawab) + sabse kamzor jawab dobara practice; STAR tareeka (Google ka career coach page); sach: practice hai guarantee nahi, AI galti, kuch features 18+, Aadhaar/bank/salary slip jaisi personal detail mat bolo",
+  "title": "Free AI mock interview",
+  "hook": "Tumhara mock interview, phone pe, free",
+  "benefit": "Viewer free Gemini Live pe phone se HR interview ki bolkar practice karke har jawab ka feedback le payega, bina coaching ke paise diye, aur asli interview mein kam atkega",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "ai_kamai",
+  "cover": "Mock [INTERVIEW] free",
+  "cover_badge": "FREE GEMINI LIVE",
+  "cover_sub": "Bolo, feedback pao",
+  "sources": [
+    "https://gemini.google/in/discover/ai-career-coach/?hl=hi",
+    "https://blog.google/intl/en-in/company-news/outreach-initiatives/google-for-india-2024-bringing-ai-to-every-indian-across-our-products/",
+    "https://www.techradar.com/computing/artificial-intelligence/gemini-live-is-now-free-for-everyone-on-android-and-ios-and-you-can-finally-share-your-screen-and-camera-on-iphone"
+  ],
+  "lines": [
+    {
+      "hi": "तुम्हारा मॉक इंटरव्यू, फ़ोन पे, फ़्री।",
+      "cap": "Tumhara [Mock] interview, free"
+    },
+    {
+      "hi": "एआई एचआर बनेगा, सवाल पूछेगा, और हर जवाब पे फ़ीडबैक देगा।",
+      "cap": "AI banega [HR] + feedback"
+    },
+    {
+      "hi": "बस फ़्री जेमिनी ऐप चाहिए, और हिंदी में भी चलता है।",
+      "cap": "Free [Gemini] app, Hindi bhi"
+    },
+    {
+      "hi": "पहले जेमिनी ऐप खोलो, और लाइव वाला बटन दबाओ।",
+      "cap": "Gemini kholo, [Live] dabao"
+    },
+    {
+      "hi": "अब बोलकर ये कहो।",
+      "cap": "Ab bolkar ye [Kaho]"
+    },
+    {
+      "hi": "मेरा सेल्स एग्ज़ीक्यूटिव का इंटरव्यू है, तुम एचआर बनो।",
+      "cap": "Tum [HR] bano, mera interview"
+    },
+    {
+      "hi": "एक एक सवाल पूछो, अपने बारे में बताओ से शुरू करो।",
+      "cap": "Ek ek [Sawaal] poochho"
+    },
+    {
+      "hi": "फ़ीडबैक इंटरव्यू ख़त्म होने के बाद देना।",
+      "cap": "Feedback [End] mein"
+    },
+    {
+      "hi": "सेल्स की जगह अपनी जॉब का नाम बोलो।",
+      "cap": "Apni [Job] ka naam bolo"
+    },
+    {
+      "hi": "अब असली इंटरव्यू जैसा, बोलकर जवाब दो।",
+      "cap": "Bolkar [Jawab] do"
+    },
+    {
+      "hi": "अटक गए तो कोई बात नहीं, यहाँ कोई देख नहीं रहा।",
+      "cap": "Atke? Koi [Baat] nahi"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab aati hai"
+    },
+    {
+      "hi": "आख़िर में बोलो, इंटरव्यू ख़त्म, अब फ़ीडबैक दो।",
+      "cap": "Bolo: [Interview] khatam"
+    },
+    {
+      "hi": "क्या अच्छा था, क्या कमी थी, और हर जवाब का बेहतर रूप।",
+      "cap": "Achha, kami, [Behtar] jawab"
+    },
+    {
+      "hi": "फिर सबसे कमज़ोर जवाब, दोबारा बोलकर प्रैक्टिस करो।",
+      "cap": "Kamzor jawab [Dobara] bolo"
+    },
+    {
+      "hi": "गूगल का पेज भी स्टार तरीका बताता है।",
+      "cap": "Google bhi bole [STAR] tareeka"
+    },
+    {
+      "hi": "हालत, काम, तुमने क्या किया, और नतीजा।",
+      "cap": "Halat, kaam, [Action] aur nateeja"
+    },
+    {
+      "hi": "पहले जवाब घबराहट वाला, तीसरी बार में साफ़।",
+      "cap": "Pehle [Ghabrahat] phir saaf"
+    },
+    {
+      "hi": "अब सच भी सुनो।",
+      "cap": "Ab [Sach] bhi suno"
+    },
+    {
+      "hi": "ये प्रैक्टिस है, नौकरी की गारंटी नहीं।",
+      "cap": "Practice hai, [Guarantee] nahi"
+    },
+    {
+      "hi": "एआई भी ग़लती करता है, हर सलाह आँख बंद करके मत मानो।",
+      "cap": "AI bhi [Galti] karta hai"
+    },
+    {
+      "hi": "कुछ फ़ीचर्स के लिए अठारह साल उम्र ज़रूरी है।",
+      "cap": "Kuch features [18+]"
+    },
+    {
+      "hi": "आधार, बैंक या सैलरी स्लिप जैसी जानकारी मत बोलो।",
+      "cap": "Personal [Detail] mat bolo"
+    },
+    {
+      "hi": "आज रात दस मिनट, एक मॉक इंटरव्यू ज़रूर करो।",
+      "cap": "Aaj raat [10] minute"
+    },
+    {
+      "hi": "प्रॉम्प्ट चाहिए? कमेंट में इंटरव्यू लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [INTERVIEW]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "gemini live · interview",
+        "title": "Mock Interview",
+        "subtitle": "Free AI, phone pe",
+        "badge": "₹0 · HINDI BHI",
+        "stat_label": "Practice sawaal",
+        "stat_from": 0,
+        "stat_to": 10,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "sawaal",
+        "checklist_title": "Bas ye chahiye",
+        "items": [
+          "01  Gemini app",
+          "02  Job ka naam",
+          "03  10 minute"
+        ],
+        "check_at": "l2+0.2",
+        "phone": {
+          "title": "LIVE",
+          "subtitle": "HR INTERVIEW",
+          "cta": "Start",
+          "line": "Free · bolkar"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "card": "steps",
+      "params": {
+        "window": "gemini app",
+        "items": [
+          {
+            "title": "Gemini kholo",
+            "sub": "Free app",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Live dabao",
+            "sub": "Neeche button",
+            "at": "l0+1.8"
+          },
+          {
+            "title": "Bolkar kaho",
+            "sub": "Prompt neeche",
+            "at": "l1"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        5,
+        8
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt · bolo",
+        "contact": "Gemini Live",
+        "phone": {
+          "title": "PROMPT",
+          "subtitle": "BOLKAR",
+          "cta": "Live",
+          "line": "Free plan"
+        },
+        "messages": [
+          {
+            "text": "Mera Sales interview hai",
+            "mine": true,
+            "at": "l0+0.3"
+          },
+          {
+            "text": "Tum HR bano",
+            "mine": true,
+            "at": "l0+2.0"
+          },
+          {
+            "text": "Ek ek sawaal poochho",
+            "mine": true,
+            "at": "l1"
+          },
+          {
+            "text": "Feedback end mein",
+            "mine": true,
+            "at": "l2"
+          },
+          {
+            "text": "Apne baare mein batao?",
+            "at": "l3+0.6"
+          }
+        ],
+        "stamp": "₹0 ✓"
+      }
+    },
+    {
+      "lines": [
+        9,
+        10
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Interview chalu",
+        "window": "gemini live · HR",
+        "prompts": [
+          {
+            "text": "HR: Apne baare mein batao",
+            "at": "l0+0.2"
+          },
+          {
+            "text": "> Tum: bolkar jawab",
+            "at": "l0+1.6"
+          }
+        ],
+        "results": [
+          {
+            "text": "Sawaal 2/10",
+            "at": "l1"
+          },
+          {
+            "text": "Koi dekh nahi raha",
+            "at": "l1+1.2"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Asli jaisa",
+            "sub": "Bolkar practice"
+          },
+          {
+            "chip": "FREE",
+            "title": "Jitni baar chaho",
+            "sub": "Ghar baithe",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        11,
+        14
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Asli trick",
+        "from": 0,
+        "to": 3,
+        "style": "plain",
+        "sub": "3 cheez feedback mein",
+        "chips": [
+          "Kya achha",
+          "Kya kami",
+          "Behtar jawab"
+        ]
+      }
+    },
+    {
+      "lines": [
+        15,
+        17
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehli baar",
+          "lines": [
+            "Umm... main...",
+            "Ghabrahat",
+            "Lamba jawab"
+          ]
+        },
+        "right": {
+          "title": "Teesri baar",
+          "lines": [
+            "Halat + kaam",
+            "Maine kya kiya",
+            "Nateeja"
+          ]
+        },
+        "right_at": "l2",
+        "verdict": "STAR tareeka"
+      }
+    },
+    {
+      "lines": [
+        18,
+        22
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Guarantee",
+            "sub": "Bas practice"
+          },
+          {
+            "title": "Andha bharosa",
+            "sub": "AI galti karta"
+          },
+          {
+            "title": "Aadhaar/bank",
+            "sub": "Mat bolo"
+          }
+        ],
+        "final": {
+          "title": "Smart practice",
+          "sub": "Kuch features 18+",
+          "bar_label": "Sach",
+          "at": "l4"
+        }
+      }
+    },
+    {
+      "lines": [
+        23,
+        25
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "INTERVIEW",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo INTERVIEW",
+        "dm_sub": "Har comment ka reply milega"
+      }
+    }
+  ],
+  "caption": "AI से मॉक इंटरव्यू: free Gemini Live pe phone se HR interview practice karo, har jawab ka feedback pao.\nFree mock interview, interview questions Hindi mein, bina coaching ke.\n\nKaise: Gemini app kholo, Live button dabao, aur bolo: \"Mera Sales Executive ka interview hai. Tum HR bano, ek ek sawaal poochho, 'apne baare mein batao' se shuru karo. Feedback interview khatam hone ke baad dena.\" Sales ki jagah apni job ka naam.\n\nAsli trick: aakhir mein bolo \"interview khatam, ab feedback do\". Kya achha tha, kya kami thi, har jawab ka behtar roop. Sabse kamzor jawab dobara bolkar practice karo. STAR tareeka: halat, kaam, tumne kya kiya, nateeja.\n\nSach: ye practice hai, naukri ki guarantee nahi. AI bhi galti karta hai. Kuch features ke liye 18+ zaroori. Aadhaar, bank, salary slip jaisi detail mat bolo.\n\nComment mein INTERVIEW likho, sabko reply karunga.\n\n#aitools #geminihindi #mockinterview #interviewtips #naukri"
+}
