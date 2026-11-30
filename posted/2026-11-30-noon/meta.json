@@ -1,0 +1,14 @@
+{
+  "title": "Phone se dukaan ka bill app",
+  "topic": "Gemini app Canvas (free, sabhi users) se phone par dukaan ka bill app: Add > Canvas, exact prompt (saman/daam/matra se auto total + bill copy button), Preview se test, bolke badlaav (naam bada, discount), Share & export > Share > Copy link (browser mein khulta); sach: link wala data dekh/badal sakta, customer ki personal info mat daalo, AI galti - pehle bill khud jaancho",
+  "hook": "Tumhari dukaan ka bill app, 5 minute mein, free",
+  "slot": "noon",
+  "sources": [
+    "https://support.google.com/gemini/answer/16047321?hl=en",
+    "https://gemini.google/overview/canvas/?hl=en-US"
+  ],
+  "id": "2026-11-30-noon",
+  "duration": 77.3,
+  "built_at": "2026-11-30T03:57:02.171145Z",
+  "status": "ready"
+}
