@@ -1,0 +1,377 @@
+{
+  "id": "2026-11-30-evening",
+  "topic": "Gemini Canvas (free) se dukaan ka QR rate list/menu website: Add > Canvas, exact prompt (dukaan naam, har item daam, har item pe WhatsApp order button - wa.me click to chat), order button test, Share & export > Share > Copy link, Chrome se QR code banao + print karke counter pe; daam badle to bolke badlo + scan se check; sach: link gemini.google.com pe khulta - dusre phone se test, link wala data dekh sakta - customer info mat lo, AI galti - daam khud milao",
+  "title": "Dukaan ka QR menu, free",
+  "hook": "Tumhari dukaan ka QR menu, 10 minute mein, free",
+  "benefit": "Viewer free Gemini Canvas se apni dukaan ki rate list website (WhatsApp order button ke saath) bana ke uska QR code counter pe laga payega - customer scan karke rate dekhe aur WhatsApp pe order bheje, aur daam badalne par menu dobara chhapwane ka kharcha bachega",
+  "handle": "Jayant Ke Guides",
+  "slot": "evening",
+  "pillar": "ai_kamai",
+  "cover": "Dukaan ka [QR] menu",
+  "cover_badge": "GEMINI FREE TRICK",
+  "cover_sub": "Scan karo, WhatsApp order",
+  "sources": [
+    "https://support.google.com/gemini/answer/16047321?hl=en",
+    "https://support.google.com/gemini/answer/16419134?hl=en-GB",
+    "https://support.google.com/chrome/answer/10051760?hl=en",
+    "https://whatsapp.com/faq/en/general/26000030"
+  ],
+  "lines": [
+    {
+      "hi": "तुम्हारी दुकान का क्यूआर मेन्यू, दस मिनट में, फ़्री।",
+      "cap": "Dukaan ka [QR] menu, free"
+    },
+    {
+      "hi": "ग्राहक स्कैन करे, रेट देखे, और व्हाट्सऐप पे ऑर्डर भेजे।",
+      "cap": "Scan karo, [WhatsApp] order"
+    },
+    {
+      "hi": "ना कोडिंग, ना छपाई का ख़र्चा।",
+      "cap": "Na coding, na [Chhapai]"
+    },
+    {
+      "hi": "पहले जेमिनी खोलो, नीचे ऐड दबाओ, और कैनवस चुनो।",
+      "cap": "Gemini > Add > [Canvas]"
+    },
+    {
+      "hi": "अब ये लिखो।",
+      "cap": "Ab ye [Likho]"
+    },
+    {
+      "hi": "मेरी चाय-नाश्ते की दुकान के लिए, मोबाइल रेट लिस्ट वेबसाइट बनाओ।",
+      "cap": "Dukaan ki [Rate] [List] website"
+    },
+    {
+      "hi": "ऊपर दुकान का नाम, और हर आइटम के आगे दाम।",
+      "cap": "Item ke aage [Daam]"
+    },
+    {
+      "hi": "हर आइटम पे व्हाट्सऐप ऑर्डर बटन, मेरे नंबर पे।",
+      "cap": "Har item pe [Order] button"
+    },
+    {
+      "hi": "कुछ सेकंड में वेबसाइट तैयार।",
+      "cap": "Website [Ready]"
+    },
+    {
+      "hi": "ऑर्डर बटन दबाकर टेस्ट करो।",
+      "cap": "Button dabao, [Test] karo"
+    },
+    {
+      "hi": "व्हाट्सऐप में मैसेज तैयार मिलेगा, दो समोसे, एक चाय।",
+      "cap": "2 samose, 1 chai [Order]"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab aati hai"
+    },
+    {
+      "hi": "शेयर एंड एक्सपोर्ट में जाओ, शेयर दबाओ, और लिंक कॉपी करो।",
+      "cap": "Share se [Link] copy karo"
+    },
+    {
+      "hi": "ये लिंक क्रोम में खोलो, और शेयर में क्यूआर कोड बनाओ।",
+      "cap": "Chrome mein [QR] banao"
+    },
+    {
+      "hi": "क्यूआर डाउनलोड करो, प्रिंट करके काउंटर पे लगा दो।",
+      "cap": "[Counter] pe laga do"
+    },
+    {
+      "hi": "छपे मेन्यू में दाम बदला, तो दोबारा छपाई।",
+      "cap": "Chhapa menu? [Dobara] chhapai"
+    },
+    {
+      "hi": "यहाँ बस जेमिनी को बोलो, समोसा पंद्रह रुपये करो।",
+      "cap": "Bas bolo: samosa [₹15]"
+    },
+    {
+      "hi": "बदलाव के बाद, एक बार स्कैन करके नया दाम जाँच लो।",
+      "cap": "Scan karke [Check] karo"
+    },
+    {
+      "hi": "अब सच भी सुनो।",
+      "cap": "Ab [Sach] bhi suno"
+    },
+    {
+      "hi": "लिंक जेमिनी की वेबसाइट पे खुलता है, पहले दूसरे फ़ोन से स्कैन करके देखो।",
+      "cap": "Dusre phone se [Test]"
+    },
+    {
+      "hi": "लिंक वाला कोई भी ऐप का डेटा देख सकता है, ग्राहक का नाम-पता मत भरवाओ।",
+      "cap": "Customer [Info] mat lo"
+    },
+    {
+      "hi": "एआई ग़लती कर सकता है, हर दाम ख़ुद मिलाओ।",
+      "cap": "Har [Daam] khud milao"
+    },
+    {
+      "hi": "आज ही अपनी दुकान का मेन्यू बनाओ।",
+      "cap": "Aaj apna [Menu] banao"
+    },
+    {
+      "hi": "प्रॉम्प्ट चाहिए? कमेंट में मेन्यू लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [MENU] sabko reply"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "gemini · canvas",
+        "title": "QR Menu",
+        "subtitle": "Scan karo, order karo",
+        "badge": "₹0 · NO CODE",
+        "stat_label": "Banane ka time",
+        "stat_from": 60,
+        "stat_to": 10,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "minute",
+        "checklist_title": "Bas ye chahiye",
+        "items": [
+          "01  Gemini app",
+          "02  Ek prompt",
+          "03  Ek QR"
+        ],
+        "check_at": "l2",
+        "phone": {
+          "title": "SHARMA",
+          "subtitle": "CHAI NASHTA",
+          "cta": "Order on WhatsApp",
+          "line": "Samosa ₹12"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "card": "steps",
+      "params": {
+        "window": "gemini app",
+        "items": [
+          {
+            "title": "Gemini kholo",
+            "sub": "Free app",
+            "at": "l0+0.2"
+          },
+          {
+            "title": "Add dabao",
+            "sub": "Text box ke neeche",
+            "at": "l0+1.6"
+          },
+          {
+            "title": "Canvas chuno",
+            "sub": "Phir prompt",
+            "at": "l0+3.0"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        5,
+        7
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt · copy karo",
+        "contact": "Gemini · Canvas",
+        "phone": {
+          "title": "PROMPT",
+          "subtitle": "COPY KARO",
+          "cta": "Send",
+          "line": "Free"
+        },
+        "messages": [
+          {
+            "text": "Rate list website banao",
+            "mine": true,
+            "at": "l0"
+          },
+          {
+            "text": "Upar dukaan ka naam",
+            "mine": true,
+            "at": "l1"
+          },
+          {
+            "text": "Har item ke aage daam",
+            "mine": true,
+            "at": "l1+1.6"
+          },
+          {
+            "text": "WhatsApp order button",
+            "mine": true,
+            "at": "l2"
+          },
+          {
+            "text": "Website ready ✓",
+            "at": "l2+2.0"
+          }
+        ],
+        "stamp": "₹0 ✓"
+      }
+    },
+    {
+      "lines": [
+        8,
+        10
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Test",
+        "window": "canvas · preview",
+        "prompts": [
+          {
+            "text": "Tap: Order on WhatsApp",
+            "at": "l1"
+          },
+          {
+            "text": "> 2 samose, 1 chai",
+            "at": "l2+0.6"
+          }
+        ],
+        "results": [
+          {
+            "text": "Website ready",
+            "at": "l0+0.6"
+          },
+          {
+            "text": "Message taiyaar",
+            "at": "l2+2.4"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Order button",
+            "sub": "Tap karo"
+          },
+          {
+            "chip": "AUTO",
+            "title": "Message ready",
+            "sub": "Bas Send",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        11,
+        14
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "canvas · share",
+        "heading": "QR banao",
+        "counter_fmt": "{n}/3 done",
+        "items": [
+          {
+            "name": "Copy link",
+            "from": "Tap",
+            "to": "Done",
+            "flip_at": "l1+1.0"
+          },
+          {
+            "name": "Chrome QR code",
+            "from": "Tap",
+            "to": "Done",
+            "flip_at": "l2+1.0"
+          },
+          {
+            "name": "Print + counter",
+            "from": "Tap",
+            "to": "Done",
+            "flip_at": "l3+1.0"
+          }
+        ],
+        "search": {
+          "text": "g.co/gemini/share",
+          "at": "l1+2.0",
+          "tag": "QR"
+        }
+      }
+    },
+    {
+      "lines": [
+        15,
+        17
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Chhapa menu",
+          "lines": [
+            "Daam badla?",
+            "Dobara chhapai",
+            "Paisa + din"
+          ]
+        },
+        "right": {
+          "title": "QR menu",
+          "lines": [
+            "Bas bolo",
+            "Daam badla",
+            "Scan se check"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Daam badlo, chhapai nahi"
+      }
+    },
+    {
+      "lines": [
+        18,
+        21
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Bina test",
+            "sub": "Dusre phone se scan"
+          },
+          {
+            "title": "Customer info",
+            "sub": "Link pe dikh sakti"
+          },
+          {
+            "title": "Galat daam",
+            "sub": "Khud milao"
+          }
+        ],
+        "final": {
+          "title": "Safe QR menu",
+          "sub": "Test + check",
+          "bar_label": "Sach",
+          "at": "l3"
+        }
+      }
+    },
+    {
+      "lines": [
+        22,
+        24
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "MENU",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo MENU",
+        "dm_sub": "Har comment ka reply milega"
+      }
+    }
+  ],
+  "caption": "QR मेन्यू कैसे बनाएं: dukaan ka QR menu (digital menu), free Gemini se, bina coding.\nCustomer scan kare, rate dekhe, WhatsApp pe order bheje.\n\nKaise: Gemini app kholo, text box ke neeche Add dabao, Canvas chuno.\n\nPrompt: \"Meri chai-nashte ki dukaan ke liye mobile rate list website banao. Upar dukaan ka naam, har item ke aage daam, aur har item pe WhatsApp order button mere number pe.\"\n\nOrder button dabake test karo, WhatsApp mein message taiyaar milega.\n\nQR: Share & export > Share > Copy link. Link Chrome mein kholo, share menu se QR code banao (computer Chrome: More > Cast, save, and share > Create QR code), Download karke print karo.\n\nDaam badla? Gemini ko bolo, phir ek baar scan karke naya daam check karo.\n\nSach: link Gemini ki website pe khulta hai, pehle dusre phone se scan karke dekho. Link wala koi bhi app ka data dekh sakta hai, isliye customer ka naam-pata mat bharwao. AI galti kar sakta hai, har daam khud milao.\n\nComment mein MENU likho, sabko reply karunga.\n\n#aitools #geminihindi #aitoolsforfree #qrmenu #smallbusiness"
+}
