@@ -1,0 +1,128 @@
+{
+  "id": "2026-11-30-noon",
+  "topic": "Gemini app Canvas (free, sabhi users) se phone par dukaan ka bill app: Add > Canvas, exact prompt (saman/daam/matra se auto total + bill copy button), Preview se test, bolke badlaav (naam bada, discount), Share & export > Share > Copy link (browser mein khulta); sach: link wala data dekh/badal sakta, customer ki personal info mat daalo, AI galti - pehle bill khud jaancho",
+  "title": "Phone se dukaan ka bill app",
+  "hook": "Tumhari dukaan ka bill app, 5 minute mein, free",
+  "benefit": "Viewer free Gemini app mein ek prompt se apni dukaan ka bill/total calculator app phone par bana ke test kar payega aur uska link copy kar payega - bina coding, bina paise",
+  "handle": "Jayant Ke Guides",
+  "slot": "noon",
+  "pillar": "chatgpt_claude_tricks",
+  "cover": "Dukaan ka [BILL] app",
+  "cover_badge": "GEMINI FREE TRICK",
+  "cover_sub": "Phone se, bina coding",
+  "sources": [
+    "https://support.google.com/gemini/answer/16047321?hl=en",
+    "https://gemini.google/overview/canvas/?hl=en-US"
+  ],
+  "lines": [
+    {"hi": "तुम्हारी दुकान का बिल ऐप, पाँच मिनट में, फ़्री।", "cap": "Dukaan ka [Bill] app, free"},
+    {"hi": "बस फ़ोन में फ़्री जेमिनी ऐप चाहिए।", "cap": "Bas free [Gemini] app"},
+    {"hi": "ना कोडिंग, ना कंप्यूटर।", "cap": "Na [Coding] na computer"},
+    {"hi": "पहले जेमिनी ऐप खोलो।", "cap": "Gemini app [Kholo]"},
+    {"hi": "टेक्स्ट बॉक्स के नीचे, ऐड बटन दबाओ।", "cap": "Neeche [Add] dabao"},
+    {"hi": "फिर कैनवस चुनो।", "cap": "Phir [Canvas] chuno"},
+    {"hi": "अब ये लिखो।", "cap": "Ab ye [Likho]"},
+    {"hi": "मेरी किराना दुकान के लिए एक बिल ऐप बनाओ।", "cap": "Kirana ka [Bill] app banao"},
+    {"hi": "सामान, दाम और मात्रा डालूँ, तो टोटल अपने आप आए।", "cap": "Daam x matra = [Total]"},
+    {"hi": "और पूरा बिल कॉपी करने का बटन भी हो।", "cap": "Bill [Copy] ka button"},
+    {"hi": "कुछ सेकंड में, ऐप बनकर तैयार।", "cap": "Kuch second mein [Ready]"},
+    {"hi": "ऊपर प्रीव्यू दबाओ, और चलाकर देखो।", "cap": "Upar [Preview] dabao"},
+    {"hi": "चीनी दो किलो, साठ रुपये किलो, टोटल एक सौ बीस।", "cap": "2 kilo x 60 = [120]"},
+    {"hi": "पर असली ट्रिक अब आती है।", "cap": "Par asli [Trick] ab aati hai"},
+    {"hi": "कुछ पसंद नहीं, तो बस बोलो, बदल दो।", "cap": "Pasand nahi? Bas [Bolo]"},
+    {"hi": "जैसे, दुकान का नाम ऊपर बड़ा करो, और डिस्काउंट का खाना जोड़ो।", "cap": "Naam bada, [Discount] jodo"},
+    {"hi": "अब शेयर एंड एक्सपोर्ट में जाओ, शेयर दबाओ, और लिंक कॉपी करो।", "cap": "Share se [Link] copy karo"},
+    {"hi": "ये लिंक फ़ोन के ब्राउज़र में खुलता है।", "cap": "Link [Browser] mein khulta"},
+    {"hi": "अब सच भी सुनो।", "cap": "Ab [Sach] bhi suno"},
+    {"hi": "जिसके पास लिंक है, वो ऐप का डेटा देख और बदल सकता है।", "cap": "Link wala [Data] dekh sakta"},
+    {"hi": "इसलिए ग्राहक का नंबर या पर्सनल जानकारी मत डालो।", "cap": "Personal info [Mat] daalo"},
+    {"hi": "एआई ग़लती कर सकता है, पहले दो-तीन बिल ख़ुद जाँचो।", "cap": "Pehle [Total] khud jaancho"},
+    {"hi": "आज ही अपनी दुकान का नाम डालकर बनाओ।", "cap": "Aaj apna [App] banao"},
+    {"hi": "प्रॉम्प्ट चाहिए? कमेंट में बिल लिखो, सबको रिप्लाई करूँगा।", "cap": "Comment karo [BILL] sabko reply"},
+    {"hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।", "cap": "Aise tricks ke liye [Follow] karo"}
+  ],
+  "sections": [
+    {"lines": [0, 2], "card": "hero", "params": {
+      "window": "gemini · canvas",
+      "title": "Bill App",
+      "subtitle": "Phone se, free",
+      "badge": "₹0 · NO CODE",
+      "stat_label": "Banane ka time",
+      "stat_from": 60, "stat_to": 5, "stat_style": "plain", "stat_at": "l1", "stat_chip": "minute",
+      "checklist_title": "Bas ye chahiye",
+      "items": ["01  Gemini app", "02  Ek prompt", "03  5 minute"],
+      "check_at": "l2",
+      "phone": {"title": "SHARMA", "subtitle": "KIRANA", "cta": "Bill banao", "line": "Total: ₹120"}
+    }},
+    {"lines": [3, 5], "card": "steps", "params": {
+      "window": "gemini app",
+      "items": [
+        {"title": "Gemini kholo", "sub": "Free app", "at": "l0+0.2"},
+        {"title": "Add dabao", "sub": "Text box ke neeche", "at": "l1+0.4"},
+        {"title": "Canvas chuno", "sub": "Bas itna", "at": "l2+0.2"}
+      ]
+    }},
+    {"lines": [6, 9], "card": "chat", "params": {
+      "label": "Prompt · copy karo",
+      "contact": "Gemini · Canvas",
+      "phone": {"title": "PROMPT", "subtitle": "COPY KARO", "cta": "Send", "line": "Free"},
+      "messages": [
+        {"text": "Kirana dukaan ka bill app banao", "mine": true, "at": "l1"},
+        {"text": "Saman, daam, matra", "mine": true, "at": "l2"},
+        {"text": "Total apne aap", "mine": true, "at": "l2+1.6"},
+        {"text": "Bill copy button bhi", "mine": true, "at": "l3"},
+        {"text": "App ready ✓", "at": "l3+1.8"}
+      ],
+      "stamp": "₹0 ✓"
+    }},
+    {"lines": [10, 12], "card": "terminal", "params": {
+      "label": "Preview",
+      "window": "canvas · preview",
+      "prompts": [
+        {"text": "Cheeni  2 kg  x  Rs 60", "at": "l2"},
+        {"text": "> Total: Rs 120", "at": "l2+2.0"}
+      ],
+      "results": [
+        {"text": "Preview chala", "at": "l1+0.6"},
+        {"text": "Total sahi", "at": "l2+3.4"}
+      ],
+      "cards": [
+        {"title": "Upar Preview", "sub": "Tap karo"},
+        {"chip": "AUTO", "title": "Total khud", "sub": "Bina calculator", "green": true}
+      ]
+    }},
+    {"lines": [13, 15], "card": "compare", "params": {
+      "left": {"title": "Pehla app", "lines": ["Chhota naam", "Discount nahi", "Simple"]},
+      "right": {"title": "Bolke badla", "lines": ["Naam bada", "Discount khana", "Tumhara style"]},
+      "right_at": "l2",
+      "verdict": "Bas bolo, badal jayega"
+    }},
+    {"lines": [16, 17], "card": "list_scan", "params": {
+      "window": "canvas · share",
+      "heading": "Link nikalo",
+      "counter_fmt": "{n}/3 done",
+      "items": [
+        {"name": "Share & export", "from": "Tap", "to": "Done", "flip_at": "l0+0.8"},
+        {"name": "Share", "from": "Tap", "to": "Done", "flip_at": "l0+2.2"},
+        {"name": "Copy link", "from": "Tap", "to": "Done", "flip_at": "l0+3.4"}
+      ],
+      "search": {"text": "g.co/gemini/share", "at": "l1", "tag": "Browser"}
+    }},
+    {"lines": [18, 21], "card": "crosses", "params": {
+      "items": [
+        {"title": "Customer number", "sub": "Mat daalo"},
+        {"title": "Personal info", "sub": "Link pe dikhega"},
+        {"title": "Bina check", "sub": "Pehle jaancho"}
+      ],
+      "final": {"title": "Safe bill app", "sub": "Total khud check", "bar_label": "Sach", "at": "l3"}
+    }},
+    {"lines": [22, 24], "card": "cta", "params": {
+      "keyword": "BILL",
+      "name": "Jayant Ke Guides",
+      "initials": "JK",
+      "dm_text": "Comment karo BILL",
+      "dm_sub": "Har comment ka reply milega"
+    }}
+  ],
+  "caption": "AI से बिल ऐप बनाएं: dukaan ka bill app phone se, free Gemini app mein, bina coding.\nKirana, medical ya kapde ki dukaan, total ab apne aap.\n\nKaise: Gemini app kholo, text box ke neeche Add dabao, Canvas chuno.\n\nPrompt: \"Meri kirana dukaan ke liye ek bill app banao. Saman, daam aur matra daalun to total apne aap aaye. Pura bill copy karne ka button bhi ho.\"\n\nUpar Preview dabao, test karo. Kuch badalna ho to bas bolo, jaise \"dukaan ka naam bada karo, discount ka khana jodo\".\n\nLink: Share & export > Share > Copy link. Link phone ke browser mein khulta hai.\n\nSach: jiske paas link hai wo app ka data dekh aur badal sakta hai, isliye customer ka number ya personal info mat daalo. AI galti kar sakta hai, pehle 2-3 bill khud jaancho.\n\nComment mein BILL likho, sabko reply karunga.\n\n#aitools #geminihindi #aitoolsforfree #geminicanvas #smallbusiness"
+}
