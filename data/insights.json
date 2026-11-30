@@ -1,8 +1,8 @@
 {
   "account": {
     "id": "17841451212571971",
-    "followers_count": 31,
-    "media_count": 25,
+    "followers_count": 32,
+    "media_count": 26,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -113,6 +113,15 @@
       "posted_at": "2026-11-29T07:28:17.199843Z",
       "permalink": "https://www.instagram.com/reel/DgUSqOnofdU/",
       "error": "GET https://graph.facebook.com/v22.0/17992915931872076/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-11-30-evening",
+      "title": "Dukaan ka QR menu, free",
+      "hook": "Tumhari dukaan ka QR menu, 10 minute mein, free",
+      "topic": "Gemini Canvas (free) se dukaan ka QR rate list/menu website: Add > Canvas, exact prompt (dukaan naam, har item daam, har item pe WhatsApp order button - wa.me click to chat), order button test, Share & export > Share > Copy link, Chrome se QR code banao + print karke counter pe; daam badle to bolke badlo + scan se check; sach: link gemini.google.com pe khulta - dusre phone se test, link wala data dekh sakta - customer info mat lo, AI galti - daam khud milao",
+      "posted_at": "2026-11-30T13:28:20.048878Z",
+      "permalink": "https://www.instagram.com/reel/DgXgruwsMOR/",
+      "error": "GET https://graph.facebook.com/v22.0/17955905202303009/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     },
     {
       "id": "2026-11-30-morning",
