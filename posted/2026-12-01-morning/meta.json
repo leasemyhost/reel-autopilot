@@ -1,0 +1,15 @@
+{
+  "title": "Free AI mock interview",
+  "topic": "Free Gemini Live (Android + iPhone, Hindi bhi) se phone par mock HR interview: Gemini app > Live button, exact prompt (job ka naam, HR ban ke ek-ek sawaal, 'apne baare mein batao' se shuru, feedback end mein), jawab bolke do; asli trick: 'interview khatam' bolke feedback lo (kya achha, kya kami, behtar jawab) + sabse kamzor jawab dobara practice; STAR tareeka (Google ka career coach page); sach: practice hai guarantee nahi, AI galti, kuch features 18+, Aadhaar/bank/salary slip jaisi personal detail mat bolo",
+  "hook": "Tumhara mock interview, phone pe, free",
+  "slot": "morning",
+  "sources": [
+    "https://gemini.google/in/discover/ai-career-coach/?hl=hi",
+    "https://blog.google/intl/en-in/company-news/outreach-initiatives/google-for-india-2024-bringing-ai-to-every-indian-across-our-products/",
+    "https://www.techradar.com/computing/artificial-intelligence/gemini-live-is-now-free-for-everyone-on-android-and-ios-and-you-can-finally-share-your-screen-and-camera-on-iphone"
+  ],
+  "id": "2026-12-01-morning",
+  "duration": 77.5,
+  "built_at": "2026-12-01T00:16:44.541482Z",
+  "status": "ready"
+}
