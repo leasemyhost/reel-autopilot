@@ -1,0 +1,437 @@
+{
+ "id": "2026-12-01-evening",
+ "topic": "Website ka pehla client, free AI demo se: Google Maps pe area ki dukaan jinke page pe Website button nahi (5 chuno), free Gemini app Add > Canvas se us dukaan ki 1 page mobile demo website (service+daam, timing, WhatsApp booking button), Share & export > Copy link; asli trick: WhatsApp pe anjaan ko message mat bhejo (WhatsApp messaging guidelines: repeated unwanted contact / bulk = account suspend), dukaan jaake phone pe demo dikhao; ChatGPT se 3 line pitch (fayda, link, daam), number marzi se; math ₹2,000 x 3 = ₹6,000 guarantee nahi; sach: Gemini link sirf demo, domain/hosting kharcha alag batao, AI galti - daam khud milao",
+ "title": "Website ka pehla client",
+ "hook": "Tumhara pehla client, 1 free demo se",
+ "benefit": "Viewer apne area ki 5 bina-website dukaan dhoondh kar free Gemini Canvas se unka demo website link bana payega aur bina WhatsApp spam/ban risk ke, dukaan pe demo dikha ke pehla website client approach kar payega",
+ "handle": "Jayant Ke Guides",
+ "slot": "evening",
+ "pillar": "ai_kamai",
+ "cover": "Pehla [CLIENT] aise milega",
+ "cover_badge": "WEBSITE KAMAI",
+ "cover_sub": "Demo dikhao → baat shuru",
+ "sources": [
+  "https://www.whatsapp.com/legal/messaging-guidelines?lang=en",
+  "https://support.google.com/gemini/answer/16047321?hl=en"
+ ],
+ "lines": [
+  {
+   "hi": "तुम्हारा पहला क्लाइंट, एक फ़्री डेमो से।",
+   "cap": "Tumhara pehla [Client], free demo se"
+  },
+  {
+   "hi": "वेबसाइट बनाना सीख लिया, पर कोई ख़रीदने वाला नहीं?",
+   "cap": "Website bani, [Kharidar] nahi?"
+  },
+  {
+   "hi": "आज पूरा तरीका, बस फ़ोन और फ़्री एआई से।",
+   "cap": "Bas phone + [Free] AI"
+  },
+  {
+   "hi": "स्टेप वन। गूगल मैप्स पे अपने एरिया की दुकानें खोजो।",
+   "cap": "Step 1: [Google] [Maps] kholo"
+  },
+  {
+   "hi": "सैलून, कोचिंग, मिठाई की दुकान, जो भी पास में हो।",
+   "cap": "Salon, coaching, [Mithai]"
+  },
+  {
+   "hi": "जिसके पेज पे वेबसाइट का बटन नहीं, वही तुम्हारा क्लाइंट।",
+   "cap": "Website button nahi? [Client] mila"
+  },
+  {
+   "hi": "ऐसी पाँच दुकानें चुनो, बस पाँच।",
+   "cap": "Sirf [5] dukaan chuno"
+  },
+  {
+   "hi": "स्टेप टू। फ़्री जेमिनी ऐप में ऐड दबाओ, फिर कैनवस चुनो।",
+   "cap": "Step 2: Gemini [Canvas]"
+  },
+  {
+   "hi": "अब ये लिखो।",
+   "cap": "Ab ye [Likho]"
+  },
+  {
+   "hi": "शर्मा सैलून की, एक पेज की मोबाइल वेबसाइट बनाओ।",
+   "cap": "[Salon] ki mobile website"
+  },
+  {
+   "hi": "सर्विस और दाम, टाइमिंग, और व्हाट्सऐप बुकिंग बटन के साथ।",
+   "cap": "Daam, timing, [WhatsApp] button"
+  },
+  {
+   "hi": "फिर शेयर एंड एक्सपोर्ट से लिंक कॉपी करो। डेमो तैयार।",
+   "cap": "Link copy, [Demo] ready"
+  },
+  {
+   "hi": "पर असली ट्रिक अब आती है।",
+   "cap": "Par asli [Trick] ab aati hai"
+  },
+  {
+   "hi": "व्हाट्सऐप पे अनजान लोगों को मैसेज मत भेजो।",
+   "cap": "Anjaan ko [Message] mat bhejo"
+  },
+  {
+   "hi": "बार बार अनचाहे मैसेज पे, व्हाट्सऐप अकाउंट बंद कर सकता है।",
+   "cap": "Account [Ban] ho sakta hai"
+  },
+  {
+   "hi": "सीधे दुकान पे जाओ, और फ़ोन पे उनकी अपनी वेबसाइट दिखाओ।",
+   "cap": "Dukaan jao, [Demo] dikhao"
+  },
+  {
+   "hi": "अपनी दुकान का नाम स्क्रीन पे दिखे, तो बात शुरू करना आसान होता है।",
+   "cap": "Unka [Naam] screen pe"
+  },
+  {
+   "hi": "बात आगे बढ़े, तो चैटजीपीटी से तीन लाइन का मैसेज लिखवाओ।",
+   "cap": "[ChatGPT] se 3 line message"
+  },
+  {
+   "hi": "वेबसाइट से फ़ायदा, डेमो लिंक, और तुम्हारा दाम।",
+   "cap": "Fayda, link, [Daam]"
+  },
+  {
+   "hi": "नंबर उनकी मर्ज़ी से लो, तभी भेजो।",
+   "cap": "Number unki [Marzi] se"
+  },
+  {
+   "hi": "पहला काम छोटा रखो, जैसे दो हज़ार रुपये।",
+   "cap": "Pehla kaam [₹2,000]"
+  },
+  {
+   "hi": "पाँच में से तीन ने हाँ बोला, तो छह हज़ार रुपये।",
+   "cap": "3 haan = [₹6,000]"
+  },
+  {
+   "hi": "ये गारंटी नहीं, सिर्फ़ हिसाब है। कई लोग ना भी बोलेंगे।",
+   "cap": "[Guarantee] nahi, hisaab"
+  },
+  {
+   "hi": "और सच सुनो, जेमिनी का लिंक सिर्फ़ डेमो है।",
+   "cap": "Gemini link sirf [Demo]"
+  },
+  {
+   "hi": "डील पक्की हो, तो असली डोमेन और होस्टिंग का ख़र्च अलग बताओ।",
+   "cap": "[Domain] + hosting alag"
+  },
+  {
+   "hi": "एआई ग़लती करता है, दाम और नंबर ख़ुद मिलाओ।",
+   "cap": "Daam [Khud] milao"
+  },
+  {
+   "hi": "आज ही पाँच दुकानों की लिस्ट बनाओ।",
+   "cap": "Aaj hi [List] banao"
+  },
+  {
+   "hi": "पिच मैसेज का प्रॉम्प्ट चाहिए? कमेंट में क्लाइंट लिखो, सबको रिप्लाई करूँगा।",
+   "cap": "Comment karo [CLIENT]"
+  }
+ ],
+ "sections": [
+  {
+   "lines": [
+    0,
+    2
+   ],
+   "card": "hero",
+   "params": {
+    "window": "gemini canvas · demo",
+    "title": "Pehla client",
+    "subtitle": "Free demo se",
+    "badge": "₹0 · 5 DUKAAN",
+    "stat_label": "Pehla kaam",
+    "stat_from": 0,
+    "stat_to": 2000,
+    "stat_style": "inr",
+    "stat_at": "l1",
+    "stat_chip": "example",
+    "checklist_title": "Bas ye chahiye",
+    "items": [
+     "01  Phone",
+     "02  Free Gemini",
+     "03  5 dukaan"
+    ],
+    "check_at": "l2+0.2",
+    "phone": {
+     "title": "SHARMA",
+     "subtitle": "SALON",
+     "cta": "Book on WhatsApp",
+     "line": "Demo website"
+    }
+   }
+  },
+  {
+   "lines": [
+    3,
+    6
+   ],
+   "card": "list_scan",
+   "params": {
+    "window": "google maps — near me",
+    "heading": "Aapka area · 8 dukaan",
+    "counter_fmt": "{n}/8 chune",
+    "items": [
+     {
+      "name": "Sharma Salon",
+      "from": "No website",
+      "to": "Chuna",
+      "flip_at": "l2+0.5"
+     },
+     {
+      "name": "Gupta Sweets",
+      "from": "No website",
+      "to": "Chuna",
+      "flip_at": "l2+1.0"
+     },
+     {
+      "name": "City Coaching",
+      "from": "Website hai",
+      "to": "Website hai",
+      "flip_at": null
+     },
+     {
+      "name": "Raj Kirana",
+      "from": "No website",
+      "to": "Chuna",
+      "flip_at": "l3"
+     },
+     {
+      "name": "Style Boutique",
+      "from": "No website",
+      "to": "Chuna",
+      "flip_at": "l3+0.5"
+     },
+     {
+      "name": "Fit Gym",
+      "from": "Website hai",
+      "to": "Website hai",
+      "flip_at": null
+     },
+     {
+      "name": "Mobile Point",
+      "from": "No website",
+      "to": "Chuna",
+      "flip_at": "l3+1.0"
+     },
+     {
+      "name": "Dr. Verma Clinic",
+      "from": "Website hai",
+      "to": "Website hai",
+      "flip_at": null
+     }
+    ],
+    "search": {
+     "text": "salon near me",
+     "at": "l0+1.0",
+     "tag": "Website button?"
+    }
+   }
+  },
+  {
+   "lines": [
+    7,
+    10
+   ],
+   "card": "chat",
+   "params": {
+    "label": "Step 2 · Prompt",
+    "contact": "Gemini Canvas",
+    "phone": {
+     "title": "PROMPT",
+     "subtitle": "CANVAS",
+     "cta": "Send",
+     "line": "Free plan"
+    },
+    "messages": [
+     {
+      "text": "Sharma Salon ki",
+      "mine": true,
+      "at": "l2"
+     },
+     {
+      "text": "1 page mobile website",
+      "mine": true,
+      "at": "l2+1.2"
+     },
+     {
+      "text": "Service + daam, timing",
+      "mine": true,
+      "at": "l3"
+     },
+     {
+      "text": "WhatsApp booking button",
+      "mine": true,
+      "at": "l3+1.4"
+     },
+     {
+      "text": "Website bana raha hoon...",
+      "at": "l3+2.6"
+     }
+    ],
+    "stamp": "₹0 ✓"
+   }
+  },
+  {
+   "lines": [
+    11,
+    11
+   ],
+   "card": "steps",
+   "params": {
+    "window": "gemini canvas · share",
+    "items": [
+     {
+      "title": "Share & export",
+      "sub": "Upar dabao",
+      "at": "l0+0.2"
+     },
+     {
+      "title": "Copy link",
+      "sub": "Demo link",
+      "at": "l0+1.4"
+     },
+     {
+      "title": "Demo ready",
+      "sub": "Phone mein",
+      "at": "l0+2.6"
+     }
+    ]
+   }
+  },
+  {
+   "lines": [
+    12,
+    15
+   ],
+   "card": "compare",
+   "params": {
+    "left": {
+     "title": "Galat",
+     "lines": [
+      "Anjaan ko message",
+      "Bar bar spam",
+      "Account ban risk"
+     ]
+    },
+    "right": {
+     "title": "Sahi",
+     "lines": [
+      "Dukaan pe jao",
+      "Phone pe demo",
+      "Aamne saamne baat"
+     ]
+    },
+    "right_at": "l3",
+    "verdict": "Asli trick: demo dikhao"
+   }
+  },
+  {
+   "lines": [
+    16,
+    19
+   ],
+   "card": "terminal",
+   "params": {
+    "label": "Pitch · 3 line",
+    "window": "chatgpt — new chat",
+    "prompts": [
+     {
+      "text": "> 3 line ka Hindi message likho",
+      "at": "l1"
+     },
+     {
+      "text": "+ fayda, demo link, daam",
+      "at": "l2"
+     }
+    ],
+    "results": [
+     {
+      "text": "Message ready",
+      "at": "l2+1.4"
+     },
+     {
+      "text": "Number unki marzi se",
+      "at": "l3"
+     }
+    ],
+    "cards": [
+     {
+      "title": "ChatGPT / Gemini",
+      "sub": "Free plan chalega"
+     },
+     {
+      "chip": "NO SPAM",
+      "title": "Permission pehle",
+      "sub": "Phir bhejo",
+      "green": true
+     }
+    ]
+   }
+  },
+  {
+   "lines": [
+    20,
+    22
+   ],
+   "card": "stats",
+   "params": {
+    "window": "hisaab — example",
+    "label": "Example hisaab",
+    "start_value": 2000,
+    "end_value": 6000,
+    "style": "inr",
+    "grow_at": "l1+0.1",
+    "bars": 3,
+    "bar_label_fmt": "{n} haan",
+    "footer": "× ₹2,000 pehla kaam",
+    "chip": "Guarantee nahi",
+    "chip_at": "l2+0.2"
+   }
+  },
+  {
+   "lines": [
+    23,
+    25
+   ],
+   "card": "crosses",
+   "params": {
+    "items": [
+     {
+      "title": "Gemini link",
+      "sub": "Sirf demo"
+     },
+     {
+      "title": "Chhupa kharcha",
+      "sub": "Domain alag batao"
+     },
+     {
+      "title": "Andha bharosa",
+      "sub": "Daam khud milao"
+     }
+    ],
+    "final": {
+     "title": "Imaandar deal",
+     "sub": "Client wapas aayega",
+     "bar_label": "Sach",
+     "at": "l2"
+    }
+   }
+  },
+  {
+   "lines": [
+    26,
+    27
+   ],
+   "card": "cta",
+   "params": {
+    "keyword": "CLIENT",
+    "name": "Jayant Ke Guides",
+    "initials": "JK",
+    "dm_text": "Comment karo CLIENT",
+    "dm_sub": "Har comment ka reply milega"
+   }
+  }
+ ],
+ "caption": "Website बनाना सीख लिया? Pehla website client 5 dukaan aur 1 free AI demo se dhoondho, Gemini se.\nWebsite se kamai, freelancing ka pehla kaam, bina coding aur bina paise ke shuru.\n\nKaise: Google Maps pe apne area ki dukaanein dekho. Jinke page pe Website button nahi, aisi 5 chuno. Free Gemini app mein Add dabao, Canvas chuno aur likho: \"Sharma Salon ki 1 page mobile website banao. Service aur daam, timing, WhatsApp booking button.\" Share & export se link copy karo, demo ready.\n\nAsli trick: WhatsApp pe anjaan logon ko message mat bhejo. Bar bar unwanted message pe WhatsApp account band kar sakta hai. Seedha dukaan jao aur phone pe unki apni website dikhao. Baat bane to ChatGPT se 3 line ka message likhwao aur number unki marzi se lo.\n\nHisaab: pehla kaam ₹2,000, 5 mein se 3 haan = ₹6,000. Ye guarantee nahi, sirf math hai. Gemini link sirf demo hai, asli domain aur hosting ka kharcha alag batao. Daam aur number khud jaancho.\n\nComment mein CLIENT likho, sabko reply karunga.\n\n#aitools #websitekaisebanaye #freelancinghindi #geminihindi #aihindi"
+}

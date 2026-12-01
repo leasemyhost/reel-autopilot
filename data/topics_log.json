@@ -122,5 +122,12 @@
     "topic": "Gemini Canvas (free Gemini, browser - gemini.google.com) se 10 slide presentation: Add > Canvas, notes PDF optional, exact prompt (notes se jal sanrakshan pe 10 slide, har slide 3 point, aasaan bhasha), theme+photo khud, likh ke edit; asli trick: Share & export > Export to Slides (Drive mein save) > Google Slides File > Download > PowerPoint .pptx; sach: free limit, browser mein best (app mein slides export documented nahi), AI galat facts - khud jaancho, ratta nahi",
     "pillar": "chatgpt_claude_tricks",
     "hook": "Tumhari PPT, 2 minute mein, free"
+  },
+  {
+    "date": "2026-12-01",
+    "slot": "evening",
+    "topic": "Website ka pehla client, free AI demo se: Google Maps pe area ki dukaan jinke page pe Website button nahi (5 chuno), free Gemini app Add > Canvas se us dukaan ki 1 page mobile demo website (service+daam, timing, WhatsApp booking button), Share & export > Copy link; asli trick: WhatsApp pe anjaan ko message mat bhejo (WhatsApp messaging guidelines: repeated unwanted contact / bulk = account suspend), dukaan jaake phone pe demo dikhao; ChatGPT se 3 line pitch (fayda, link, daam), number marzi se; math ₹2,000 x 3 = ₹6,000 guarantee nahi; sach: Gemini link sirf demo, domain/hosting kharcha alag batao, AI galti - daam khud milao",
+    "pillar": "ai_kamai",
+    "hook": "Tumhara pehla client, 1 free demo se"
   }
 ]
