@@ -115,5 +115,12 @@
     "topic": "Free Gemini Live (Android + iPhone, Hindi bhi) se phone par mock HR interview: Gemini app > Live button, exact prompt (job ka naam, HR ban ke ek-ek sawaal, 'apne baare mein batao' se shuru, feedback end mein), jawab bolke do; asli trick: 'interview khatam' bolke feedback lo (kya achha, kya kami, behtar jawab) + sabse kamzor jawab dobara practice; STAR tareeka (Google ka career coach page); sach: practice hai guarantee nahi, AI galti, kuch features 18+, Aadhaar/bank/salary slip jaisi personal detail mat bolo",
     "pillar": "ai_kamai",
     "hook": "Tumhara mock interview, phone pe, free"
+  },
+  {
+    "date": "2026-12-01",
+    "slot": "noon",
+    "topic": "Gemini Canvas (free Gemini, browser - gemini.google.com) se 10 slide presentation: Add > Canvas, notes PDF optional, exact prompt (notes se jal sanrakshan pe 10 slide, har slide 3 point, aasaan bhasha), theme+photo khud, likh ke edit; asli trick: Share & export > Export to Slides (Drive mein save) > Google Slides File > Download > PowerPoint .pptx; sach: free limit, browser mein best (app mein slides export documented nahi), AI galat facts - khud jaancho, ratta nahi",
+    "pillar": "chatgpt_claude_tricks",
+    "hook": "Tumhari PPT, 2 minute mein, free"
   }
 ]

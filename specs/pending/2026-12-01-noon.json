@@ -1,0 +1,359 @@
+{
+  "id": "2026-12-01-noon",
+  "topic": "Gemini Canvas (free Gemini, browser - gemini.google.com) se 10 slide presentation: Add > Canvas, notes PDF optional, exact prompt (notes se jal sanrakshan pe 10 slide, har slide 3 point, aasaan bhasha), theme+photo khud, likh ke edit; asli trick: Share & export > Export to Slides (Drive mein save) > Google Slides File > Download > PowerPoint .pptx; sach: free limit, browser mein best (app mein slides export documented nahi), AI galat facts - khud jaancho, ratta nahi",
+  "title": "Free AI se PPT",
+  "hook": "Tumhari PPT, 2 minute mein, free",
+  "benefit": "Viewer free Gemini Canvas se apne topic/notes ki 10 slide PPT (theme + photo) bana ke PowerPoint file download kar payega, raat bhar design aur copy paste ka time bachega",
+  "handle": "Jayant Ke Guides",
+  "slot": "noon",
+  "pillar": "chatgpt_claude_tricks",
+  "cover": "PPT bas [2] minute",
+  "cover_badge": "GEMINI FREE TRICK",
+  "cover_sub": "Topic likho → slides ready",
+  "sources": [
+    "https://workspaceupdates.googleblog.com/2025/10/generate-presentations-in-gemini-app.html",
+    "https://support.google.com/gemini/answer/16047321?hl=en",
+    "https://www.engadget.com/ai/googles-gemini-will-now-generate-presentations-for-you-010040637.html",
+    "https://www.computerworld.com/article/4129528/gemini-help-make-google-slides-presentations.html"
+  ],
+  "lines": [
+    {
+      "hi": "तुम्हारी पीपीटी, दो मिनट में, फ़्री।",
+      "cap": "Tumhari [PPT], 2 minute mein"
+    },
+    {
+      "hi": "दस स्लाइड, थीम और फ़ोटो के साथ, एआई ख़ुद बनाएगा।",
+      "cap": "10 slide, theme + [Photo]"
+    },
+    {
+      "hi": "बस गूगल अकाउंट और फ़्री जेमिनी चाहिए।",
+      "cap": "Bas Google account + [Gemini]"
+    },
+    {
+      "hi": "लैपटॉप या फ़ोन के ब्राउज़र में, जेमिनी डॉट गूगल डॉट कॉम खोलो।",
+      "cap": "Browser mein [Gemini] kholo"
+    },
+    {
+      "hi": "टाइप बॉक्स के नीचे ऐड दबाओ, फिर कैनवस चुनो।",
+      "cap": "Add dabao, [Canvas] chuno"
+    },
+    {
+      "hi": "चाहो तो अपने नोट्स की पीडीएफ़ भी जोड़ दो।",
+      "cap": "Notes ki [PDF] bhi jodo"
+    },
+    {
+      "hi": "अब ये लिखो।",
+      "cap": "Ab ye [Likho]"
+    },
+    {
+      "hi": "मेरे नोट्स से, जल संरक्षण पे दस स्लाइड का प्रेज़ेंटेशन बनाओ।",
+      "cap": "10 slide ka [Presentation] banao"
+    },
+    {
+      "hi": "हर स्लाइड पे तीन छोटे पॉइंट, आसान भाषा में।",
+      "cap": "Har slide [3] point"
+    },
+    {
+      "hi": "जल संरक्षण की जगह अपना टॉपिक लिखो।",
+      "cap": "Apna [Topic] likho"
+    },
+    {
+      "hi": "थोड़ी देर में, हेडिंग, थीम और फ़ोटो के साथ स्लाइड्स तैयार।",
+      "cap": "Slides [Ready] theme ke saath"
+    },
+    {
+      "hi": "कुछ बदलना है? लिखो, तीसरी स्लाइड छोटी करो।",
+      "cap": "Likho: slide 3 [Chhoti] karo"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab aati hai"
+    },
+    {
+      "hi": "ऊपर शेयर एंड एक्सपोर्ट दबाओ, फिर एक्सपोर्ट टू स्लाइड्स।",
+      "cap": "Dabao [Export] to Slides"
+    },
+    {
+      "hi": "पीपीटी गूगल स्लाइड्स में खुल जाएगी, तुम्हारी ड्राइव में सेव।",
+      "cap": "Google [Slides] mein khuli"
+    },
+    {
+      "hi": "वहाँ फ़ाइल, डाउनलोड, पावरपॉइंट चुनो, फ़ाइल तुम्हारे पास।",
+      "cap": "File, Download, [PPTX]"
+    },
+    {
+      "hi": "पहले रात भर कॉपी पेस्ट और डिज़ाइन, अब बस चेक करना है।",
+      "cap": "Pehle [Raat] bhar, ab check"
+    },
+    {
+      "hi": "कॉलेज प्रोजेक्ट, ऑफ़िस मीटिंग, या दुकान का प्लान, सब में काम आएगा।",
+      "cap": "College, office, [Dukaan]"
+    },
+    {
+      "hi": "अब सच भी सुनो।",
+      "cap": "Ab [Sach] bhi suno"
+    },
+    {
+      "hi": "फ़्री प्लान में इस्तेमाल की लिमिट है, और ये ब्राउज़र में सबसे अच्छा चलता है।",
+      "cap": "Free mein [Limit], browser best"
+    },
+    {
+      "hi": "एआई ग़लत तथ्य भी लिख सकता है, हर आँकड़ा ख़ुद जाँचो।",
+      "cap": "AI bhi [Galti] karta hai"
+    },
+    {
+      "hi": "और स्लाइड रटो मत, अपने शब्दों में बोलना सीखो।",
+      "cap": "Apne [Shabdon] mein bolo"
+    },
+    {
+      "hi": "अगली पीपीटी, आज ही ऐसे बनाकर देखो।",
+      "cap": "Agli PPT [Aaj] hi try"
+    },
+    {
+      "hi": "प्रॉम्प्ट चाहिए? कमेंट में पीपीटी लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [PPT]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "gemini canvas · slides",
+        "title": "PPT ready",
+        "subtitle": "Free AI se, 2 minute",
+        "badge": "₹0 · 10 SLIDES",
+        "stat_label": "Slides",
+        "stat_from": 0,
+        "stat_to": 10,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "slides",
+        "checklist_title": "Bas ye chahiye",
+        "items": [
+          "01  Google account",
+          "02  Gemini",
+          "03  Apna topic"
+        ],
+        "check_at": "l2+0.2",
+        "phone": {
+          "title": "PPT",
+          "subtitle": "10 SLIDES",
+          "cta": "Export",
+          "line": "Theme + photo"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        5
+      ],
+      "card": "steps",
+      "params": {
+        "window": "gemini.google.com",
+        "items": [
+          {
+            "title": "Gemini kholo",
+            "sub": "Browser mein",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Add > Canvas",
+            "sub": "Box ke neeche",
+            "at": "l1"
+          },
+          {
+            "title": "Notes jodo",
+            "sub": "PDF optional",
+            "at": "l2"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        6,
+        9
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt · likho",
+        "contact": "Gemini Canvas",
+        "phone": {
+          "title": "PROMPT",
+          "subtitle": "CANVAS",
+          "cta": "Send",
+          "line": "Free plan"
+        },
+        "messages": [
+          {
+            "text": "Mere notes se",
+            "mine": true,
+            "at": "l1"
+          },
+          {
+            "text": "10 slide presentation",
+            "mine": true,
+            "at": "l1+1.6"
+          },
+          {
+            "text": "Har slide 3 point",
+            "mine": true,
+            "at": "l2"
+          },
+          {
+            "text": "Aasaan bhasha",
+            "mine": true,
+            "at": "l2+1.2"
+          },
+          {
+            "text": "Slides bana raha hoon...",
+            "at": "l3+0.6"
+          }
+        ],
+        "stamp": "₹0 ✓"
+      }
+    },
+    {
+      "lines": [
+        10,
+        11
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Slides ready",
+        "window": "canvas · preview",
+        "prompts": [
+          {
+            "text": "Slide 1: Jal sanrakshan",
+            "at": "l0+0.2"
+          },
+          {
+            "text": "> Slide 3 chhoti karo",
+            "at": "l1"
+          }
+        ],
+        "results": [
+          {
+            "text": "10/10 slides",
+            "at": "l0+1.6"
+          },
+          {
+            "text": "Badal diya ✓",
+            "at": "l1+1.4"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Theme + photo",
+            "sub": "Khud lagaya"
+          },
+          {
+            "chip": "EDIT",
+            "title": "Likh ke badlo",
+            "sub": "Koi design nahi",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        12,
+        15
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Asli trick",
+        "from": 0,
+        "to": 3,
+        "style": "plain",
+        "sub": "3 click, PPTX file",
+        "chips": [
+          "Export to Slides",
+          "File > Download",
+          "PowerPoint"
+        ]
+      }
+    },
+    {
+      "lines": [
+        16,
+        17
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Raat bhar",
+            "Copy paste",
+            "Design jhanjhat"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "Ek prompt",
+            "Theme ready",
+            "Bas check"
+          ]
+        },
+        "right_at": "l0+2.0",
+        "verdict": "College · office · dukaan"
+      }
+    },
+    {
+      "lines": [
+        18,
+        21
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Unlimited",
+            "sub": "Free mein limit"
+          },
+          {
+            "title": "Andha bharosa",
+            "sub": "Facts khud jaancho"
+          },
+          {
+            "title": "Ratta",
+            "sub": "Apne shabd"
+          }
+        ],
+        "final": {
+          "title": "Smart PPT",
+          "sub": "Browser mein best",
+          "bar_label": "Sach",
+          "at": "l3"
+        }
+      }
+    },
+    {
+      "lines": [
+        22,
+        24
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "PPT",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo PPT",
+        "dm_sub": "Har comment ka reply milega"
+      }
+    }
+  ],
+  "caption": "AI से PPT बनाएं: free Gemini Canvas se 10 slide ki presentation, theme aur photo ke saath, kuch minute mein.\nPPT kaise banaye, college project ya office presentation, bina design ke jhanjhat.\n\nKaise: laptop ya phone ke browser mein gemini.google.com kholo. Type box ke neeche Add dabao, Canvas chuno. Chaho to notes ki PDF jodo. Likho: \"Mere notes se jal sanrakshan pe 10 slide ka presentation banao. Har slide pe 3 chhote point, aasaan bhasha.\" Topic apna likho.\n\nAsli trick: upar Share & export, phir Export to Slides. Google Slides mein khulegi, Drive mein save. Wahan File, Download, Microsoft PowerPoint chuno aur .pptx file tumhare paas.\n\nSach: free plan mein limit hai, ye browser mein sabse achha chalta hai. AI galat fact likh sakta hai, har aankda khud jaancho. Slide ratto mat, apne shabdon mein bolo.\n\nComment mein PPT likho, sabko reply karunga.\n\n#aitools #geminihindi #pptkaisebanaye #presentation #aihindi"
+}
