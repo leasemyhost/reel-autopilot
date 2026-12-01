@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 36,
-    "media_count": 27,
+    "media_count": 28,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -149,6 +149,15 @@
       "posted_at": "2026-12-01T03:28:15.001125Z",
       "permalink": "https://www.instagram.com/reel/DgZAzQnidBx/",
       "error": "GET https://graph.facebook.com/v22.0/17941549875126223/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-01-noon",
+      "title": "Free AI se PPT",
+      "hook": "Tumhari PPT, 2 minute mein, free",
+      "topic": "Gemini Canvas (free Gemini, browser - gemini.google.com) se 10 slide presentation: Add > Canvas, notes PDF optional, exact prompt (notes se jal sanrakshan pe 10 slide, har slide 3 point, aasaan bhasha), theme+photo khud, likh ke edit; asli trick: Share & export > Export to Slides (Drive mein save) > Google Slides File > Download > PowerPoint .pptx; sach: free limit, browser mein best (app mein slides export documented nahi), AI galat facts - khud jaancho, ratta nahi",
+      "posted_at": "2026-12-01T07:35:13.519565Z",
+      "permalink": "https://www.instagram.com/reel/DgZdELNpOIK/",
+      "error": "GET https://graph.facebook.com/v22.0/18202165702384949/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
