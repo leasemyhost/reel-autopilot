@@ -1,0 +1,384 @@
+{
+  "id": "2026-12-02-morning",
+  "topic": "Free Gemini (Images, Nano Banana 2) se shaadi ka WhatsApp e-invite card 5 minute mein: side menu > Images, pehle 4 details (naam, tareekh, samay, venue) + spelling, exact prompt (laal-sunehra, Rahul & Priya 14 Dec 7 baje, Sharma Garden Jaipur, phone jaisa lamba card); asli trick: galti ho to naya mat banao, usi chat mein 'sirf tareekh badlo, baaki design same' (limit bachti); border/rang bolke, Download full size, WhatsApp group; sach: free limit (Settings > Usage limits, 5 ghante refresh), image edit 18+, AI galti - naam/tareekh/pata khud 2 baar padho",
+  "title": "Shaadi ka card, free AI",
+  "hook": "Tumhara shaadi ka card, 5 minute mein, free",
+  "benefit": "Viewer apne ghar ki shaadi ka WhatsApp e-invite card free Gemini se 5 minute mein bana payega, designer/printing ke bina, aur card mein galti ho to naya banaye bina ek line bolke theek kar payega",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "chatgpt_claude_tricks",
+  "cover": "Shaadi card [FREE] mein",
+  "cover_badge": "GEMINI TRICK",
+  "cover_sub": "Prompt likho → card ready",
+  "sources": [
+    "https://support.google.com/gemini/answer/14286560",
+    "https://support.google.com/gemini/answer/16275805"
+  ],
+  "lines": [
+    {
+      "hi": "तुम्हारा शादी का कार्ड, पाँच मिनट में, फ़्री।",
+      "cap": "Shaadi ka [Card], 5 minute, free"
+    },
+    {
+      "hi": "घर में शादी है, और कार्ड डिज़ाइन का झंझट?",
+      "cap": "Ghar mein [Shaadi], card ka jhanjhat?"
+    },
+    {
+      "hi": "आज फ़्री जेमिनी से, व्हाट्सऐप वाला ई-इनवाइट बनाओ।",
+      "cap": "Free [Gemini] se e-invite"
+    },
+    {
+      "hi": "स्टेप वन। जेमिनी खोलो, साइड मेनू से इमेजेस चुनो।",
+      "cap": "Step 1: Gemini [Images]"
+    },
+    {
+      "hi": "फ़्री प्लान में भी, नैनो बनाना टू से फ़ोटो बनती है।",
+      "cap": "Free plan: [Nano] Banana 2"
+    },
+    {
+      "hi": "स्टेप टू। पहले ये चार चीज़ें एक जगह लिख लो।",
+      "cap": "Step 2: ye [4] cheezein"
+    },
+    {
+      "hi": "दूल्हा दुल्हन का नाम, और शादी की तारीख़।",
+      "cap": "Naam aur [Tareekh]"
+    },
+    {
+      "hi": "समय, और शादी की जगह का पूरा पता।",
+      "cap": "Samay aur [Venue]"
+    },
+    {
+      "hi": "नाम की स्पेलिंग वही लिखो, जो कार्ड पे चाहिए।",
+      "cap": "[Spelling] sahi likho"
+    },
+    {
+      "hi": "स्टेप थ्री। अब ये प्रॉम्प्ट लिखो।",
+      "cap": "Step 3: ye [Prompt]"
+    },
+    {
+      "hi": "भारतीय शादी का ई-इनवाइट कार्ड बनाओ, लाल और सुनहरा रंग।",
+      "cap": "E-invite, [Laal] + sunehra"
+    },
+    {
+      "hi": "नाम राहुल और प्रिया, चौदह दिसंबर, शाम सात बजे।",
+      "cap": "Rahul & Priya, [14] Dec"
+    },
+    {
+      "hi": "जगह शर्मा गार्डन, जयपुर। फ़ोन जैसा लंबा कार्ड।",
+      "cap": "Venue + [Phone] size"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab aati hai"
+    },
+    {
+      "hi": "कार्ड में तारीख़ या स्पेलिंग ग़लत आई, तो नया मत बनाओ।",
+      "cap": "Galti? [Naya] mat banao"
+    },
+    {
+      "hi": "बस उसी चैट में बोलो, सिर्फ़ तारीख़ बदलो, बाक़ी डिज़ाइन वैसा ही रखो।",
+      "cap": "Bolo: sirf [Date] badlo"
+    },
+    {
+      "hi": "एक लाइन में ग़लती ठीक, और फ़्री लिमिट भी बचती है।",
+      "cap": "1 line, [Limit] bachi"
+    },
+    {
+      "hi": "ऐसे ही बोलो, ऊपर फूलों का बॉर्डर जोड़ो, या रंग हल्का करो।",
+      "cap": "[Border] jodo, rang badlo"
+    },
+    {
+      "hi": "पसंद आए, तो डाउनलोड फ़ुल साइज़ दबाओ।",
+      "cap": "Download [Full] size"
+    },
+    {
+      "hi": "और सीधा व्हाट्सऐप ग्रुप में भेज दो।",
+      "cap": "Seedha [WhatsApp] pe"
+    },
+    {
+      "hi": "अब सच भी सुनो।",
+      "cap": "Ab [Sach] suno"
+    },
+    {
+      "hi": "फ़्री में लिमिट है, सेटिंग्स में यूज़ेज लिमिट देख लो।",
+      "cap": "Free mein [Limit] hai"
+    },
+    {
+      "hi": "फ़ोटो एडिट करना, अठारह साल से ऊपर वालों के लिए है।",
+      "cap": "Edit sirf [18+]"
+    },
+    {
+      "hi": "एआई ग़लती करता है। भेजने से पहले नाम, तारीख़, पता, ख़ुद दो बार पढ़ो।",
+      "cap": "Bhejne se pehle [Padho]"
+    },
+    {
+      "hi": "घर में किसी की शादी है? ये रील उन्हें भेज दो।",
+      "cap": "Shaadi wale ko [Bhejo]"
+    },
+    {
+      "hi": "पूरा प्रॉम्प्ट चाहिए? कमेंट में कार्ड लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [CARD]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "gemini · images",
+        "title": "Shaadi ka card",
+        "subtitle": "Free Gemini se",
+        "badge": "₹0 · 5 MIN",
+        "stat_label": "Time",
+        "stat_from": 0,
+        "stat_to": 5,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "minute",
+        "checklist_title": "Bas ye chahiye",
+        "items": [
+          "01  Phone",
+          "02  Free Gemini",
+          "03  4 details"
+        ],
+        "check_at": "l2+0.2",
+        "phone": {
+          "title": "RAHUL",
+          "subtitle": "& PRIYA",
+          "cta": "Send on WhatsApp",
+          "line": "14 Dec · Jaipur"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "card": "steps",
+      "params": {
+        "window": "gemini · menu",
+        "items": [
+          {
+            "title": "Gemini kholo",
+            "sub": "App ya website",
+            "at": "l0+0.2"
+          },
+          {
+            "title": "Side menu",
+            "sub": "Upar left",
+            "at": "l0+1.3"
+          },
+          {
+            "title": "Images",
+            "sub": "Nano Banana 2",
+            "at": "l1"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        5,
+        8
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "notes — card details",
+        "heading": "Card ki details · 4",
+        "counter_fmt": "{n}/4 likha",
+        "items": [
+          {
+            "name": "Dulha dulhan naam",
+            "from": "Baaki",
+            "to": "Likha",
+            "flip_at": "l1"
+          },
+          {
+            "name": "Tareekh",
+            "from": "Baaki",
+            "to": "Likha",
+            "flip_at": "l1+1.2"
+          },
+          {
+            "name": "Samay",
+            "from": "Baaki",
+            "to": "Likha",
+            "flip_at": "l2"
+          },
+          {
+            "name": "Venue ka pata",
+            "from": "Baaki",
+            "to": "Likha",
+            "flip_at": "l2+1.0"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        9,
+        12
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Step 3 · Prompt",
+        "contact": "Gemini Images",
+        "phone": {
+          "title": "PROMPT",
+          "subtitle": "IMAGES",
+          "cta": "Send",
+          "line": "Free plan"
+        },
+        "messages": [
+          {
+            "text": "Shaadi e-invite card",
+            "mine": true,
+            "at": "l1"
+          },
+          {
+            "text": "Laal + sunehra rang",
+            "mine": true,
+            "at": "l1+1.5"
+          },
+          {
+            "text": "Rahul & Priya, 14 Dec",
+            "mine": true,
+            "at": "l2"
+          },
+          {
+            "text": "Sharma Garden, Jaipur",
+            "mine": true,
+            "at": "l3"
+          },
+          {
+            "text": "Card bana raha hoon...",
+            "at": "l3+1.6"
+          }
+        ],
+        "stamp": "₹0 ✓"
+      }
+    },
+    {
+      "lines": [
+        13,
+        16
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Galat",
+          "lines": [
+            "Naya card banao",
+            "Design badal gaya",
+            "Limit kharch"
+          ]
+        },
+        "right": {
+          "title": "Sahi",
+          "lines": [
+            "Sirf date badlo",
+            "Design same",
+            "1 line mein"
+          ]
+        },
+        "right_at": "l2",
+        "verdict": "Asli trick: wahi chat"
+      }
+    },
+    {
+      "lines": [
+        17,
+        19
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Badlaav · bolke",
+        "window": "gemini — same chat",
+        "prompts": [
+          {
+            "text": "> upar phoolon ka border",
+            "at": "l0+0.4"
+          },
+          {
+            "text": "> rang thoda halka karo",
+            "at": "l0+2.2"
+          }
+        ],
+        "results": [
+          {
+            "text": "Download full size",
+            "at": "l1"
+          },
+          {
+            "text": "WhatsApp group pe",
+            "at": "l2"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Card ready",
+            "sub": "Phone mein save"
+          },
+          {
+            "chip": "FREE",
+            "title": "Printing nahi",
+            "sub": "Seedha share",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        20,
+        23
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Unlimited nahi",
+            "sub": "Usage limit dekho"
+          },
+          {
+            "title": "Edit sabke liye nahi",
+            "sub": "Sirf 18+"
+          },
+          {
+            "title": "Andha bharosa",
+            "sub": "Khud 2 baar padho"
+          }
+        ],
+        "final": {
+          "title": "Card bina galti",
+          "sub": "Tab bhejo",
+          "bar_label": "Sach",
+          "at": "l3+0.8"
+        }
+      }
+    },
+    {
+      "lines": [
+        24,
+        26
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "CARD",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo CARD",
+        "dm_sub": "Har comment ka reply milega"
+      }
+    }
+  ],
+  "caption": "शादी का कार्ड AI से बनाएं: free Gemini se WhatsApp e-invite card 5 minute mein, bina designer ke.\nWedding invitation card, shaadi card design, Nano Banana prompt, sab phone par.\n\nKaise: Gemini kholo, side menu se Images chuno. Pehle 4 cheezein likh lo: dulha dulhan ka naam, tareekh, samay aur venue ka pura pata. Phir likho: \"Bhartiya shaadi ka e-invite card banao, laal aur sunehra rang. Naam Rahul aur Priya, 14 December, shaam 7 baje. Jagah Sharma Garden, Jaipur. Phone jaisa lamba card.\"\n\nAsli trick: card mein tareekh ya spelling galat aaye to naya card mat banao. Usi chat mein bolo \"sirf tareekh badlo, baaki design waisa hi rakho\". Galti theek, design same, free limit bhi bachti hai. Pasand aaye to Download full size dabao aur WhatsApp group pe bhejo.\n\nSach: free plan mein limit hai, Settings mein Usage limits dekh lo. Photo edit 18+ ke liye hai. AI galti karta hai, bhejne se pehle naam, tareekh aur pata khud 2 baar padho.\n\nComment mein CARD likho, sabko reply karunga.\n\n#aitools #geminihindi #weddingcard #shaadicard #aihindi"
+}
