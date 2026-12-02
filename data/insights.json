@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 36,
-    "media_count": 30,
+    "media_count": 31,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -176,6 +176,15 @@
       "posted_at": "2026-12-02T03:28:42.595816Z",
       "permalink": "https://www.instagram.com/reel/DgblpSVuQYJ/",
       "error": "GET https://graph.facebook.com/v22.0/17969860557232646/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-02-noon",
+      "title": "Naukri profile, free AI",
+      "hook": "Tumhara Naukri profile, 5 minute mein, free AI se",
+      "topic": "Free ChatGPT se Naukri.com profile 5 minute mein: JD copy + purana resume, exact prompt (12 shabd headline, 4 line profile summary, 10 key skills, sirf jo resume mein sach hai); asli trick: headline mein 'hardworking/team player' nahi, Naukri formula Job title + saal ka anubhav + asli skill (Accountant, 3 saal, Tally + GST); Naukri app > Profile mein Resume headline, Profile summary, Key skills paste, mobile/email verify (Naukri: recruiter skills se search karte, authentic candidate se zyada contact); sach: naukri ki guarantee nahi, jhoothi skill nahi, AI galti - paste se pehle padho",
+      "posted_at": "2026-12-02T07:37:01.898977Z",
+      "permalink": "https://www.instagram.com/reel/DgcCEihA_Ja/",
+      "error": "GET https://graph.facebook.com/v22.0/18131235380514418/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
