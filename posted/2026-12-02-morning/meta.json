@@ -1,0 +1,14 @@
+{
+  "title": "Shaadi ka card, free AI",
+  "topic": "Free Gemini (Images, Nano Banana 2) se shaadi ka WhatsApp e-invite card 5 minute mein: side menu > Images, pehle 4 details (naam, tareekh, samay, venue) + spelling, exact prompt (laal-sunehra, Rahul & Priya 14 Dec 7 baje, Sharma Garden Jaipur, phone jaisa lamba card); asli trick: galti ho to naya mat banao, usi chat mein 'sirf tareekh badlo, baaki design same' (limit bachti); border/rang bolke, Download full size, WhatsApp group; sach: free limit (Settings > Usage limits, 5 ghante refresh), image edit 18+, AI galti - naam/tareekh/pata khud 2 baar padho",
+  "hook": "Tumhara shaadi ka card, 5 minute mein, free",
+  "slot": "morning",
+  "sources": [
+    "https://support.google.com/gemini/answer/14286560",
+    "https://support.google.com/gemini/answer/16275805"
+  ],
+  "id": "2026-12-02-morning",
+  "duration": 88.2,
+  "built_at": "2026-12-02T00:08:09.733660Z",
+  "status": "ready"
+}
