@@ -150,5 +150,12 @@
     "topic": "Free Google Business Profile + free ChatGPT se dukaan Google Maps/Search pe: business.google.com/add > Add your business to Google, naam/category/pata/number, Google jo verification bole (phone/SMS/email/video); ChatGPT prompt se description (750 characters limit, link nahi, offer/daam nahi) > Edit profile > Description > Save; asli trick: naam board wala hi (best/sasta/phone number nahi - Google guidelines), photo bahar+andar (Google GBP playbook 2026: photo wali businesses ko 42% zyada direction requests); sach: verification review 5 working day tak, nakli/virtual pata nahi, review ke badle discount nahi (Google incentivized reviews policy), grahak ki guarantee nahi",
     "pillar": "ai_kamai",
     "hook": "Tumhari dukaan Google Maps pe, free AI se"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "morning",
+    "topic": "Free ChatGPT se Excel/Google Sheets formula Hindi mein bolke: kaunsa data kis column mein (C2 se marks) dekho, exact prompt (column C mein marks, 60 ya zyada pe Pass warna Fail, Excel formula do, Hindi mein samjhao), =IF(C2>=60,\"Pass\",\"Fail\") D2 mein paste + Enter, fill handle se neeche kheecho (Microsoft support); asli trick: prompt mein column + pehli row batao, har hissa Hindi mein samjhao; salary/attendance/GST/stock bhi aise hi; sach: AI galat formula de sakta hai, pehli 2-3 row haath se check, asli naam/salary/personal data chat mein mat daalo; ChatGPT for Excel add-in free plan mein nahi isliye nahi bataya",
+    "pillar": "chatgpt_claude_tricks",
+    "hook": "Excel formula? Hindi mein bolo, free AI likhega"
   }
 ]

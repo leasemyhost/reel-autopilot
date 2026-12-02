@@ -1,0 +1,417 @@
+{
+  "id": "2026-12-03-morning",
+  "topic": "Free ChatGPT se Excel/Google Sheets formula Hindi mein bolke: kaunsa data kis column mein (C2 se marks) dekho, exact prompt (column C mein marks, 60 ya zyada pe Pass warna Fail, Excel formula do, Hindi mein samjhao), =IF(C2>=60,\"Pass\",\"Fail\") D2 mein paste + Enter, fill handle se neeche kheecho (Microsoft support); asli trick: prompt mein column + pehli row batao, har hissa Hindi mein samjhao; salary/attendance/GST/stock bhi aise hi; sach: AI galat formula de sakta hai, pehli 2-3 row haath se check, asli naam/salary/personal data chat mein mat daalo; ChatGPT for Excel add-in free plan mein nahi isliye nahi bataya",
+  "title": "Excel formula, free AI se",
+  "hook": "Excel formula? Hindi mein bolo, free AI likhega",
+  "benefit": "Viewer bina formula yaad kiye free ChatGPT se Hindi mein bolkar Excel/Google Sheets ka formula (pass/fail, salary, GST, attendance) banwa payega aur sahi tarah paste + neeche fill kar payega, office ya padhai ka ghante bhar ka sheet ka kaam kuch minute mein, bina paid course ke",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "chatgpt_claude_tricks",
+  "cover": "Excel formula [BOLO]",
+  "cover_badge": "FREE CHATGPT TRICK",
+  "cover_sub": "Hindi bolo, formula ready",
+  "sources": [
+    "https://support.microsoft.com/excel/functions/if-function",
+    "https://support.microsoft.com/en-us/excel/fill-a-formula-down-into-adjacent-cells",
+    "https://chatgpt.com/hi-IN/apps/spreadsheets/",
+    "https://techcrunch.com/2026/08/06/openai-brings-unlimited-chatgpt-text-chats-to-free-users/"
+  ],
+  "lines": [
+    {
+      "hi": "एक्सेल फ़ॉर्मूला? हिंदी में बोलो, फ़्री एआई लिखेगा।",
+      "cap": "Excel formula? [Hindi] mein bolo"
+    },
+    {
+      "hi": "फ़ॉर्मूला रटने की ज़रूरत ख़त्म।",
+      "cap": "Formula [Ratna] khatam"
+    },
+    {
+      "hi": "घंटे भर का शीट का काम, बस कुछ मिनट में।",
+      "cap": "Ghante ka kaam, [Minute] mein"
+    },
+    {
+      "hi": "बस तीन चीज़ें चाहिए।",
+      "cap": "Bas [3] cheezein"
+    },
+    {
+      "hi": "फ़्री चैटजीपीटी, एक्सेल या गूगल शीट्स, और तुम्हारी शीट।",
+      "cap": "Free ChatGPT + [Excel]"
+    },
+    {
+      "hi": "उदाहरण लो, बच्चों के मार्क्स की शीट।",
+      "cap": "Example: [Marks] sheet"
+    },
+    {
+      "hi": "स्टेप वन। देखो कौन सा डेटा किस कॉलम में है।",
+      "cap": "Step 1: [Column] dekho"
+    },
+    {
+      "hi": "जैसे, कॉलम सी में मार्क्स, सी टू से शुरू।",
+      "cap": "Marks [C2] se shuru"
+    },
+    {
+      "hi": "स्टेप टू। फ़्री चैटजीपीटी में, ये प्रॉम्प्ट लिखो।",
+      "cap": "Step 2: ye [Prompt]"
+    },
+    {
+      "hi": "कॉलम सी में मार्क्स हैं, सी टू से।",
+      "cap": "Column C, [C2] se"
+    },
+    {
+      "hi": "साठ या ज़्यादा पे पास, वरना फ़ेल।",
+      "cap": "[60] pe Pass, warna Fail"
+    },
+    {
+      "hi": "एक्सेल फ़ॉर्मूला दो, और हिंदी में समझाओ।",
+      "cap": "Formula do, [Hindi] mein samjhao"
+    },
+    {
+      "hi": "चैटजीपीटी तुरंत इफ़ वाला फ़ॉर्मूला दे देगा।",
+      "cap": "Turant [IF] formula"
+    },
+    {
+      "hi": "स्टेप थ्री। उसे डी टू में पेस्ट करो, एंटर दबाओ।",
+      "cap": "Step 3: [D2] mein paste"
+    },
+    {
+      "hi": "स्टेप फ़ोर। सेल का कोना पकड़ के नीचे खींचो।",
+      "cap": "Step 4: kona [Kheecho]"
+    },
+    {
+      "hi": "हर बच्चे का पास या फ़ेल, एक साथ तैयार।",
+      "cap": "Sabka result [Ready]"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab"
+    },
+    {
+      "hi": "प्रॉम्प्ट में कॉलम और पहली रो, हमेशा बताओ।",
+      "cap": "Column + [Row] batao"
+    },
+    {
+      "hi": "वरना फ़ॉर्मूला ग़लत सेल पकड़ सकता है।",
+      "cap": "Warna [Galat] cell"
+    },
+    {
+      "hi": "और हिंदी में समझाओ लिखने से, तुम ख़ुद सीख भी जाओगे।",
+      "cap": "Khud [Seekh] jaoge"
+    },
+    {
+      "hi": "सैलरी, अटेंडेंस, जीएसटी, स्टॉक, सबका फ़ॉर्मूला ऐसे ही।",
+      "cap": "Salary, GST, [Stock]"
+    },
+    {
+      "hi": "अब सच भी सुनो।",
+      "cap": "Ab [Sach] suno"
+    },
+    {
+      "hi": "एआई कभी-कभी ग़लत फ़ॉर्मूला दे सकता है।",
+      "cap": "AI [Galti] kar sakta"
+    },
+    {
+      "hi": "इसलिए पहली दो-तीन रो, हाथ से चेक करो।",
+      "cap": "2-3 row [Check] karo"
+    },
+    {
+      "hi": "असली नाम या सैलरी चैट में मत डालो, सिर्फ़ कॉलम बताओ।",
+      "cap": "Asli [Data] mat daalo"
+    },
+    {
+      "hi": "ऑफ़िस वाले दोस्त को, ये रील भेज दो।",
+      "cap": "Office dost ko [Bhejo]"
+    },
+    {
+      "hi": "अपनी शीट का फ़ॉर्मूला चाहिए? कमेंट में एक्सेल लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [EXCEL]"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "excel · free chatgpt",
+        "title": "Excel Formula",
+        "subtitle": "Hindi mein bolo",
+        "badge": "₹0 · FREE",
+        "stat_label": "Kaam ka time",
+        "stat_from": 60,
+        "stat_to": 2,
+        "stat_style": "min",
+        "stat_at": "l2",
+        "stat_chip": "minute",
+        "checklist_title": "Bas ye chahiye",
+        "items": [
+          "01  Free ChatGPT",
+          "02  Excel / Sheets",
+          "03  Tumhari sheet"
+        ],
+        "check_at": "l2+0.2",
+        "phone": {
+          "title": "=IF()",
+          "subtitle": "READY",
+          "cta": "Copy",
+          "line": "Hindi se formula"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        5
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "sheet — taiyaari",
+        "heading": "Bas ye chahiye",
+        "counter_fmt": "{n}/3 ready",
+        "items": [
+          {
+            "name": "Free ChatGPT",
+            "from": "?",
+            "to": "Ready",
+            "flip_at": "l1"
+          },
+          {
+            "name": "Excel / Sheets",
+            "from": "?",
+            "to": "Ready",
+            "flip_at": "l1+1.0"
+          },
+          {
+            "name": "Marks sheet",
+            "from": "?",
+            "to": "Ready",
+            "flip_at": "l2"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        6,
+        8
+      ],
+      "card": "steps",
+      "params": {
+        "window": "sheet · step 1-2",
+        "items": [
+          {
+            "title": "Column dekho",
+            "sub": "Kya kahan hai",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Marks: column C",
+            "sub": "C2 se shuru",
+            "at": "l1"
+          },
+          {
+            "title": "ChatGPT kholo",
+            "sub": "Free plan",
+            "at": "l2"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        9,
+        11
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt · copy karo",
+        "contact": "ChatGPT",
+        "phone": {
+          "title": "PROMPT",
+          "subtitle": "CHATGPT",
+          "cta": "Send",
+          "line": "Free plan"
+        },
+        "messages": [
+          {
+            "text": "Column C mein marks",
+            "mine": true,
+            "at": "l0+0.2"
+          },
+          {
+            "text": "C2 se shuru",
+            "mine": true,
+            "at": "l0+1.4"
+          },
+          {
+            "text": "60+ Pass, warna Fail",
+            "mine": true,
+            "at": "l1"
+          },
+          {
+            "text": "Formula + Hindi mein",
+            "mine": true,
+            "at": "l2"
+          },
+          {
+            "text": "Ye lo formula...",
+            "at": "l2+1.5"
+          }
+        ],
+        "stamp": "₹0 ✓"
+      }
+    },
+    {
+      "lines": [
+        12,
+        13
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "ChatGPT ka jawab",
+        "window": "D2 · formula",
+        "prompts": [
+          {
+            "text": "=IF(C2>=60,\"Pass\",\"Fail\")",
+            "at": "l0+0.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "D2 mein paste",
+            "at": "l1"
+          },
+          {
+            "text": "Enter dabao",
+            "at": "l1+1.5"
+          }
+        ],
+        "cards": [
+          {
+            "title": "60 ya zyada",
+            "sub": "Pass",
+            "chip": "PASS",
+            "green": true
+          },
+          {
+            "title": "60 se kam",
+            "sub": "Fail",
+            "chip": "FAIL"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        14,
+        15
+      ],
+      "card": "stats",
+      "params": {
+        "window": "fill handle · neeche kheecho",
+        "label": "Result ready",
+        "start_value": 0,
+        "end_value": 40,
+        "style": "count",
+        "grow_at": "l0+0.5",
+        "bars": 8,
+        "bar_label_fmt": "Neeche tak",
+        "footer": "Ek saath sabka",
+        "chip": "AUTO",
+        "chip_at": "l1"
+      }
+    },
+    {
+      "lines": [
+        16,
+        19
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Kamzor prompt",
+          "lines": [
+            "Pass fail formula",
+            "Column nahi",
+            "Row nahi"
+          ]
+        },
+        "right": {
+          "title": "Sahi prompt",
+          "lines": [
+            "Column C",
+            "C2 se shuru",
+            "Hindi mein samjhao"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Column + row batao"
+      }
+    },
+    {
+      "lines": [
+        20,
+        20
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Har sheet ka formula",
+        "from": 0,
+        "to": 2,
+        "style": "min",
+        "sub": "minute mein ready",
+        "chips": [
+          "Salary",
+          "GST",
+          "Stock"
+        ],
+        "coin_symbol": "="
+      }
+    },
+    {
+      "lines": [
+        21,
+        24
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "AI galti kar sakta",
+            "sub": "Formula galat ho sakta"
+          },
+          {
+            "title": "Bina check use",
+            "sub": "2-3 row haath se"
+          },
+          {
+            "title": "Asli naam, salary",
+            "sub": "Sirf column batao"
+          }
+        ],
+        "final": {
+          "title": "Pehle check, phir use",
+          "sub": "Tab bharosa",
+          "bar_label": "Sach",
+          "at": "l3+0.5"
+        }
+      }
+    },
+    {
+      "lines": [
+        25,
+        26
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "EXCEL",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo EXCEL",
+        "dm_sub": "Har comment ka reply milega"
+      }
+    }
+  ],
+  "caption": "एक्सेल फ़ॉर्मूला हिंदी में: free ChatGPT se Excel formula bolke banwao, ratna band.\nExcel formula in Hindi, Google Sheets formula, pass fail formula, sab free ChatGPT se.\n\nKaise: pehle dekho kaunsa data kis column mein hai. Jaise column C mein marks, C2 se shuru.\n\nFree ChatGPT mein likho: \"Column C mein marks hain, C2 se. 60 ya zyada pe Pass, warna Fail. Excel formula do aur Hindi mein samjhao.\"\n\nJo formula mile, jaise =IF(C2>=60,\"Pass\",\"Fail\"), use D2 mein paste karke Enter dabao. Phir cell ka kona pakad ke neeche kheecho, sabka result ek saath.\n\nAsli trick: prompt mein column aur pehli row hamesha batao, warna formula galat cell pakad sakta hai. \"Hindi mein samjhao\" likhoge to khud bhi seekh jaoge. Salary, attendance, GST, stock, sab aise hi.\n\nSach: AI kabhi galat formula de sakta hai, pehli 2-3 row haath se check karo. Asli naam ya salary chat mein mat daalo, sirf column batao.\n\nApni sheet ka formula chahiye? Comment mein EXCEL likho, sabko reply karunga.\n\n#aitools #chatgpthindi #exceltips #excelinhindi #googlesheets"
+}
