@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 36,
-    "media_count": 29,
+    "media_count": 30,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -167,6 +167,15 @@
       "posted_at": "2026-12-01T07:35:13.519565Z",
       "permalink": "https://www.instagram.com/reel/DgZdELNpOIK/",
       "error": "GET https://graph.facebook.com/v22.0/18202165702384949/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-02-morning",
+      "title": "Shaadi ka card, free AI",
+      "hook": "Tumhara shaadi ka card, 5 minute mein, free",
+      "topic": "Free Gemini (Images, Nano Banana 2) se shaadi ka WhatsApp e-invite card 5 minute mein: side menu > Images, pehle 4 details (naam, tareekh, samay, venue) + spelling, exact prompt (laal-sunehra, Rahul & Priya 14 Dec 7 baje, Sharma Garden Jaipur, phone jaisa lamba card); asli trick: galti ho to naya mat banao, usi chat mein 'sirf tareekh badlo, baaki design same' (limit bachti); border/rang bolke, Download full size, WhatsApp group; sach: free limit (Settings > Usage limits, 5 ghante refresh), image edit 18+, AI galti - naam/tareekh/pata khud 2 baar padho",
+      "posted_at": "2026-12-02T03:28:42.595816Z",
+      "permalink": "https://www.instagram.com/reel/DgblpSVuQYJ/",
+      "error": "GET https://graph.facebook.com/v22.0/17969860557232646/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
