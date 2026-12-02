@@ -1,8 +1,8 @@
 {
   "account": {
     "id": "17841451212571971",
-    "followers_count": 36,
-    "media_count": 31,
+    "followers_count": 37,
+    "media_count": 32,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -167,6 +167,15 @@
       "posted_at": "2026-12-01T07:35:13.519565Z",
       "permalink": "https://www.instagram.com/reel/DgZdELNpOIK/",
       "error": "GET https://graph.facebook.com/v22.0/18202165702384949/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-02-evening",
+      "title": "Dukaan Google Maps pe, free",
+      "hook": "Tumhari dukaan Google Maps pe, free AI se",
+      "topic": "Free Google Business Profile + free ChatGPT se dukaan Google Maps/Search pe: business.google.com/add > Add your business to Google, naam/category/pata/number, Google jo verification bole (phone/SMS/email/video); ChatGPT prompt se description (750 characters limit, link nahi, offer/daam nahi) > Edit profile > Description > Save; asli trick: naam board wala hi (best/sasta/phone number nahi - Google guidelines), photo bahar+andar (Google GBP playbook 2026: photo wali businesses ko 42% zyada direction requests); sach: verification review 5 working day tak, nakli/virtual pata nahi, review ke badle discount nahi (Google incentivized reviews policy), grahak ki guarantee nahi",
+      "posted_at": "2026-12-02T12:05:07.417961Z",
+      "permalink": "https://www.instagram.com/reel/Dgcgwq-SVK0/",
+      "error": "GET https://graph.facebook.com/v22.0/18114964430164997/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     },
     {
       "id": "2026-12-02-morning",
