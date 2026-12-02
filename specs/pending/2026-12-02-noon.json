@@ -1,0 +1,392 @@
+{
+  "id": "2026-12-02-noon",
+  "topic": "Free ChatGPT se Naukri.com profile 5 minute mein: JD copy + purana resume, exact prompt (12 shabd headline, 4 line profile summary, 10 key skills, sirf jo resume mein sach hai); asli trick: headline mein 'hardworking/team player' nahi, Naukri formula Job title + saal ka anubhav + asli skill (Accountant, 3 saal, Tally + GST); Naukri app > Profile mein Resume headline, Profile summary, Key skills paste, mobile/email verify (Naukri: recruiter skills se search karte, authentic candidate se zyada contact); sach: naukri ki guarantee nahi, jhoothi skill nahi, AI galti - paste se pehle padho",
+  "title": "Naukri profile, free AI",
+  "hook": "Tumhara Naukri profile, 5 minute mein, free AI se",
+  "benefit": "Viewer free ChatGPT se apne Naukri profile ka headline, profile summary aur key skills 5 minute mein likh payega, sahi keywords ke saath taaki recruiter ki skill search mein dikhne ka mauka badhe, bina kisi paid resume service ke",
+  "handle": "Jayant Ke Guides",
+  "slot": "noon",
+  "pillar": "ai_kamai",
+  "cover": "Naukri profile [FIX] karo",
+  "cover_badge": "CHATGPT TRICK",
+  "cover_sub": "JD daalo → profile ready",
+  "sources": [
+    "https://www.naukri.com/blog/best-practices-for-your-naukri-profile",
+    "https://www.naukri.com/blog/resume-headline-examples-for-naukri",
+    "https://techcrunch.com/2026/08/06/openai-brings-unlimited-chatgpt-text-chats-to-free-users/"
+  ],
+  "lines": [
+    {
+      "hi": "तुम्हारा नौकरी प्रोफ़ाइल, पाँच मिनट में, फ़्री एआई से।",
+      "cap": "Naukri [Profile] 5 minute mein"
+    },
+    {
+      "hi": "नौकरी डॉट कॉम पे प्रोफ़ाइल है, पर रिक्रूटर का कॉल नहीं आता?",
+      "cap": "Recruiter ka [Call] nahi aata?"
+    },
+    {
+      "hi": "आज फ़्री चैटजीपीटी से, तीन चीज़ें ठीक करेंगे।",
+      "cap": "Free [ChatGPT] se 3 fix"
+    },
+    {
+      "hi": "रिक्रूटर, स्किल्स से सर्च करके कैंडिडेट ढूँढते हैं।",
+      "cap": "Recruiter [Skills] se dhoondhte"
+    },
+    {
+      "hi": "सही कीवर्ड नहीं, तो तुम सर्च में नहीं।",
+      "cap": "Keyword nahi, [Search] mein nahi"
+    },
+    {
+      "hi": "ठीक करनी हैं, हेडलाइन, प्रोफ़ाइल समरी, और की स्किल्स।",
+      "cap": "Fix: [Headline] summary skills"
+    },
+    {
+      "hi": "स्टेप वन। जिस नौकरी के लिए अप्लाई करना है, उसका जॉब डिस्क्रिप्शन कॉपी करो।",
+      "cap": "Step 1: [JD] copy karo"
+    },
+    {
+      "hi": "स्टेप टू। अपना पुराना रिज़्यूमे या डिटेल्स भी साथ रखो।",
+      "cap": "Step 2: [Resume] saath rakho"
+    },
+    {
+      "hi": "स्टेप थ्री। फ़्री चैटजीपीटी खोलो, और दोनों पेस्ट करो।",
+      "cap": "Step 3: [ChatGPT] mein paste"
+    },
+    {
+      "hi": "फिर ये प्रॉम्प्ट लिखो।",
+      "cap": "Ab ye [Prompt] likho"
+    },
+    {
+      "hi": "इस जॉब के लिए, मेरी नौकरी प्रोफ़ाइल की हेडलाइन लिखो, बारह शब्द में।",
+      "cap": "[Headline] sirf 12 shabd"
+    },
+    {
+      "hi": "फिर चार लाइन की प्रोफ़ाइल समरी, और दस की स्किल्स।",
+      "cap": "Summary + [10] skills"
+    },
+    {
+      "hi": "सिर्फ़ वही लिखो, जो मेरे रिज़्यूमे में सच है।",
+      "cap": "Sirf [Sach] likho"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab aati hai"
+    },
+    {
+      "hi": "हेडलाइन में हार्डवर्किंग, या टीम प्लेयर जैसे शब्द मत लिखो।",
+      "cap": "[Hardworking] mat likho"
+    },
+    {
+      "hi": "लिखो, जॉब टाइटल, कितने साल का अनुभव, और असली स्किल।",
+      "cap": "Title + [Saal] + skill"
+    },
+    {
+      "hi": "जैसे, अकाउंटेंट, तीन साल, टैली और जीएसटी।",
+      "cap": "Accountant, 3 saal, [Tally]"
+    },
+    {
+      "hi": "अब नौकरी ऐप में, अपनी प्रोफ़ाइल खोलो।",
+      "cap": "Naukri app: [Profile] kholo"
+    },
+    {
+      "hi": "हेडलाइन, समरी, और की स्किल्स में, एक एक करके पेस्ट करो।",
+      "cap": "Ek ek karke [Paste]"
+    },
+    {
+      "hi": "मोबाइल नंबर और ईमेल भी वेरिफ़ाई कर लो।",
+      "cap": "Number + email [Verify]"
+    },
+    {
+      "hi": "रिक्रूटर, असली दिखने वाले कैंडिडेट से ज़्यादा संपर्क करते हैं।",
+      "cap": "[Verified] profile behtar"
+    },
+    {
+      "hi": "अब सच भी सुनो।",
+      "cap": "Ab [Sach] suno"
+    },
+    {
+      "hi": "इससे नौकरी की गारंटी नहीं, बस सर्च में दिखने का मौक़ा बढ़ता है।",
+      "cap": "[Guarantee] nahi, mauka hai"
+    },
+    {
+      "hi": "जो स्किल नहीं आती, वो मत लिखो, इंटरव्यू में पकड़ी जाएगी।",
+      "cap": "Jhoothi [Skill] nahi"
+    },
+    {
+      "hi": "एआई ग़लती करता है, पेस्ट करने से पहले ख़ुद पढ़ो।",
+      "cap": "Paste se pehle [Padho]"
+    },
+    {
+      "hi": "नौकरी ढूँढ रहे दोस्त को, ये रील भेज दो।",
+      "cap": "Dost ko [Bhejo]"
+    },
+    {
+      "hi": "पूरा प्रॉम्प्ट चाहिए? कमेंट में प्रोफ़ाइल लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [PROFILE]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "chatgpt · free",
+        "title": "Naukri profile",
+        "subtitle": "Free ChatGPT se",
+        "badge": "₹0 · 5 MIN",
+        "stat_label": "Time",
+        "stat_from": 0,
+        "stat_to": 5,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "minute",
+        "checklist_title": "Bas ye chahiye",
+        "items": [
+          "01  Job ka JD",
+          "02  Purana resume",
+          "03  Free ChatGPT"
+        ],
+        "check_at": "l2+0.2",
+        "phone": {
+          "title": "PROFILE",
+          "subtitle": "READY",
+          "cta": "Recruiter search",
+          "line": "Headline · Skills"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        5
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "naukri — profile check",
+        "heading": "Profile fix · 3",
+        "counter_fmt": "{n}/3 fix",
+        "items": [
+          {
+            "name": "Resume headline",
+            "from": "Kamzor",
+            "to": "Fix",
+            "flip_at": "l2"
+          },
+          {
+            "name": "Profile summary",
+            "from": "Khaali",
+            "to": "Fix",
+            "flip_at": "l2+1.0"
+          },
+          {
+            "name": "Key skills",
+            "from": "Kam",
+            "to": "Fix",
+            "flip_at": "l2+2.0"
+          }
+        ],
+        "search": {
+          "text": "Recruiter: Tally GST",
+          "at": "l0+0.4",
+          "tag": "SKILL SEARCH"
+        }
+      }
+    },
+    {
+      "lines": [
+        6,
+        8
+      ],
+      "card": "steps",
+      "params": {
+        "window": "taiyaari · 3 step",
+        "items": [
+          {
+            "title": "JD copy karo",
+            "sub": "Job post se",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Resume saath",
+            "sub": "Ya apni details",
+            "at": "l1"
+          },
+          {
+            "title": "ChatGPT mein paste",
+            "sub": "Free plan",
+            "at": "l2"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        9,
+        12
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt · copy karo",
+        "contact": "ChatGPT",
+        "phone": {
+          "title": "PROMPT",
+          "subtitle": "CHATGPT",
+          "cta": "Send",
+          "line": "Free plan"
+        },
+        "messages": [
+          {
+            "text": "Headline, 12 shabd",
+            "mine": true,
+            "at": "l1"
+          },
+          {
+            "text": "4 line summary",
+            "mine": true,
+            "at": "l2"
+          },
+          {
+            "text": "10 key skills",
+            "mine": true,
+            "at": "l2+1.4"
+          },
+          {
+            "text": "Sirf jo sach hai",
+            "mine": true,
+            "at": "l3"
+          },
+          {
+            "text": "Likh raha hoon...",
+            "at": "l3+1.5"
+          }
+        ],
+        "stamp": "₹0 ✓"
+      }
+    },
+    {
+      "lines": [
+        13,
+        16
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Galat",
+          "lines": [
+            "Hardworking",
+            "Team player",
+            "Koi number nahi"
+          ]
+        },
+        "right": {
+          "title": "Sahi",
+          "lines": [
+            "Accountant",
+            "3 saal",
+            "Tally + GST"
+          ]
+        },
+        "right_at": "l2",
+        "verdict": "Title + saal + skill"
+      }
+    },
+    {
+      "lines": [
+        17,
+        20
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Naukri app · paste",
+        "window": "naukri — my profile",
+        "prompts": [
+          {
+            "text": "> Resume headline",
+            "at": "l1"
+          },
+          {
+            "text": "> Profile summary",
+            "at": "l1+1.5"
+          },
+          {
+            "text": "> Key skills",
+            "at": "l1+3.0"
+          }
+        ],
+        "results": [
+          {
+            "text": "Mobile verified",
+            "at": "l2"
+          },
+          {
+            "text": "Email verified",
+            "at": "l2+1.0"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Profile update",
+            "sub": "Keywords sahi"
+          },
+          {
+            "chip": "FREE",
+            "title": "Verified",
+            "sub": "Asli candidate",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        21,
+        24
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Guarantee nahi",
+            "sub": "Bas mauka badhta"
+          },
+          {
+            "title": "Jhoothi skill",
+            "sub": "Interview mein pakdi"
+          },
+          {
+            "title": "Andha bharosa",
+            "sub": "Khud padho"
+          }
+        ],
+        "final": {
+          "title": "Sach wala profile",
+          "sub": "Tab paste karo",
+          "bar_label": "Sach",
+          "at": "l3+0.8"
+        }
+      }
+    },
+    {
+      "lines": [
+        25,
+        27
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "PROFILE",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo PROFILE",
+        "dm_sub": "Har comment ka reply milega"
+      }
+    }
+  ],
+  "caption": "AI से Naukri profile बनाएं: free ChatGPT se Naukri.com ka resume headline, profile summary aur key skills 5 minute mein.\nNaukri profile headline, profile summary for freshers aur experienced, ChatGPT prompt, sab phone par.\n\nKaise: jis naukri ke liye apply karna hai uska job description copy karo, saath mein apna purana resume. Free ChatGPT mein dono paste karo aur likho: \"Is job ke liye meri Naukri profile ki headline 12 shabd mein likho, phir 4 line ki profile summary aur 10 key skills. Sirf wahi likho jo mere resume mein sach mein hai.\"\n\nAsli trick: headline mein hardworking ya team player jaise shabd mat likho. Likho job title + kitne saal ka anubhav + asli skill. Jaise: Accountant, 3 saal, Tally aur GST. Phir Naukri app mein Profile kholo, Resume headline, Profile summary aur Key skills mein ek ek karke paste karo. Mobile number aur email bhi verify kar lo.\n\nSach: isse naukri ki guarantee nahi, bas recruiter search mein dikhne ka mauka badhta hai. Jo skill nahi aati wo mat likho. AI galti karta hai, paste se pehle khud padho.\n\nComment mein PROFILE likho, sabko reply karunga.\n\n#aitools #chatgpthindi #naukri #jobsearch #aihindi"
+}
