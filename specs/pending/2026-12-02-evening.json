@@ -1,0 +1,379 @@
+{
+  "id": "2026-12-02-evening",
+  "topic": "Free Google Business Profile + free ChatGPT se dukaan Google Maps/Search pe: business.google.com/add > Add your business to Google, naam/category/pata/number, Google jo verification bole (phone/SMS/email/video); ChatGPT prompt se description (750 characters limit, link nahi, offer/daam nahi) > Edit profile > Description > Save; asli trick: naam board wala hi (best/sasta/phone number nahi - Google guidelines), photo bahar+andar (Google GBP playbook 2026: photo wali businesses ko 42% zyada direction requests); sach: verification review 5 working day tak, nakli/virtual pata nahi, review ke badle discount nahi (Google incentivized reviews policy), grahak ki guarantee nahi",
+  "title": "Dukaan Google Maps pe, free",
+  "hook": "Tumhari dukaan Google Maps pe, free AI se",
+  "benefit": "Viewer apni dukaan ka free Google Business Profile bana payega aur free ChatGPT se sahi description likh payega, taaki 'near me' search karne wale grahak use Google Maps pe dhoondh sakein, bina kisi paid listing agency ke",
+  "handle": "Jayant Ke Guides",
+  "slot": "evening",
+  "pillar": "ai_kamai",
+  "cover": "Dukaan [MAPS] pe laao",
+  "cover_badge": "100% FREE",
+  "cover_sub": "Maps pe grahak dhoondhenge",
+  "sources": [
+    "https://support.google.com/business/answer/2911778?hl=en",
+    "https://support.google.com/business/answer/7107242?hl=en-IN",
+    "https://support.google.com/business/answer/3038177",
+    "https://support.google.com/business/answer/3039617?hl=en",
+    "https://support.google.com/business/answer/13682007?hl=en",
+    "https://services.google.com/fh/files/helpcenter/official_gbp_best_practices_playbook_2026.pdf",
+    "https://support.google.com/contributionpolicy/answer/16597558?hl=en-GB",
+    "https://techcrunch.com/2026/08/06/openai-brings-unlimited-chatgpt-text-chats-to-free-users/"
+  ],
+  "lines": [
+    {
+      "hi": "तुम्हारी दुकान गूगल मैप्स पे, फ़्री एआई से।",
+      "cap": "Dukaan [Maps] pe, free"
+    },
+    {
+      "hi": "ग्राहक फ़ोन पे दुकान ढूँढता है, और तुम्हारी दिखती ही नहीं?",
+      "cap": "Tumhari dukaan [Dikhti] nahi?"
+    },
+    {
+      "hi": "आज फ़्री गूगल बिज़नेस प्रोफ़ाइल, और फ़्री चैटजीपीटी से, ये ठीक करेंगे।",
+      "cap": "Free [Profile] + free ChatGPT"
+    },
+    {
+      "hi": "बस तीन चीज़ें चाहिए।",
+      "cap": "Bas [3] cheezein chahiye"
+    },
+    {
+      "hi": "दुकान का असली पता, फ़ोन नंबर, और दुकान की फ़ोटो।",
+      "cap": "Pata, number, [Photo]"
+    },
+    {
+      "hi": "गूगल ख़ुद कहता है, ये प्रोफ़ाइल बनाना फ़्री है।",
+      "cap": "Google: [Free] hai"
+    },
+    {
+      "hi": "स्टेप वन। क्रोम में, बिज़नेस डॉट गूगल डॉट कॉम स्लैश ऐड खोलो।",
+      "cap": "Step 1: [Chrome] mein link"
+    },
+    {
+      "hi": "स्टेप टू। ऐड योर बिज़नेस टू गूगल पे टैप करो।",
+      "cap": "Step 2: [Add] your business"
+    },
+    {
+      "hi": "स्टेप थ्री। नाम, कैटेगरी, पता और नंबर भरो।",
+      "cap": "Step 3: naam, [Category], pata"
+    },
+    {
+      "hi": "स्टेप फ़ोर। गूगल जो वेरिफ़िकेशन बोले, वो पूरा करो।",
+      "cap": "Step 4: [Verify] karo"
+    },
+    {
+      "hi": "अब फ़्री चैटजीपीटी में, ये प्रॉम्प्ट लिखो।",
+      "cap": "Free ChatGPT: ye [Prompt]"
+    },
+    {
+      "hi": "मेरी दुकान का गूगल प्रोफ़ाइल डिस्क्रिप्शन लिखो, सात सौ पचास अक्षर से कम।",
+      "cap": "[750] akshar se kam"
+    },
+    {
+      "hi": "क्या बेचते हो, कौन से इलाक़े में हो, कब खुलते हो, सब डालो।",
+      "cap": "Kya, kahan, [Kab] khule"
+    },
+    {
+      "hi": "कोई लिंक नहीं, कोई ऑफ़र या दाम नहीं।",
+      "cap": "Link nahi, [Offer] nahi"
+    },
+    {
+      "hi": "फिर एडिट प्रोफ़ाइल में, डिस्क्रिप्शन पे पेस्ट करके सेव करो।",
+      "cap": "[Description] mein paste"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab aati hai"
+    },
+    {
+      "hi": "दुकान के नाम में, बेस्ट, सस्ता, या फ़ोन नंबर मत जोड़ो।",
+      "cap": "Naam mein [Best] mat jodo"
+    },
+    {
+      "hi": "नाम वही लिखो, जो दुकान के बोर्ड पे लिखा है।",
+      "cap": "Naam = [Board] wala"
+    },
+    {
+      "hi": "नाम में फ़ालतू शब्द जोड़ना, गूगल के नियम में मना है।",
+      "cap": "Google [Niyam] mein mana"
+    },
+    {
+      "hi": "और दुकान की फ़ोटो ज़रूर डालो, बाहर से भी, अंदर से भी।",
+      "cap": "[Photo] zaroor daalo"
+    },
+    {
+      "hi": "गूगल के मुताबिक़, फ़ोटो वाली दुकानों को, बयालीस परसेंट ज़्यादा डायरेक्शन रिक्वेस्ट मिलती हैं।",
+      "cap": "[42%] zyada direction"
+    },
+    {
+      "hi": "अब सच भी सुनो।",
+      "cap": "Ab [Sach] suno"
+    },
+    {
+      "hi": "वेरिफ़िकेशन रिव्यू में, पाँच वर्किंग डे तक लग सकते हैं।",
+      "cap": "Verify: [5] din tak"
+    },
+    {
+      "hi": "नक़ली या वर्चुअल पता मत डालो, असली जगह का ही डालो।",
+      "cap": "[Nakli] pata nahi"
+    },
+    {
+      "hi": "रिव्यू के बदले डिस्काउंट मत दो, गूगल इसे मना करता है।",
+      "cap": "Review ke badle [Discount] nahi"
+    },
+    {
+      "hi": "ग्राहक बढ़ने की गारंटी नहीं, बस दिखने का मौक़ा बढ़ता है।",
+      "cap": "[Guarantee] nahi, mauka hai"
+    },
+    {
+      "hi": "दुकान वाले दोस्त को, ये रील भेज दो।",
+      "cap": "Dukaan wale ko [Bhejo]"
+    },
+    {
+      "hi": "पूरा प्रॉम्प्ट चाहिए? कमेंट में मैप्स लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [MAPS]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "google maps · free",
+        "title": "Dukaan on Maps",
+        "subtitle": "Free Business Profile",
+        "badge": "₹0 · FREE",
+        "stat_label": "Kharcha",
+        "stat_from": 0,
+        "stat_to": 0,
+        "stat_style": "inr",
+        "stat_at": "l1",
+        "stat_chip": "no charge",
+        "checklist_title": "Bas ye chahiye",
+        "items": [
+          "01  Asli pata",
+          "02  Phone number",
+          "03  Dukaan ki photo"
+        ],
+        "check_at": "l2+0.2",
+        "phone": {
+          "title": "SHARMA",
+          "subtitle": "KIRANA",
+          "cta": "Directions",
+          "line": "Google Maps pe"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        5
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "profile — taiyaari",
+        "heading": "Bas ye chahiye",
+        "counter_fmt": "{n}/3 ready",
+        "items": [
+          {
+            "name": "Asli pata",
+            "from": "?",
+            "to": "Ready",
+            "flip_at": "l1"
+          },
+          {
+            "name": "Phone number",
+            "from": "?",
+            "to": "Ready",
+            "flip_at": "l1+1.0"
+          },
+          {
+            "name": "Dukaan photo",
+            "from": "?",
+            "to": "Ready",
+            "flip_at": "l1+2.0"
+          }
+        ],
+        "search": {
+          "text": "kirana store near me",
+          "at": "l0+0.3",
+          "tag": "GRAHAK SEARCH"
+        }
+      }
+    },
+    {
+      "lines": [
+        6,
+        9
+      ],
+      "card": "steps",
+      "params": {
+        "window": "business.google.com · 4 step",
+        "items": [
+          {
+            "title": "Link kholo",
+            "sub": "business.google.com/add",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Add your business",
+            "sub": "Tap karo",
+            "at": "l1"
+          },
+          {
+            "title": "Naam, category, pata",
+            "sub": "Aur number",
+            "at": "l2"
+          },
+          {
+            "title": "Verify karo",
+            "sub": "Jo Google bole",
+            "at": "l3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        10,
+        14
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt · copy karo",
+        "contact": "ChatGPT",
+        "phone": {
+          "title": "PROMPT",
+          "subtitle": "CHATGPT",
+          "cta": "Send",
+          "line": "Free plan"
+        },
+        "messages": [
+          {
+            "text": "Profile description",
+            "mine": true,
+            "at": "l1"
+          },
+          {
+            "text": "750 akshar se kam",
+            "mine": true,
+            "at": "l1+1.6"
+          },
+          {
+            "text": "Kya, kahan, kab",
+            "mine": true,
+            "at": "l2"
+          },
+          {
+            "text": "Link, offer nahi",
+            "mine": true,
+            "at": "l3"
+          },
+          {
+            "text": "Likh raha hoon...",
+            "at": "l3+1.3"
+          }
+        ],
+        "stamp": "₹0 ✓"
+      }
+    },
+    {
+      "lines": [
+        15,
+        18
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Galat naam",
+          "lines": [
+            "Best Kirana",
+            "Sasta Store",
+            "98xxx Call"
+          ]
+        },
+        "right": {
+          "title": "Sahi naam",
+          "lines": [
+            "Sharma Kirana",
+            "Board wala",
+            "Bas itna"
+          ]
+        },
+        "right_at": "l2",
+        "verdict": "Naam = board wala"
+      }
+    },
+    {
+      "lines": [
+        19,
+        20
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Photo wali dukaan",
+        "from": 0,
+        "to": 42,
+        "style": "pct",
+        "sub": "zyada direction request",
+        "chips": [
+          "Bahar se",
+          "Andar se",
+          "Saaman"
+        ],
+        "coin_symbol": "%"
+      }
+    },
+    {
+      "lines": [
+        21,
+        25
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Verify: 5 din tak",
+            "sub": "Sabr rakho"
+          },
+          {
+            "title": "Nakli pata",
+            "sub": "Asli jagah hi"
+          },
+          {
+            "title": "Review ke badle offer",
+            "sub": "Google mana karta"
+          }
+        ],
+        "final": {
+          "title": "Guarantee nahi",
+          "sub": "Dikhne ka mauka",
+          "bar_label": "Sach",
+          "at": "l4+0.5"
+        }
+      }
+    },
+    {
+      "lines": [
+        26,
+        28
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "MAPS",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo MAPS",
+        "dm_sub": "Har comment ka reply milega"
+      }
+    }
+  ],
+  "caption": "AI से दुकान Google Maps पर: free Google Business Profile aur free ChatGPT se apni dukaan Google Maps aur Search pe laao.\nGoogle Maps par dukaan kaise dale, Google Business Profile description, near me search, sab phone par.\n\nKaise: Chrome mein business.google.com/add kholo, Add your business to Google pe tap karo. Dukaan ka naam, category, asli pata aur number bharo, phir Google jo verification bole (jaise phone ya video) wo poora karo. Google ke hisaab se profile banana no charge hai.\n\nDescription ke liye free ChatGPT mein likho: \"Meri dukaan ka Google Business Profile description likho, 750 akshar se kam. Kya bechte hain, kis ilaake mein hain, kab khulte hain. Koi link nahi, koi offer ya daam nahi.\" Phir Edit profile > Description mein paste karke Save.\n\nAsli trick: dukaan ke naam mein best, sasta ya phone number mat jodo. Naam wahi jo board pe likha hai, faltu shabd Google ke niyam mein mana hai. Aur dukaan ki photo bahar aur andar se zaroor daalo. Google ke mutabik photo wali dukaanon ko 42% zyada direction request milti hain.\n\nSach: verification review mein 5 working day tak lag sakte hain. Nakli ya virtual pata mat daalo. Review ke badle discount mat do, Google ise mana karta hai. Grahak badhne ki guarantee nahi, bas dikhne ka mauka badhta hai.\n\nComment mein MAPS likho, sabko reply karunga.\n\n#aitools #chatgpthindi #googlemaps #googlebusinessprofile #smallbusinessindia"
+}
