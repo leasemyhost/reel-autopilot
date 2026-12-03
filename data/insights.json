@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 37,
-    "media_count": 34,
+    "media_count": 35,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -203,6 +203,15 @@
       "posted_at": "2026-12-03T03:00:20.185882Z",
       "permalink": "https://www.instagram.com/reel/DgeHMfXi8Un/",
       "error": "GET https://graph.facebook.com/v22.0/18138909175708423/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-03-noon",
+      "title": "Tuition pamphlet, free AI se",
+      "hook": "Tuition ka pamphlet, 2 minute mein, free",
+      "topic": "Free Gemini app (file generation, sabhi users, PDF phone+web) se ghar ki tuition ka 1 page PDF pamphlet: exact prompt (class 6-8 Maths+Science, shaam 4-6, ₹500/mahina, 1 page PDF bade akshar), bolke edit (number bada, pata jodo), download + print; asli trick: apne baare mein kam, bachche ka fayda (weekly test, parents report), upar 'pehli class free demo'; math 5 x ₹500 = ₹2,500 sirf example, guarantee nahi; sach: school teacher ho to RTE Act Section 28 private tuition mana, AI galti - number/fees 2 baar padho",
+      "posted_at": "2026-12-03T07:28:42.329817Z",
+      "permalink": "https://www.instagram.com/reel/Dgel5XYxO0N/",
+      "error": "GET https://graph.facebook.com/v22.0/18197437270421422/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
