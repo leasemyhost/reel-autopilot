@@ -1,0 +1,16 @@
+{
+  "title": "Tuition pamphlet, free AI se",
+  "topic": "Free Gemini app (file generation, sabhi users, PDF phone+web) se ghar ki tuition ka 1 page PDF pamphlet: exact prompt (class 6-8 Maths+Science, shaam 4-6, ₹500/mahina, 1 page PDF bade akshar), bolke edit (number bada, pata jodo), download + print; asli trick: apne baare mein kam, bachche ka fayda (weekly test, parents report), upar 'pehli class free demo'; math 5 x ₹500 = ₹2,500 sirf example, guarantee nahi; sach: school teacher ho to RTE Act Section 28 private tuition mana, AI galti - number/fees 2 baar padho",
+  "hook": "Tuition ka pamphlet, 2 minute mein, free",
+  "slot": "noon",
+  "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly/",
+    "https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini",
+    "https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html",
+    "https://indiacode.nic.in/bitstream/123456789/2086/5/a2009-35.pdf"
+  ],
+  "id": "2026-12-03-noon",
+  "duration": 70.3,
+  "built_at": "2026-12-03T05:24:17.682321Z",
+  "status": "ready"
+}
