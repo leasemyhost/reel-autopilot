@@ -157,5 +157,12 @@
     "topic": "Free ChatGPT se Excel/Google Sheets formula Hindi mein bolke: kaunsa data kis column mein (C2 se marks) dekho, exact prompt (column C mein marks, 60 ya zyada pe Pass warna Fail, Excel formula do, Hindi mein samjhao), =IF(C2>=60,\"Pass\",\"Fail\") D2 mein paste + Enter, fill handle se neeche kheecho (Microsoft support); asli trick: prompt mein column + pehli row batao, har hissa Hindi mein samjhao; salary/attendance/GST/stock bhi aise hi; sach: AI galat formula de sakta hai, pehli 2-3 row haath se check, asli naam/salary/personal data chat mein mat daalo; ChatGPT for Excel add-in free plan mein nahi isliye nahi bataya",
     "pillar": "chatgpt_claude_tricks",
     "hook": "Excel formula? Hindi mein bolo, free AI likhega"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "noon",
+    "topic": "Free Gemini app (file generation, sabhi users, PDF phone+web) se ghar ki tuition ka 1 page PDF pamphlet: exact prompt (class 6-8 Maths+Science, shaam 4-6, ₹500/mahina, 1 page PDF bade akshar), bolke edit (number bada, pata jodo), download + print; asli trick: apne baare mein kam, bachche ka fayda (weekly test, parents report), upar 'pehli class free demo'; math 5 x ₹500 = ₹2,500 sirf example, guarantee nahi; sach: school teacher ho to RTE Act Section 28 private tuition mana, AI galti - number/fees 2 baar padho",
+    "pillar": "ai_kamai",
+    "hook": "Tuition ka pamphlet, 2 minute mein, free"
   }
 ]

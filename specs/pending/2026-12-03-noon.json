@@ -1,0 +1,357 @@
+{
+  "id": "2026-12-03-noon",
+  "topic": "Free Gemini app (file generation, sabhi users, PDF phone+web) se ghar ki tuition ka 1 page PDF pamphlet: exact prompt (class 6-8 Maths+Science, shaam 4-6, ₹500/mahina, 1 page PDF bade akshar), bolke edit (number bada, pata jodo), download + print; asli trick: apne baare mein kam, bachche ka fayda (weekly test, parents report), upar 'pehli class free demo'; math 5 x ₹500 = ₹2,500 sirf example, guarantee nahi; sach: school teacher ho to RTE Act Section 28 private tuition mana, AI galti - number/fees 2 baar padho",
+  "title": "Tuition pamphlet, free AI se",
+  "hook": "Tuition ka pamphlet, 2 minute mein, free",
+  "benefit": "Viewer free Gemini app se 2 minute mein apni ghar ki tuition ka print-ready PDF pamphlet bana payega (design/DTP ke paise bachenge) aur sahi baatein likhkar pehle students dhoondhne ki shuruaat kar payega - realistic hisaab ke saath, bina guarantee",
+  "handle": "Jayant Ke Guides",
+  "slot": "noon",
+  "pillar": "ai_kamai",
+  "cover": "Tuition pamphlet [FREE]",
+  "cover_badge": "FREE GEMINI TRICK",
+  "cover_sub": "Bolo → PDF ready",
+  "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly/",
+    "https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini",
+    "https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html",
+    "https://indiacode.nic.in/bitstream/123456789/2086/5/a2009-35.pdf"
+  ],
+  "lines": [
+    {
+      "hi": "ट्यूशन का पैम्फ़लेट, दो मिनट में, फ़्री।",
+      "cap": "Tuition ka [Pamphlet], 2 minute"
+    },
+    {
+      "hi": "डिज़ाइन के लिए किसी को पैसे देने की ज़रूरत नहीं।",
+      "cap": "Design ke [Paise] mat do"
+    },
+    {
+      "hi": "पढ़ा सकते हो, तो घर से ट्यूशन शुरू कर सकते हो।",
+      "cap": "Ghar se [Tuition] shuru"
+    },
+    {
+      "hi": "बस तीन चीज़ें चाहिए।",
+      "cap": "Bas [3] cheezein"
+    },
+    {
+      "hi": "फ़्री जेमिनी ऐप, तुम्हारा विषय, और फ़ीस का अंदाज़ा।",
+      "cap": "Gemini + [Subject] + fees"
+    },
+    {
+      "hi": "स्टेप वन। जेमिनी ऐप खोलो, और ये लिखो।",
+      "cap": "Step 1: [Gemini] kholo"
+    },
+    {
+      "hi": "क्लास छह से आठ, गणित और साइंस की ट्यूशन।",
+      "cap": "Class 6-8 [Maths] Science"
+    },
+    {
+      "hi": "शाम चार से छह, फ़ीस पाँच सौ महीना।",
+      "cap": "Shaam 4-6, [₹500] mahina"
+    },
+    {
+      "hi": "इसका एक पेज का पीडीएफ़ पैम्फ़लेट बनाओ, बड़े अक्षरों में।",
+      "cap": "1 page [PDF] pamphlet"
+    },
+    {
+      "hi": "जेमिनी चैट में ही पीडीएफ़ बना देगा।",
+      "cap": "Chat mein [PDF] ready"
+    },
+    {
+      "hi": "स्टेप टू। कुछ बदलना हो, तो बोलके बदलो।",
+      "cap": "Step 2: bolke [Badlo]"
+    },
+    {
+      "hi": "जैसे, फ़ोन नंबर बड़ा करो, पता जोड़ो।",
+      "cap": "Number [Bada] karo"
+    },
+    {
+      "hi": "स्टेप थ्री। डाउनलोड करो, और प्रिंट करवा लो।",
+      "cap": "Step 3: [Download] + print"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab"
+    },
+    {
+      "hi": "अपने बारे में कम, बच्चे के फ़ायदे पे ज़्यादा लिखो।",
+      "cap": "Bachche ka [Fayda] likho"
+    },
+    {
+      "hi": "जैसे, हर हफ़्ते टेस्ट, और पैरेंट्स को रिपोर्ट।",
+      "cap": "Weekly [Test] + report"
+    },
+    {
+      "hi": "और सबसे ऊपर लिखो, पहली क्लास फ़्री डेमो।",
+      "cap": "Pehli class [FREE] demo"
+    },
+    {
+      "hi": "अब हिसाब देखो, सिर्फ़ उदाहरण के लिए।",
+      "cap": "Sirf [Example] hisaab"
+    },
+    {
+      "hi": "पाँच बच्चे, पाँच सौ रुपये, यानी ढाई हज़ार महीना।",
+      "cap": "5 x ₹500 = [₹2,500]"
+    },
+    {
+      "hi": "अब सच भी सुनो।",
+      "cap": "Ab [Sach] suno"
+    },
+    {
+      "hi": "बच्चे आएँगे ही, इसकी कोई गारंटी नहीं।",
+      "cap": "Guarantee [Nahi]"
+    },
+    {
+      "hi": "स्कूल टीचर हो, तो आरटीई क़ानून प्राइवेट ट्यूशन मना करता है।",
+      "cap": "School teacher? [RTE] mana"
+    },
+    {
+      "hi": "एआई ग़लती कर सकता है, नंबर और फ़ीस ख़ुद दो बार पढ़ो।",
+      "cap": "Number, fees [Check] karo"
+    },
+    {
+      "hi": "जो दोस्त पढ़ाना चाहता है, उसे ये रील भेजो।",
+      "cap": "Teacher dost ko [Bhejo]"
+    },
+    {
+      "hi": "अपना पैम्फ़लेट चाहिए? कमेंट में ट्यूशन लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [TUITION]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "tuition · free gemini",
+        "title": "Tuition Pamphlet",
+        "subtitle": "2 minute, free",
+        "badge": "₹0 · FREE",
+        "stat_label": "Banane ka time",
+        "stat_from": 60,
+        "stat_to": 2,
+        "stat_style": "min",
+        "stat_at": "l1",
+        "stat_chip": "minute",
+        "checklist_title": "Bas ye chahiye",
+        "items": [
+          "01  Free Gemini",
+          "02  Tumhara subject",
+          "03  Fees ka andaaza"
+        ],
+        "check_at": "l2",
+        "phone": {
+          "title": "TUITION",
+          "subtitle": "CLASS 6-8",
+          "cta": "Call karo",
+          "line": "Pehli class free"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "pamphlet — taiyaari",
+        "heading": "Bas ye chahiye",
+        "counter_fmt": "{n}/3 ready",
+        "items": [
+          {
+            "name": "Free Gemini app",
+            "from": "?",
+            "to": "Ready",
+            "flip_at": "l1"
+          },
+          {
+            "name": "Subject, class",
+            "from": "?",
+            "to": "Ready",
+            "flip_at": "l1+1.2"
+          },
+          {
+            "name": "Fees, timing",
+            "from": "?",
+            "to": "Ready",
+            "flip_at": "l1+2.4"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        5,
+        8
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt · copy karo",
+        "contact": "Gemini",
+        "phone": {
+          "title": "PROMPT",
+          "subtitle": "GEMINI",
+          "cta": "Send",
+          "line": "Free app"
+        },
+        "messages": [
+          {
+            "text": "Class 6-8 tuition",
+            "mine": true,
+            "at": "l1"
+          },
+          {
+            "text": "Maths + Science",
+            "mine": true,
+            "at": "l1+1.2"
+          },
+          {
+            "text": "Shaam 4-6, ₹500/mahina",
+            "mine": true,
+            "at": "l2"
+          },
+          {
+            "text": "1 page PDF, bade akshar",
+            "mine": true,
+            "at": "l3"
+          },
+          {
+            "text": "Ye raha pamphlet...",
+            "at": "l3+2.0"
+          }
+        ],
+        "stamp": "₹0 ✓"
+      }
+    },
+    {
+      "lines": [
+        9,
+        12
+      ],
+      "card": "steps",
+      "params": {
+        "window": "pamphlet · step 1-3",
+        "items": [
+          {
+            "title": "PDF chat mein ready",
+            "sub": "Preview dekho",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Bolke badlo",
+            "sub": "Number bada, pata jodo",
+            "at": "l1"
+          },
+          {
+            "title": "Download karo",
+            "sub": "Phone ya Drive",
+            "at": "l3"
+          },
+          {
+            "title": "Print karwao",
+            "sub": "Mohalle mein baanto",
+            "at": "l3+1.2"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        13,
+        16
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Kamzor pamphlet",
+          "lines": [
+            "Mera naam, degree",
+            "Bas subject list",
+            "Koi offer nahi"
+          ]
+        },
+        "right": {
+          "title": "Sahi pamphlet",
+          "lines": [
+            "Bachche ka fayda",
+            "Weekly test",
+            "Pehli class free"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Fayda pehle likho"
+      }
+    },
+    {
+      "lines": [
+        17,
+        18
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Sirf example",
+        "from": 0,
+        "to": 2500,
+        "style": "inr",
+        "sub": "5 bachche x ₹500 / mahina",
+        "chips": [
+          "Guarantee nahi",
+          "Example",
+          "Mehnat"
+        ]
+      }
+    },
+    {
+      "lines": [
+        19,
+        22
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Bachche pakke",
+            "sub": "Koi guarantee nahi"
+          },
+          {
+            "title": "School teacher?",
+            "sub": "RTE: tuition mana"
+          },
+          {
+            "title": "Bina check print",
+            "sub": "Number, fees 2 baar padho"
+          }
+        ],
+        "final": {
+          "title": "Pehle check, phir print",
+          "sub": "Tab bharosa",
+          "bar_label": "Sach",
+          "at": "l3+0.5"
+        }
+      }
+    },
+    {
+      "lines": [
+        23,
+        25
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "TUITION",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo TUITION",
+        "dm_sub": "Har comment ka reply milega"
+      }
+    }
+  ],
+  "caption": "घर से ट्यूशन का पैम्फ़लेट: free Gemini app se 2 minute mein PDF banao, design ke paise bachao.\nTuition pamphlet, home tuition poster, tuition advertisement Hindi mein, sab free AI se.\n\nKaise: free Gemini app kholo aur likho: \"Class 6-8, Maths aur Science ki tuition. Shaam 4 se 6, fees 500 mahina. Iska 1 page ka PDF pamphlet banao, bade akshar mein.\"\n\nGemini chat mein hi PDF bana deta hai. Kuch badalna ho to bolke badlo, jaise \"phone number bada karo, pata jodo\". Phir download karo aur print karwa lo.\n\nAsli trick: apne baare mein kam, bachche ke fayde pe zyada likho. Jaise har hafte test aur parents ko report. Sabse upar likho \"pehli class free demo\".\n\nHisaab sirf example: 5 bachche x ₹500 = ₹2,500 mahina. Bachche aayenge hi, iski koi guarantee nahi.\n\nSach: school teacher ho to RTE kanoon private tuition mana karta hai. AI galti kar sakta hai, number aur fees khud 2 baar padho.\n\nApna pamphlet chahiye? Comment mein TUITION likho, sabko reply karunga.\n\n#aitools #geminihindi #aitoolsforfree #hometuition #tuitionteacher"
+}
