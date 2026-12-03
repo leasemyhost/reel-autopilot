@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 37,
-    "media_count": 33,
+    "media_count": 34,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -194,6 +194,15 @@
       "posted_at": "2026-12-02T07:37:01.898977Z",
       "permalink": "https://www.instagram.com/reel/DgcCEihA_Ja/",
       "error": "GET https://graph.facebook.com/v22.0/18131235380514418/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-03-morning",
+      "title": "Excel formula, free AI se",
+      "hook": "Excel formula? Hindi mein bolo, free AI likhega",
+      "topic": "Free ChatGPT se Excel/Google Sheets formula Hindi mein bolke: kaunsa data kis column mein (C2 se marks) dekho, exact prompt (column C mein marks, 60 ya zyada pe Pass warna Fail, Excel formula do, Hindi mein samjhao), =IF(C2>=60,\"Pass\",\"Fail\") D2 mein paste + Enter, fill handle se neeche kheecho (Microsoft support); asli trick: prompt mein column + pehli row batao, har hissa Hindi mein samjhao; salary/attendance/GST/stock bhi aise hi; sach: AI galat formula de sakta hai, pehli 2-3 row haath se check, asli naam/salary/personal data chat mein mat daalo; ChatGPT for Excel add-in free plan mein nahi isliye nahi bataya",
+      "posted_at": "2026-12-03T03:00:20.185882Z",
+      "permalink": "https://www.instagram.com/reel/DgeHMfXi8Un/",
+      "error": "GET https://graph.facebook.com/v22.0/18138909175708423/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }

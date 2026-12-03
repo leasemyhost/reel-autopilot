@@ -1,0 +1,16 @@
+एक्सेल फ़ॉर्मूला हिंदी में: free ChatGPT se Excel formula bolke banwao, ratna band.
+Excel formula in Hindi, Google Sheets formula, pass fail formula, sab free ChatGPT se.
+
+Kaise: pehle dekho kaunsa data kis column mein hai. Jaise column C mein marks, C2 se shuru.
+
+Free ChatGPT mein likho: "Column C mein marks hain, C2 se. 60 ya zyada pe Pass, warna Fail. Excel formula do aur Hindi mein samjhao."
+
+Jo formula mile, jaise =IF(C2>=60,"Pass","Fail"), use D2 mein paste karke Enter dabao. Phir cell ka kona pakad ke neeche kheecho, sabka result ek saath.
+
+Asli trick: prompt mein column aur pehli row hamesha batao, warna formula galat cell pakad sakta hai. "Hindi mein samjhao" likhoge to khud bhi seekh jaoge. Salary, attendance, GST, stock, sab aise hi.
+
+Sach: AI kabhi galat formula de sakta hai, pehli 2-3 row haath se check karo. Asli naam ya salary chat mein mat daalo, sirf column batao.
+
+Apni sheet ka formula chahiye? Comment mein EXCEL likho, sabko reply karunga.
+
+#aitools #chatgpthindi #exceltips #excelinhindi #googlesheets

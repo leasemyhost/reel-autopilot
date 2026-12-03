@@ -1,0 +1,21 @@
+{
+  "title": "Excel formula, free AI se",
+  "topic": "Free ChatGPT se Excel/Google Sheets formula Hindi mein bolke: kaunsa data kis column mein (C2 se marks) dekho, exact prompt (column C mein marks, 60 ya zyada pe Pass warna Fail, Excel formula do, Hindi mein samjhao), =IF(C2>=60,\"Pass\",\"Fail\") D2 mein paste + Enter, fill handle se neeche kheecho (Microsoft support); asli trick: prompt mein column + pehli row batao, har hissa Hindi mein samjhao; salary/attendance/GST/stock bhi aise hi; sach: AI galat formula de sakta hai, pehli 2-3 row haath se check, asli naam/salary/personal data chat mein mat daalo; ChatGPT for Excel add-in free plan mein nahi isliye nahi bataya",
+  "hook": "Excel formula? Hindi mein bolo, free AI likhega",
+  "slot": "morning",
+  "sources": [
+    "https://support.microsoft.com/excel/functions/if-function",
+    "https://support.microsoft.com/en-us/excel/fill-a-formula-down-into-adjacent-cells",
+    "https://chatgpt.com/hi-IN/apps/spreadsheets/",
+    "https://techcrunch.com/2026/08/06/openai-brings-unlimited-chatgpt-text-chats-to-free-users/"
+  ],
+  "id": "2026-12-03-morning",
+  "duration": 96.5,
+  "built_at": "2026-12-03T02:59:10.257520Z",
+  "status": "posted",
+  "media_id": "18138909175708423",
+  "permalink": "https://www.instagram.com/reel/DgeHMfXi8Un/",
+  "posted_at": "2026-12-03T03:00:20.185882Z",
+  "media_id_2": "18112260839260524",
+  "permalink_2": "https://www.instagram.com/reel/DgeHT8zuULl/"
+}
