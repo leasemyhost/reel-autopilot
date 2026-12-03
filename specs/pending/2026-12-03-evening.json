@@ -1,0 +1,378 @@
+{
+  "id": "2026-12-03-evening",
+  "topic": "Google Photos Video maker (1 Dec 2026 upgrade - templates + beat sync, Create > Video maker) se phone par dukaan ka video ad: Use template, saman ki 5-6 photo/video ya Help me select, Add text se offer (sardi sale ₹100 chhoot example) + dukaan naam + WhatsApp number, Save, WhatsApp Status; asli trick: offer wali clip press-and-hold karke sabse pehle, din ki roshni mein photo; sach: Photos music sirf personal non-commercial (help page) - dukaan ad mein gaana hatao, video ki apni awaaz rakho; purane phone pe shayad na chale; daam/number khud jaancho",
+  "title": "Dukaan ka video ad, free",
+  "hook": "Tumhari dukaan ka video ad, 5 minute mein, free",
+  "benefit": "Viewer bina editing seekhe free Google Photos app se 5 minute mein apni dukaan ka offer wala video ad bana ke WhatsApp Status pe laga payega (video editor ke paise aur ghanton ki mehnat bachegi) - aur music ka niyam jaan ke galti se bachega",
+  "handle": "Jayant Ke Guides",
+  "slot": "evening",
+  "pillar": "ai_kamai",
+  "cover": "Dukaan ka [VIDEO] ad",
+  "cover_badge": "FREE PHONE TRICK",
+  "cover_sub": "Photo do → ad ready",
+  "sources": [
+    "https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/",
+    "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+    "https://support.google.com/photos/answer/6128862?hl=en&co=GENIE.Platform%3DAndroid"
+  ],
+  "lines": [
+    {
+      "hi": "तुम्हारी दुकान का वीडियो ऐड, पाँच मिनट में, फ़्री।",
+      "cap": "Dukaan ka [Video] ad, 5 minute"
+    },
+    {
+      "hi": "एडिटिंग नहीं आती? कोई बात नहीं।",
+      "cap": "Editing nahi aati? [Chalega]"
+    },
+    {
+      "hi": "तुम्हारे फ़ोन का गूगल फ़ोटोज़, ये ख़ुद जोड़ देगा।",
+      "cap": "Google [Photos] khud jodega"
+    },
+    {
+      "hi": "बस तीन चीज़ें चाहिए।",
+      "cap": "Bas [3] cheezein"
+    },
+    {
+      "hi": "गूगल फ़ोटोज़ ऐप, सामान की पाँच छह फ़ोटो, और एक ऑफ़र।",
+      "cap": "Photos + [5-6] photo + offer"
+    },
+    {
+      "hi": "स्टेप वन। गूगल फ़ोटोज़ खोलो, और क्रिएट दबाओ।",
+      "cap": "Step 1: [Create] dabao"
+    },
+    {
+      "hi": "फिर वीडियो मेकर चुनो।",
+      "cap": "Phir Video maker [Chuno]"
+    },
+    {
+      "hi": "कोई टेम्पलेट पसंद करो, और यूज़ टेम्पलेट दबाओ।",
+      "cap": "[Template] chuno"
+    },
+    {
+      "hi": "स्टेप टू। अपने सामान की फ़ोटो और छोटे वीडियो चुनो।",
+      "cap": "Step 2: [Photo] chuno"
+    },
+    {
+      "hi": "या हेल्प मी सिलेक्ट दबाओ, फ़ोटोज़ ख़ुद चुन देगा।",
+      "cap": "Ya Help me [Select]"
+    },
+    {
+      "hi": "टेम्पलेट कट अपने आप म्यूज़िक की ताल पे लगाता है।",
+      "cap": "Cut [Beat] pe, khud"
+    },
+    {
+      "hi": "स्टेप थ्री। ऐड टेक्स्ट से अपना ऑफ़र लिखो।",
+      "cap": "Step 3: [Offer] likho"
+    },
+    {
+      "hi": "जैसे, सर्दी का सेल, हर स्वेटर पे सौ रुपये छूट।",
+      "cap": "Sardi sale, [₹100] chhoot"
+    },
+    {
+      "hi": "आख़िर में दुकान का नाम, और व्हाट्सऐप नंबर।",
+      "cap": "Naam + [WhatsApp] number"
+    },
+    {
+      "hi": "सेव दबाओ, और व्हाट्सऐप स्टेटस पे लगा दो।",
+      "cap": "[Save] karo, Status lagao"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab"
+    },
+    {
+      "hi": "ऑफ़र वाली फ़ोटो सबसे पहले रखो।",
+      "cap": "Offer photo [Pehle] rakho"
+    },
+    {
+      "hi": "क्लिप को दबाकर पकड़ो, और आगे खिसका दो।",
+      "cap": "Clip [Daba] ke khiskao"
+    },
+    {
+      "hi": "क्योंकि लोग शुरू में ही तय करते हैं, रुकें या आगे बढ़ें।",
+      "cap": "Shuru mein hi [Faisla]"
+    },
+    {
+      "hi": "और फ़ोटो दिन की रोशनी में खींचो, सामान साफ़ दिखे।",
+      "cap": "Din ki [Roshni] mein photo"
+    },
+    {
+      "hi": "अब सच भी सुनो।",
+      "cap": "Ab [Sach] suno"
+    },
+    {
+      "hi": "फ़ोटोज़ का म्यूज़िक सिर्फ़ निजी इस्तेमाल के लिए है।",
+      "cap": "Photos music sirf [Personal]"
+    },
+    {
+      "hi": "दुकान के ऐड में वो गाना हटा दो, वीडियो की अपनी आवाज़ रखो।",
+      "cap": "Dukaan ad mein gaana [Hatao]"
+    },
+    {
+      "hi": "पुराने फ़ोन में शायद ये ऑप्शन न चले।",
+      "cap": "Purana phone? [Shayad] nahi"
+    },
+    {
+      "hi": "और ऑफ़र, दाम, नंबर, ख़ुद दो बार जाँचो।",
+      "cap": "Daam, number [Check] karo"
+    },
+    {
+      "hi": "जिस दोस्त की दुकान है, उसे ये रील भेजो।",
+      "cap": "Dukaan wale dost ko [Bhejo]"
+    },
+    {
+      "hi": "अपना वीडियो बनाया? कमेंट में ऐड लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [AD]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "dukaan ad · google photos",
+        "title": "Dukaan Video Ad",
+        "subtitle": "5 minute, free",
+        "badge": "₹0 · FREE",
+        "stat_label": "Banane ka time",
+        "stat_from": 60,
+        "stat_to": 5,
+        "stat_style": "min",
+        "stat_at": "l1",
+        "stat_chip": "minute",
+        "checklist_title": "Bas ye chahiye",
+        "items": [
+          "01  Google Photos",
+          "02  5-6 photo",
+          "03  Ek offer"
+        ],
+        "check_at": "l2",
+        "phone": {
+          "title": "SARDI SALE",
+          "subtitle": "GUPTA STORE",
+          "cta": "WhatsApp karo",
+          "line": "₹100 chhoot"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "video ad — taiyaari",
+        "heading": "Bas ye chahiye",
+        "counter_fmt": "{n}/3 ready",
+        "items": [
+          {
+            "name": "Google Photos app",
+            "from": "?",
+            "to": "Ready",
+            "flip_at": "l1"
+          },
+          {
+            "name": "Saman ki 5-6 photo",
+            "from": "?",
+            "to": "Ready",
+            "flip_at": "l1+1.2"
+          },
+          {
+            "name": "Ek offer",
+            "from": "?",
+            "to": "Ready",
+            "flip_at": "l1+2.4"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        5,
+        7
+      ],
+      "card": "steps",
+      "params": {
+        "window": "google photos · step 1",
+        "items": [
+          {
+            "title": "Photos kholo",
+            "sub": "Create dabao",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Video maker",
+            "sub": "Create tab mein",
+            "at": "l1"
+          },
+          {
+            "title": "Template chuno",
+            "sub": "Use template",
+            "at": "l2"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        8,
+        10
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Step 2 · photo chuno",
+        "window": "video maker — select",
+        "prompts": [
+          {
+            "text": "> Saman ki photo + video",
+            "at": "l0+0.3"
+          },
+          {
+            "text": "> ya: Help me select",
+            "at": "l1"
+          }
+        ],
+        "results": [
+          {
+            "text": "6 clip chune",
+            "at": "l1+1.4"
+          },
+          {
+            "text": "Cut beat pe ✓",
+            "at": "l2+0.5"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Template",
+            "sub": "Music + text ready"
+          },
+          {
+            "chip": "AUTO",
+            "title": "Beat sync",
+            "sub": "Khud kat-ta hai",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        11,
+        14
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Step 3 · Add text",
+        "contact": "Video maker",
+        "phone": {
+          "title": "SARDI SALE",
+          "subtitle": "GUPTA STORE",
+          "cta": "WhatsApp karo",
+          "line": "₹100 chhoot"
+        },
+        "messages": [
+          {
+            "text": "Sardi sale!",
+            "mine": true,
+            "at": "l1"
+          },
+          {
+            "text": "Har sweater ₹100 off",
+            "mine": true,
+            "at": "l1+1.3"
+          },
+          {
+            "text": "Gupta Store · WhatsApp",
+            "mine": true,
+            "at": "l2"
+          },
+          {
+            "text": "Saved ✓ Status pe lagao",
+            "at": "l3+0.5"
+          }
+        ],
+        "stamp": "₹0 ✓"
+      }
+    },
+    {
+      "lines": [
+        15,
+        19
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Kamzor ad",
+          "lines": [
+            "Offer aakhir mein",
+            "Andhere ki photo",
+            "Bas gaana"
+          ]
+        },
+        "right": {
+          "title": "Sahi ad",
+          "lines": [
+            "Offer sabse pehle",
+            "Din ki roshni",
+            "Naam + number"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Offer pehle dikhao"
+      }
+    },
+    {
+      "lines": [
+        20,
+        24
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Photos ka gaana",
+            "sub": "Sirf personal use"
+          },
+          {
+            "title": "Purana phone",
+            "sub": "Shayad na chale"
+          },
+          {
+            "title": "Bina check post",
+            "sub": "Daam, number jaancho"
+          }
+        ],
+        "final": {
+          "title": "Gaana hatao, phir post",
+          "sub": "Tab tension nahi",
+          "bar_label": "Sach",
+          "at": "l4+0.3"
+        }
+      }
+    },
+    {
+      "lines": [
+        25,
+        27
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "AD",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo AD",
+        "dm_sub": "Har comment ka reply milega"
+      }
+    }
+  ],
+  "caption": "दुकान का वीडियो ऐड: free Google Photos app se 5 minute mein banao, editor ke paise bachao.\nDukaan ka video ad, shop promotion video, WhatsApp status video - Google Photos video maker se, Hindi mein.\n\nKaise: Google Photos kholo > Create > Video maker. Koi template chuno aur \"Use template\" dabao. Apne saman ki 5-6 photo ya chhote video chuno, ya \"Help me select\" dabao. Template cut khud music ki taal pe lagata hai.\n\nPhir \"Add text\" se offer likho, jaise \"Sardi sale, har sweater pe ₹100 chhoot\". Aakhir mein dukaan ka naam aur WhatsApp number. Save karo aur Status pe laga do.\n\nAsli trick: offer wali photo sabse pehle rakho. Clip ko daba ke pakdo aur aage khiskao. Photo din ki roshni mein kheencho, taaki saman saaf dikhe.\n\nSach: Google Photos ka music sirf personal use ke liye hai, business ke liye nahi. Dukaan ke ad mein gaana hata do aur video ki apni awaaz rakho. Purane phone pe ye option shayad na chale. Daam aur number khud 2 baar jaancho.\n\nApna video banaya? Comment mein AD likho, sabko reply karunga.\n\n#aitools #googlephotos #aitoolsforfree #smallbusinessindia #whatsappstatus"
+}
