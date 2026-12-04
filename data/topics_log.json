@@ -178,5 +178,12 @@
   "topic": "Free WhatsApp Business app + free ChatGPT se dukaan ka auto-reply 5 minute mein: ChatGPT prompt (kirana dukaan, 3 chhote message - swagat, dukaan band, rate list, aasaan Hindi); Business tools > Greeting message ON (naye customer ke pehle message pe khud), Away message ON + Schedule 'Outside of business hours'; asli trick: Business tools > Quick replies > Add, rate list + shortcut 'rate', chat mein / likho > chuno > 1 tap send, max 50 quick replies (WhatsApp FAQ); sach: auto reply sirf jawab, order khud dekho, daam badle to quick reply update (WhatsApp Business guide), AI galti - paste se pehle padho",
   "pillar": "ai_kamai",
   "hook": "Tumhari dukaan ka WhatsApp auto-reply, 5 minute mein, free"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "noon",
+  "topic": "Angrezi kagaz (bank letter, bijli bill, office notice) ko 2 minute mein aasaan Hindi mein samjho, free: Google Translate app > Camera, English > Hindi, photo; Hindi language download = offline camera translation (Google Translate help); asli trick: free ChatGPT mein usi kagaz ki photo + exact prompt (aasaan Hindi, kis baare mein, kya karna, last date, kitne paise); sach: account/Aadhaar number chhupao, free plan mein upload limit (OpenAI free tier FAQ), AI galti - bank/office se pakka, OTP/PIN maange to ruko - RBI: OTP/PIN kisi ko nahi, bank officials ko bhi nahi",
+  "pillar": "chatgpt_claude_tricks",
+  "hook": "Tumhara angrezi letter, ab Hindi mein, 2 minute, free"
  }
 ]
