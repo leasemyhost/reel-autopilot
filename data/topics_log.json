@@ -185,5 +185,12 @@
   "topic": "Angrezi kagaz (bank letter, bijli bill, office notice) ko 2 minute mein aasaan Hindi mein samjho, free: Google Translate app > Camera, English > Hindi, photo; Hindi language download = offline camera translation (Google Translate help); asli trick: free ChatGPT mein usi kagaz ki photo + exact prompt (aasaan Hindi, kis baare mein, kya karna, last date, kitne paise); sach: account/Aadhaar number chhupao, free plan mein upload limit (OpenAI free tier FAQ), AI galti - bank/office se pakka, OTP/PIN maange to ruko - RBI: OTP/PIN kisi ko nahi, bank officials ko bhi nahi",
   "pillar": "chatgpt_claude_tricks",
   "hook": "Tumhara angrezi letter, ab Hindi mein, 2 minute, free"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "evening",
+  "topic": "WhatsApp SIM binding (DoT niyam, compliance deadline 31 Dec 2026, 1 Jan 2027 se): registered SIM usi phone mein na ho / nikala / badla / band hua to app ruk sakta (Business Standard, Hans India); 3 check: Settings > profile photo pe number dekho, wahi SIM isi phone mein; number chalu/recharge; Settings > Chats > Chat backup > Back up; number badalna ho to Settings > Account > Change number (naya account nahi); risk: SIM doosre phone mein, Wi-Fi tablet, band number (BusinessToday 3 Dec); sach: WhatsApp sarkar se behas (Meta ne sirf 3-4% high-risk users ka proposal diya, panel ne reject), tareeka pakka nahi, deadline March se Dec badhi, 6 ghante web logout wala hissa hata (Beebom); 'WhatsApp band hoga OTP batao' call = fraud",
+  "pillar": "tech_news",
+  "hook": "Warning: 1 January se SIM bina WhatsApp band"
  }
 ]
