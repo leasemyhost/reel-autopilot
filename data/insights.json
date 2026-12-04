@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 37,
-    "media_count": 37,
+    "media_count": 38,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -230,6 +230,15 @@
       "posted_at": "2026-12-04T03:28:02.734296Z",
       "permalink": "https://www.instagram.com/reel/DggvJ1mMORp/",
       "error": "GET https://graph.facebook.com/v22.0/18061448348564539/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-04-noon",
+      "title": "Angrezi letter Hindi mein",
+      "hook": "Tumhara angrezi letter, ab Hindi mein, 2 minute, free",
+      "topic": "Angrezi kagaz (bank letter, bijli bill, office notice) ko 2 minute mein aasaan Hindi mein samjho, free: Google Translate app > Camera, English > Hindi, photo; Hindi language download = offline camera translation (Google Translate help); asli trick: free ChatGPT mein usi kagaz ki photo + exact prompt (aasaan Hindi, kis baare mein, kya karna, last date, kitne paise); sach: account/Aadhaar number chhupao, free plan mein upload limit (OpenAI free tier FAQ), AI galti - bank/office se pakka, OTP/PIN maange to ruko - RBI: OTP/PIN kisi ko nahi, bank officials ko bhi nahi",
+      "posted_at": "2026-12-04T07:28:13.653314Z",
+      "permalink": "https://www.instagram.com/reel/DghKotzP71J/",
+      "error": "GET https://graph.facebook.com/v22.0/18124875853945193/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
