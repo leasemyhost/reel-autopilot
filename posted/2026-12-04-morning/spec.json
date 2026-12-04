@@ -1,0 +1,406 @@
+{
+  "id": "2026-12-04-morning",
+  "topic": "Free WhatsApp Business app + free ChatGPT se dukaan ka auto-reply 5 minute mein: ChatGPT prompt (kirana dukaan, 3 chhote message - swagat, dukaan band, rate list, aasaan Hindi); Business tools > Greeting message ON (naye customer ke pehle message pe khud), Away message ON + Schedule 'Outside of business hours'; asli trick: Business tools > Quick replies > Add, rate list + shortcut 'rate', chat mein / likho > chuno > 1 tap send, max 50 quick replies (WhatsApp FAQ); sach: auto reply sirf jawab, order khud dekho, daam badle to quick reply update (WhatsApp Business guide), AI galti - paste se pehle padho",
+  "title": "Dukaan ka WhatsApp auto-reply",
+  "hook": "Tumhari dukaan ka WhatsApp auto-reply, 5 minute mein, free",
+  "benefit": "Viewer free ChatGPT + free WhatsApp Business app se 5 minute mein apni dukaan ka auto swagat message, dukaan-band reply aur /rate quick reply set kar payega - raat ya busy time mein aaye customer ko bhi turant jawab, aur roz ek hi rate list baar-baar type karne ka time bachega",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "ai_kamai",
+  "cover": "Dukaan ka [AUTO] reply",
+  "cover_badge": "WHATSAPP BUSINESS TRICK",
+  "cover_sub": "Customer ko turant jawab",
+  "sources": [
+    "https://faq.whatsapp.com/1791149784551042/?cms_platform=android",
+    "https://whatsappbusiness.com/resources/resource-library/strong-first-impression-whatsapp-business-app/",
+    "https://whatsappbusiness.com/products/business-app-features/?lang=en_US",
+    "https://blog.whatsapp.com/introducing-the-whats-app-business-app"
+  ],
+  "lines": [
+    {
+      "hi": "दुकान का व्हाट्सऐप ऑटो रिप्लाई, पाँच मिनट में, फ़्री।",
+      "cap": "Dukaan ka [Auto] [Reply] 5 minute"
+    },
+    {
+      "hi": "रात को ग्राहक का मैसेज आया, और तुम सो रहे थे?",
+      "cap": "Raat ko message, tum [So] rahe the?"
+    },
+    {
+      "hi": "अब फ़ोन ख़ुद जवाब देगा, एक भी रुपया दिए बिना।",
+      "cap": "Phone khud [Jawab] dega, ₹0"
+    },
+    {
+      "hi": "बस दो चीज़ें चाहिए।",
+      "cap": "Bas [2] cheezein"
+    },
+    {
+      "hi": "फ़्री व्हाट्सऐप बिज़नेस ऐप, और फ़्री चैटजीपीटी।",
+      "cap": "[WhatsApp] Business + [ChatGPT]"
+    },
+    {
+      "hi": "स्टेप वन। चैटजीपीटी खोलो, और ये लिखो।",
+      "cap": "Step 1: [ChatGPT] kholo"
+    },
+    {
+      "hi": "मेरी किराना दुकान के लिए, तीन छोटे व्हाट्सऐप मैसेज लिखो।",
+      "cap": "Kirana dukaan, [3] message"
+    },
+    {
+      "hi": "एक स्वागत का, एक दुकान बंद होने का, और एक रेट लिस्ट का।",
+      "cap": "Swagat, [Band], rate list"
+    },
+    {
+      "hi": "आसान हिंदी में, नमस्ते से शुरू करो।",
+      "cap": "Aasaan [Hindi] mein"
+    },
+    {
+      "hi": "स्टेप टू। व्हाट्सऐप बिज़नेस में, बिज़नेस टूल्स खोलो।",
+      "cap": "Step 2: [Business] [Tools]"
+    },
+    {
+      "hi": "ग्रीटिंग मैसेज चालू करो, और स्वागत वाला मैसेज पेस्ट करो।",
+      "cap": "[Greeting] message on"
+    },
+    {
+      "hi": "अब नया ग्राहक पहली बार लिखेगा, तो जवाब ख़ुद जाएगा।",
+      "cap": "Naye customer ko [Khud] reply"
+    },
+    {
+      "hi": "फिर अवे मैसेज में, दुकान बंद वाला मैसेज डालो।",
+      "cap": "[Away] message: dukaan band"
+    },
+    {
+      "hi": "शेड्यूल में चुनो, बिज़नेस आवर्स के बाहर।",
+      "cap": "Business hours ke [Bahar]"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab"
+    },
+    {
+      "hi": "रोज़ लोग पूछते हैं, भैया रेट क्या है? और तुम हर बार टाइप करते हो।",
+      "cap": "\"Bhaiya, [Rate] kya hai?\""
+    },
+    {
+      "hi": "बिज़नेस टूल्स में, क्विक रिप्लाई खोलो, और ऐड दबाओ।",
+      "cap": "[Quick] [Replies] > Add"
+    },
+    {
+      "hi": "रेट लिस्ट पेस्ट करो, और शॉर्टकट रखो, रेट।",
+      "cap": "Shortcut rakho: [rate]"
+    },
+    {
+      "hi": "अब चैट में स्लैश लिखो, रेट चुनो, पूरी लिस्ट एक टैप में।",
+      "cap": "Chat mein / likho, [1] tap"
+    },
+    {
+      "hi": "ऐसे पचास तक जवाब सेव हो सकते हैं।",
+      "cap": "[50] tak replies save"
+    },
+    {
+      "hi": "टाइमिंग, होम डिलीवरी, पेमेंट, सबके लिए एक शॉर्टकट।",
+      "cap": "Timing, delivery, [Payment]"
+    },
+    {
+      "hi": "अब सच भी सुनो।",
+      "cap": "Ab [Sach] suno"
+    },
+    {
+      "hi": "ऑटो रिप्लाई सिर्फ़ जवाब भेजता है, ऑर्डर तुम्हें ख़ुद देखना है।",
+      "cap": "Order khud [Dekho]"
+    },
+    {
+      "hi": "दाम बदले, तो क्विक रिप्लाई भी तुरंत बदलो।",
+      "cap": "Daam badle? [Update] karo"
+    },
+    {
+      "hi": "एआई ग़लती कर सकता है, पेस्ट से पहले मैसेज ख़ुद पढ़ो।",
+      "cap": "Paste se pehle [Padho]"
+    },
+    {
+      "hi": "जिस दोस्त की दुकान है, उसे ये रील भेजो।",
+      "cap": "Dukaan wale dost ko [Bhejo]"
+    },
+    {
+      "hi": "अपना मैसेज चाहिए? कमेंट में दुकान लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [DUKAAN]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "whatsapp business · free",
+        "title": "Dukaan Auto-Reply",
+        "subtitle": "5 minute, free",
+        "badge": "₹0 · FREE",
+        "stat_label": "Jawab ka time",
+        "stat_from": 60,
+        "stat_to": 0,
+        "stat_style": "min",
+        "stat_at": "l1",
+        "stat_chip": "turant",
+        "checklist_title": "3 auto message",
+        "items": [
+          "01  Swagat",
+          "02  Dukaan band",
+          "03  Rate list"
+        ],
+        "check_at": "l2",
+        "phone": {
+          "title": "SHARMA",
+          "subtitle": "KIRANA",
+          "cta": "Reply aa gaya",
+          "line": "Namaste! Kya chahiye?"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "auto-reply — taiyaari",
+        "heading": "Bas ye chahiye",
+        "counter_fmt": "{n}/2 ready",
+        "items": [
+          {
+            "name": "WhatsApp Business",
+            "from": "?",
+            "to": "Free",
+            "flip_at": "l1"
+          },
+          {
+            "name": "ChatGPT",
+            "from": "?",
+            "to": "Free",
+            "flip_at": "l1+1.5"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        5,
+        8
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt · copy karo",
+        "contact": "ChatGPT",
+        "phone": {
+          "title": "PROMPT",
+          "subtitle": "CHATGPT",
+          "cta": "Send",
+          "line": "Free plan"
+        },
+        "messages": [
+          {
+            "text": "Kirana dukaan ke liye",
+            "mine": true,
+            "at": "l1"
+          },
+          {
+            "text": "3 chhote WhatsApp message",
+            "mine": true,
+            "at": "l1+1.3"
+          },
+          {
+            "text": "Swagat, band, rate list",
+            "mine": true,
+            "at": "l2"
+          },
+          {
+            "text": "Aasaan Hindi, Namaste se",
+            "mine": true,
+            "at": "l3"
+          },
+          {
+            "text": "Ye rahe 3 message...",
+            "at": "l3+1.6"
+          }
+        ],
+        "stamp": "₹0 ✓"
+      }
+    },
+    {
+      "lines": [
+        9,
+        13
+      ],
+      "card": "steps",
+      "params": {
+        "window": "business tools",
+        "items": [
+          {
+            "title": "Business tools kholo",
+            "sub": "WhatsApp Business",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Greeting message ON",
+            "sub": "Swagat paste karo",
+            "at": "l1"
+          },
+          {
+            "title": "Away message ON",
+            "sub": "Dukaan band wala",
+            "at": "l3"
+          },
+          {
+            "title": "Schedule chuno",
+            "sub": "Business hours ke bahar",
+            "at": "l4"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        14,
+        15
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Har baar type",
+          "lines": [
+            "Roz baar-baar",
+            "Galti ka dar",
+            "Customer wait"
+          ]
+        },
+        "right": {
+          "title": "Quick reply",
+          "lines": [
+            "Ek baar likho",
+            "/ se chuno",
+            "1 tap send"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Ek baar likho, roz bhejo"
+      }
+    },
+    {
+      "lines": [
+        16,
+        18
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Asli trick · Quick replies",
+        "window": "business tools — quick replies",
+        "prompts": [
+          {
+            "text": "> Quick replies > Add",
+            "at": "l0+0.3"
+          },
+          {
+            "text": "> Shortcut: rate",
+            "at": "l1"
+          },
+          {
+            "text": "> Chat mein: /",
+            "at": "l2"
+          }
+        ],
+        "results": [
+          {
+            "text": "Rate list saved",
+            "at": "l1+1.2"
+          },
+          {
+            "text": "1 tap mein send",
+            "at": "l2+1.4"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Quick replies",
+            "sub": "Business tools mein"
+          },
+          {
+            "chip": "₹0",
+            "title": "1 tap",
+            "sub": "Type mat karo",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        19,
+        20
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Itne jawab save",
+        "from": 0,
+        "to": 50,
+        "style": "int",
+        "sub": "Quick replies ki limit",
+        "chips": [
+          "Timing",
+          "Delivery",
+          "Payment"
+        ]
+      }
+    },
+    {
+      "lines": [
+        21,
+        24
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Order khud aayega",
+            "sub": "Nahi, khud dekho"
+          },
+          {
+            "title": "Purana daam",
+            "sub": "Turant update karo"
+          },
+          {
+            "title": "Bina padhe paste",
+            "sub": "AI galti kar sakta"
+          }
+        ],
+        "final": {
+          "title": "Pehle padho, phir on",
+          "sub": "Tab bharosa",
+          "bar_label": "Sach",
+          "at": "l3+0.5"
+        }
+      }
+    },
+    {
+      "lines": [
+        25,
+        27
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "DUKAAN",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo DUKAAN",
+        "dm_sub": "Har comment ka reply milega"
+      }
+    }
+  ],
+  "caption": "दुकान का WhatsApp ऑटो रिप्लाई: free WhatsApp Business + free ChatGPT se 5 minute mein set karo, customer ko turant jawab.\nWhatsApp Business auto reply, greeting message, away message, quick reply Hindi mein.\n\nStep 1: free ChatGPT mein likho: \"Meri kirana dukaan ke liye 3 chhote WhatsApp message likho. Ek swagat ka, ek dukaan band hone ka, ek rate list ka. Aasaan Hindi, Namaste se shuru.\"\n\nStep 2: WhatsApp Business app > Business tools > Greeting message ON, swagat wala paste. Naya customer pehli baar likhega to jawab khud jaayega.\nAway message ON, dukaan band wala message, Schedule mein \"Outside of business hours\".\n\nAsli trick: Business tools > Quick replies > Add. Rate list paste, shortcut \"rate\". Chat mein / likho, rate chuno, poori list 1 tap mein. 50 tak quick replies save ho sakte hain.\n\nSach: auto reply sirf jawab bhejta hai, order tumhe khud dekhna hai. Daam badle to quick reply bhi badlo. AI galti kar sakta hai, paste se pehle padho.\n\nApna message chahiye? Comment mein DUKAAN likho, sabko reply karunga.\n\n#aitools #chatgpthindi #aitoolsforfree #whatsappbusiness #smallbusinessindia"
+}

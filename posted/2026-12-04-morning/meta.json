@@ -1,0 +1,16 @@
+{
+  "title": "Dukaan ka WhatsApp auto-reply",
+  "topic": "Free WhatsApp Business app + free ChatGPT se dukaan ka auto-reply 5 minute mein: ChatGPT prompt (kirana dukaan, 3 chhote message - swagat, dukaan band, rate list, aasaan Hindi); Business tools > Greeting message ON (naye customer ke pehle message pe khud), Away message ON + Schedule 'Outside of business hours'; asli trick: Business tools > Quick replies > Add, rate list + shortcut 'rate', chat mein / likho > chuno > 1 tap send, max 50 quick replies (WhatsApp FAQ); sach: auto reply sirf jawab, order khud dekho, daam badle to quick reply update (WhatsApp Business guide), AI galti - paste se pehle padho",
+  "hook": "Tumhari dukaan ka WhatsApp auto-reply, 5 minute mein, free",
+  "slot": "morning",
+  "sources": [
+    "https://faq.whatsapp.com/1791149784551042/?cms_platform=android",
+    "https://whatsappbusiness.com/resources/resource-library/strong-first-impression-whatsapp-business-app/",
+    "https://whatsappbusiness.com/products/business-app-features/?lang=en_US",
+    "https://blog.whatsapp.com/introducing-the-whats-app-business-app"
+  ],
+  "id": "2026-12-04-morning",
+  "duration": 78.6,
+  "built_at": "2026-12-04T02:11:30.979916Z",
+  "status": "ready"
+}
