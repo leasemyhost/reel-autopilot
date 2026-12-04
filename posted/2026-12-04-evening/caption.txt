@@ -1,0 +1,16 @@
+व्हाट्सऐप सिम बाइंडिंग नियम: 1 January se WhatsApp tabhi chalega jab registered SIM usi phone mein ho.
+WhatsApp new rule, SIM binding kya hai, WhatsApp band hone se kaise bachayein.
+
+DoT ka niyam: messaging apps ko 31 December 2026 tak SIM binding lagu karni hai. SIM nikala, badla ya band hua to app ruk sakta hai.
+
+3 check aaj hi:
+1. WhatsApp Settings mein apni photo pe tap karo, number dekho. Wahi SIM isi phone mein hai? Nahi to daalo.
+2. Wo number chalu rakho, recharge time pe.
+3. Settings > Chats > Chat backup > Back up.
+Number badalna hai to Settings > Account > Change number. Naya account mat banao.
+
+Sach: WhatsApp abhi sarkar se baat kar raha hai, lagu karne ka tareeka pakka nahi, deadline pehle bhi badli hai. Koi call karke bole "WhatsApp band hoga, OTP batao" to wo fraud hai.
+
+Koi sawaal? Comment mein SIM likho, sabko reply karunga.
+
+#technews #whatsapphindi #simbinding #whatsappnewrule
