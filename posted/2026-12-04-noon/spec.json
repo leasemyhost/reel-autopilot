@@ -1,0 +1,387 @@
+{
+  "id": "2026-12-04-noon",
+  "topic": "Angrezi kagaz (bank letter, bijli bill, office notice) ko 2 minute mein aasaan Hindi mein samjho, free: Google Translate app > Camera, English > Hindi, photo; Hindi language download = offline camera translation (Google Translate help); asli trick: free ChatGPT mein usi kagaz ki photo + exact prompt (aasaan Hindi, kis baare mein, kya karna, last date, kitne paise); sach: account/Aadhaar number chhupao, free plan mein upload limit (OpenAI free tier FAQ), AI galti - bank/office se pakka, OTP/PIN maange to ruko - RBI: OTP/PIN kisi ko nahi, bank officials ko bhi nahi",
+  "title": "Angrezi letter Hindi mein",
+  "hook": "Tumhara angrezi letter, ab Hindi mein, 2 minute, free",
+  "benefit": "Viewer kisi bhi English kagaz (bank letter, bill, notice) ki photo se free Google Translate + free ChatGPT ki madad se 2 minute mein aasaan Hindi mein samajh payega - matlab, kya karna hai, last date aur kitne paise - bina kisi se padhwaye, aur OTP/PIN maangne wale fraud letter pe ruk payega",
+  "handle": "Jayant Ke Guides",
+  "slot": "noon",
+  "pillar": "chatgpt_claude_tricks",
+  "cover": "Angrezi letter? [HINDI] mein",
+  "cover_badge": "CHATGPT PHOTO TRICK",
+  "cover_sub": "Photo lo → aasaan matlab",
+  "sources": [
+    "https://support.google.com/translate/answer/6142483?hl=en",
+    "https://beebom.com/google-translate-camera-translation-feature-hindi-support",
+    "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+    "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=53185"
+  ],
+  "lines": [
+    {
+      "hi": "तुम्हारा अंग्रेज़ी लेटर, अब हिंदी में, दो मिनट में, फ़्री।",
+      "cap": "Angrezi letter, ab [Hindi] mein"
+    },
+    {
+      "hi": "बैंक का लेटर, बिजली का बिल, या ऑफ़िस का नोटिस।",
+      "cap": "[Bank] letter, bill, notice"
+    },
+    {
+      "hi": "और पढ़कर समझाने वाला कोई नहीं?",
+      "cap": "Samjhane wala [Koi] nahi?"
+    },
+    {
+      "hi": "अब फ़ोन ख़ुद समझाएगा, एक भी रुपया दिए बिना।",
+      "cap": "Phone samjhayega, [₹0]"
+    },
+    {
+      "hi": "बस दो फ़्री ऐप चाहिए।",
+      "cap": "Bas [2] free app"
+    },
+    {
+      "hi": "गूगल ट्रांसलेट, और चैटजीपीटी।",
+      "cap": "[Google] Translate + [ChatGPT]"
+    },
+    {
+      "hi": "स्टेप वन। गूगल ट्रांसलेट खोलो, और कैमरा दबाओ।",
+      "cap": "Step 1: Translate > [Camera]"
+    },
+    {
+      "hi": "ऊपर भाषा चुनो, इंग्लिश से हिंदी।",
+      "cap": "English se [Hindi]"
+    },
+    {
+      "hi": "कागज़ पर कैमरा रखो, और फ़ोटो लो।",
+      "cap": "Kagaz pe camera, [Photo] lo"
+    },
+    {
+      "hi": "पूरा लेटर हिंदी में दिख जाएगा।",
+      "cap": "Letter [Hindi] mein dikhega"
+    },
+    {
+      "hi": "हिंदी पहले डाउनलोड कर लो, तो बिना इंटरनेट भी चलेगा।",
+      "cap": "Download karo, [Offline] bhi"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab"
+    },
+    {
+      "hi": "सीधा अनुवाद भारी लगता है, मतलब फिर भी साफ़ नहीं होता।",
+      "cap": "Anuvaad bhaari, [Matlab] nahi"
+    },
+    {
+      "hi": "स्टेप टू। फ़्री चैटजीपीटी में, उसी कागज़ की फ़ोटो डालो।",
+      "cap": "Step 2: [ChatGPT] mein photo"
+    },
+    {
+      "hi": "और ये लिखो। इस कागज़ को आसान हिंदी में समझाओ।",
+      "cap": "\"Aasaan [Hindi] mein samjhao\""
+    },
+    {
+      "hi": "ये किस बारे में है, और मुझे क्या करना है?",
+      "cap": "Kis baare mein? [Kya] karna?"
+    },
+    {
+      "hi": "आख़िरी तारीख़ क्या है, और कितने पैसे देने हैं?",
+      "cap": "[Last] date, kitne [Paise]"
+    },
+    {
+      "hi": "अब जवाब में मतलब, काम, और तारीख़, सब अलग-अलग।",
+      "cap": "Matlab, kaam, [Tareekh]"
+    },
+    {
+      "hi": "बिना किसी से पढ़वाए, दो मिनट में।",
+      "cap": "Bina padhwaye, [2] minute"
+    },
+    {
+      "hi": "अब सच भी सुनो।",
+      "cap": "Ab [Sach] suno"
+    },
+    {
+      "hi": "फ़ोटो से पहले, खाता नंबर और आधार नंबर छुपा दो।",
+      "cap": "Account, [Aadhaar] chhupao"
+    },
+    {
+      "hi": "फ़्री में फ़ोटो डालने की लिमिट है, ज़रूरी कागज़ पहले।",
+      "cap": "Free mein [Limit] hai"
+    },
+    {
+      "hi": "एआई ग़लती कर सकता है, ज़रूरी बात बैंक या ऑफ़िस से पक्की करो।",
+      "cap": "AI galti? [Bank] se pucho"
+    },
+    {
+      "hi": "और लेटर में ओटीपी या पिन माँगा है, तो रुको।",
+      "cap": "[OTP] maanga? Ruko"
+    },
+    {
+      "hi": "आरबीआई कहता है, ओटीपी और पिन किसी को मत बताओ, बैंक वाले को भी नहीं।",
+      "cap": "OTP kisi ko [Nahi]"
+    },
+    {
+      "hi": "जिन्हें अंग्रेज़ी में दिक्कत है, उन्हें ये रील भेजो।",
+      "cap": "Unhe ye reel [Bhejo]"
+    },
+    {
+      "hi": "कोई लेटर समझना है? कमेंट में लेटर लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [LETTER]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        3
+      ],
+      "card": "hero",
+      "params": {
+        "window": "google translate + chatgpt · free",
+        "title": "Letter Samjho",
+        "subtitle": "Hindi mein, 2 minute",
+        "badge": "₹0 · FREE",
+        "stat_label": "Samajhne ka time",
+        "stat_from": 60,
+        "stat_to": 2,
+        "stat_style": "min",
+        "stat_at": "l2",
+        "stat_chip": "2 min",
+        "checklist_title": "Kya samajh aayega",
+        "items": [
+          "01  Matlab",
+          "02  Kya karna",
+          "03  Last date"
+        ],
+        "check_at": "l3",
+        "phone": {
+          "title": "BANK",
+          "subtitle": "LETTER",
+          "cta": "Hindi mein",
+          "line": "Ye letter kya bol raha?"
+        }
+      }
+    },
+    {
+      "lines": [
+        4,
+        5
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "letter — taiyaari",
+        "heading": "Bas ye chahiye",
+        "counter_fmt": "{n}/2 ready",
+        "items": [
+          {
+            "name": "Google Translate",
+            "from": "?",
+            "to": "Free",
+            "flip_at": "l1"
+          },
+          {
+            "name": "ChatGPT",
+            "from": "?",
+            "to": "Free",
+            "flip_at": "l1+1.2"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        6,
+        10
+      ],
+      "card": "steps",
+      "params": {
+        "window": "google translate app",
+        "items": [
+          {
+            "title": "Camera dabao",
+            "sub": "Translate app mein",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "English → Hindi",
+            "sub": "Upar bhasha chuno",
+            "at": "l1"
+          },
+          {
+            "title": "Photo lo",
+            "sub": "Kagaz pe camera",
+            "at": "l2"
+          },
+          {
+            "title": "Hindi download",
+            "sub": "Offline bhi chalega",
+            "at": "l4"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        11,
+        12
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Seedha anuvaad",
+          "lines": [
+            "Bhaari shabd",
+            "Matlab adhoora",
+            "Kaam pata nahi"
+          ]
+        },
+        "right": {
+          "title": "ChatGPT se",
+          "lines": [
+            "Aasaan Hindi",
+            "Kya karna hai",
+            "Last date"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Anuvaad nahi, matlab chahiye"
+      }
+    },
+    {
+      "lines": [
+        13,
+        16
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt · copy karo",
+        "contact": "ChatGPT",
+        "phone": {
+          "title": "PROMPT",
+          "subtitle": "CHATGPT",
+          "cta": "Send",
+          "line": "Free plan"
+        },
+        "messages": [
+          {
+            "text": "Photo: bank letter",
+            "mine": true,
+            "at": "l0+1"
+          },
+          {
+            "text": "Aasaan Hindi mein samjhao",
+            "mine": true,
+            "at": "l1"
+          },
+          {
+            "text": "Kis baare mein? Kya karna?",
+            "mine": true,
+            "at": "l2"
+          },
+          {
+            "text": "Last date? Kitne paise?",
+            "mine": true,
+            "at": "l3"
+          },
+          {
+            "text": "Ye raha aasaan matlab...",
+            "at": "l3+1.6"
+          }
+        ],
+        "stamp": "₹0 ✓"
+      }
+    },
+    {
+      "lines": [
+        17,
+        18
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Jawab · 3 baatein",
+        "window": "chatgpt — jawab",
+        "prompts": [
+          {
+            "text": "> Matlab",
+            "at": "l0+0.3"
+          },
+          {
+            "text": "> Kaam",
+            "at": "l0+1"
+          },
+          {
+            "text": "> Tareekh",
+            "at": "l0+1.7"
+          }
+        ],
+        "results": [
+          {
+            "text": "Sab aasaan Hindi mein",
+            "at": "l1"
+          },
+          {
+            "text": "2 minute mein",
+            "at": "l1+1"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Bina padhwaye",
+            "sub": "Khud samjho"
+          },
+          {
+            "chip": "₹0",
+            "title": "2 min",
+            "sub": "Free plan",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        19,
+        24
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Aadhaar/account dikhe",
+            "sub": "Pehle chhupao"
+          },
+          {
+            "title": "AI pe andha bharosa",
+            "sub": "Bank se pakka karo"
+          },
+          {
+            "title": "OTP/PIN batana",
+            "sub": "Kisi ko nahi"
+          }
+        ],
+        "final": {
+          "title": "RBI: OTP mat batao",
+          "sub": "Bank wale ko bhi nahi",
+          "bar_label": "Sach",
+          "at": "l5"
+        }
+      }
+    },
+    {
+      "lines": [
+        25,
+        27
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "LETTER",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo LETTER",
+        "dm_sub": "Har comment ka reply milega"
+      }
+    }
+  ],
+  "caption": "अंग्रेज़ी लेटर हिंदी में समझो: bank letter ya bill, free ChatGPT + Google Translate se 2 minute mein.\nEnglish to Hindi photo translate, ChatGPT Hindi trick.\n\nStep 1: Google Translate app > Camera. Upar bhasha English se Hindi. Kagaz pe camera rakho, photo lo. Hindi download kar lo to bina internet bhi chalega.\n\nAsli trick: seedha anuvaad bhaari lagta hai. Free ChatGPT mein usi kagaz ki photo daalo aur likho: \"Is kagaz ko aasaan Hindi mein samjhao. Ye kis baare mein hai, mujhe kya karna hai, last date kya hai aur kitne paise dene hain?\"\n\nSach: photo se pehle account number aur Aadhaar number chhupa do. Free plan mein photo upload ki limit hai. AI galti kar sakta hai, zaroori baat bank ya office se pakki karo. Letter mein OTP ya PIN maanga hai to ruko, RBI kehta hai OTP/PIN kisi ko mat batao, bank wale ko bhi nahi.\n\nKoi letter samajhna hai? Comment mein LETTER likho, sabko reply karunga.\n\n#aitools #chatgpthindi #aitoolsforfree #googletranslate"
+}
