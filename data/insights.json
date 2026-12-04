@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 37,
-    "media_count": 36,
+    "media_count": 37,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -221,6 +221,15 @@
       "posted_at": "2026-12-03T07:28:42.329817Z",
       "permalink": "https://www.instagram.com/reel/Dgel5XYxO0N/",
       "error": "GET https://graph.facebook.com/v22.0/18197437270421422/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-04-morning",
+      "title": "Dukaan ka WhatsApp auto-reply",
+      "hook": "Tumhari dukaan ka WhatsApp auto-reply, 5 minute mein, free",
+      "topic": "Free WhatsApp Business app + free ChatGPT se dukaan ka auto-reply 5 minute mein: ChatGPT prompt (kirana dukaan, 3 chhote message - swagat, dukaan band, rate list, aasaan Hindi); Business tools > Greeting message ON (naye customer ke pehle message pe khud), Away message ON + Schedule 'Outside of business hours'; asli trick: Business tools > Quick replies > Add, rate list + shortcut 'rate', chat mein / likho > chuno > 1 tap send, max 50 quick replies (WhatsApp FAQ); sach: auto reply sirf jawab, order khud dekho, daam badle to quick reply update (WhatsApp Business guide), AI galti - paste se pehle padho",
+      "posted_at": "2026-12-04T03:28:02.734296Z",
+      "permalink": "https://www.instagram.com/reel/DggvJ1mMORp/",
+      "error": "GET https://graph.facebook.com/v22.0/18061448348564539/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
