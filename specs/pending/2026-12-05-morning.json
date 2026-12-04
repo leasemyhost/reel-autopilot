@@ -1,0 +1,373 @@
+{
+  "id": "2026-12-05-morning",
+  "topic": "Free Gemini app (file generation - sabhi users, PDF phone pe edit) se shaadi ka biodata 1 page PDF 5 minute mein: pehle details likho (naam, janm tareekh, padhai, naukri, parivar), exact prompt (shaadi ke liye 1 page biodata PDF, naam bada, design saaf + details paste), PDF full screen kholo, galti wahin type karke theek, download + WhatsApp; asli trick: usi chat mein 'yahi biodata English mein bhi, design wahi' - Hindi bado ke liye, English baaki ke liye; photo AI se nahi, asli alag se; sach: Aadhaar/pura pata nahi (sirf shehar, PDF aage jaati hai), jhoothi padhai/tankhwah nahi, AI galti - 2 baar padho",
+  "title": "Shaadi biodata, free AI se",
+  "hook": "Shaadi ka biodata? 5 minute mein, free",
+  "benefit": "Viewer free Gemini app se phone par 5 minute mein apna (ya ghar ke kisi ka) shaadi biodata 1 page PDF mein bana payega, Hindi + English dono version, bina dukaan/designer ke chakkar aur bina Aadhaar/pura pata jaisi risky detail daale",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "ai_kamai",
+  "cover": "Shaadi [BIODATA] free",
+  "cover_badge": "GEMINI FREE TRICK",
+  "cover_sub": "Phone pe 1 page PDF",
+  "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini",
+    "https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly/",
+    "https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html"
+  ],
+  "lines": [
+    {
+      "hi": "शादी का बायोडाटा? पाँच मिनट में, फ़्री।",
+      "cap": "Shaadi ka [Biodata] 5 min"
+    },
+    {
+      "hi": "रिश्ता आया, और बायोडाटा के लिए दुकान के चक्कर?",
+      "cap": "Rishta aaya? [Dukaan] ke chakkar?"
+    },
+    {
+      "hi": "अब तुम ख़ुद बनाओ, फ़ोन पर, फ़्री जेमिनी से।",
+      "cap": "Khud banao, free [Gemini] se"
+    },
+    {
+      "hi": "बस पहले ये चीज़ें लिख लो।",
+      "cap": "Pehle ye [Likh] lo"
+    },
+    {
+      "hi": "नाम, जन्म तारीख़, पढ़ाई, नौकरी, और परिवार की जानकारी।",
+      "cap": "Naam, naukri, [Padhai] [Parivar]"
+    },
+    {
+      "hi": "स्टेप वन। जेमिनी ऐप खोलो, और ये लिखो।",
+      "cap": "Step 1: [Gemini] kholo"
+    },
+    {
+      "hi": "मेरी शादी के लिए, एक पेज का बायोडाटा पीडीएफ़ बनाओ।",
+      "cap": "1 page [Biodata] PDF"
+    },
+    {
+      "hi": "ऊपर नाम बड़ा, और डिज़ाइन साफ़ और सुंदर रखो।",
+      "cap": "Naam bada, design [Saaf]"
+    },
+    {
+      "hi": "फिर अपनी सारी जानकारी पेस्ट करो, और भेजो।",
+      "cap": "Details paste, [Send]"
+    },
+    {
+      "hi": "स्टेप टू। पीडीएफ़ खोलो, और पूरी स्क्रीन पर देखो।",
+      "cap": "Step 2: [PDF] full screen"
+    },
+    {
+      "hi": "कोई ग़लती दिखे, तो वहीं टाइप करके ठीक करो।",
+      "cap": "Galti? Wahin [Type] karo"
+    },
+    {
+      "hi": "फिर डाउनलोड करो, और व्हाट्सऐप पर भेजो।",
+      "cap": "Phir [Download] aur WhatsApp"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab"
+    },
+    {
+      "hi": "उसी चैट में बोलो, यही बायोडाटा इंग्लिश में भी बनाओ, डिज़ाइन वही।",
+      "cap": "Bolo: [English] mein bhi"
+    },
+    {
+      "hi": "हिंदी वाला बड़ों के लिए, इंग्लिश वाला बाक़ी रिश्तेदारों के लिए।",
+      "cap": "Hindi + English, [2] PDF"
+    },
+    {
+      "hi": "और फ़ोटो एआई से मत बनवाओ, असली फ़ोटो अलग से भेजो।",
+      "cap": "Alag se [Asli] photo"
+    },
+    {
+      "hi": "अब सच भी सुनो।",
+      "cap": "Ab [Sach] suno"
+    },
+    {
+      "hi": "बायोडाटा में आधार नंबर, और घर का पूरा पता मत डालो।",
+      "cap": "Na [Aadhaar] na pura pata"
+    },
+    {
+      "hi": "शहर का नाम काफ़ी है, पीडीएफ़ आगे कहीं भी जा सकती है।",
+      "cap": "Sirf [Shehar] ka naam"
+    },
+    {
+      "hi": "जो सच है वही लिखो, एआई से पढ़ाई या तनख़्वाह मत बढ़वाओ।",
+      "cap": "Sirf [Sach] likho"
+    },
+    {
+      "hi": "एआई ग़लती कर सकता है, भेजने से पहले दो बार पढ़ो।",
+      "cap": "Bhejne se pehle [2] baar padho"
+    },
+    {
+      "hi": "जिस घर में रिश्ते की बात चल रही है, उन्हें ये रील भेजो।",
+      "cap": "Rishte wale ghar [Bhejo]"
+    },
+    {
+      "hi": "प्रॉम्प्ट चाहिए? कमेंट में बायोडाटा लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [BIODATA]"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "gemini · free",
+        "title": "Shaadi Biodata",
+        "subtitle": "5 minute, free",
+        "badge": "₹0 · FREE",
+        "stat_label": "Banane ka time",
+        "stat_from": 60,
+        "stat_to": 5,
+        "stat_style": "min",
+        "stat_at": "l1",
+        "stat_chip": "minute",
+        "checklist_title": "Biodata ready",
+        "items": [
+          "01  Details",
+          "02  PDF",
+          "03  WhatsApp"
+        ],
+        "check_at": "l2",
+        "phone": {
+          "title": "BIODATA",
+          "subtitle": "1 PAGE PDF",
+          "cta": "Download",
+          "line": "Shubh Vivah"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "biodata — taiyaari",
+        "heading": "Pehle ye likho",
+        "counter_fmt": "{n}/4 ready",
+        "items": [
+          {
+            "name": "Naam, janm tareekh",
+            "from": "?",
+            "to": "✓",
+            "flip_at": "l1"
+          },
+          {
+            "name": "Padhai",
+            "from": "?",
+            "to": "✓",
+            "flip_at": "l1+1"
+          },
+          {
+            "name": "Naukri",
+            "from": "?",
+            "to": "✓",
+            "flip_at": "l1+2"
+          },
+          {
+            "name": "Parivar",
+            "from": "?",
+            "to": "✓",
+            "flip_at": "l1+3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        5,
+        8
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt · copy karo",
+        "contact": "Gemini",
+        "phone": {
+          "title": "PROMPT",
+          "subtitle": "GEMINI",
+          "cta": "Send",
+          "line": "Free app"
+        },
+        "messages": [
+          {
+            "text": "Shaadi ke liye biodata",
+            "mine": true,
+            "at": "l1"
+          },
+          {
+            "text": "1 page PDF banao",
+            "mine": true,
+            "at": "l1+1.3"
+          },
+          {
+            "text": "Naam bada, design saaf",
+            "mine": true,
+            "at": "l2"
+          },
+          {
+            "text": "[Meri details paste]",
+            "mine": true,
+            "at": "l3"
+          },
+          {
+            "text": "Ye raha PDF...",
+            "at": "l3+1.6"
+          }
+        ],
+        "stamp": "₹0 ✓"
+      }
+    },
+    {
+      "lines": [
+        9,
+        11
+      ],
+      "card": "steps",
+      "params": {
+        "window": "pdf ready",
+        "items": [
+          {
+            "title": "PDF kholo",
+            "sub": "Full screen",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Galti? Type karo",
+            "sub": "Wahin theek",
+            "at": "l1"
+          },
+          {
+            "title": "Download",
+            "sub": "Phone mein save",
+            "at": "l2"
+          },
+          {
+            "title": "WhatsApp pe bhejo",
+            "sub": "Ghar walon ko",
+            "at": "l2+1.5"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        12,
+        14
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Sirf Hindi",
+          "lines": [
+            "Ek hi PDF",
+            "Kuch ko mushkil"
+          ]
+        },
+        "right": {
+          "title": "Hindi + English",
+          "lines": [
+            "Design same",
+            "Bade: Hindi",
+            "Baaki: English"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Ek chat, 2 biodata"
+      }
+    },
+    {
+      "lines": [
+        15,
+        18
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "AI wali photo",
+            "sub": "Asli photo bhejo"
+          },
+          {
+            "title": "Aadhaar number",
+            "sub": "Kabhi nahi"
+          },
+          {
+            "title": "Ghar ka pura pata",
+            "sub": "Sirf shehar"
+          }
+        ],
+        "final": {
+          "title": "PDF aage jaati hai",
+          "sub": "Kam detail, zyada safe",
+          "bar_label": "Safe",
+          "at": "l3+0.5"
+        }
+      }
+    },
+    {
+      "lines": [
+        19,
+        20
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Bhejne se pehle",
+        "window": "check — biodata",
+        "prompts": [
+          {
+            "text": "> Sab sach likha?",
+            "at": "l0+0.3"
+          },
+          {
+            "text": "> 2 baar padha?",
+            "at": "l1"
+          }
+        ],
+        "results": [
+          {
+            "text": "Jhooth nahi",
+            "at": "l0+1.8"
+          },
+          {
+            "text": "Ab bhejo",
+            "at": "l1+1.4"
+          }
+        ],
+        "cards": [
+          {
+            "title": "AI galti",
+            "sub": "Khud padho"
+          },
+          {
+            "chip": "✓",
+            "title": "Ready",
+            "sub": "Ab WhatsApp",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        21,
+        22
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "BIODATA",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo BIODATA",
+        "dm_sub": "Har comment ka reply milega"
+      }
+    }
+  ],
+  "caption": "शादी का बायोडाटा AI से बनाएं: free Gemini app se phone par 5 minute mein 1 page biodata PDF.\nMarriage biodata format, shaadi biodata Hindi aur English, bina dukaan ke chakkar.\n\nPehle likho: naam, janm tareekh, padhai, naukri, parivar ki jaankari.\n\nStep 1: Gemini app mein likho: \"Meri shaadi ke liye ek page ka biodata PDF banao. Upar naam bada, design saaf aur sundar.\" Phir apni details paste karo.\n\nStep 2: PDF full screen kholo. Galti dikhe to wahin type karke theek karo. Download karke WhatsApp pe bhejo.\n\nAsli trick: usi chat mein bolo \"yahi biodata English mein bhi banao, design wahi.\" Hindi wala badon ke liye, English wala baaki rishtedaron ke liye. Photo AI se mat banwao, asli photo alag se bhejo.\n\nSach: Aadhaar number aur ghar ka pura pata mat daalo, sirf shehar kaafi hai. Jo sach hai wahi likho. AI galti kar sakta hai, bhejne se pehle 2 baar padho.\n\nPrompt chahiye? Comment mein BIODATA likho, sabko reply karunga.\n\n#aitools #geminihindi #aitoolsforfree #marriagebiodata #biodata"
+}
