@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 39,
-    "media_count": 41,
+    "media_count": 42,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -248,6 +248,15 @@
       "posted_at": "2026-12-04T07:28:13.653314Z",
       "permalink": "https://www.instagram.com/reel/DghKotzP71J/",
       "error": "GET https://graph.facebook.com/v22.0/18124875853945193/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-05-evening",
+      "title": "Dukaan ka WhatsApp catalog",
+      "hook": "Tumhari dukaan ka catalog, WhatsApp pe, free",
+      "topic": "WhatsApp Business app (free) Catalog + free ChatGPT se dukaan ki online catalog 10 minute mein: normal WhatsApp mein catalog nahi; ChatGPT prompt (kapde ki dukaan, 5 saman ke naam + 2 line description, aasaan Hindi, saman+daam jaise cotton kurta ₹499); Settings > Business tools > Catalog > Add new item, photo (din ki roshni), naam, daam, description paste, Save; asli trick: Catalog mein upar link button > copy, Status/Instagram bio/naye grahak ko bhejo, grahak wahin se message (WhatsApp blog: catalog links); sach: save ke baad item review, Commerce Policy mein dawai/sharab/tambaku mana, AI galti - daam khud milao + daam badle to catalog update, max 500 item (WhatsApp FAQ), order ki guarantee nahi",
+      "posted_at": "2026-12-05T12:31:21.823784Z",
+      "permalink": "https://www.instagram.com/reel/DgkSGszhtGG/",
+      "error": "GET https://graph.facebook.com/v22.0/17914832847586879/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     },
     {
       "id": "2026-12-05-morning",
