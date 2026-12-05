@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 39,
-    "media_count": 40,
+    "media_count": 41,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -257,6 +257,15 @@
       "posted_at": "2026-12-05T03:37:02.053666Z",
       "permalink": "https://www.instagram.com/reel/DgjU-PbTmho/",
       "error": "GET https://graph.facebook.com/v22.0/17939017602417689/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-05-noon",
+      "title": "Udhaar hisaab, free ChatGPT se",
+      "hook": "Tumhara udhaar ka hisaab, 2 minute mein, free",
+      "topic": "Free ChatGPT (image upload, free tier limited) se dukaan ki udhaar copy ki photo se hisaab: photo se pehle page seedha, roshni, grahak ke phone number dhako; ChatGPT app > + > photo, exact prompt (is udhaar copy se table banao - har naam, har entry, kul udhaar; na padh sako to ?); asli check: har naam ka jod step by step dikhao + 2-3 naam calculator se milao; asli trick (re-hook): usi chat mein har naam ka pyaar se WhatsApp reminder (raqam + UPI option, dhamki nahi), sirf apne grahak, khud bhejo; sach: free mein upload limit (baad mein reset), AI likhawat galat padh sakta, asli copy sambhalo",
+      "posted_at": "2026-12-05T07:33:26.555999Z",
+      "permalink": "https://www.instagram.com/reel/DgjwDULuPZ2/",
+      "error": "GET https://graph.facebook.com/v22.0/18110618330369937/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
