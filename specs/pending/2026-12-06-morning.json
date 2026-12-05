@@ -1,0 +1,372 @@
+{
+  "id": "2026-12-06-morning",
+  "topic": "Free Gemini Canvas se naukri ke liye 1 page portfolio website 10 minute mein: Gemini app Add > Canvas, exact prompt (mere resume se 1 page portfolio website - upar naam + kaam, skills, projects, email button) + resume text paste, preview, bolke rang badlo; asli trick: sirf skills nahi, har project mein kaam + nateeja (Tally mein 200 bill ka GST hisaab), 'hardworking' se behtar saboot; Share & export > Share > Copy link, resume mein email ke neeche, Naukri work sample + LinkedIn contact info; sach: link public (jiske paas link wo dekh sakta - Gemini help), phone/pura pata/Aadhaar nahi sirf email, link gemini.google.com pe khulta apna domain nahi, Settings > Your public links se delete, AI galti + jhoothi skill nahi, naukri guarantee nahi",
+  "title": "Naukri ke liye apni website",
+  "hook": "Tumhari naukri wali website, 10 minute, free",
+  "benefit": "Viewer 10 minute mein free Gemini Canvas se apne resume ki 1 page portfolio website bana ke uska link resume, Naukri aur LinkedIn mein daal payega - recruiter ko sirf kagaz nahi, kaam ka saboot dikhega, bina coding ya hosting ke kharche ke",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "ai_kamai",
+  "cover": "Resume ke saath [WEBSITE]",
+  "cover_badge": "NAUKRI TRICK",
+  "cover_sub": "Free AI, 10 minute",
+  "sources": [
+    "https://support.google.com/gemini/answer/16047321?hl=en",
+    "https://support.google.com/gemini/answer/13743730",
+    "https://support.google.com/gemini/answer/16419134?hl=en-GB",
+    "https://www.naukri.com/blog/how-to-set-your-naukri-profile/",
+    "https://www.naukri.com/career-advice/tips-to-build-an-online-profile-for-job-search"
+  ],
+  "lines": [
+    {
+      "hi": "तुम्हारी नौकरी वाली वेबसाइट, दस मिनट में, फ़्री।",
+      "cap": "Naukri wali [Website] [Free]"
+    },
+    {
+      "hi": "सौ लोग एक ही जैसा रिज़्यूमे भेजते हैं।",
+      "cap": "100 log, [Same] resume"
+    },
+    {
+      "hi": "तुम साथ में एक लिंक भेजो, जिसमें तुम्हारा काम दिखे।",
+      "cap": "Saath mein [Ek] [Link]"
+    },
+    {
+      "hi": "बस फ़्री जेमिनी चाहिए, और तुम्हारा रिज़्यूमे।",
+      "cap": "Bas [Gemini] + resume"
+    },
+    {
+      "hi": "ना कोडिंग, ना होस्टिंग का ख़र्चा।",
+      "cap": "Na [Coding] na kharcha"
+    },
+    {
+      "hi": "जेमिनी ऐप में ऐड दबाओ, फिर कैनवस चुनो।",
+      "cap": "Add > [Canvas]"
+    },
+    {
+      "hi": "अब ये लिखो।",
+      "cap": "Ab ye [Likho]"
+    },
+    {
+      "hi": "मेरे रिज़्यूमे से, एक पेज की पोर्टफ़ोलियो वेबसाइट बनाओ।",
+      "cap": "Resume se [Portfolio] website"
+    },
+    {
+      "hi": "ऊपर नाम और काम, फिर स्किल्स, प्रोजेक्ट्स, और ईमेल बटन।",
+      "cap": "Naam, skills, [Projects]"
+    },
+    {
+      "hi": "नीचे अपने रिज़्यूमे का टेक्स्ट पेस्ट करो, और भेजो।",
+      "cap": "Resume [Paste] karo"
+    },
+    {
+      "hi": "कुछ सेकंड में वेबसाइट तैयार। प्रीव्यू में देखो।",
+      "cap": "Website [Ready]"
+    },
+    {
+      "hi": "रंग बदलना हो, तो बोलो: नीला सफ़ेद, सादा रखो।",
+      "cap": "Bolke [Badlo]"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab"
+    },
+    {
+      "hi": "सिर्फ़ स्किल्स मत लिखो। हर प्रोजेक्ट में, काम और नतीजा लिखो।",
+      "cap": "Kaam + [Nateeja] likho"
+    },
+    {
+      "hi": "जैसे, टैली में दो सौ बिल का जीएसटी हिसाब, बिना गलती।",
+      "cap": "Jaise: [200] bill GST"
+    },
+    {
+      "hi": "हार्डवर्किंग लिखने से अच्छा, काम का एक सबूत।",
+      "cap": "[Saboot] > Hardworking"
+    },
+    {
+      "hi": "फिर शेयर एंड एक्सपोर्ट दबाओ, शेयर, और लिंक कॉपी करो।",
+      "cap": "Share > [Copy] link"
+    },
+    {
+      "hi": "ये लिंक रिज़्यूमे में, ईमेल के नीचे डालो।",
+      "cap": "Resume mein [Link]"
+    },
+    {
+      "hi": "नौकरी डॉट कॉम प्रोफ़ाइल के वर्क सैंपल में, और लिंक्डइन कॉन्टैक्ट इन्फ़ो में भी।",
+      "cap": "Naukri + [LinkedIn] mein"
+    },
+    {
+      "hi": "पहले सिर्फ़ कागज़। अब कागज़ के साथ, तुम्हारे काम का लिंक।",
+      "cap": "Kaagaz + [Kaam] ka link"
+    },
+    {
+      "hi": "अब सच भी सुनो।",
+      "cap": "Ab [Sach] suno"
+    },
+    {
+      "hi": "जिसके पास लिंक होगा, वो ये पेज देख सकता है।",
+      "cap": "Link = [Public] page"
+    },
+    {
+      "hi": "इसलिए फ़ोन नंबर, पूरा पता, आधार, कुछ मत डालो। सिर्फ़ ईमेल।",
+      "cap": "Sirf [Email] daalo"
+    },
+    {
+      "hi": "लिंक जेमिनी की साइट पे खुलता है, अपना डोमेन नहीं।",
+      "cap": "Gemini link, [Domain] nahi"
+    },
+    {
+      "hi": "जेमिनी गलती कर सकता है। हर लाइन ख़ुद पढ़ो, झूठी स्किल मत डालो।",
+      "cap": "[Khud] padho, jhooth nahi"
+    },
+    {
+      "hi": "नौकरी की गारंटी नहीं, पर तुम भीड़ से अलग दिखोगे।",
+      "cap": "Guarantee nahi, [Alag] dikhoge"
+    },
+    {
+      "hi": "नौकरी ढूंढ रहे दोस्त को ये रील भेजो। कमेंट में वेबसाइट लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [WEBSITE]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "gemini · canvas",
+        "title": "Portfolio Website",
+        "subtitle": "Resume ke saath link",
+        "badge": "10 MIN · ₹0",
+        "stat_label": "Same resume",
+        "stat_from": 100,
+        "stat_to": 1,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "1 link",
+        "checklist_title": "Website mein",
+        "items": [
+          "01  Naam",
+          "02  Skills",
+          "03  Projects"
+        ],
+        "check_at": "l2",
+        "coin_symbol": "₹",
+        "phone": {
+          "title": "RAHUL",
+          "subtitle": "ACCOUNTANT",
+          "cta": "Email karo",
+          "line": "Tally + GST"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "bas ye chahiye",
+        "heading": "Bas ye chahiye",
+        "counter_fmt": "{n}/3 ready",
+        "items": [
+          {
+            "name": "Gemini app",
+            "from": "?",
+            "to": "Free",
+            "flip_at": "l0+0.6"
+          },
+          {
+            "name": "Resume text",
+            "from": "?",
+            "to": "Ready",
+            "flip_at": "l0+2.0"
+          },
+          {
+            "name": "Coding",
+            "from": "?",
+            "to": "Nahi",
+            "flip_at": "l1+0.4"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        5,
+        9
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt · copy karo",
+        "contact": "Gemini Canvas",
+        "phone": {
+          "title": "PROMPT",
+          "subtitle": "GEMINI",
+          "cta": "Send",
+          "line": "Add > Canvas"
+        },
+        "messages": [
+          {
+            "text": "1 page portfolio website",
+            "mine": true,
+            "at": "l2"
+          },
+          {
+            "text": "Naam + kaam upar",
+            "mine": true,
+            "at": "l3"
+          },
+          {
+            "text": "Skills, projects, email",
+            "mine": true,
+            "at": "l3+1.6"
+          },
+          {
+            "text": "[Resume text paste]",
+            "mine": true,
+            "at": "l4"
+          },
+          {
+            "text": "Website ready ✓",
+            "at": "l4+1.6"
+          }
+        ],
+        "stamp": "₹0 ✓"
+      }
+    },
+    {
+      "lines": [
+        10,
+        11
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Website ka kharcha",
+        "from": 5000,
+        "to": 0,
+        "style": "inr",
+        "sub": "Preview dekho, bolke badlo",
+        "chips": [
+          "No coding",
+          "No hosting",
+          "Free"
+        ]
+      }
+    },
+    {
+      "lines": [
+        12,
+        15
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Sirf skills",
+          "lines": [
+            "Hardworking",
+            "Team player",
+            "Tally"
+          ]
+        },
+        "right": {
+          "title": "Kaam + nateeja",
+          "lines": [
+            "Tally: 200 bill",
+            "GST hisaab",
+            "Bina galti"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Saboot dikhao"
+      }
+    },
+    {
+      "lines": [
+        16,
+        19
+      ],
+      "card": "steps",
+      "params": {
+        "window": "gemini — share & export",
+        "items": [
+          {
+            "title": "Share & export",
+            "sub": "Share > Copy link",
+            "at": "l0+0.5"
+          },
+          {
+            "title": "Resume mein",
+            "sub": "Email ke neeche",
+            "at": "l1"
+          },
+          {
+            "title": "Naukri profile",
+            "sub": "Work sample",
+            "at": "l2"
+          },
+          {
+            "title": "LinkedIn",
+            "sub": "Contact info",
+            "at": "l2+2.5"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        20,
+        25
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Link public",
+            "sub": "Sirf email daalo"
+          },
+          {
+            "title": "Apna domain nahi",
+            "sub": "Gemini ka link"
+          },
+          {
+            "title": "Jhoothi skill",
+            "sub": "Khud padho"
+          }
+        ],
+        "cross_at": [
+          "l1",
+          "l3",
+          "l4"
+        ],
+        "final": {
+          "title": "Bheed se alag",
+          "sub": "Guarantee nahi",
+          "bar_label": "Sach",
+          "at": "l5"
+        }
+      }
+    },
+    {
+      "lines": [
+        26,
+        27
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "WEBSITE",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo WEBSITE",
+        "dm_sub": "Har comment ka reply milega"
+      }
+    }
+  ],
+  "caption": "AI से पोर्टफ़ोलियो वेबसाइट बनाएं: naukri ke liye resume ke saath apne kaam ka link, free mein.\nFree Gemini Canvas se portfolio website, resume website kaise banaye, bina coding, phone par 10 minute.\n\nKaise:\n1. Gemini app mein Add > Canvas chuno.\n2. Likho: \"Mere resume se 1 page ki portfolio website banao. Upar naam aur kaam, phir skills, projects aur email button.\" Neeche resume ka text paste karo.\n3. Preview dekho. Badlav bolke karo: \"neela safed, saada rakho\".\n\nAsli trick: sirf skills mat likho. Har project mein kaam aur nateeja likho, jaise \"Tally mein 200 bill ka GST hisaab, bina galti\". Hardworking likhne se achha ek saboot.\n\nPhir Share & export > Share > Copy link. Link resume mein email ke neeche, Naukri profile ke work sample mein aur LinkedIn contact info mein daalo.\n\nSach: jiske paas link hai wo page dekh sakta hai, isliye phone number, pura pata, Aadhaar mat daalo, sirf email. Link Gemini ki site par khulta hai, apna domain nahi. Hatana ho to gemini.google.com > Settings > Your public links. Gemini galti kar sakta hai, har line khud padho, jhoothi skill mat daalo. Naukri ki guarantee nahi.\n\nComment mein WEBSITE likho, sabko reply karunga.\n\n#aitools #chatgpthindi #portfoliowebsite #geminiai"
+}
