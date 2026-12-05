@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 39,
-    "media_count": 39,
+    "media_count": 40,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -248,6 +248,15 @@
       "posted_at": "2026-12-04T07:28:13.653314Z",
       "permalink": "https://www.instagram.com/reel/DghKotzP71J/",
       "error": "GET https://graph.facebook.com/v22.0/18124875853945193/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-05-morning",
+      "title": "Shaadi biodata, free AI se",
+      "hook": "Shaadi ka biodata? 5 minute mein, free",
+      "topic": "Free Gemini app (file generation - sabhi users, PDF phone pe edit) se shaadi ka biodata 1 page PDF 5 minute mein: pehle details likho (naam, janm tareekh, padhai, naukri, parivar), exact prompt (shaadi ke liye 1 page biodata PDF, naam bada, design saaf + details paste), PDF full screen kholo, galti wahin type karke theek, download + WhatsApp; asli trick: usi chat mein 'yahi biodata English mein bhi, design wahi' - Hindi bado ke liye, English baaki ke liye; photo AI se nahi, asli alag se; sach: Aadhaar/pura pata nahi (sirf shehar, PDF aage jaati hai), jhoothi padhai/tankhwah nahi, AI galti - 2 baar padho",
+      "posted_at": "2026-12-05T03:37:02.053666Z",
+      "permalink": "https://www.instagram.com/reel/DgjU-PbTmho/",
+      "error": "GET https://graph.facebook.com/v22.0/17939017602417689/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
