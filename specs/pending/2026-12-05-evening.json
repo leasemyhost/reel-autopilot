@@ -1,0 +1,388 @@
+{
+  "id": "2026-12-05-evening",
+  "topic": "WhatsApp Business app (free) Catalog + free ChatGPT se dukaan ki online catalog 10 minute mein: normal WhatsApp mein catalog nahi; ChatGPT prompt (kapde ki dukaan, 5 saman ke naam + 2 line description, aasaan Hindi, saman+daam jaise cotton kurta ₹499); Settings > Business tools > Catalog > Add new item, photo (din ki roshni), naam, daam, description paste, Save; asli trick: Catalog mein upar link button > copy, Status/Instagram bio/naye grahak ko bhejo, grahak wahin se message (WhatsApp blog: catalog links); sach: save ke baad item review, Commerce Policy mein dawai/sharab/tambaku mana, AI galti - daam khud milao + daam badle to catalog update, max 500 item (WhatsApp FAQ), order ki guarantee nahi",
+  "title": "Dukaan ka WhatsApp catalog",
+  "hook": "Tumhari dukaan ka catalog, WhatsApp pe, free",
+  "benefit": "Viewer 10 minute mein free WhatsApp Business catalog (ChatGPT se likhe naam/description ke saath) bana ke har grahak ko 20 photo + daam alag bhejne ki jagah ek link bhej payega - roz ka aadha ghanta bachega aur grahak poori dukaan phone pe dekh ke seedha message kar payega",
+  "handle": "Jayant Ke Guides",
+  "slot": "evening",
+  "pillar": "ai_kamai",
+  "cover": "Dukaan ka [CATALOG]",
+  "cover_badge": "WHATSAPP TRICK",
+  "cover_sub": "1 link = poori dukaan",
+  "sources": [
+    "https://faq.whatsapp.com/405903568419894/",
+    "https://blog.whatsapp.com/introducing-catalogs-for-small-businesses/?lang=en",
+    "https://blog.whatsapp.com/new-ways-to-reach-a-business-on-whatsapp/?lang=en",
+    "https://whatsappbusiness.com/policy/",
+    "https://respond.io/blog/whatsapp-catalog-whatsapp-shopping-catalog",
+    "https://trengo.com/blog/how-to-create-a-product-catalog-on-whatsapp-business"
+  ],
+  "lines": [
+    {
+      "hi": "तुम्हारी दुकान का कैटलॉग, व्हाट्सऐप पे, फ़्री।",
+      "cap": "Dukaan ka [Catalog] [Free] mein"
+    },
+    {
+      "hi": "हर ग्राहक को बीस फ़ोटो और दाम, अलग-अलग भेजते हो?",
+      "cap": "20 photo [Alag-alag] bhejte ho?"
+    },
+    {
+      "hi": "अब एक लिंक भेजो, ग्राहक पूरी दुकान फ़ोन पे देख लेगा।",
+      "cap": "Ab [Ek] [Link] = poori dukaan"
+    },
+    {
+      "hi": "बस दो फ़्री ऐप चाहिए। व्हाट्सऐप बिज़नेस, और चैटजीपीटी।",
+      "cap": "Bas [2] free app"
+    },
+    {
+      "hi": "नॉर्मल व्हाट्सऐप में कैटलॉग नहीं है, बिज़नेस ऐप चाहिए।",
+      "cap": "[WhatsApp] [Business] chahiye"
+    },
+    {
+      "hi": "और हर सामान की साफ़ फ़ोटो, दिन की रोशनी में।",
+      "cap": "[Saaf] [Photo] din ki roshni mein"
+    },
+    {
+      "hi": "पहले चैटजीपीटी खोलो, और ये लिखो।",
+      "cap": "Pehle [ChatGPT] kholo"
+    },
+    {
+      "hi": "मेरी कपड़ों की दुकान है, इन पाँच सामान के नाम और दो लाइन का विवरण लिखो।",
+      "cap": "Naam + [2] line detail"
+    },
+    {
+      "hi": "साथ में सामान और दाम लिख दो, जैसे कॉटन कुर्ता, चार सौ निन्यानवे रुपये।",
+      "cap": "Cotton kurta [₹499]"
+    },
+    {
+      "hi": "आसान हिंदी में लिखो, ताकि ग्राहक को समझ आए।",
+      "cap": "Aasaan [Hindi] mein"
+    },
+    {
+      "hi": "अब व्हाट्सऐप बिज़नेस में, सेटिंग्स, बिज़नेस टूल्स, कैटलॉग।",
+      "cap": "Business tools > [Catalog]"
+    },
+    {
+      "hi": "ऐड न्यू आइटम दबाओ, और सामान की फ़ोटो डालो।",
+      "cap": "[Add] new item + photo"
+    },
+    {
+      "hi": "नाम, दाम, और चैटजीपीटी वाला विवरण पेस्ट करो, फिर सेव।",
+      "cap": "Naam, daam, detail > [Save]"
+    },
+    {
+      "hi": "एक सामान पे एक मिनट। ऐसे सारे सामान डाल दो।",
+      "cap": "Har saman [1] minute"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab"
+    },
+    {
+      "hi": "कैटलॉग में ऊपर लिंक वाला बटन दबाओ, और लिंक कॉपी करो।",
+      "cap": "Upar [Link] button > Copy"
+    },
+    {
+      "hi": "यही लिंक स्टेटस पे, इंस्टाग्राम बायो में, और हर नए ग्राहक को भेजो।",
+      "cap": "Status, Bio, [Grahak] ko"
+    },
+    {
+      "hi": "ग्राहक सामान देखकर, वहीं से तुम्हें मैसेज कर सकता है।",
+      "cap": "Wahin se [Message]"
+    },
+    {
+      "hi": "पहले बीस फ़ोटो, बीस मैसेज, आधा घंटा। अब एक लिंक, दो सेकंड।",
+      "cap": "30 minute → [2] second"
+    },
+    {
+      "hi": "अब सच भी सुनो।",
+      "cap": "Ab [Sach] suno"
+    },
+    {
+      "hi": "सेव के बाद व्हाट्सऐप सामान चेक करता है, थोड़ी देर में दिखेगा।",
+      "cap": "Pehle [Review] phir dikhega"
+    },
+    {
+      "hi": "दवाई, शराब, तंबाकू जैसी चीज़ें कैटलॉग में मना हैं।",
+      "cap": "Dawai, sharab [Mana]"
+    },
+    {
+      "hi": "चैटजीपीटी गलती कर सकता है, दाम ख़ुद मिलाओ। दाम बदले, तो कैटलॉग भी बदलो।",
+      "cap": "Daam [Khud] milao"
+    },
+    {
+      "hi": "ऑर्डर की गारंटी नहीं, पर ग्राहक को दिखाना आसान हो जाता है।",
+      "cap": "Guarantee nahi, dikhana [Aasaan]"
+    },
+    {
+      "hi": "पाँच सौ तक सामान डाल सकते हो। आज पाँच से शुरू करो।",
+      "cap": "500 tak, aaj [5] se shuru"
+    },
+    {
+      "hi": "दुकान वाले दोस्त को ये रील भेजो। कमेंट में कैटलॉग लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [CATALOG]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "whatsapp business · catalog",
+        "title": "Dukaan Catalog",
+        "subtitle": "Ek link, poori dukaan",
+        "badge": "10 MIN · ₹0",
+        "stat_label": "Photo bhejna",
+        "stat_from": 20,
+        "stat_to": 1,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "1 link",
+        "checklist_title": "Catalog mein",
+        "items": [
+          "01  Photo",
+          "02  Daam",
+          "03  Detail"
+        ],
+        "check_at": "l2",
+        "coin_symbol": "₹",
+        "phone": {
+          "title": "GUPTA",
+          "subtitle": "CLOTH STORE",
+          "cta": "Catalog dekho",
+          "line": "Cotton kurta ₹499"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        5
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "bas ye chahiye",
+        "heading": "Bas ye chahiye",
+        "counter_fmt": "{n}/3 ready",
+        "items": [
+          {
+            "name": "WhatsApp Business",
+            "from": "?",
+            "to": "Free",
+            "flip_at": "l0+0.8"
+          },
+          {
+            "name": "ChatGPT",
+            "from": "?",
+            "to": "Free",
+            "flip_at": "l0+2.4"
+          },
+          {
+            "name": "Saaf photo",
+            "from": "?",
+            "to": "Ready",
+            "flip_at": "l2+0.5"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        6,
+        9
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt · copy karo",
+        "contact": "ChatGPT",
+        "phone": {
+          "title": "PROMPT",
+          "subtitle": "CHATGPT",
+          "cta": "Send",
+          "line": "Free plan"
+        },
+        "messages": [
+          {
+            "text": "Kapde ki dukaan",
+            "mine": true,
+            "at": "l1"
+          },
+          {
+            "text": "5 saman: naam + 2 line",
+            "mine": true,
+            "at": "l1+1.6"
+          },
+          {
+            "text": "Cotton kurta ₹499",
+            "mine": true,
+            "at": "l2"
+          },
+          {
+            "text": "Aasaan Hindi mein",
+            "mine": true,
+            "at": "l3"
+          },
+          {
+            "text": "Ye rahe 5 naam...",
+            "at": "l3+1.5"
+          }
+        ],
+        "stamp": "₹0 ✓"
+      }
+    },
+    {
+      "lines": [
+        10,
+        13
+      ],
+      "card": "steps",
+      "params": {
+        "window": "whatsapp business — settings",
+        "items": [
+          {
+            "title": "Business tools",
+            "sub": "Settings mein",
+            "at": "l0+0.5"
+          },
+          {
+            "title": "Catalog",
+            "sub": "Add new item",
+            "at": "l1"
+          },
+          {
+            "title": "Photo + naam + daam",
+            "sub": "Detail paste",
+            "at": "l2"
+          },
+          {
+            "title": "Save",
+            "sub": "1 saman = 1 min",
+            "at": "l3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        14,
+        16
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Asli trick · Link",
+        "window": "catalog — share",
+        "prompts": [
+          {
+            "text": "> Catalog > Link button",
+            "at": "l1"
+          },
+          {
+            "text": "> Copy link",
+            "at": "l1+1.8"
+          }
+        ],
+        "results": [
+          {
+            "text": "Status pe lagao",
+            "at": "l2"
+          },
+          {
+            "text": "Insta bio + grahak",
+            "at": "l2+1.4"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Ek link",
+            "sub": "Poori dukaan"
+          },
+          {
+            "chip": "SHARE",
+            "title": "Grahak dekhe",
+            "sub": "Wahin se message",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        17,
+        18
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "20 photo",
+            "20 message",
+            "30 minute"
+          ]
+        },
+        "right": {
+          "title": "Catalog",
+          "lines": [
+            "1 link",
+            "1 message",
+            "2 second"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Time bacha, roz"
+      }
+    },
+    {
+      "lines": [
+        19,
+        23
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Turant nahi dikhta",
+            "sub": "Pehle review"
+          },
+          {
+            "title": "Dawai, sharab",
+            "sub": "Catalog mein mana"
+          },
+          {
+            "title": "AI ka daam",
+            "sub": "Khud milao"
+          }
+        ],
+        "final": {
+          "title": "Dikhana aasaan",
+          "sub": "Order guarantee nahi",
+          "bar_label": "Sach",
+          "at": "l4"
+        }
+      }
+    },
+    {
+      "lines": [
+        24,
+        26
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "CATALOG",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo CATALOG",
+        "dm_sub": "Har comment ka reply milega"
+      }
+    }
+  ],
+  "caption": "व्हाट्सऐप बिज़नेस कैटलॉग कैसे बनाएं: har grahak ko 20 photo bhejne ki jagah ek link, free mein.\nWhatsApp Business catalog, dukaan online kaise laaye, ChatGPT se product description, sab phone par.\n\nKaise:\n1. WhatsApp Business app lo (normal WhatsApp mein catalog nahi hota).\n2. Free ChatGPT mein likho: \"Meri kapdon ki dukaan hai. In 5 saman ke naam aur 2 line ka vivran aasaan Hindi mein likho: cotton kurta ₹499...\"\n3. WhatsApp Business > Settings > Business tools > Catalog > Add new item. Photo, naam, daam, vivran paste, Save.\n\nAsli trick: Catalog mein upar link button dabao, link copy karo. Status pe, Instagram bio mein aur har naye grahak ko yahi bhejo. Grahak saman dekh ke wahin se message kar sakta hai.\n\nSach: save ke baad WhatsApp item check karta hai, thodi der mein dikhta hai. Dawai, sharab, tambaku jaisi cheezein mana hain. ChatGPT galti kar sakta hai, daam khud milao, daam badle to catalog bhi badlo. 500 tak saman daal sakte ho. Order ki guarantee nahi, par dikhana aasaan ho jata hai.\n\nComment mein CATALOG likho, sabko reply karunga.\n\n#aitools #chatgpthindi #whatsappbusiness #whatsappcatalog"
+}
