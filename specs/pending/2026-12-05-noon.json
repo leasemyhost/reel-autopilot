@@ -1,0 +1,340 @@
+{
+  "id": "2026-12-05-noon",
+  "topic": "Free ChatGPT (image upload, free tier limited) se dukaan ki udhaar copy ki photo se hisaab: photo se pehle page seedha, roshni, grahak ke phone number dhako; ChatGPT app > + > photo, exact prompt (is udhaar copy se table banao - har naam, har entry, kul udhaar; na padh sako to ?); asli check: har naam ka jod step by step dikhao + 2-3 naam calculator se milao; asli trick (re-hook): usi chat mein har naam ka pyaar se WhatsApp reminder (raqam + UPI option, dhamki nahi), sirf apne grahak, khud bhejo; sach: free mein upload limit (baad mein reset), AI likhawat galat padh sakta, asli copy sambhalo",
+  "title": "Udhaar hisaab, free ChatGPT se",
+  "hook": "Tumhara udhaar ka hisaab, 2 minute mein, free",
+  "benefit": "Viewer (dukaandar) apni udhaar copy ki ek photo se free ChatGPT par 2 minute mein har grahak ka kul udhaar table mein dekh payega, jod khud check karna seekhega, aur har grahak ke liye ek polite WhatsApp reminder ready kar payega - raat bhar haath se jodne ka time bachega",
+  "handle": "Jayant Ke Guides",
+  "slot": "noon",
+  "pillar": "chatgpt_claude_tricks",
+  "cover": "Udhaar ka [HISAAB]",
+  "cover_badge": "CHATGPT FREE TRICK",
+  "cover_sub": "Copy ki photo → total",
+  "sources": [
+    "https://help-lb.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+    "https://www.techrepublic.com/article/news-what-is-free-chatgpt-2026/",
+    "https://engadget.com/2234173/chatgpt-free-features-2026"
+  ],
+  "lines": [
+    {
+      "hi": "तुम्हारा उधार का हिसाब, दो मिनट में, फ़्री।",
+      "cap": "Udhaar ka [Hisaab] 2 min"
+    },
+    {
+      "hi": "दुकान की कॉपी में पचास नाम, और रात को बैठ के जोड़ना?",
+      "cap": "50 naam, raat ko [Jodna]?"
+    },
+    {
+      "hi": "अब कॉपी की एक फ़ोटो, और फ़्री चैटजीपीटी जोड़ेगा।",
+      "cap": "Ek photo, [ChatGPT] jodega"
+    },
+    {
+      "hi": "पहले फ़ोटो ठीक से खींचो।",
+      "cap": "Pehle [Photo] theek se"
+    },
+    {
+      "hi": "पन्ना सीधा, रोशनी अच्छी, और लिखावट साफ़ दिखे।",
+      "cap": "Seedha page, [Roshni] achhi"
+    },
+    {
+      "hi": "ग्राहकों के फ़ोन नंबर लिखे हों, तो उंगली से ढक दो।",
+      "cap": "Phone number [Dhak] do"
+    },
+    {
+      "hi": "स्टेप वन। चैटजीपीटी ऐप में प्लस दबाओ, और फ़ोटो लगाओ।",
+      "cap": "Step 1: [+] dabao, photo"
+    },
+    {
+      "hi": "फिर लिखो, इस उधार कॉपी से एक टेबल बनाओ।",
+      "cap": "Likho: [Table] banao"
+    },
+    {
+      "hi": "हर नाम, उसकी हर एंट्री, और कुल उधार।",
+      "cap": "Naam, entry, [Kul] udhaar"
+    },
+    {
+      "hi": "जो लिखावट न पढ़ पाओ, वहाँ सवाल का निशान लगाओ।",
+      "cap": "Na padh sake? [?] lagao"
+    },
+    {
+      "hi": "स्टेप टू। टेबल आ जाएगी, पर अभी भरोसा मत करो।",
+      "cap": "Step 2: abhi [Bharosa] nahi"
+    },
+    {
+      "hi": "बोलो, हर नाम का जोड़ स्टेप बाय स्टेप दिखाओ।",
+      "cap": "Bolo: jod [Step] by step"
+    },
+    {
+      "hi": "फिर दो तीन नाम, कैलकुलेटर से ख़ुद मिलाओ।",
+      "cap": "2-3 naam [Calculator] se"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab"
+    },
+    {
+      "hi": "उसी चैट में बोलो, हर नाम के लिए प्यार से व्हाट्सऐप रिमाइंडर लिखो।",
+      "cap": "Har naam ka [Reminder]"
+    },
+    {
+      "hi": "रकम लिखो, यूपीआई से भेजने को बोलो, पर कोई धमकी नहीं।",
+      "cap": "Raqam + UPI, [Dhamki] nahi"
+    },
+    {
+      "hi": "कॉपी करो, और सिर्फ़ अपने ग्राहकों को, ख़ुद भेजो।",
+      "cap": "Sirf apne grahak, [Khud] bhejo"
+    },
+    {
+      "hi": "अब सच भी सुनो।",
+      "cap": "Ab [Sach] suno"
+    },
+    {
+      "hi": "फ़्री में फ़ोटो अपलोड की लिमिट है, ख़त्म हो तो कुछ देर बाद फिर मिलेगी।",
+      "cap": "Free mein [Limit] hai"
+    },
+    {
+      "hi": "एआई लिखावट ग़लत पढ़ सकता है, इसलिए जोड़ ख़ुद जाँचो।",
+      "cap": "AI [Galti] kar sakta"
+    },
+    {
+      "hi": "और असली कॉपी मत फेंकना, पक्का हिसाब उसी से होगा।",
+      "cap": "Asli [Copy] sambhalo"
+    },
+    {
+      "hi": "जिस दुकान वाले का उधार बिखरा पड़ा है, उसे ये रील भेजो।",
+      "cap": "Dukaan wale ko [Bhejo]"
+    },
+    {
+      "hi": "प्रॉम्प्ट चाहिए? कमेंट में हिसाब लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [HISAAB]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "chatgpt · free",
+        "title": "Udhaar Hisaab",
+        "subtitle": "Ek photo se",
+        "badge": "₹0 · FREE",
+        "stat_label": "Jodne ka time",
+        "stat_from": 60,
+        "stat_to": 2,
+        "stat_style": "min",
+        "stat_at": "l1",
+        "stat_chip": "minute",
+        "checklist_title": "Hisaab ready",
+        "items": [
+          "01  Photo",
+          "02  Table",
+          "03  Reminder"
+        ],
+        "check_at": "l2",
+        "phone": {
+          "title": "HISAAB",
+          "subtitle": "UDHAAR COPY",
+          "cta": "Total ready",
+          "line": "Free ChatGPT"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        5
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "photo — taiyaari",
+        "heading": "Photo se pehle",
+        "counter_fmt": "{n}/3 ready",
+        "items": [
+          {
+            "name": "Page seedha",
+            "from": "?",
+            "to": "✓",
+            "flip_at": "l1"
+          },
+          {
+            "name": "Roshni achhi",
+            "from": "?",
+            "to": "✓",
+            "flip_at": "l1+1"
+          },
+          {
+            "name": "Number dhako",
+            "from": "?",
+            "to": "✓",
+            "flip_at": "l2+0.5"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        6,
+        9
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt · copy karo",
+        "contact": "ChatGPT",
+        "phone": {
+          "title": "PROMPT",
+          "subtitle": "CHATGPT",
+          "cta": "Send",
+          "line": "Free app"
+        },
+        "messages": [
+          {
+            "text": "[Copy ki photo]",
+            "mine": true,
+            "at": "l0+1"
+          },
+          {
+            "text": "Isse table banao",
+            "mine": true,
+            "at": "l1"
+          },
+          {
+            "text": "Naam, entry, kul udhaar",
+            "mine": true,
+            "at": "l2"
+          },
+          {
+            "text": "Na padh sako to ?",
+            "mine": true,
+            "at": "l3"
+          },
+          {
+            "text": "Ye rahi table...",
+            "at": "l3+1.6"
+          }
+        ],
+        "stamp": "₹0 ✓"
+      }
+    },
+    {
+      "lines": [
+        10,
+        12
+      ],
+      "card": "steps",
+      "params": {
+        "window": "table aa gayi",
+        "items": [
+          {
+            "title": "Table aayi",
+            "sub": "Abhi bharosa nahi",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Jod dikhao",
+            "sub": "Step by step",
+            "at": "l1"
+          },
+          {
+            "title": "Calculator check",
+            "sub": "2-3 naam",
+            "at": "l2"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        13,
+        16
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Asli trick",
+        "window": "chatgpt — reminder",
+        "prompts": [
+          {
+            "text": "> Har naam ka reminder",
+            "at": "l1"
+          },
+          {
+            "text": "> Pyaar se, UPI option",
+            "at": "l2"
+          }
+        ],
+        "results": [
+          {
+            "text": "Namaste ji, ₹1,250 baaki",
+            "at": "l1+1.8"
+          },
+          {
+            "text": "Suvidha ho to UPI 🙏",
+            "at": "l2+1.4"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Dhamki nahi",
+            "sub": "Sirf yaad dilao"
+          },
+          {
+            "chip": "✓",
+            "title": "Khud bhejo",
+            "sub": "Sirf apne grahak",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        17,
+        20
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Unlimited photo",
+            "sub": "Free mein limit"
+          },
+          {
+            "title": "AI ka jod",
+            "sub": "Khud jaancho"
+          },
+          {
+            "title": "Copy phenkna",
+            "sub": "Sambhal ke rakho"
+          }
+        ],
+        "final": {
+          "title": "AI madad, hisaab tumhara",
+          "sub": "Pakka hisaab copy se",
+          "bar_label": "Safe",
+          "at": "l3+0.5"
+        }
+      }
+    },
+    {
+      "lines": [
+        21,
+        23
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "HISAAB",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo HISAAB",
+        "dm_sub": "Har comment ka reply milega"
+      }
+    }
+  ],
+  "caption": "Udhaar ka hisaab ChatGPT se: dukaan ki udhaar copy ki ek photo, free ChatGPT 2 minute mein table aur kul udhaar bana dega.\nUdhaar khata hisaab, kirana dukaan ka hisaab, ChatGPT Hindi trick.\n\nPhoto se pehle: page seedha, roshni achhi, grahakon ke phone number ungli se dhak do.\n\nStep 1: ChatGPT app mein + dabao, photo lagao aur likho: \"Is udhaar copy se table banao. Har naam, uski har entry aur kul udhaar. Jo likhawat na padh pao, wahan ? lagao.\"\n\nStep 2: Table pe abhi bharosa mat karo. Bolo \"har naam ka jod step by step dikhao\" aur 2-3 naam calculator se khud milao.\n\nAsli trick: usi chat mein bolo \"har naam ke liye pyaar se WhatsApp reminder likho, raqam aur UPI option ke saath, koi dhamki nahi.\" Copy karo aur sirf apne grahakon ko khud bhejo.\n\nSach: free mein photo upload ki limit hai, khatam ho to kuch der baad phir milegi. AI likhawat galat padh sakta hai, jod khud jaancho. Asli copy sambhal ke rakho.\n\nPrompt chahiye? Comment mein HISAAB likho, sabko reply karunga.\n\n#aitools #chatgpthindi #aitoolsforfree #udhaarkhata #kiranastore"
+}

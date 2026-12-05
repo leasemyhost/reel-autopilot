@@ -199,5 +199,12 @@
     "topic": "Free Gemini app (file generation - sabhi users, PDF phone pe edit) se shaadi ka biodata 1 page PDF 5 minute mein: pehle details likho (naam, janm tareekh, padhai, naukri, parivar), exact prompt (shaadi ke liye 1 page biodata PDF, naam bada, design saaf + details paste), PDF full screen kholo, galti wahin type karke theek, download + WhatsApp; asli trick: usi chat mein 'yahi biodata English mein bhi, design wahi' - Hindi bado ke liye, English baaki ke liye; photo AI se nahi, asli alag se; sach: Aadhaar/pura pata nahi (sirf shehar, PDF aage jaati hai), jhoothi padhai/tankhwah nahi, AI galti - 2 baar padho",
     "pillar": "ai_kamai",
     "hook": "Shaadi ka biodata? 5 minute mein, free"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "noon",
+    "topic": "Free ChatGPT (image upload, free tier limited) se dukaan ki udhaar copy ki photo se hisaab: photo se pehle page seedha, roshni, grahak ke phone number dhako; ChatGPT app > + > photo, exact prompt (is udhaar copy se table banao - har naam, har entry, kul udhaar; na padh sako to ?); asli check: har naam ka jod step by step dikhao + 2-3 naam calculator se milao; asli trick (re-hook): usi chat mein har naam ka pyaar se WhatsApp reminder (raqam + UPI option, dhamki nahi), sirf apne grahak, khud bhejo; sach: free mein upload limit (baad mein reset), AI likhawat galat padh sakta, asli copy sambhalo",
+    "pillar": "chatgpt_claude_tricks",
+    "hook": "Tumhara udhaar ka hisaab, 2 minute mein, free"
   }
 ]
