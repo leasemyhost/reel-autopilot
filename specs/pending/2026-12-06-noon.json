@@ -1,0 +1,369 @@
+{
+  "id": "2026-12-06-noon",
+  "topic": "Free Gemini (Images, Nano Banana 2 - free users ke liye bhi) se dukaan ka logo 2 minute mein: pehle naam (spelling sahi), kya bechte, rang; Gemini > side menu > Images; exact prompt (mithai dukaan ka simple logo, Gupta Sweets, laal-sunehra, safed background, gol, Hindi+English naam); asli trick: usi chat mein 'yahi logo DP ke liye chaukor' + 'board ke liye lamba banner, design wahi' (aspect ratio control); Download full size > WhatsApp DP; sach: free limit, image edit 18+, AI spelling galti, bade brand ka logo copy nahi, India mein free users ke liye visible Gemini watermark nahi hatta (setting sirf AI Ultra), bada board - printer ko design dikha ke banwao",
+  "title": "Dukaan logo, free Gemini se",
+  "hook": "Tumhari dukaan ka logo, 2 minute mein, free",
+  "benefit": "Viewer (dukaandar) free Gemini se 2 minute mein apni dukaan ka logo bana payega aur usi chat mein usse WhatsApp DP aur board ke banner size mein badal payega - designer ka intezaar aur paisa bachega, dukaan ki pehchaan banegi",
+  "handle": "Jayant Ke Guides",
+  "slot": "noon",
+  "pillar": "chatgpt_claude_tricks",
+  "cover": "Dukaan ka [LOGO] free",
+  "cover_badge": "GEMINI FREE TRICK",
+  "cover_sub": "Naam likho → logo ready",
+  "sources": [
+    "https://support.google.com/gemini/answer/14286560",
+    "https://support.google.com/gemini/answer/16275805",
+    "https://support.google.com/gemini/answer/17405358",
+    "https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/"
+  ],
+  "lines": [
+    {
+      "hi": "तुम्हारी दुकान का लोगो, दो मिनट में, फ़्री।",
+      "cap": "Dukaan ka [Logo] 2 min"
+    },
+    {
+      "hi": "व्हाट्सऐप डीपी पे सिर्फ़ दुकान की फ़ोटो? ग्राहक याद नहीं रखता।",
+      "cap": "DP pe sirf [Photo]?"
+    },
+    {
+      "hi": "आज फ़्री जेमिनी से, अपनी दुकान का लोगो बनाओ।",
+      "cap": "Free [Gemini] se logo"
+    },
+    {
+      "hi": "पहले ये तीन चीज़ें सोच लो।",
+      "cap": "Pehle ye [3] cheezein"
+    },
+    {
+      "hi": "दुकान का नाम, और उसकी स्पेलिंग बिल्कुल सही।",
+      "cap": "Naam, [Spelling] sahi"
+    },
+    {
+      "hi": "क्या बेचते हो, और कौन सा रंग पसंद है।",
+      "cap": "Kya bechte, kaun sa [Rang]"
+    },
+    {
+      "hi": "स्टेप वन। जेमिनी खोलो, साइड मेनू से इमेजेस चुनो।",
+      "cap": "Step 1: Gemini [Images]"
+    },
+    {
+      "hi": "स्टेप टू। अब ये प्रॉम्प्ट लिखो।",
+      "cap": "Step 2: ye [Prompt]"
+    },
+    {
+      "hi": "मेरी मिठाई की दुकान के लिए सिंपल लोगो बनाओ, नाम गुप्ता स्वीट्स।",
+      "cap": "Logo: [Gupta] Sweets"
+    },
+    {
+      "hi": "लाल और सुनहरा रंग, सफ़ेद बैकग्राउंड, गोल डिज़ाइन।",
+      "cap": "[Laal] sunehra, gol"
+    },
+    {
+      "hi": "नाम हिंदी और इंग्लिश, दोनों में साफ़ लिखो।",
+      "cap": "Hindi + [English] naam"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab"
+    },
+    {
+      "hi": "उसी चैट में बोलो, यही लोगो डीपी के लिए चौकोर बनाओ।",
+      "cap": "Wahi logo, [DP] size"
+    },
+    {
+      "hi": "फिर बोलो, दुकान के बोर्ड के लिए लंबा बैनर बनाओ, डिज़ाइन वही रखो।",
+      "cap": "Board ka [Banner] bhi"
+    },
+    {
+      "hi": "एक लोगो से, डीपी, स्टेटस और बोर्ड का डिज़ाइन, सब तैयार।",
+      "cap": "DP, status, [Board] ready"
+    },
+    {
+      "hi": "पसंद आए, तो डाउनलोड फ़ुल साइज़ दबाओ।",
+      "cap": "Download [Full] size"
+    },
+    {
+      "hi": "और व्हाट्सऐप की प्रोफ़ाइल फ़ोटो पे लगा दो।",
+      "cap": "[DP] pe laga do"
+    },
+    {
+      "hi": "अब सच भी सुनो।",
+      "cap": "Ab [Sach] suno"
+    },
+    {
+      "hi": "फ़्री में लिमिट है, और फ़ोटो एडिट अठारह साल से ऊपर वालों के लिए।",
+      "cap": "[Limit] hai, edit 18+"
+    },
+    {
+      "hi": "एआई स्पेलिंग ग़लत लिख सकता है, हर अक्षर ख़ुद पढ़ो।",
+      "cap": "Har akshar [Padho]"
+    },
+    {
+      "hi": "और किसी बड़े ब्रांड का लोगो कॉपी मत करना।",
+      "cap": "Brand [Copy] mat karo"
+    },
+    {
+      "hi": "फ़्री में कोने पे जेमिनी का छोटा निशान रहता है।",
+      "cap": "Kone mein [Nishaan]"
+    },
+    {
+      "hi": "बड़ा बोर्ड छपवाना हो, तो प्रिंटर को यही डिज़ाइन दिखा के बनवाओ।",
+      "cap": "Board? [Printer] ko dikhao"
+    },
+    {
+      "hi": "जिस दुकान वाले का डीपी अभी भी सादा है, उसे ये रील भेजो।",
+      "cap": "Dukaan wale ko [Bhejo]"
+    },
+    {
+      "hi": "पूरा प्रॉम्प्ट चाहिए? कमेंट में लोगो लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [LOGO]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "gemini · free",
+        "title": "Dukaan Logo",
+        "subtitle": "Free Gemini se",
+        "badge": "₹0 · FREE",
+        "stat_label": "Logo ka time",
+        "stat_from": 120,
+        "stat_to": 2,
+        "stat_style": "min",
+        "stat_at": "l1",
+        "stat_chip": "minute",
+        "checklist_title": "Logo ready",
+        "items": [
+          "01  Naam",
+          "02  Prompt",
+          "03  DP + Board"
+        ],
+        "check_at": "l2",
+        "phone": {
+          "title": "GUPTA",
+          "subtitle": "SWEETS",
+          "cta": "Logo ready",
+          "line": "Free Gemini"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        5
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "logo — taiyaari",
+        "heading": "Pehle ye socho",
+        "counter_fmt": "{n}/3 ready",
+        "items": [
+          {
+            "name": "Dukaan ka naam",
+            "from": "?",
+            "to": "✓",
+            "flip_at": "l1"
+          },
+          {
+            "name": "Kya bechte ho",
+            "from": "?",
+            "to": "✓",
+            "flip_at": "l2"
+          },
+          {
+            "name": "Pasand ka rang",
+            "from": "?",
+            "to": "✓",
+            "flip_at": "l2+1.5"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        6,
+        10
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt · copy karo",
+        "contact": "Gemini",
+        "phone": {
+          "title": "PROMPT",
+          "subtitle": "GEMINI",
+          "cta": "Send",
+          "line": "Images"
+        },
+        "messages": [
+          {
+            "text": "Mithai dukaan ka logo",
+            "mine": true,
+            "at": "l2"
+          },
+          {
+            "text": "Naam: Gupta Sweets",
+            "mine": true,
+            "at": "l2+2"
+          },
+          {
+            "text": "Laal-sunehra, gol",
+            "mine": true,
+            "at": "l3"
+          },
+          {
+            "text": "Hindi + English naam",
+            "mine": true,
+            "at": "l4"
+          },
+          {
+            "text": "Ye raha logo...",
+            "at": "l4+1.8"
+          }
+        ],
+        "stamp": "₹0 ✓"
+      }
+    },
+    {
+      "lines": [
+        11,
+        13
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Asli trick",
+        "window": "gemini — usi chat mein",
+        "prompts": [
+          {
+            "text": "> Yahi logo, DP size",
+            "at": "l1"
+          },
+          {
+            "text": "> Board ka banner",
+            "at": "l2"
+          }
+        ],
+        "results": [
+          {
+            "text": "Chaukor DP ready",
+            "at": "l1+2"
+          },
+          {
+            "text": "Lamba banner ready",
+            "at": "l2+2.2"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Naya mat banao",
+            "sub": "Wahi design"
+          },
+          {
+            "chip": "✓",
+            "title": "1 logo, 3 jagah",
+            "sub": "DP, status, board",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        14,
+        16
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Sirf photo",
+            "Koi pehchaan nahi"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "Apna logo",
+            "DP + board"
+          ]
+        },
+        "right_at": "l0+1",
+        "verdict": "Download full size"
+      }
+    },
+    {
+      "lines": [
+        17,
+        20
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Unlimited free",
+            "sub": "Limit hai, edit 18+"
+          },
+          {
+            "title": "AI spelling",
+            "sub": "Har akshar padho"
+          },
+          {
+            "title": "Brand copy",
+            "sub": "Apna design"
+          }
+        ],
+        "final": {
+          "title": "Apna naam, apna logo",
+          "sub": "Khud check karo",
+          "bar_label": "Safe",
+          "at": "l3+0.8"
+        }
+      }
+    },
+    {
+      "lines": [
+        21,
+        22
+      ],
+      "card": "steps",
+      "params": {
+        "window": "print se pehle",
+        "items": [
+          {
+            "title": "Gemini nishaan",
+            "sub": "Kone mein, free",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Bada board?",
+            "sub": "Printer ko dikhao",
+            "at": "l1"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        23,
+        25
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "LOGO",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo LOGO",
+        "dm_sub": "Har comment ka reply milega"
+      }
+    }
+  ],
+  "caption": "AI से दुकान का लोगो बनाएं: free Gemini se dukaan ka logo 2 minute mein, WhatsApp DP aur board ke liye.\nLogo kaise banaye, free logo maker AI, Gemini image prompt Hindi, bina designer.\n\nPehle socho: dukaan ka naam (spelling bilkul sahi), kya bechte ho, kaun sa rang.\n\nStep 1: Gemini kholo, side menu se Images chuno.\nStep 2: Likho: \"Meri mithai ki dukaan ke liye simple logo banao, naam Gupta Sweets. Laal aur sunehra rang, safed background, gol design. Naam Hindi aur English dono mein saaf likho.\"\n\nAsli trick: naya mat banao. Usi chat mein bolo \"yahi logo DP ke liye chaukor banao\", phir \"dukaan ke board ke liye lamba banner, design wahi\". Ek logo se DP, status aur board ka design.\nPasand aaye to Download full size dabao aur WhatsApp profile photo pe lagao.\n\nSach: free mein limit hai, photo edit 18+ ke liye. AI spelling galat likh sakta hai, har akshar khud padho. Kisi bade brand ka logo copy mat karo. Free mein kone pe chhota Gemini nishaan rehta hai, bada board chhapwana ho to printer ko yahi design dikha ke banwao.\n\nPrompt chahiye? Comment mein LOGO likho, sabko reply karunga.\n\n#aitools #chatgpthindi #aitoolsforfree #logodesign #geminiai"
+}
