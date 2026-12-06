@@ -106,3 +106,65 @@ Autopilot total (main): ~3,650 views / 10 reels (22-mor, 22-noon purane page pe,
 3. ai_banao: **Phone se dukaan ka bill/hisaab app** - Gemini Canvas (mobile) se, share link (Claude app reel ka phone version).
 4. ai_banao: **Free AI mock interview** - Gemini Live / ChatGPT voice se HR interview practice (free limit verify).
 5. ai_kamai: **Local dukaan ka menu/rate list website + QR code** free mein - customer scan kare, WhatsApp order.
+
+## Weekly review - 6 Dec 2026 (week 3: 30 Nov - 6 Dec)
+
+**Data source:** Graph API per-reel insights abhi bhi blocked (`(#10) Application does not have permission`, 33/33 reels). Views = public play counts (vidIQ, 6 Dec ~shaam IST). Reach, avg watch time, shares, saves **nahi mile**. 6 Dec wali reels kuch ghante purani hain.
+
+**Followers (@jayantkeguidess):** 31 -> **39 (+8)**. Is hafte koi slot miss nahi hua (21/21), lekin 2 Dec evening (Google Maps) **do baar post hua** (Dgcgwq-SVK0 107s + Dgch1lqoXeN 97s) - duplicate check karna.
+**Views main:** ~8,260 / 22 posts (pichhla hafta ~3,650 / 10). Avg ~375/reel - lagbhag same. **2nd account:** ~2,950 / 22 (sab 118-189, ek 14) - wahan tech audience abhi bhi nahi.
+
+| Reel | Pillar | Hook / cover | Len | Main | 2nd |
+|---|---|---|---|---|---|
+| 30 eve QR menu dukaan ka | ai_kamai | "Tumhari dukaan ka QR menu, 10 minute" / Dukaan ka [QR] menu | 72s | **1,200** (36 likes) | 143 |
+| 30 mor Naukri ka email | ai_kamai | "Naukri ka email, 2 minute mein, free" | 75s | **1,100** | 149 |
+| 01 noon PPT free Gemini Canvas | tricks | "Tumhari PPT, 2 minute mein, free" | 83s | **1,100** | 138 |
+| 04 eve WhatsApp SIM binding 1 Jan | tech_news | "Warning: 1 January se SIM bina WhatsApp band" | 100s | **1,100** | 140 |
+| 02 mor Shaadi card | tricks | "Tumhara shaadi ka card, 5 minute" | 88s | **807** | 189 |
+| 01 eve Pehla website client | ai_kamai | "Tumhara pehla client, 1 free demo se" | 103s | **722** (21 likes) | 150 |
+| 30 noon Dukaan bill app | tricks | "Tumhari dukaan ka bill app" | 77s | 195 | 134 |
+| 04 mor Dukaan WhatsApp auto-reply | ai_kamai | "Tumhari dukaan ka WhatsApp auto-reply" | 79s | 195 | 143 |
+| 03 eve Dukaan video ad | ai_kamai | "Tumhari dukaan ka video ad" | 82s | 193 | 126 |
+| 06 noon Dukaan logo | tricks | "Tumhari dukaan ka logo" | 93s | 190 (new) | 124 |
+| 02 noon Naukri profile | ai_kamai | "Tumhara Naukri profile, 5 minute" | 102s | 153 | 139 |
+| 02 eve Dukaan Google Maps (x2) | ai_kamai | "Tumhari dukaan Google Maps pe" | 107/97s | 133 + 136 | 138 + 127 |
+| 01 mor Mock interview | ai_kamai | "Tumhara mock interview, phone pe" | 78s | 135 | 118 |
+| 05 noon Udhaar hisaab | tricks | "Tumhara udhaar ka hisaab" | 85s | 132 | 14 |
+| 03 noon Tuition pamphlet | ai_kamai | "Tuition ka pamphlet, 2 minute" | 70s | 132 | 144 |
+| 05 eve WhatsApp catalog | ai_kamai | "Tumhari dukaan ka catalog" | 88s | 125 | 152 |
+| 05 mor Shaadi biodata | ai_kamai | "Shaadi ka biodata? 5 minute" | 98s | 124 | 139 |
+| 03 mor Excel formula | tricks | "Excel formula? Hindi mein bolo" | 97s | 123 | 131 |
+| 06 mor Portfolio website | ai_kamai | "Tumhari naukri wali website" | 98s | 118 (new) | 128 |
+| 04 noon Angrezi letter Hindi mein | tricks | "Tumhara angrezi letter, ab Hindi mein" | 109s | 116 | 155 |
+| 06 eve Quotation PDF | ai_kamai | "Tumhara quotation, 2 minute" | 87s | 31 (kuch ghante) | 129 |
+
+### Top 3 vs bottom 3
+- **Top: QR menu (1.2K, 36 likes), Naukri email (1.1K), PPT (1.1K)** + SIM rule (1.1K). Sab mein ek concrete cheez banti hai (ya ek seedha khatra), aur audience **broad** hai: har job seeker, har student/office wala, har WhatsApp user. Shaadi card (807) bhi broad (har ghar mein shaadi).
+- **Bottom: angrezi letter (116), portfolio website (118), Excel (123)** + biodata/catalog/tuition/udhaar (124-132). Ya to audience narrow (sirf dukaandaar, sirf Excel users, sirf portfolio wale) ya deliverable abstract ("samjho", "formula").
+- **Dukaandaar-tools saturate ho gaye:** is hafte 9 reels dukaan owner ke liye (QR, bill, auto-reply, video ad, Maps x2, catalog, udhaar, logo, quotation). Sirf pehla (QR menu) chala, baaki 8 sab 125-195. Same hook template "Tumhari dukaan ka ___, N minute mein, free" baar-baar -> repetition. IG pe dukaandaar audience patli hai.
+- **Hit rate gira:** 30 Nov-2 Dec mein 9 mein se 5 hit (700+), 3-6 Dec mein 12 mein se 1 (sirf news). 3 Dec wali reels 3 din baad bhi 123-193 -> breakout pehle 24-48h mein hota hai, baad mein nahi.
+- **News kaam karti hai jab sabko lage:** SIM binding (deadline + "WhatsApp band") 1.1K - pichhle hafte ki ChatGPT Go news (189) narrow thi (sirf ChatGPT users).
+- Length: hits 72-103s, flops 70-109s -> koi farak nahi. Card types: sab reels same set (hero/list_scan/chat/steps/compare/terminal/crosses/cta) -> card type se difference nahi dikha.
+- 2nd account (17.6K): har reel ~120-190 flat, hit/flop ka farak nahi -> wahan algorithm tech reels ko push nahi kar raha.
+
+### Double down
+1. **Broad audience + final cheez**: naukri (email, resume), padhai/office (PPT, project), ghar ke kaam (shaadi/invite card). Hook mein deliverable pehle.
+2. **"Sabke phone/paise" wali news** jismein deadline ya khatra ho (sirf official DoT/NPCI/RBI/company source se). Hafte mein 1-2.
+3. Website-se-kamai series (pehla client 722, likes ratio achha) - part 2 (rate kaise bolein, client ko site deliver).
+4. Strong topics 7-10 din baad naye hook se repeat (resume, PPT, shaadi card).
+
+### Band / kam karo
+- **Dukaandaar-only tools: max 2/hafta** (QR menu jaisa jo grahak bhi dekhe). Bill/catalog/auto-reply/logo/quotation type abhi band.
+- Ek hi hook template lagataar nahi: "Tumhari dukaan ka ___" hata do, opening badalte raho (sawaal, warning, pehle-vs-baad number).
+- Narrow skill topics (Excel formula, portfolio site, translate letter) kam.
+
+### Fix (Jayant ke liye)
+- Insights permission abhi bhi missing (3 hafte se): token mein `instagram_manage_insights` + Page `read_insights` add karke regenerate karo. Bina iske watch time/shares/saves nahi aate - sirf views pe decision ho raha hai.
+- 2 Dec evening reel do baar post hui (97s + 107s versions) - post.yml ka "already posted" check dekho, ek delete kar sakte ho.
+
+### Agle hafte ke 5 topic ideas (post se pehle facts official source se verify)
+1. ai_news: **1 January se badalne wale phone/WhatsApp/UPI niyam** - sirf official notification wale (SIM binding reel ka follow-up), "kya karna hai" checklist.
+2. ai_banao: **College project report / assignment PDF free Gemini se** (PPT reel ka follow-up) - sach bolo: khud padho, copy-paste mat jama karo.
+3. ai_banao: **Fresher resume, 0 experience, free AI se** - resume (1.1K) + job email (1.1K) ka naya angle, naya hook.
+4. ai_kamai: **Website client part 2** - demo ke baad rate kaise bolo + client ko live link kaise do (realistic math, guarantee nahi).
+5. ai_banao: **Birthday/anniversary invite card + WhatsApp video invite** free Gemini se (shaadi card 807 ka follow-up, har ghar ka use).
