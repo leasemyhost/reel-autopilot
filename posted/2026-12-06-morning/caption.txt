@@ -1,0 +1,17 @@
+AI से पोर्टफ़ोलियो वेबसाइट बनाएं: naukri ke liye resume ke saath apne kaam ka link, free mein.
+Free Gemini Canvas se portfolio website, resume website kaise banaye, bina coding, phone par 10 minute.
+
+Kaise:
+1. Gemini app mein Add > Canvas chuno.
+2. Likho: "Mere resume se 1 page ki portfolio website banao. Upar naam aur kaam, phir skills, projects aur email button." Neeche resume ka text paste karo.
+3. Preview dekho. Badlav bolke karo: "neela safed, saada rakho".
+
+Asli trick: sirf skills mat likho. Har project mein kaam aur nateeja likho, jaise "Tally mein 200 bill ka GST hisaab, bina galti". Hardworking likhne se achha ek saboot.
+
+Phir Share & export > Share > Copy link. Link resume mein email ke neeche, Naukri profile ke work sample mein aur LinkedIn contact info mein daalo.
+
+Sach: jiske paas link hai wo page dekh sakta hai, isliye phone number, pura pata, Aadhaar mat daalo, sirf email. Link Gemini ki site par khulta hai, apna domain nahi. Hatana ho to gemini.google.com > Settings > Your public links. Gemini galti kar sakta hai, har line khud padho, jhoothi skill mat daalo. Naukri ki guarantee nahi.
+
+Comment mein WEBSITE likho, sabko reply karunga.
+
+#aitools #chatgpthindi #portfoliowebsite #geminiai

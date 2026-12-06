@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 39,
-    "media_count": 42,
+    "media_count": 43,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -275,6 +275,15 @@
       "posted_at": "2026-12-05T07:33:26.555999Z",
       "permalink": "https://www.instagram.com/reel/DgjwDULuPZ2/",
       "error": "GET https://graph.facebook.com/v22.0/18110618330369937/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-06-morning",
+      "title": "Naukri ke liye apni website",
+      "hook": "Tumhari naukri wali website, 10 minute, free",
+      "topic": "Free Gemini Canvas se naukri ke liye 1 page portfolio website 10 minute mein: Gemini app Add > Canvas, exact prompt (mere resume se 1 page portfolio website - upar naam + kaam, skills, projects, email button) + resume text paste, preview, bolke rang badlo; asli trick: sirf skills nahi, har project mein kaam + nateeja (Tally mein 200 bill ka GST hisaab), 'hardworking' se behtar saboot; Share & export > Share > Copy link, resume mein email ke neeche, Naukri work sample + LinkedIn contact info; sach: link public (jiske paas link wo dekh sakta - Gemini help), phone/pura pata/Aadhaar nahi sirf email, link gemini.google.com pe khulta apna domain nahi, Settings > Your public links se delete, AI galti + jhoothi skill nahi, naukri guarantee nahi",
+      "posted_at": "2026-12-06T03:36:21.062911Z",
+      "permalink": "https://www.instagram.com/reel/Dgl5rEUIlMA/",
+      "error": "GET https://graph.facebook.com/v22.0/18258665002309904/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
