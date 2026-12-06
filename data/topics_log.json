@@ -227,5 +227,12 @@
     "topic": "Free Gemini (Images, Nano Banana 2 - free users ke liye bhi) se dukaan ka logo 2 minute mein: pehle naam (spelling sahi), kya bechte, rang; Gemini > side menu > Images; exact prompt (mithai dukaan ka simple logo, Gupta Sweets, laal-sunehra, safed background, gol, Hindi+English naam); asli trick: usi chat mein 'yahi logo DP ke liye chaukor' + 'board ke liye lamba banner, design wahi' (aspect ratio control); Download full size > WhatsApp DP; sach: free limit, image edit 18+, AI spelling galti, bade brand ka logo copy nahi, India mein free users ke liye visible Gemini watermark nahi hatta (setting sirf AI Ultra), bada board - printer ko design dikha ke banwao",
     "pillar": "chatgpt_claude_tricks",
     "hook": "Tumhari dukaan ka logo, 2 minute mein, free"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "evening",
+    "topic": "Free Gemini app (file generation - sabhi users, PDF preview + edit phone/web) se kaam ka quotation 1 page PDF 2 minute mein (electrician, painter, tent house, darzi): pehle 4 cheezein likho (apna naam/dukaan/phone, grahak ka naam, har kaam, har rate); exact prompt (grahak ke liye 1 page quotation PDF, har kaam ki line, rate, neeche kul rakam) + list paste; kul rakam calculator se milao (example wiring 10 point x ₹150 = ₹1,500 + 2 fan ₹400 + MCB box ₹1,200 = ₹3,100), galti wahin type karke theek; asli trick: usi chat mein neeche sharten jodo (advance kitna, kitne din mein kaam, rate kitne din valid) - baad mein jhagda kam, professional; download + WhatsApp; sach: rate khud tay karo AI se nahi, AI jod mein galti, quotation se kaam ki guarantee nahi",
+    "pillar": "ai_kamai",
+    "hook": "Tumhara quotation, 2 minute mein, free"
   }
 ]
