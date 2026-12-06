@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 39,
-    "media_count": 43,
+    "media_count": 44,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -284,6 +284,15 @@
       "posted_at": "2026-12-06T03:36:21.062911Z",
       "permalink": "https://www.instagram.com/reel/Dgl5rEUIlMA/",
       "error": "GET https://graph.facebook.com/v22.0/18258665002309904/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-06-noon",
+      "title": "Dukaan logo, free Gemini se",
+      "hook": "Tumhari dukaan ka logo, 2 minute mein, free",
+      "topic": "Free Gemini (Images, Nano Banana 2 - free users ke liye bhi) se dukaan ka logo 2 minute mein: pehle naam (spelling sahi), kya bechte, rang; Gemini > side menu > Images; exact prompt (mithai dukaan ka simple logo, Gupta Sweets, laal-sunehra, safed background, gol, Hindi+English naam); asli trick: usi chat mein 'yahi logo DP ke liye chaukor' + 'board ke liye lamba banner, design wahi' (aspect ratio control); Download full size > WhatsApp DP; sach: free limit, image edit 18+, AI spelling galti, bade brand ka logo copy nahi, India mein free users ke liye visible Gemini watermark nahi hatta (setting sirf AI Ultra), bada board - printer ko design dikha ke banwao",
+      "posted_at": "2026-12-06T07:33:14.533608Z",
+      "permalink": "https://www.instagram.com/reel/DgmUzx_IaNM/",
+      "error": "GET https://graph.facebook.com/v22.0/17991595973881031/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
