@@ -1,0 +1,396 @@
+{
+  "id": "2026-12-07-morning",
+  "topic": "Fresher resume (0 experience) free Gemini app se 1 page PDF 5 minute mein: pehle 4 cheezein (padhai, college project, internship/course, job description); experience nahi to project hi experience (Internshala); exact prompt (meri details se fresher ka 1 page resume, JD ke keywords, simple layout, na photo na table, PDF file) - Gemini file generation PDF/Word sabhi users (Google blog 29 Apr 2026); ATS: photo/table/column se bacho, JD ke shabd, file naam Naam_Resume, PDF/docx (Naukri.com); sach: jo kiya nahi wo mat likho, interview mein wahi poochenge, guarantee nahi bas mauka, har job naya PDF",
+  "title": "Fresher resume free Gemini",
+  "hook": "Fresher ho? Resume 5 minute mein, free",
+  "benefit": "Viewer bina experience ke bhi free Gemini app se 5 minute mein 1 page ka ATS-friendly fresher resume PDF bana payega (project/internship ko experience ki jagah), resume banwane ke paise aur ghanton ki mehnat bachayega, aur bhejne se pehle 3 check (file naam, naam-number, har job naye keywords) se HR tak pahunchne ka behtar mauka payega",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "ai_banao",
+  "cover": "Fresher ka [RESUME]",
+  "cover_badge": "FRESHER RESUME",
+  "cover_sub": "1 prompt → PDF ready",
+  "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini",
+    "https://9to5google.com/2026/04/29/gemini-app-generate-files/",
+    "https://naukri.com/campus/career-guidance/how-to-write-an-ats-friendly-resume",
+    "https://internshala.com/blog/?p=26660"
+  ],
+  "lines": [
+    {
+      "hi": "फ़्रेशर हो? रिज़्यूमे पाँच मिनट में, फ़्री।",
+      "cap": "Fresher ho? [Resume] 5 minute"
+    },
+    {
+      "hi": "एक्सपीरियंस ज़ीरो है, फिर भी पूरा एक पेज भरेगा।",
+      "cap": "[Zero] experience? Page bharega"
+    },
+    {
+      "hi": "बस फ़्री जेमिनी ऐप, और एक प्रॉम्प्ट।",
+      "cap": "Free [Gemini] + 1 prompt"
+    },
+    {
+      "hi": "पहले चार चीज़ें लिख लो।",
+      "cap": "Pehle [4] cheezein likho"
+    },
+    {
+      "hi": "पढ़ाई, कॉलेज प्रोजेक्ट, कोई इंटर्नशिप या कोर्स।",
+      "cap": "Padhai, [Project] course"
+    },
+    {
+      "hi": "और जिस जॉब पे अप्लाई करना है, उसका डिस्क्रिप्शन।",
+      "cap": "Job ka [Description]"
+    },
+    {
+      "hi": "एक्सपीरियंस नहीं है, तो प्रोजेक्ट ही तुम्हारा एक्सपीरियंस है।",
+      "cap": "Project = [Experience]"
+    },
+    {
+      "hi": "अब जेमिनी ऐप खोलो, और ये लिखो।",
+      "cap": "Gemini kholo, ye [Likho]"
+    },
+    {
+      "hi": "मेरी डिटेल्स से, फ़्रेशर का एक पेज का रिज़्यूमे बनाओ।",
+      "cap": "Fresher ka [1] [Page] resume"
+    },
+    {
+      "hi": "इस जॉब डिस्क्रिप्शन के कीवर्ड डालो।",
+      "cap": "JD ke [Keyword] daalo"
+    },
+    {
+      "hi": "सिंपल लेआउट, ना फ़ोटो, ना टेबल।",
+      "cap": "Na [Photo] na [Table]"
+    },
+    {
+      "hi": "और इसकी पीडीएफ़ फ़ाइल बना दो।",
+      "cap": "Isko [PDF] file banao"
+    },
+    {
+      "hi": "कुछ सेकंड में फ़ाइल तैयार, सीधा डाउनलोड करो।",
+      "cap": "File ready, [Download] karo"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab"
+    },
+    {
+      "hi": "कई कंपनियाँ रिज़्यूमे पहले सॉफ़्टवेयर से छाँटती हैं, नाम है एटीएस।",
+      "cap": "Pehle [ATS] software padhta"
+    },
+    {
+      "hi": "फ़ोटो और टेबल वाला रिज़्यूमे, वो ठीक से नहीं पढ़ पाता।",
+      "cap": "Photo, table [Gadbad]"
+    },
+    {
+      "hi": "इसलिए जॉब वाले शब्द, तुम्हारे रिज़्यूमे में भी होने चाहिए।",
+      "cap": "Job ke [Shabd] resume mein"
+    },
+    {
+      "hi": "भेजने से पहले, तीन काम करो।",
+      "cap": "Bhejne se pehle [3] kaam"
+    },
+    {
+      "hi": "फ़ाइल का नाम रखो, अपना नाम, अंडरस्कोर, रिज़्यूमे।",
+      "cap": "File: [Naam_Resume]"
+    },
+    {
+      "hi": "एक बार ख़ुद पढ़ो, नाम, नंबर, ईमेल सही हैं?",
+      "cap": "Naam, number [Check]"
+    },
+    {
+      "hi": "और हर जॉब के लिए, कीवर्ड बदल के नई पीडीएफ़।",
+      "cap": "Har job [Nayi] PDF"
+    },
+    {
+      "hi": "अब सच भी सुनो।",
+      "cap": "Ab [Sach] suno"
+    },
+    {
+      "hi": "जो काम तुमने किया ही नहीं, वो एआई को मत लिखने दो।",
+      "cap": "Jhootha kaam [Nahi]"
+    },
+    {
+      "hi": "इंटरव्यू में वही पूछा जाएगा, जो रिज़्यूमे में लिखा है।",
+      "cap": "Interview mein [Wahi] poochenge"
+    },
+    {
+      "hi": "रिज़्यूमे से नौकरी की गारंटी नहीं, बस बेहतर मौका।",
+      "cap": "[Guarantee] nahi, bas mauka"
+    },
+    {
+      "hi": "घर में या दोस्तों में कोई फ़्रेशर है, तो उसे ये रील भेजो।",
+      "cap": "Fresher dost ko [Bhejo]"
+    },
+    {
+      "hi": "प्रॉम्प्ट चाहिए? कमेंट में रिज़्यूमे लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [RESUME]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "gemini · fresher resume",
+        "title": "Fresher Resume",
+        "subtitle": "Free AI se, 5 min",
+        "badge": "₹0 · 1 PAGE",
+        "stat_label": "Resume",
+        "stat_from": 0,
+        "stat_to": 1,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "page ready",
+        "checklist_title": "Bas ye chahiye",
+        "items": [
+          "01  Gemini app",
+          "02  Tumhari details",
+          "03  Ek prompt"
+        ],
+        "check_at": "l2+0.2",
+        "phone": {
+          "title": "RESUME",
+          "subtitle": "FRESHER",
+          "cta": "Download PDF",
+          "line": "Free · 5 minute"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        6
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "resume · details",
+        "heading": "Pehle ye likho",
+        "counter_fmt": "{n}/4 ready",
+        "items": [
+          {
+            "name": "Padhai",
+            "from": "Likho",
+            "to": "Ready",
+            "flip_at": "l1+0.3"
+          },
+          {
+            "name": "College project",
+            "from": "Likho",
+            "to": "Ready",
+            "flip_at": "l1+1.2"
+          },
+          {
+            "name": "Internship / course",
+            "from": "Likho",
+            "to": "Ready",
+            "flip_at": "l1+2.4"
+          },
+          {
+            "name": "Job description",
+            "from": "Copy",
+            "to": "Ready",
+            "flip_at": "l2+0.8"
+          }
+        ],
+        "search": {
+          "text": "Project = experience",
+          "at": "l3+0.3",
+          "tag": "Fresher"
+        }
+      }
+    },
+    {
+      "lines": [
+        7,
+        11
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt · copy karo",
+        "contact": "Gemini",
+        "phone": {
+          "title": "PROMPT",
+          "subtitle": "COPY KARO",
+          "cta": "Send",
+          "line": "Free Gemini"
+        },
+        "messages": [
+          {
+            "text": "Meri details se fresher ka",
+            "mine": true,
+            "at": "l1"
+          },
+          {
+            "text": "1 page resume banao",
+            "mine": true,
+            "at": "l1+1.4"
+          },
+          {
+            "text": "Is JD ke keywords daalo",
+            "mine": true,
+            "at": "l2"
+          },
+          {
+            "text": "Na photo, na table",
+            "mine": true,
+            "at": "l3"
+          },
+          {
+            "text": "PDF file banao",
+            "mine": true,
+            "at": "l4"
+          }
+        ],
+        "stamp": "₹0 ✓"
+      }
+    },
+    {
+      "lines": [
+        12,
+        13
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Resume ready",
+        "window": "gemini · file",
+        "prompts": [
+          {
+            "text": "> Resume.pdf ban gaya",
+            "at": "l0+0.3"
+          },
+          {
+            "text": "> Download",
+            "at": "l0+1.6"
+          }
+        ],
+        "results": [
+          {
+            "text": "1 page",
+            "at": "l0+2.2"
+          },
+          {
+            "text": "Simple layout",
+            "at": "l0+2.6"
+          }
+        ],
+        "cards": [
+          {
+            "title": "PDF / Word",
+            "sub": "Dono milte"
+          },
+          {
+            "chip": "5 MIN",
+            "title": "Bina paise",
+            "sub": "Free Gemini",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        14,
+        16
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Photo + table",
+          "lines": [
+            "Design bhaari",
+            "ATS ulajhta",
+            "Shabd alag"
+          ]
+        },
+        "right": {
+          "title": "Simple resume",
+          "lines": [
+            "1 column",
+            "Saaf padhta",
+            "JD ke shabd"
+          ]
+        },
+        "right_at": "l1+0.8",
+        "verdict": "Simple resume = safe"
+      }
+    },
+    {
+      "lines": [
+        17,
+        20
+      ],
+      "card": "steps",
+      "params": {
+        "window": "bhejne se pehle",
+        "items": [
+          {
+            "title": "Naam_Resume.pdf",
+            "sub": "File ka naam",
+            "at": "l1+0.4"
+          },
+          {
+            "title": "Naam, number, email",
+            "sub": "Khud padho",
+            "at": "l2+0.4"
+          },
+          {
+            "title": "Har job nayi PDF",
+            "sub": "Keywords badlo",
+            "at": "l3+0.4"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        21,
+        24
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Jhootha kaam",
+            "sub": "Kabhi nahi"
+          },
+          {
+            "title": "Fake skill",
+            "sub": "Interview mein pakdi"
+          },
+          {
+            "title": "Guarantee",
+            "sub": "Bas mauka"
+          }
+        ],
+        "final": {
+          "title": "Sach wala resume",
+          "sub": "1 page, saaf",
+          "bar_label": "Sach",
+          "at": "l3+0.6"
+        }
+      }
+    },
+    {
+      "lines": [
+        25,
+        27
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "RESUME",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo RESUME",
+        "dm_sub": "Har comment ka reply milega"
+      }
+    }
+  ],
+  "caption": "Fresher resume kaise banaye, mobile se, free AI se, 5 minute mein. Experience zero ho tab bhi.\nResume kaise banaye fresher ke liye, free Gemini app, 1 page PDF.\n\nPehle 4 cheezein likho: padhai, college project, internship ya course, aur job description. Experience nahi hai to project hi tumhara experience hai.\n\nGemini app mein ye prompt: \"Meri details se fresher ka 1 page resume banao. Is job description ke keywords daalo. Simple layout, na photo na table. Iski PDF file bana do.\"\n\nBhejne se pehle 3 kaam:\n1. File ka naam: Naam_Resume.pdf\n2. Khud padho, naam, number, email sahi?\n3. Har job ke liye keywords badal ke nayi PDF.\n\nSach: jo kaam kiya nahi wo AI ko mat likhne do, interview mein wahi poocha jayega. Resume se naukri ki guarantee nahi, bas behtar mauka.\n\nPrompt chahiye? Comment mein RESUME likho, sabko reply karunga.\n\n#aitools #resumetips #freshersjobs #geminiai #chatgpthindi"
+}

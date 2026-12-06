@@ -234,5 +234,12 @@
     "topic": "Free Gemini app (file generation - sabhi users, PDF preview + edit phone/web) se kaam ka quotation 1 page PDF 2 minute mein (electrician, painter, tent house, darzi): pehle 4 cheezein likho (apna naam/dukaan/phone, grahak ka naam, har kaam, har rate); exact prompt (grahak ke liye 1 page quotation PDF, har kaam ki line, rate, neeche kul rakam) + list paste; kul rakam calculator se milao (example wiring 10 point x ₹150 = ₹1,500 + 2 fan ₹400 + MCB box ₹1,200 = ₹3,100), galti wahin type karke theek; asli trick: usi chat mein neeche sharten jodo (advance kitna, kitne din mein kaam, rate kitne din valid) - baad mein jhagda kam, professional; download + WhatsApp; sach: rate khud tay karo AI se nahi, AI jod mein galti, quotation se kaam ki guarantee nahi",
     "pillar": "ai_kamai",
     "hook": "Tumhara quotation, 2 minute mein, free"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "morning",
+    "topic": "Fresher resume (0 experience) free Gemini app se 1 page PDF 5 minute mein: pehle 4 cheezein (padhai, college project, internship/course, job description); experience nahi to project hi experience (Internshala); exact prompt (meri details se fresher ka 1 page resume, JD ke keywords, simple layout, na photo na table, PDF file) - Gemini file generation PDF/Word sabhi users (Google blog 29 Apr 2026); ATS: photo/table/column se bacho, JD ke shabd, file naam Naam_Resume, PDF/docx (Naukri.com); sach: jo kiya nahi wo mat likho, interview mein wahi poochenge, guarantee nahi bas mauka, har job naya PDF",
+    "pillar": "ai_banao",
+    "hook": "Fresher ho? Resume 5 minute mein, free"
   }
 ]
