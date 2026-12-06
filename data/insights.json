@@ -1,8 +1,8 @@
 {
   "account": {
     "id": "17841451212571971",
-    "followers_count": 39,
-    "media_count": 44,
+    "followers_count": 40,
+    "media_count": 45,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -275,6 +275,15 @@
       "posted_at": "2026-12-05T07:33:26.555999Z",
       "permalink": "https://www.instagram.com/reel/DgjwDULuPZ2/",
       "error": "GET https://graph.facebook.com/v22.0/18110618330369937/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-06-evening",
+      "title": "Quotation PDF, free Gemini se",
+      "hook": "Tumhara quotation, 2 minute mein, free",
+      "topic": "Free Gemini app (file generation - sabhi users, PDF preview + edit phone/web) se kaam ka quotation 1 page PDF 2 minute mein (electrician, painter, tent house, darzi): pehle 4 cheezein likho (apna naam/dukaan/phone, grahak ka naam, har kaam, har rate); exact prompt (grahak ke liye 1 page quotation PDF, har kaam ki line, rate, neeche kul rakam) + list paste; kul rakam calculator se milao (example wiring 10 point x ₹150 = ₹1,500 + 2 fan ₹400 + MCB box ₹1,200 = ₹3,100), galti wahin type karke theek; asli trick: usi chat mein neeche sharten jodo (advance kitna, kitne din mein kaam, rate kitne din valid) - baad mein jhagda kam, professional; download + WhatsApp; sach: rate khud tay karo AI se nahi, AI jod mein galti, quotation se kaam ki guarantee nahi",
+      "posted_at": "2026-12-06T12:29:11.920569Z",
+      "permalink": "https://www.instagram.com/reel/Dgm2q1fzWTM/",
+      "error": "GET https://graph.facebook.com/v22.0/17897342523684754/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     },
     {
       "id": "2026-12-06-morning",

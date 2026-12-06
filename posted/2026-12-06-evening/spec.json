@@ -1,0 +1,353 @@
+{
+  "id": "2026-12-06-evening",
+  "topic": "Free Gemini app (file generation - sabhi users, PDF preview + edit phone/web) se kaam ka quotation 1 page PDF 2 minute mein (electrician, painter, tent house, darzi): pehle 4 cheezein likho (apna naam/dukaan/phone, grahak ka naam, har kaam, har rate); exact prompt (grahak ke liye 1 page quotation PDF, har kaam ki line, rate, neeche kul rakam) + list paste; kul rakam calculator se milao (example wiring 10 point x ₹150 = ₹1,500 + 2 fan ₹400 + MCB box ₹1,200 = ₹3,100), galti wahin type karke theek; asli trick: usi chat mein neeche sharten jodo (advance kitna, kitne din mein kaam, rate kitne din valid) - baad mein jhagda kam, professional; download + WhatsApp; sach: rate khud tay karo AI se nahi, AI jod mein galti, quotation se kaam ki guarantee nahi",
+  "title": "Quotation PDF, free Gemini se",
+  "hook": "Tumhara quotation, 2 minute mein, free",
+  "benefit": "Viewer (electrician, painter, tent house, darzi jaisa kaam karne wala) free Gemini se 2 minute mein grahak ke liye saaf 1 page quotation PDF bana ke WhatsApp pe bhej payega, sharton ke saath - parchi ka jhanjhat aur baad ka jhagda bachega, grahak ke saamne professional dikhega",
+  "handle": "Jayant Ke Guides",
+  "slot": "evening",
+  "pillar": "ai_kamai",
+  "cover": "Kaam ka [QUOTATION] free",
+  "cover_badge": "GEMINI FREE TRICK",
+  "cover_sub": "Rate likho → PDF ready",
+  "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini",
+    "https://9to5google.com/2026/04/29/gemini-app-generate-files/",
+    "https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly/",
+    "https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html"
+  ],
+  "lines": [
+    {
+      "hi": "तुम्हारा कोटेशन, दो मिनट में, फ़्री।",
+      "cap": "Tumhara [Quotation] 2 min"
+    },
+    {
+      "hi": "काम का रेट पर्ची पे लिख के दिया? वो पर्ची खो जाती है।",
+      "cap": "Rate [Parchi] pe?"
+    },
+    {
+      "hi": "आज फ़्री जेमिनी से, साफ़ पीडीएफ़ कोटेशन बनाओ।",
+      "cap": "Free [Gemini] se PDF"
+    },
+    {
+      "hi": "इलेक्ट्रीशियन, पेंटर, टेंट हाउस, दर्ज़ी, सबके काम का।",
+      "cap": "Electrician, [Painter] sab"
+    },
+    {
+      "hi": "पहले ये चार चीज़ें लिख लो।",
+      "cap": "Pehle ye [4] cheezein"
+    },
+    {
+      "hi": "तुम्हारा नाम, दुकान का नाम, और फ़ोन नंबर।",
+      "cap": "Naam, [Dukaan] number"
+    },
+    {
+      "hi": "ग्राहक का नाम, हर काम, और उसका रेट।",
+      "cap": "Har kaam, har [Rate]"
+    },
+    {
+      "hi": "स्टेप वन। जेमिनी ऐप खोलो, और ये लिखो।",
+      "cap": "Step 1: [Gemini] kholo"
+    },
+    {
+      "hi": "ग्राहक के लिए एक पेज का कोटेशन पीडीएफ़ बनाओ।",
+      "cap": "1 page [Quotation] PDF"
+    },
+    {
+      "hi": "हर काम की अलग लाइन, रेट, और नीचे कुल रक़म।",
+      "cap": "Line, rate, [Total]"
+    },
+    {
+      "hi": "फिर अपनी लिस्ट पेस्ट करो, और भेजो।",
+      "cap": "List paste, [Send]"
+    },
+    {
+      "hi": "स्टेप टू। पीडीएफ़ खोलो, और कुल रक़म कैलकुलेटर से मिलाओ।",
+      "cap": "Step 2: [Total] milao"
+    },
+    {
+      "hi": "ग़लती दिखे, तो वहीं टाइप करके ठीक करो।",
+      "cap": "Galti? Wahin [Type]"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab"
+    },
+    {
+      "hi": "उसी चैट में बोलो, नीचे शर्तें भी जोड़ो।",
+      "cap": "Neeche [Sharten] jodo"
+    },
+    {
+      "hi": "कितना एडवांस, कितने दिन में काम, और रेट कितने दिन तक।",
+      "cap": "Advance, [Din] validity"
+    },
+    {
+      "hi": "बाद में झगड़ा कम, और तुम प्रोफ़ेशनल दिखते हो।",
+      "cap": "Jhagda kam, [Professional]"
+    },
+    {
+      "hi": "फिर डाउनलोड करो, और ग्राहक को व्हाट्सऐप पर भेजो।",
+      "cap": "Download, [WhatsApp] bhejo"
+    },
+    {
+      "hi": "अब सच भी सुनो।",
+      "cap": "Ab [Sach] suno"
+    },
+    {
+      "hi": "रेट तुम ख़ुद तय करो, एआई से मत पूछो।",
+      "cap": "Rate [Khud] tay karo"
+    },
+    {
+      "hi": "एआई जोड़ में ग़लती कर सकता है, भेजने से पहले जाँचो।",
+      "cap": "AI galti? [Jaancho]"
+    },
+    {
+      "hi": "और कोटेशन से काम पक्का नहीं होता, पर बात साफ़ रहती है।",
+      "cap": "Kaam ki [Guarantee] nahi"
+    },
+    {
+      "hi": "जिसे ग्राहक को रेट भेजना पड़ता है, उसे ये रील भेजो।",
+      "cap": "Usse ye [Reel] bhejo"
+    },
+    {
+      "hi": "प्रॉम्प्ट चाहिए? कमेंट में कोटेशन लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [QUOTE]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        3
+      ],
+      "card": "hero",
+      "params": {
+        "window": "gemini · free",
+        "title": "Kaam ka Quotation",
+        "subtitle": "2 minute, free",
+        "badge": "₹0 · FREE",
+        "stat_label": "Banane ka time",
+        "stat_from": 30,
+        "stat_to": 2,
+        "stat_style": "min",
+        "stat_at": "l1",
+        "stat_chip": "minute",
+        "checklist_title": "Quotation ready",
+        "items": [
+          "01  Rate likho",
+          "02  PDF banao",
+          "03  WhatsApp"
+        ],
+        "check_at": "l2",
+        "phone": {
+          "title": "QUOTATION",
+          "subtitle": "1 PAGE PDF",
+          "cta": "Download",
+          "line": "Sharma Electricals"
+        }
+      }
+    },
+    {
+      "lines": [
+        4,
+        6
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "quotation — taiyaari",
+        "heading": "Pehle ye likho",
+        "counter_fmt": "{n}/4 ready",
+        "items": [
+          {
+            "name": "Tumhara naam, dukaan",
+            "from": "?",
+            "to": "✓",
+            "flip_at": "l1"
+          },
+          {
+            "name": "Phone number",
+            "from": "?",
+            "to": "✓",
+            "flip_at": "l1+1.2"
+          },
+          {
+            "name": "Grahak ka naam",
+            "from": "?",
+            "to": "✓",
+            "flip_at": "l2"
+          },
+          {
+            "name": "Har kaam + rate",
+            "from": "?",
+            "to": "✓",
+            "flip_at": "l2+1.2"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        7,
+        10
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt · copy karo",
+        "contact": "Gemini",
+        "phone": {
+          "title": "PROMPT",
+          "subtitle": "GEMINI",
+          "cta": "Send",
+          "line": "Free app"
+        },
+        "messages": [
+          {
+            "text": "Grahak ke liye 1 page",
+            "mine": true,
+            "at": "l1"
+          },
+          {
+            "text": "quotation PDF banao",
+            "mine": true,
+            "at": "l1+1.2"
+          },
+          {
+            "text": "Har kaam alag line + total",
+            "mine": true,
+            "at": "l2"
+          },
+          {
+            "text": "[Meri list paste]",
+            "mine": true,
+            "at": "l3"
+          },
+          {
+            "text": "Ye raha PDF...",
+            "at": "l3+1.5"
+          }
+        ],
+        "stamp": "₹0 ✓"
+      }
+    },
+    {
+      "lines": [
+        11,
+        12
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Kul rakam · calculator se milao",
+        "from": 0,
+        "to": 3100,
+        "style": "inr",
+        "sub": "1,500 + 400 + 1,200",
+        "chips": [
+          "Wiring 10 x ₹150",
+          "2 Fan ₹400",
+          "MCB box ₹1,200"
+        ]
+      }
+    },
+    {
+      "lines": [
+        13,
+        15
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Sirf rate",
+          "lines": [
+            "Baad mein behas",
+            "Advance? Pata nahi"
+          ]
+        },
+        "right": {
+          "title": "Rate + sharten",
+          "lines": [
+            "Advance kitna",
+            "Kitne din mein kaam",
+            "Rate kab tak"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Ek chat, saaf baat"
+      }
+    },
+    {
+      "lines": [
+        16,
+        17
+      ],
+      "card": "steps",
+      "params": {
+        "window": "quotation.pdf",
+        "items": [
+          {
+            "title": "Sharten jud gayi",
+            "sub": "Professional look",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Download",
+            "sub": "Phone mein save",
+            "at": "l1"
+          },
+          {
+            "title": "WhatsApp pe bhejo",
+            "sub": "Grahak ko",
+            "at": "l1+1.5"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        18,
+        21
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "AI se rate",
+            "sub": "Rate tumhara"
+          },
+          {
+            "title": "Bina jaanch total",
+            "sub": "Khud milao"
+          },
+          {
+            "title": "Kaam ki guarantee",
+            "sub": "Nahi hoti"
+          }
+        ],
+        "final": {
+          "title": "Baat saaf rehti hai",
+          "sub": "Parchi se behtar",
+          "bar_label": "Saaf",
+          "at": "l3+0.5"
+        }
+      }
+    },
+    {
+      "lines": [
+        22,
+        24
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "QUOTE",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo QUOTE",
+        "dm_sub": "Har comment ka reply milega"
+      }
+    }
+  ],
+  "caption": "कोटेशन AI से बनाएं: free Gemini app se phone par 2 minute mein kaam ka quotation PDF.\nQuotation format Hindi, electrician, painter, tent house, darzi sabke kaam ka. Parchi ka jhanjhat khatam.\n\nPehle likho: tumhara naam, dukaan ka naam, phone number, grahak ka naam, har kaam aur uska rate.\n\nStep 1: Gemini app mein likho: \"Grahak ke liye ek page ka quotation PDF banao. Har kaam ki alag line, rate, aur neeche kul rakam.\" Phir apni list paste karo.\n\nStep 2: PDF kholo, kul rakam calculator se milao. Galti dikhe to wahin type karke theek karo.\n\nAsli trick: usi chat mein bolo \"neeche sharten bhi jodo\": advance kitna, kitne din mein kaam, rate kitne din tak. Baad mein jhagda kam, aur tum professional dikhte ho. Phir download karke grahak ko WhatsApp pe bhejo.\n\nSach: rate tum khud tay karo, AI se mat poocho. AI jod mein galti kar sakta hai, bhejne se pehle jaancho. Quotation se kaam pakka nahi hota, par baat saaf rehti hai.\n\nPrompt chahiye? Comment mein QUOTE likho, sabko reply karunga.\n\n#aitools #geminihindi #aitoolsforfree #quotationformat #smallbusinessindia"
+}
