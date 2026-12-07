@@ -1,0 +1,17 @@
+Fresher resume kaise banaye, mobile se, free AI se, 5 minute mein. Experience zero ho tab bhi.
+Resume kaise banaye fresher ke liye, free Gemini app, 1 page PDF.
+
+Pehle 4 cheezein likho: padhai, college project, internship ya course, aur job description. Experience nahi hai to project hi tumhara experience hai.
+
+Gemini app mein ye prompt: "Meri details se fresher ka 1 page resume banao. Is job description ke keywords daalo. Simple layout, na photo na table. Iski PDF file bana do."
+
+Bhejne se pehle 3 kaam:
+1. File ka naam: Naam_Resume.pdf
+2. Khud padho, naam, number, email sahi?
+3. Har job ke liye keywords badal ke nayi PDF.
+
+Sach: jo kaam kiya nahi wo AI ko mat likhne do, interview mein wahi poocha jayega. Resume se naukri ki guarantee nahi, bas behtar mauka.
+
+Prompt chahiye? Comment mein RESUME likho, sabko reply karunga.
+
+#aitools #resumetips #freshersjobs #geminiai #chatgpthindi

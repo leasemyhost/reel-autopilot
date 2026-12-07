@@ -1,0 +1,19 @@
+{
+  "title": "Fresher resume free Gemini",
+  "topic": "Fresher resume (0 experience) free Gemini app se 1 page PDF 5 minute mein: pehle 4 cheezein (padhai, college project, internship/course, job description); experience nahi to project hi experience (Internshala); exact prompt (meri details se fresher ka 1 page resume, JD ke keywords, simple layout, na photo na table, PDF file) - Gemini file generation PDF/Word sabhi users (Google blog 29 Apr 2026); ATS: photo/table/column se bacho, JD ke shabd, file naam Naam_Resume, PDF/docx (Naukri.com); sach: jo kiya nahi wo mat likho, interview mein wahi poochenge, guarantee nahi bas mauka, har job naya PDF",
+  "hook": "Fresher ho? Resume 5 minute mein, free",
+  "slot": "morning",
+  "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini",
+    "https://9to5google.com/2026/04/29/gemini-app-generate-files/",
+    "https://naukri.com/campus/career-guidance/how-to-write-an-ats-friendly-resume",
+    "https://internshala.com/blog/?p=26660"
+  ],
+  "id": "2026-12-07-morning",
+  "duration": 98.1,
+  "built_at": "2026-12-07T03:36:08.345044Z",
+  "status": "posted",
+  "media_id": "17873680200661431",
+  "permalink": "https://www.instagram.com/reel/Dgoemkph6RE/",
+  "posted_at": "2026-12-07T03:37:32.480306Z"
+}
