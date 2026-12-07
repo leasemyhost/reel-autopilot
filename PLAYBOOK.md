@@ -77,6 +77,14 @@ Goal: roz 3 reels (har reel 1-2 min) (subah 9, dopahar 1, shaam 7 IST) - views a
    - `"cover_badge"`: chhota tag, jaise `"ChatGPT NEW TRICK"`, `"100% FREE"`, `"5 AI TOOLS"`.
    - `"cover_sub"`: benefit ek line, max 5 shabd (`"Audio daalo → notes ready"`).
    Thumbnail post ke waqt `posted/<id>/spec.json` se dobara banta hai.
+   **Google ke liye guide page (guide.jayantkeguides.in) - 2 fields aur, har spec mein zaroori:**
+   - `"seo_title"`: jo log Google pe search karte hain, wahi shabd (Hinglish/Hindi), 50-65 akshar.
+     Jaise `"Fresher Resume Kaise Banaye Free AI Se - Mobile Par 5 Minute Mein"`. Clickbait/jhooth nahi.
+   - `"article"`: 600-900 shabd ka ORIGINAL guide (Hinglish, simple), reel se zyada detail:
+     1) ye kya hai + kiske kaam ka, 2) zaroori cheezein, 3) step-by-step (exact button/menu naam), 4) copy karne layak
+     prompt(s), 5) 3 aam galtiyan, 6) FAQ - 3 sawaal-jawab jo log sach mein Google karte hain, 7) limit/sach (free limit,
+     guarantee nahi). Paragraphs ke beech khali line. Copy-paste kisi aur site se nahi - apne shabdon mein, facts verified.
+     (Ye page AdSense aur Google ranking ke liye hai - patla content reject hota hai.)
    6-8 sections, har section 2-3 lines, alag-alag card types (engine/cards.py ki docstrings dekho):
    hero, list_scan, terminal, chat, stats, crosses, compare, steps, big_number, cta (aakhri section hamesha cta).
    Card text chhota rakho (30 chars se kam best). `caption` field mein poora Instagram caption

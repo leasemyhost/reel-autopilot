@@ -99,11 +99,20 @@ def bar():
             f'<a class="btn" href="{IG}">{IG_SVG} Follow</a></div></div>')
 
 
-def page(title, body, desc="Har reel ka step-by-step guide - FREE AI tricks, Hindi mein."):
+SITE = "https://guide.jayantkeguides.in"
+
+
+def page(title, body, desc="Har reel ka step-by-step guide - FREE AI tricks, Hindi mein.", path="", image="", ld=None):
+    url = f"{SITE}/{path}"
+    extra = f'<link rel="canonical" href="{url}"><meta property="og:url" content="{url}"><meta property="og:type" content="article">'
+    if image:
+        extra += f'<meta property="og:image" content="{SITE}/{image}"><meta name="twitter:card" content="summary_large_image">'
+    if ld:
+        extra += '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>'
     return (f'<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
             f'<title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}"><meta name="theme-color" content="#09090f">'
-            f'<meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}">'
-            f'{FONT}<style>{CSS}</style></head><body><div class="wrap">{body}<div class="foot">© Jayant Ke Guides · {HANDLE}</div></div>{bar()}</body></html>')
+            f'<meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}">{extra}'
+            f'{FONT}<style>{CSS}</style></head><body><div class="wrap">{body}<div class="foot">© Jayant Ke Guides · {HANDLE} · <a href="/about.html">About</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a></div></div>{bar()}</body></html>')
 
 
 def parse_caption(cap):
@@ -199,7 +208,8 @@ def main():
             continue
         items.append({"id": d.name, "title": spec.get("title") or d.name, "caption": spec.get("caption", ""),
                       "link": meta["permalink"], "pillar": PILLARS.get(spec.get("pillar", ""), "AI tricks"),
-                      "badge": spec.get("cover_badge", ""), "spec_path": d / "spec.json"})
+                      "badge": spec.get("cover_badge", ""), "spec_path": d / "spec.json",
+                      "seo_title": spec.get("seo_title") or spec.get("title") or d.name, "article": spec.get("article", "")})
     OUT.mkdir(exist_ok=True)
     (OUT / "r").mkdir(exist_ok=True)
     if "--no-img" not in sys.argv:
@@ -214,6 +224,7 @@ def main():
     cards = []
     for i, it in enumerate(items[:90]):
         intro, blocks = parse_caption(it["caption"])
+        article = it.get("article") or ""
         more = "".join(
             f'<a class="card" href="{o["id"]}.html"><div class="thumb" style="background-image:url(\'{img_url(o, "../")}\')"></div>'
             f'<div class="cbody"><div class="ctag">{html.escape(o["pillar"])}</div><div class="ctitle">{html.escape(o["title"])}</div></div></a>'
@@ -224,10 +235,20 @@ def main():
                 f'<div class="meta">{it["id"][:10]} · {html.escape(it["pillar"])}</div></div></div>'
                 + (f'<p class="lead">{html.escape(intro)}</p>' if intro else "")
                 + render_blocks(blocks)
+                + (f'<div class="sec"><h3>📖 Poori jaankari</h3><p>{html.escape(article).replace(chr(10), "<br>")}</p></div>' if article else "")
                 + f'<div style="display:flex;gap:10px;flex-wrap:wrap;margin:18px 0"><a class="btn" href="{it["link"]}">▶ Reel dekho</a>'
                   f'<a class="btn ghost" href="{IG}">{IG_SVG} Aur tricks</a></div>'
                 + f'<div class="more"><h3>Ye bhi dekho 👇</h3><div class="grid">{more}</div></div>' + COPY_JS)
-        (OUT / "r" / f"{it['id']}.html").write_text(page(it["title"] + " - Jayant Ke Guides", body, intro[:150] or None or "AI guide"), encoding="utf-8")
+        steps = [x for k, d in blocks if k == "steps" for x in d[1]]
+        ld = {"@context": "https://schema.org", "@type": "HowTo", "name": it["seo_title"], "description": intro[:300],
+              "inLanguage": "hi", "datePublished": it["id"][:10],
+              "author": {"@type": "Person", "name": "Jayant Srivastava", "url": IG},
+              "step": [{"@type": "HowToStep", "position": n + 1, "text": t} for n, t in enumerate(steps or [intro])]}
+        if img_url(it):
+            ld["image"] = f"{SITE}/{img_url(it)}"
+        (OUT / "r" / f"{it['id']}.html").write_text(
+            page(it["seo_title"] + " | Jayant Ke Guides", body, (intro or it["title"])[:155], f"r/{it['id']}.html", img_url(it), ld),
+            encoding="utf-8")
         key = (it["title"] + " " + it["pillar"] + " " + intro).lower()
         cards.append(f'<a class="card" data-cat="{html.escape(it["pillar"])}" data-k="{html.escape(key)}" href="r/{it["id"]}.html">'
                      f'<div class="thumb" style="background-image:url(\'{img_url(it)}\')">{"<span class=new>NEW</span>" if i < 3 else ""}</div>'
@@ -246,7 +267,23 @@ def main():
            f'<div class="search">{SEARCH_SVG}<input id="q" placeholder="Search karo: resume, PPT, website..."></div>'
            f'<div class="chips">{chips}</div><div class="grid">{"".join(cards)}</div>'
            f'<div class="empty">Kuch nahi mila 🤔 doosra word try karo</div>' + LIST_JS)
-    (OUT / "index.html").write_text(page("Jayant Ke Guides - FREE AI Tricks Hindi mein", top), encoding="utf-8")
+    (OUT / "index.html").write_text(page("Jayant Ke Guides - FREE AI Tricks Hindi mein", top,
+        "Free AI tools aur ChatGPT/Gemini tricks ke step-by-step guide, simple Hindi mein - resume, PPT, website, kamai aur roz ki AI news."), encoding="utf-8")
+    static = {
+        "about": ("About - Jayant Ke Guides", "<h1>About</h1><p class='lead'>Jayant Ke Guides Jayant Srivastava (Varanasi) ka Hindi tech channel hai. "
+                  "Yahan free AI tools, ChatGPT/Gemini/Claude tricks aur online kaam ke practical, step-by-step guide milte hain - jo Instagram reels mein dikhaye gaye hain. "
+                  "Har guide ke facts official sources se check karke likhe jaate hain.</p>"),
+        "privacy": ("Privacy Policy - Jayant Ke Guides", "<h1>Privacy Policy</h1><p class='lead'>Ye site koi account ya personal data nahi maangti. "
+                    "Future mein Google AdSense ads dikhaye ja sakte hain; Google aur uske partners cookies se aapke visits ke hisaab se ads dikha sakte hain. "
+                    "Aap <a href='https://adssettings.google.com'>Google Ads Settings</a> se personalised ads band kar sakte ho. Sawal ho to contact page dekho.</p>"),
+        "contact": ("Contact - Jayant Ke Guides", f"<h1>Contact</h1><p class='lead'>Instagram DM: <a href='{IG}'>{HANDLE}</a><br>Website: <a href='https://jayantkeguides.in'>jayantkeguides.in</a></p>"),
+    }
+    for name, (t, b) in static.items():
+        (OUT / f"{name}.html").write_text(page(t, '<a class="back" href="/">← Saare guides</a>' + b, t, f"{name}.html"), encoding="utf-8")
+    urls = [f"{SITE}/"] + [f"{SITE}/r/{it['id']}.html" for it in items[:90]] + [f"{SITE}/{n}.html" for n in static]
+    sm = "".join(f"<url><loc>{u}</loc>" + (f"<lastmod>{u.split('/r/')[1][:10]}</lastmod>" if "/r/" in u else "") + "</url>" for u in urls)
+    (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + sm + "</urlset>")
+    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
     (OUT / ".nojekyll").write_text("")
     (OUT / "CNAME").write_text("guide.jayantkeguides.in\n")  # custom domain (Cloudflare CNAME -> leasemyhost.github.io)
     print("guides:", len(items))
