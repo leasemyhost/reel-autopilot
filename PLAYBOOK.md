@@ -79,7 +79,11 @@ Goal: roz 3 reels (har reel 1-2 min) (subah 9, dopahar 1, shaam 7 IST) - views a
    Thumbnail post ke waqt `posted/<id>/spec.json` se dobara banta hai.
    **Google ke liye guide page (guide.jayantkeguides.in) - 2 fields aur, har spec mein zaroori:**
    - `"seo_title"`: jo log Google pe search karte hain, wahi shabd (Hinglish/Hindi), 50-65 akshar.
-     Jaise `"Fresher Resume Kaise Banaye Free AI Se - Mobile Par 5 Minute Mein"`. Clickbait/jhooth nahi.
+     Jaise `"Fresher Resume Kaise Banaye Free AI Se - Mobile Par 5 Minute Mein"`. Blog style: "Kaise Banaye/Kare",
+     "Kya Hai", main keyword shuru mein. Clickbait/jhooth nahi. (Ye guide page ka H1 + Google title banta hai.)
+   - `"seo_desc"`: 140-160 akshar, Google result ke neeche dikhne wali line - fayda + kya milega (prompt, steps) +
+     "Hindi mein". Jaise `"Experience nahi hai? Free Gemini app se mobile par 5 minute mein fresher ka 1 page resume PDF
+     banao. Ready prompt, 3 zaroori checks aur aam galtiyan Hindi mein."`
    - `"article"`: 600-900 shabd ka ORIGINAL guide (Hinglish, simple), reel se zyada detail:
      1) ye kya hai + kiske kaam ka, 2) zaroori cheezein, 3) step-by-step (exact button/menu naam), 4) copy karne layak
      prompt(s), 5) 3 aam galtiyan, 6) FAQ - 3 sawaal-jawab jo log sach mein Google karte hain, 7) limit/sach (free limit,

@@ -209,7 +209,8 @@ def main():
         items.append({"id": d.name, "title": spec.get("title") or d.name, "caption": spec.get("caption", ""),
                       "link": meta["permalink"], "pillar": PILLARS.get(spec.get("pillar", ""), "AI tricks"),
                       "badge": spec.get("cover_badge", ""), "spec_path": d / "spec.json",
-                      "seo_title": spec.get("seo_title") or spec.get("title") or d.name, "article": spec.get("article", "")})
+                      "seo_title": spec.get("seo_title") or spec.get("title") or d.name, "article": spec.get("article", ""),
+                      "seo_desc": spec.get("seo_desc", "")})
     OUT.mkdir(exist_ok=True)
     (OUT / "r").mkdir(exist_ok=True)
     if "--no-img" not in sys.argv:
@@ -227,11 +228,11 @@ def main():
         article = it.get("article") or ""
         more = "".join(
             f'<a class="card" href="{o["id"]}.html"><div class="thumb" style="background-image:url(\'{img_url(o, "../")}\')"></div>'
-            f'<div class="cbody"><div class="ctag">{html.escape(o["pillar"])}</div><div class="ctitle">{html.escape(o["title"])}</div></div></a>'
+            f'<div class="cbody"><div class="ctag">{html.escape(o["pillar"])}</div><div class="ctitle">{html.escape(o["seo_title"])}</div></div></a>'
             for o in [x for x in items if x["id"] != it["id"]][:4])
         body = (f'<a class="back" href="../">← Saare guides</a>'
                 f'<div class="dhero"><div class="dimg" style="background-image:url(\'{img_url(it, "../")}\')"></div><div>'
-                f'<span class="pill">{html.escape(it["badge"] or it["pillar"])}</span><h1>{html.escape(it["title"])}</h1>'
+                f'<span class="pill">{html.escape(it["badge"] or it["pillar"])}</span><h1>{html.escape(it["seo_title"])}</h1>'
                 f'<div class="meta">{it["id"][:10]} · {html.escape(it["pillar"])}</div></div></div>'
                 + (f'<p class="lead">{html.escape(intro)}</p>' if intro else "")
                 + render_blocks(blocks)
@@ -240,20 +241,20 @@ def main():
                   f'<a class="btn ghost" href="{IG}">{IG_SVG} Aur tricks</a></div>'
                 + f'<div class="more"><h3>Ye bhi dekho 👇</h3><div class="grid">{more}</div></div>' + COPY_JS)
         steps = [x for k, d in blocks if k == "steps" for x in d[1]]
-        ld = {"@context": "https://schema.org", "@type": "HowTo", "name": it["seo_title"], "description": intro[:300],
+        ld = {"@context": "https://schema.org", "@type": "HowTo", "name": it["seo_title"], "description": it["seo_desc"] or intro[:300],
               "inLanguage": "hi", "datePublished": it["id"][:10],
               "author": {"@type": "Person", "name": "Jayant Srivastava", "url": IG},
               "step": [{"@type": "HowToStep", "position": n + 1, "text": t} for n, t in enumerate(steps or [intro])]}
         if img_url(it):
             ld["image"] = f"{SITE}/{img_url(it)}"
         (OUT / "r" / f"{it['id']}.html").write_text(
-            page(it["seo_title"] + " | Jayant Ke Guides", body, (intro or it["title"])[:155], f"r/{it['id']}.html", img_url(it), ld),
+            page(it["seo_title"], body, it["seo_desc"] or (intro or it["title"])[:155], f"r/{it['id']}.html", img_url(it), ld),
             encoding="utf-8")
         key = (it["title"] + " " + it["pillar"] + " " + intro).lower()
         cards.append(f'<a class="card" data-cat="{html.escape(it["pillar"])}" data-k="{html.escape(key)}" href="r/{it["id"]}.html">'
                      f'<div class="thumb" style="background-image:url(\'{img_url(it)}\')">{"<span class=new>NEW</span>" if i < 3 else ""}</div>'
                      f'<div class="cbody"><div class="ctag">{html.escape(it["pillar"])} · {it["id"][5:10]}</div>'
-                     f'<div class="ctitle">{html.escape(it["title"])}</div></div></a>')
+                     f'<div class="ctitle">{html.escape(it["seo_title"])}</div></div></a>')
     cats = sorted({it["pillar"] for it in items})
     chips = '<button class="chip on" data-c="all">Sab</button>' + "".join(
         f'<button class="chip" data-c="{html.escape(c)}">{html.escape(c)}</button>' for c in cats)
