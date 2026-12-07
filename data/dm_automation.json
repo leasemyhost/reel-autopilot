@@ -1,1 +1,8 @@
-{"enabled": false, "note": "ManyChat/Meta comment->DM automation set hone par true karo aur keyword->link map yahan likho"}
+{
+  "enabled": false,
+  "keyword": "AI",
+  "link": "https://leasemyhost.github.io/reel-autopilot/",
+  "cta_hi": "पूरा गाइड चाहिए? कमेंट में \"AI\" लिखो, मैं DM में भेज दूँगा।",
+  "cta_cap": "Comment karo [AI] - guide DM mein",
+  "note": "ManyChat: 'Any post or reel' + keyword AI -> DM with guides link. Jayant ke ManyChat live karne ke baad enabled=true. Enabled ho to har reel ka CTA yahi keyword + DM line use kare."
+}

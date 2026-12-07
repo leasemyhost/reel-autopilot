@@ -63,7 +63,8 @@ Goal: roz 3 reels (har reel 1-2 min) (subah 9, dopahar 1, shaam 7 IST) - views a
      - Follow line mein specific fayda: "roz ek AI trick jo tumhara time/paisa bachaye" - generic "follow karo" nahi.
      - Comment trigger: ek seedha sawaal ("tum kis kaam ke liye use karoge? comment karo") - comments reach badhate hain.
    - **Aakhir mein saaf CTA**: comment keyword, jaise `Comment mein "REEL" likho` + Follow. Agar
-     `data/dm_automation.json` `"enabled": false` hai to DM/link ka vaada mat karo - bolo "agla part isi pe banega"
+     `data/dm_automation.json` `"enabled": true` ho to CTA hamesha wahi keyword (`cta_hi` / `cta_cap`, "Comment karo AI")
+     - guide page khud ban jaata hai. `"enabled": false` hai to DM/link ka vaada mat karo - bolo "agla part isi pe banega"
      ya "comment karo, sabko reply karunga" (Jayant khud reply karte hain).
    - `hi`: poora Devanagari Hindi (English shabd bhi Devanagari: "वेबसाइट", "एआई") - ye voice padhegi.
    - `cap`: Roman Hinglish caption, 2-3 keywords `[Bracket]` mein (bracket ke baad punctuation mat lagao).
