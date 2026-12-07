@@ -100,3 +100,6 @@ jobs:
           git add -A specs posted data docs
           git commit -m "post: ${{ steps.slot.outputs.slot }} $(date -u +%F)" || exit 0
           git pull --rebase && git push
+      - name: IndexNow ping
+        if: always()
+        run: sleep 120 && python3 tools/indexnow.py 5 || true
