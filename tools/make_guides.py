@@ -46,6 +46,7 @@ def main():
            'Sabse naya upar.</p><a class="btn" href="https://www.instagram.com/jayantkeguidess/">Instagram pe follow karo</a></div>')
     (OUT / "index.html").write_text(page("Jayant Ke Guides - AI Tricks", top + "".join(cards)), encoding="utf-8")
     (OUT / ".nojekyll").write_text("")
+    (OUT / "CNAME").write_text("guide.jayantkeguides.in\n")  # custom domain (Cloudflare CNAME -> leasemyhost.github.io)
     print("guides:", len(items))
 
 
