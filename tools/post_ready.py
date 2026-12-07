@@ -40,6 +40,8 @@ def main():
             dup = next((m for m in recent.get("data", []) if (m.get("caption") or "").strip()[:120] == r["caption"].strip()[:120]), None)
             if dup:
                 meta.update({"media_id" + sfx: dup["id"], "permalink" + sfx: dup.get("permalink")})
+                if not sfx:
+                    meta["status"] = "posted"
                 print(f"duplicate guard{sfx}: already on account ->", dup.get("permalink"))
                 continue
             media_id, link = publish(video, r["caption"], uid, tok)
