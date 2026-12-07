@@ -34,6 +34,14 @@ def main():
             print(f"already posted{sfx}:", meta["permalink" + sfx])
             continue
         try:
+            # duplicate guard: same caption already on this account (e.g. two runs at once) -> don't post again
+            from post_instagram import HOST, VER, api
+            recent = api("GET", f"https://{HOST}/{VER}/{uid}/media", {"fields": "id,caption,permalink", "limit": 6, "access_token": tok})
+            dup = next((m for m in recent.get("data", []) if (m.get("caption") or "").strip()[:120] == r["caption"].strip()[:120]), None)
+            if dup:
+                meta.update({"media_id" + sfx: dup["id"], "permalink" + sfx: dup.get("permalink")})
+                print(f"duplicate guard{sfx}: already on account ->", dup.get("permalink"))
+                continue
             media_id, link = publish(video, r["caption"], uid, tok)
             meta.update({"media_id" + sfx: media_id, "permalink" + sfx: link})
             if not sfx:
