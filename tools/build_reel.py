@@ -169,6 +169,8 @@ def main():
     bdir = Path(a.build)
     if a.cover_only:
         a.estimate = True
+    if spec.get("slot") == "evening" and not spec.get("trend"):
+        print('WARNING: evening reel trending honi chahiye - spec mein "trend" (source + date) nahi hai (PLAYBOOK)')
     if not spec.get("benefit"):
         print('WARNING: spec mein "benefit" nahi - "viewer ye dekh ke ___ kar payega/bachayega" likho (PLAYBOOK)')
     if a.estimate:

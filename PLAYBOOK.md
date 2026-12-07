@@ -9,6 +9,17 @@ Goal: roz 3 reels (har reel 1-2 min) (subah 9, dopahar 1, shaam 7 IST) - views a
    facts phir bhi verify karo, jo verify na ho wo hata do. Warna:
    **Topic research** (WebSearch, 4-8 searches): pichhle 48 ghante ke AI/tech news, naye free AI tools,
    Instagram/YouTube India par trending tech topics, aur "online kamai / AI se kaam" angles.
+   - **TRENDING PEHLE (Jayant, 7 Dec):** topic aisa jo India mein ABHI (pichhle 24-72 ghante) trend kar raha ho.
+     Har run mein pehle ye searches karo: "India trending news today", "Google Trends India today", "tech news India
+     today", "AI news today", "WhatsApp/UPI/Aadhaar/SIM/phone new rule", "ChatGPT/Gemini/Claude new feature this week",
+     "viral AI trend Instagram India". Jo cheez kai sources mein aaj-kal dikh rahi hai, wahi trend hai.
+     - Trend ko apne niche (AI/tech/phone/paise/naukri) se jodo + viewer ka fayda nikalo ("is trend se TUM kya kar sakte
+       ho / kya bacha sakte ho"). Viral AI photo/video trend ho to "free mein kaise banao" angle.
+     - **Shaam (7 baje) wali reel hamesha trending topic.** Subah/dopahar mein bhi trending mile to wahi lo; na mile tabhi
+       evergreen (AI se banao) pillar.
+     - Trend ka source + date spec ke `"trend"` field mein likho (jaise `"trend": "WhatsApp SIM rule - TOI 6 Dec"`).
+       3 din se purani khabar trending nahi hai. Afwaah/unverified viral claim pe reel nahi - sirf official/badi news.
+     - Hook mein trend ka naam/word pehle 2 sec mein (log wahi search/dekh rahe hain), caption + hashtags mein bhi.
    - Pichhle 30 din ke topics_log se repeat mat karo.
    - `data/learnings.md` sabse pehle padho. Abhi tak sabse strong (6 Dec review): **"AI se banao" - viewer ke haath
      mein ek final cheez, BROAD audience ke liye** (naukri email 1.1K, PPT 1.1K, QR menu 1.2K, shaadi card 807, resume
