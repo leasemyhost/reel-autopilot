@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       slot:
-        description: morning / noon / evening
+        description: morning / noon / evening / weekly
         required: true
 permissions:
   contents: write
@@ -23,7 +23,6 @@ jobs:
     timeout-minutes: 40
     env:
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
-      IG_USER_ID_2: "17841408507592740"   # @jayantkeguides (purana 17.6K account) - same reel, same time
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
       IG_GRAPH_HOST: ${{ vars.IG_GRAPH_HOST || 'graph.facebook.com' }}
       FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
@@ -38,7 +37,7 @@ jobs:
           S="${{ github.event.inputs.slot }}"
           if [ -z "$S" ]; then if [ "$H" -lt 11 ]; then S=morning; elif [ "$H" -lt 16 ]; then S=noon; else S=evening; fi; fi
           echo "slot=$S" >> $GITHUB_OUTPUT
-          if [ -f "posted/$(TZ=Asia/Kolkata date +%F)-$S/meta.json" ] && grep -q '"permalink_2"' "posted/$(TZ=Asia/Kolkata date +%F)-$S/meta.json"; then echo "done=1" >> $GITHUB_OUTPUT; echo "already posted"; fi
+          if [ -f "posted/$(TZ=Asia/Kolkata date +%F)-$S/meta.json" ] && grep -q '"permalink"' "posted/$(TZ=Asia/Kolkata date +%F)-$S/meta.json"; then echo "done=1" >> $GITHUB_OUTPUT; echo "already posted"; fi
       - name: Fetch ready reel
         id: fetch
         if: steps.slot.outputs.done != '1'
@@ -54,6 +53,8 @@ jobs:
       - name: Post on time
         if: steps.slot.outputs.done != '1' && steps.fetch.outputs.found == '1'
         run: |
+          # weekly slot = purana account @jayantkeguides (hafte mein 1, alag topic). Baaki sab @jayantkeguidess.
+          if [ "${{ steps.slot.outputs.slot }}" = "weekly" ]; then export IG_USER_ID=17841408507592740; fi
           tools/publish_ready.sh
       - name: Fallback setup
         if: steps.slot.outputs.done != '1' && steps.fetch.outputs.found != '1'
@@ -64,7 +65,7 @@ jobs:
         if: steps.slot.outputs.done != '1' && steps.fetch.outputs.found != '1'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python3 tools/run_slot.py --slot ${{ steps.slot.outputs.slot }} --build-only && tools/publish_ready.sh
+        run: python3 tools/run_slot.py --slot ${{ steps.slot.outputs.slot }} --build-only && { [ "${{ steps.slot.outputs.slot }}" != "weekly" ] || export IG_USER_ID=17841408507592740; } && tools/publish_ready.sh
       - name: Save built reel (fallback path) for YouTube/preview
         if: steps.fetch.outputs.found != '1' && steps.slot.outputs.done != '1'
         uses: actions/upload-artifact@v4

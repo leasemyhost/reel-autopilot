@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       slot:
-        description: morning / noon / evening
+        description: morning / noon / evening / weekly
         required: true
 permissions:
   contents: write
