@@ -286,7 +286,7 @@ def main():
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + sm + "</urlset>")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
     (OUT / ".nojekyll").write_text("")
-    (OUT / "CNAME").write_text("guide.jayantkeguides.in\n")  # custom domain (Cloudflare CNAME -> leasemyhost.github.io)
+    # hosting: Cloudflare Pages project "jkg-guides" (output dir docs/) -> guide.jayantkeguides.in
     print("guides:", len(items))
 
 
