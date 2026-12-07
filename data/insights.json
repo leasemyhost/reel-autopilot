@@ -1,8 +1,8 @@
 {
   "account": {
     "id": "17841451212571971",
-    "followers_count": 39,
-    "media_count": 46,
+    "followers_count": 40,
+    "media_count": 47,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -311,6 +311,15 @@
       "posted_at": "2026-12-07T03:37:32.480306Z",
       "permalink": "https://www.instagram.com/reel/Dgoemkph6RE/",
       "error": "GET https://graph.facebook.com/v22.0/17873680200661431/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-07-noon",
+      "title": "Papa ke number se fake call",
+      "hook": "Papa ke number se fake call? 3 settings abhi",
+      "topic": "Google Fake Call Detection India mein (Google blog 1 Dec 2026: 'expanding to India this month', Android 12+, 10 lakh+ suspected fake calls flagged): saved contact ke number se spoofed call pe warning; kaam karta jab dono phone pe Phone by Google + Google Messages RCS ON (Help Net Security, MakeUseOf); asli trick: mummy-papa ka phone bhi set karo, iPhone/doosra dialer = no warning; aadat: paise maange to kaato + saved number pe khud call; thagi pe 1930 / cybercrime.gov.in; sach: dheere rollout, guarantee nahi",
+      "posted_at": "2026-12-07T07:37:36.867726Z",
+      "permalink": "https://www.instagram.com/reel/Dgo6HP2teUo/",
+      "error": "GET https://graph.facebook.com/v22.0/17944381374399487/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }

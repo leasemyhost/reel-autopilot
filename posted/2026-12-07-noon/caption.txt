@@ -1,0 +1,19 @@
+Papa ke number se fake call? Google Fake Call Detection ab India mein. 3 Android settings abhi check karo.
+Fake call scam se bachne ka tarika, Hindi mein.
+
+Ye kaam kaise karta hai: contact ka phone chupchap confirm karta hai ki call usi se hai. Confirm nahi hua to screen pe warning aati hai (Google, 1 Dec 2026).
+
+3 cheezein zaroori:
+1. Android 12 ya naya phone
+2. Phone by Google default calling app
+3. Google Messages mein RCS chats ON (Profile > Settings > RCS chats)
+
+Asli trick: ye sab saamne wale ke phone mein bhi hona chahiye. Mummy-papa ka phone bhi aaj set karo. iPhone ya doosra calling app ho to warning nahi aayegi.
+
+Har phone ki aadat: koi apna banke paise maange to call kaato, saved number pe khud wapas call karo. Thagi ho jaye to turant 1930 pe call karo ya cybercrime.gov.in pe shikayat.
+
+Sach: feature dheere-dheere aa raha hai, har phone pe abhi nahi. Madad hai, guarantee nahi.
+
+Tumhare ghar kabhi aisa call aaya? Comment mein CALL likho, sabko reply karunga.
+
+#aitools #cybersafety #fakecall #androidtips #techhindi
