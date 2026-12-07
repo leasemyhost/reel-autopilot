@@ -1,0 +1,398 @@
+{
+  "id": "2026-12-08-morning",
+  "topic": "Free Gemini (gemini.google.com, file generation - sabhi Gemini users, Google ka apna example 'budget ko Excel mein export') se ghar ka monthly budget Excel sheet 2 minute mein: pehle 1 mahine ke kharche likho (kiraya, ration, bijli, recharge, petrol, bahar khana, shopping), browser mein gemini.google.com (phone Chrome bhi), exact prompt (salary 25,000 + kharche, zaroori/gair-zaroori alag, total + bachat), download/Drive; example: kharcha 21,100, bachat 3,900; asli trick (re-hook): usi chat mein '3 kharche kam' - bahar khana aadha = 1,250/mahina = 15,000/saal; har mahine compare; sach: AI jod galat kar sakta (calculator), account/password/Aadhaar mat daalo, nivesh salah nahi; part 2 kal subah: bachat goal",
+  "title": "Ghar ka budget sheet",
+  "hook": "Paisa kahan gaya? Tumhara budget, 2 minute, free",
+  "benefit": "Viewer free Gemini se 2 minute mein apne ghar ka monthly budget Excel sheet banayega jisme har kharcha, total aur bachat saaf dikhe, aur usi chat se 3 gair-zaroori kharche pakad ke har mahine paisa bacha payega (example: bahar khana aadha = ₹15,000/saal)",
+  "trend": "Evergreen (subah slot) - pichhle 72 ghante mein niche ka koi broad trend nahi mila; repo rate hike (RBI 4 Dec) ke baad ghar ke kharche/EMI ki baat chal rahi hai",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "ai_banao",
+  "cover": "Paisa [KAHAN] gaya?",
+  "cover_badge": "FREE AI BUDGET",
+  "cover_sub": "Kharche likho → sheet ready",
+  "seo_title": "Ghar Ka Budget Kaise Banaye Free AI Se - Excel Sheet 2 Min Mein",
+  "seo_desc": "Salary kahan khatam hoti hai? Free Gemini se ghar ka monthly budget Excel sheet 2 minute mein banao. Ready prompt, example hisaab aur 3 aam galtiyan Hindi mein.",
+  "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini/",
+    "https://www.androidcentral.com/apps-software/gemini-can-now-generate-google-docs-pdf-word",
+    "https://www.neoteo.com/en/what-geminis-file-editor-can-edit-on-web-and-mobile"
+  ],
+  "lines": [
+    {
+      "hi": "पैसा कहाँ गया? तुम्हारा बजट, दो मिनट में, फ़्री।",
+      "cap": "Paisa kahan gaya? [Budget] 2 min"
+    },
+    {
+      "hi": "सैलरी आई, और बीस दिन में ख़त्म?",
+      "cap": "Salary [20] din mein khatam?"
+    },
+    {
+      "hi": "आज फ़्री जेमिनी से, घर की बजट शीट बनाओ।",
+      "cap": "Free [Gemini] se budget sheet"
+    },
+    {
+      "hi": "जिसमें साफ़ दिखे, हर रुपया कहाँ जा रहा है।",
+      "cap": "Har [Rupya] kahan ja raha"
+    },
+    {
+      "hi": "स्टेप वन। पहले एक महीने के ख़र्चे, मोटा मोटा लिख लो।",
+      "cap": "Step 1: [Kharche] likho"
+    },
+    {
+      "hi": "किराया, राशन, बिजली, रिचार्ज, पेट्रोल।",
+      "cap": "Kiraya, bijli, [Ration]"
+    },
+    {
+      "hi": "और जो भूल जाते हो, बाहर का खाना, ऑनलाइन शॉपिंग।",
+      "cap": "Bahar khana, [Shopping] bhi"
+    },
+    {
+      "hi": "स्टेप टू। ब्राउज़र में जेमिनी डॉट गूगल डॉट कॉम खोलो।",
+      "cap": "Step 2: [gemini.google.com]"
+    },
+    {
+      "hi": "फ़ोन के क्रोम में भी चलेगा।",
+      "cap": "Phone ke [Chrome] mein bhi"
+    },
+    {
+      "hi": "स्टेप थ्री। अब ये प्रॉम्प्ट लिखो।",
+      "cap": "Step 3: ye [Prompt]"
+    },
+    {
+      "hi": "मेरी सैलरी पच्चीस हज़ार, नीचे मेरे ख़र्चे।",
+      "cap": "Salary [₹25,000] kharche ye"
+    },
+    {
+      "hi": "एक्सेल बजट शीट बनाओ, ज़रूरी और ग़ैर-ज़रूरी अलग।",
+      "cap": "[Excel] sheet, zaroori alag"
+    },
+    {
+      "hi": "नीचे टोटल, और महीने की बचत भी दिखाओ।",
+      "cap": "Total aur [Bachat] dikhao"
+    },
+    {
+      "hi": "जेमिनी फ़ाइल बना देगा, डाउनलोड करो या ड्राइव में रखो।",
+      "cap": "[Download] ya Drive"
+    },
+    {
+      "hi": "इस उदाहरण में, ख़र्चा इक्कीस हज़ार एक सौ, बचत उनतालीस सौ।",
+      "cap": "Bachat sirf [₹3,900]"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab"
+    },
+    {
+      "hi": "उसी चैट में पूछो, कौन से तीन ख़र्चे कम हो सकते हैं?",
+      "cap": "Poocho: kaunse [3] kam?"
+    },
+    {
+      "hi": "ज़रूरी चीज़ें मत काटो, बस ग़ैर-ज़रूरी देखो।",
+      "cap": "Sirf [Gair-zaroori] dekho"
+    },
+    {
+      "hi": "मान लो बाहर का खाना, पच्चीस सौ से आधा किया।",
+      "cap": "Bahar khana [Aadha]"
+    },
+    {
+      "hi": "तो हर महीने साढ़े बारह सौ, यानी साल में पंद्रह हज़ार बचे।",
+      "cap": "Saal mein [₹15,000] bache"
+    },
+    {
+      "hi": "और हर महीने, उसी चैट में नए नंबर डालो, पिछले से मिलाओ।",
+      "cap": "Har mahine [Milao]"
+    },
+    {
+      "hi": "अब सच भी सुनो।",
+      "cap": "Ab [Sach] suno"
+    },
+    {
+      "hi": "एआई जोड़ में ग़लती कर सकता है, टोटल कैलकुलेटर से मिलाओ।",
+      "cap": "Total [Calculator] se milao"
+    },
+    {
+      "hi": "बैंक अकाउंट नंबर, पासवर्ड, आधार, कभी मत डालो।",
+      "cap": "Account, [Aadhaar] mat daalo"
+    },
+    {
+      "hi": "ये हिसाब का तरीका है, निवेश की सलाह नहीं।",
+      "cap": "Hisaab hai, [Salah] nahi"
+    },
+    {
+      "hi": "पार्ट टू कल सुबह नौ बजे, इसी शीट से बचत का गोल।",
+      "cap": "Part 2: [Bachat] goal"
+    },
+    {
+      "hi": "तुम्हारा सबसे बड़ा ख़र्चा क्या है? कमेंट में बजट लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [BUDGET]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        3
+      ],
+      "card": "hero",
+      "params": {
+        "window": "gemini.google.com",
+        "title": "Ghar ka Budget",
+        "subtitle": "Free AI, 2 minute",
+        "badge": "BUDGET SHEET",
+        "stat_label": "Mahine ki bachat",
+        "stat_from": 0,
+        "stat_to": 3900,
+        "stat_style": "inr",
+        "stat_at": "l1",
+        "stat_chip": "Example",
+        "checklist_title": "Kaise",
+        "items": [
+          "01  Kharche likho",
+          "02  Gemini prompt",
+          "03  Excel ready"
+        ],
+        "check_at": "l2+0.2",
+        "phone": {
+          "title": "PAISA",
+          "subtitle": "KAHAN GAYA?",
+          "cta": "Sheet banao",
+          "line": "Salary ka hisaab"
+        }
+      }
+    },
+    {
+      "lines": [
+        4,
+        6
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "mahine ke kharche",
+        "heading": "Pehle ye likho",
+        "counter_fmt": "{n}/5 likha",
+        "items": [
+          {
+            "name": "Kiraya",
+            "from": "?",
+            "to": "₹7,000",
+            "flip_at": "l1+0.1"
+          },
+          {
+            "name": "Ration",
+            "from": "?",
+            "to": "₹5,000",
+            "flip_at": "l1+0.8"
+          },
+          {
+            "name": "Bijli",
+            "from": "?",
+            "to": "₹1,200",
+            "flip_at": "l1+1.5"
+          },
+          {
+            "name": "Petrol",
+            "from": "?",
+            "to": "₹2,000",
+            "flip_at": "l1+2.6"
+          },
+          {
+            "name": "Bahar khana",
+            "from": "?",
+            "to": "₹2,500",
+            "flip_at": "l2+0.8"
+          }
+        ],
+        "search": {
+          "text": "Online shopping bhi",
+          "at": "l2+1.8",
+          "tag": "Mat bhoolo"
+        }
+      }
+    },
+    {
+      "lines": [
+        7,
+        9
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Free Gemini",
+        "items": [
+          {
+            "title": "Browser kholo",
+            "sub": "gemini.google.com",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Phone pe Chrome",
+            "sub": "Laptop bhi chalega",
+            "at": "l1+0.2"
+          },
+          {
+            "title": "Prompt likho",
+            "sub": "Neeche wala",
+            "at": "l2+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        10,
+        13
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Budget prompt",
+        "window": "gemini.google.com",
+        "prompts": [
+          {
+            "text": "> Salary 25,000 + kharche",
+            "at": "l0"
+          },
+          {
+            "text": "> Excel budget sheet banao",
+            "at": "l1"
+          },
+          {
+            "text": "> Total + bachat dikhao",
+            "at": "l2"
+          }
+        ],
+        "results": [
+          {
+            "text": "budget.xlsx ready",
+            "at": "l3"
+          },
+          {
+            "text": "Download / Drive ✓",
+            "at": "l3+1.5"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Apne number daalo",
+            "sub": "Example nahi"
+          },
+          {
+            "chip": "✓",
+            "title": "Excel file",
+            "sub": "Download karo",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        14,
+        15
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Example · ₹25,000 salary",
+        "from": 0,
+        "to": 3900,
+        "style": "inr",
+        "sub": "mahine ki bachat (kharcha ₹21,100)",
+        "chips": [
+          "Zaroori",
+          "Gair-zaroori",
+          "Total"
+        ]
+      }
+    },
+    {
+      "lines": [
+        16,
+        20
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Usi chat mein poocho",
+        "contact": "Gemini",
+        "status": "budget sheet",
+        "phone": {
+          "title": "ASLI",
+          "subtitle": "TRICK",
+          "cta": "Poocho",
+          "line": "Usi chat mein"
+        },
+        "messages": [
+          {
+            "text": "Kaunse 3 kharche kam ho sakte?",
+            "mine": true,
+            "at": "l0+0.3"
+          },
+          {
+            "text": "Zaroori mat kaato",
+            "mine": false,
+            "at": "l1"
+          },
+          {
+            "text": "Bahar khana: aadha karo",
+            "mine": false,
+            "at": "l2"
+          },
+          {
+            "text": "₹1,250/mahina bachega",
+            "mine": false,
+            "at": "l3"
+          }
+        ],
+        "stamp": "₹15,000/saal ✓",
+        "stamp_at": "l3+1.5"
+      }
+    },
+    {
+      "lines": [
+        21,
+        24
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "AI ka total",
+            "sub": "Calculator se milao"
+          },
+          {
+            "title": "Account / Aadhaar",
+            "sub": "Kabhi mat daalo"
+          },
+          {
+            "title": "Nivesh salah",
+            "sub": "Ye nahi hai"
+          }
+        ],
+        "final": {
+          "title": "Sirf hisaab",
+          "sub": "Faisla tumhara",
+          "bar_label": "Safe",
+          "at": "l3+0.3"
+        }
+      }
+    },
+    {
+      "lines": [
+        25,
+        27
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "BUDGET",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo BUDGET",
+        "dm_sub": "Part 2 kal subah 9 baje"
+      }
+    }
+  ],
+  "caption": "Paisa kahan gaya? Free Gemini AI se ghar ka monthly budget Excel sheet 2 minute mein banao.\nGhar ka budget kaise banaye, salary ka hisaab, budget sheet Hindi mein.\n\nStep 1: ek mahine ke kharche likho - kiraya, ration, bijli, recharge, petrol, bahar khana, online shopping.\nStep 2: browser mein gemini.google.com kholo (phone ke Chrome mein bhi).\nStep 3: prompt: \"Meri salary ₹25,000, neeche mere kharche. Excel budget sheet banao, zaroori aur gair-zaroori alag, neeche total aur mahine ki bachat.\"\nGemini file bana deta hai - download karo ya Drive mein rakho.\n\nAsli trick: usi chat mein poocho \"kaunse 3 kharche kam ho sakte hain, zaroori cheez mat kaato\".\nExample: bahar khana ₹2,500 se aadha = ₹1,250/mahina = ₹15,000/saal.\n\nSach: AI jod mein galti kar sakta hai, total calculator se milao. Bank account number, password, Aadhaar kabhi mat daalo. Ye hisaab ka tarika hai, nivesh salah nahi.\n\nPart 2 kal subah 9 baje: isi sheet se bachat goal.\nTumhara sabse bada kharcha kya hai? Comment mein BUDGET likho, sabko reply karunga.\n\n#budget #geminiai #aitools #aitoolsforfree #chatgpthindi",
+  "article": "Mahine ki pehli tareekh ko salary aati hai aur 20 tareekh tak khatam. Ye kahani lagbhag har ghar ki hai. Problem ye nahi ki kamai kam hai, problem ye hai ki hume pata hi nahi chalta paisa kahan ja raha hai. Is guide mein seekho ki free Google Gemini se 2 minute mein ghar ka monthly budget Excel sheet kaise banaye, jisme har kharcha, total aur bachat saaf dikhe.\n\n## Ye kiske kaam ka hai\n\nNaukri wale, ghar chalane wale, student jo hostel ka kharcha sambhalte hain, ya koi bhi jo har mahine sochta hai \"paisa gaya kahan\". Excel aana zaroori nahi. Tumhe sirf apne kharche likhne hain, baaki table Gemini banata hai.\n\n## Zaroori cheezein\n\n1. Ek Google account (Gmail wala) aur internet.\n2. Phone ya laptop ka browser (Chrome theek hai).\n3. Ek mahine ke kharche, mota-mota bhi chalega: kiraya, ration, bijli, gas, phone recharge, petrol/kiraya-bhada, school fees, EMI, bahar ka khana, online shopping.\n\nGoogle ke official blog ke hisaab se Gemini app ab chat se seedha files bana sakta hai - Google Sheets, Excel (.xlsx), PDF, Word aur CSV. Google ne khud iska example diya hai: budget ko Excel file mein export karna. Ye feature sabhi Gemini users ke liye hai. Sheets aur Excel jaisi files ka kaam web (browser) par sabse aasaan hai, isliye app ki jagah browser mein gemini.google.com kholo.\n\n## Step-by-step\n\n1. Pehle ek kagaz ya notes app mein pichhle mahine ke saare kharche likho. Jo yaad na ho, UPI app ki history ya bank SMS dekh lo, par wo screenshot AI ko mat bhejo.\n2. Browser mein gemini.google.com kholo aur apne Google account se login karo.\n3. Neeche wala prompt copy karo, apne number bharo aur bhejo.\n4. Gemini ek table aur file banayega. File ko download karo ya Drive mein save karo.\n5. Total ko ek baar calculator se milao.\n6. Usi chat mein poocho ki kaunse kharche kam ho sakte hain.\n\n## Copy karne layak prompt\n\n\"Meri mahine ki salary ₹____ hai. Mere kharche: kiraya ₹____, ration ₹____, bijli ₹____, recharge ₹____, petrol ₹____, bahar khana ₹____, online shopping ₹____, baaki ₹____. Ek Excel budget sheet banao: har kharcha ek line mein, ek column zaroori ya gair-zaroori ka, neeche total kharcha aur mahine ki bachat. Aasaan Hindi mein samjhao.\"\n\nDusra prompt (usi chat mein): \"Is budget mein kaunse 3 gair-zaroori kharche kam ho sakte hain? Zaroori cheezein mat kaato. Har ek se mahine aur saal ki bachat batao.\"\n\n## Ek example\n\nMaan lo salary ₹25,000 hai aur kharche hain: kiraya ₹7,000, ration ₹5,000, bijli ₹1,200, recharge ₹400, petrol ₹2,000, bahar khana ₹2,500, baaki ₹3,000. Total kharcha ₹21,100 aur bachat sirf ₹3,900. Agar bahar ka khana ₹2,500 se aadha kar do, to har mahine ₹1,250 aur saal mein ₹15,000 bachenge. Ye sirf example hai, tumhare number alag honge.\n\n## 3 aam galtiyan\n\n1. Chhote kharche bhool jaana. Chai, snacks, OTT, delivery charge - yahi milke hazaron ban jaate hain.\n2. AI ka total bina check kiye maan lena. AI jod mein galti kar sakta hai. Calculator se ek baar zaroor milao.\n3. Private jaankari daal dena. Bank account number, card number, password, OTP ya Aadhaar number kabhi kisi AI chat mein mat likho. Budget ke liye sirf rakam kaafi hai.\n\n## FAQ\n\n**Kya Gemini se budget sheet banana free hai?**\nHaan, file banane ka feature Google ke hisaab se sabhi Gemini users ke liye hai. Free account par use ki limit ho sakti hai.\n\n**Phone par Excel file ban jaayegi?**\nSheets/Excel jaisi files ke liye browser mein gemini.google.com kholo. Phone ke Chrome mein bhi khul jaata hai. App mein sab formats ka editing abhi nahi milta.\n\n**Har mahine nayi sheet banani padegi?**\nNahi. Usi chat mein agle mahine ke number daalo aur bolo \"pichhle mahine se compare karke table do\". Isse pata chalega kharcha badha ya ghata.\n\n## Sach bhi jaano\n\nYe guide sirf hisaab rakhne ka tarika hai, nivesh ya financial salah nahi. AI se bani sheet mein galti ho sakti hai, isliye number khud check karo. Bachat kitni hogi ye tumhare kharche aur faislon par depend karta hai, koi guarantee nahi."
+}

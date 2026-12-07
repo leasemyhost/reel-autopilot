@@ -255,5 +255,12 @@
     "topic": "RBI repo rate hike 4 Dec 2026 (5.5% se 6%, 50 bps; BoB/PNB/BOI/Indian Bank/IOB ne repo-linked rate 0.5% badhaye, 4-5 Dec): ₹50L 20 saal 8.5%->9% example - EMI ~₹1,595 zyada (~₹3.8L byaaj) ya tenure ~27 mahine lamba (~₹11.8L byaaj, Business Standard/Anand Rathi); apna hisaab: baaki loan + naya rate + bache mahine (RBI: har timahi statement), free ChatGPT/Gemini se EMI + byaaj table, bank calculator se milao; asli baat (re-hook): RBI 18 Aug 2023 circular - reset pe EMI badhao/tenure/dono chuno, fixed rate option (bank policy, charge), prepayment kabhi bhi; sach: example hai, salah nahi, 'EMI kam karwa denge' call pe OTP nahi; part 2 kal: bank ko application free AI se",
     "pillar": "tech_news",
     "hook": "Repo rate badha: ₹1,600 EMI ya ₹11 lakh byaaj?"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "morning",
+    "topic": "Free Gemini (gemini.google.com, file generation - sabhi Gemini users, Google ka apna example 'budget ko Excel mein export') se ghar ka monthly budget Excel sheet 2 minute mein: pehle 1 mahine ke kharche likho (kiraya, ration, bijli, recharge, petrol, bahar khana, shopping), browser mein gemini.google.com (phone Chrome bhi), exact prompt (salary 25,000 + kharche, zaroori/gair-zaroori alag, total + bachat), download/Drive; example: kharcha 21,100, bachat 3,900; asli trick (re-hook): usi chat mein '3 kharche kam' - bahar khana aadha = 1,250/mahina = 15,000/saal; har mahine compare; sach: AI jod galat kar sakta (calculator), account/password/Aadhaar mat daalo, nivesh salah nahi; part 2 kal subah: bachat goal",
+    "pillar": "ai_banao",
+    "hook": "Paisa kahan gaya? Tumhara budget, 2 minute, free"
   }
 ]
