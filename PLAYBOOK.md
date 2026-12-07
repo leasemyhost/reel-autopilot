@@ -56,6 +56,12 @@ Goal: roz 3 reels (har reel 1-2 min) (subah 9, dopahar 1, shaam 7 IST) - views a
    - **Bade, bold text**: card text chhota aur kam (har item 3-4 shabd). Choti detail card mein mat thoonso.
    - **Aakhri line hamesha** (voice mein): "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।"
      Ye `tools/spec_rules.py` khud jod deta hai - CTA line iske theek pehle rakho, follow ko do baar mat bulwao.
+   - **FOLLOW KI WAJAH (har reel, Jayant 7 Dec - har reel pe followers chahiye):**
+     - Open loop: reel ke beech/aakhir mein agla hissa ka vaada jo sach mein aayega - "iska part 2 (asli prompt / 2nd
+       tarika) kal 7 baje" - aur `data/series.json` mein likho taaki agla run use banaye. Hafte mein 2-3 series.
+     - Profile visit trigger: "aise 50+ free AI tricks profile pe hain" (sirf tab jab sach ho).
+     - Follow line mein specific fayda: "roz ek AI trick jo tumhara time/paisa bachaye" - generic "follow karo" nahi.
+     - Comment trigger: ek seedha sawaal ("tum kis kaam ke liye use karoge? comment karo") - comments reach badhate hain.
    - **Aakhir mein saaf CTA**: comment keyword, jaise `Comment mein "REEL" likho` + Follow. Agar
      `data/dm_automation.json` `"enabled": false` hai to DM/link ka vaada mat karo - bolo "agla part isi pe banega"
      ya "comment karo, sabko reply karunga" (Jayant khud reply karte hain).
