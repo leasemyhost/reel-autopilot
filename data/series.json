@@ -1,4 +1,13 @@
 {
   "note": "open series - agla part kab aur kya. Script run pehle yahan dekhe; jo due hai wahi banaye.",
-  "open": []
+  "open": [
+    {
+      "from": "2026-12-07-evening",
+      "due": "2026-12-08 evening",
+      "part": 2,
+      "title": "EMI part 2: bank ko application/email free AI se",
+      "angle": "Repo rate hike (RBI 4 Dec 2026) ke baad free ChatGPT/Gemini se bank ko application: loan account, chuna hua option (EMI badhao / tenure / fixed rate switch ka charge poocho / prepayment), RBI 18 Aug 2023 circular ka zikr; sach: final faisla bank se, account number reel/AI mein mat daalo",
+      "promised_in": "reel line: 'पार्ट टू कल शाम सात बजे, बैंक को एप्लीकेशन, फ़्री एआई से'"
+    }
+  ]
 }
