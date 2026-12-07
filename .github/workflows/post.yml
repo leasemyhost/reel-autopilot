@@ -86,7 +86,9 @@ jobs:
           done
       - name: Guides site update (ManyChat DM link)
         if: always()
-        run: python3 tools/make_guides.py || true
+        run: |
+          pip install -q pillow numpy fonttools 2>/dev/null || true
+          python3 tools/make_guides.py || true
       - name: Insights
         if: always()
         run: cd tools && python3 insights.py || true

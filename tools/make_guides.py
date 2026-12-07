@@ -1,22 +1,190 @@
-"""Build the public guides site (GitHub Pages, /docs) from posted reels.
-ManyChat auto-DM sends this link when someone comments the keyword. Newest reel first."""
+"""Build the public guides site (GitHub Pages /docs -> https://guide.jayantkeguides.in).
+ManyChat auto-DM sends this link. Newest reel first. Each reel gets a page with its thumbnail,
+step cards, a copyable prompt box and a follow CTA.
+
+python3 tools/make_guides.py            # pages + missing thumbnails
+python3 tools/make_guides.py --no-img   # pages only
+"""
 import html
 import json
+import re
+import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs"
-CSS = """body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0d0e13;color:#f2f0ec}
-.wrap{max-width:680px;margin:0 auto;padding:24px 18px 60px}h1{font-size:26px;margin:8px 0 4px}
-.sub{color:#a9a8b3;margin:0 0 22px}.card{background:#181a22;border:1px solid #262936;border-radius:16px;padding:18px;margin:14px 0}
-.card h2{font-size:19px;margin:0 0 6px}.date{color:#8d8c97;font-size:13px}pre{white-space:pre-wrap;font:15px/1.6 inherit;margin:10px 0 0}
-a{color:#f28a60}.btn{display:inline-block;margin-top:10px;background:#d9622b;color:#fff;padding:9px 14px;border-radius:10px;text-decoration:none;font-weight:600}
-.top{background:linear-gradient(135deg,#2a1d47,#0d0e13);border-radius:18px;padding:18px;margin-bottom:8px}"""
+IG = "https://www.instagram.com/jayantkeguidess/"
+HANDLE = "@jayantkeguidess"
+PILLARS = {
+    "ai_banao": "AI se banao", "ai_kamai": "Kamai", "free_tools": "Free AI tools",
+    "chatgpt_claude_tricks": "AI tricks", "tricks": "AI tricks", "news": "AI news", "ai_news": "AI news",
+}
+
+CSS = r"""
+:root{--bg:#09090f;--card:#14141f;--line:#26263a;--txt:#f4f2ee;--mute:#9d9bab;--or:#ff7a3d;--pk:#ff3d7f;--vi:#7b5cff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--txt);background:var(--bg);
+ background-image:radial-gradient(900px 500px at 85% -10%,rgba(255,122,61,.22),transparent 60%),
+ radial-gradient(700px 500px at -10% 20%,rgba(123,92,255,.25),transparent 60%);background-attachment:fixed;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:760px;margin:0 auto;padding:22px 16px 120px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px}
+.logo{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-weight:800;
+ background:linear-gradient(135deg,var(--or),var(--pk));box-shadow:0 6px 20px rgba(255,61,127,.35)}
+.hero{margin:26px 0 18px}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px;
+ background:rgba(255,122,61,.12);color:#ffb08a;border:1px solid rgba(255,122,61,.3)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.08;margin:14px 0 10px;font-weight:800;letter-spacing:-.5px}
+.grad{background:linear-gradient(90deg,var(--or),var(--pk) 60%,#c56bff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mute);font-size:16px;line-height:1.6;margin:0 0 18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:15px;padding:13px 20px;border-radius:14px;
+ background:linear-gradient(135deg,var(--or),var(--pk));color:#fff;box-shadow:0 10px 26px rgba(255,61,127,.32);border:0;cursor:pointer}
+.btn.ghost{background:rgba(255,255,255,.06);box-shadow:none;border:1px solid var(--line)}
+.stats{display:flex;gap:10px;margin:18px 0 6px;flex-wrap:wrap}
+.stat{flex:1;min-width:96px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+.stat b{display:block;font-size:22px}.stat span{color:var(--mute);font-size:12px}
+.search{position:relative;margin:22px 0 12px}
+.search input{width:100%;padding:15px 16px 15px 46px;border-radius:16px;border:1px solid var(--line);background:#11111a;color:var(--txt);font:inherit;font-size:15px;outline:none}
+.search input:focus{border-color:var(--or)}
+.search svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);opacity:.6}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:8px;scrollbar-width:none}
+.chip{white-space:nowrap;font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:#11111a;color:var(--mute);cursor:pointer}
+.chip.on{color:#fff;border-color:transparent;background:linear-gradient(135deg,var(--or),var(--pk))}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:640px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-3px);border-color:rgba(255,122,61,.5)}
+.thumb{aspect-ratio:3/4;background:#1b1b2a center/cover no-repeat;position:relative}
+.thumb .new{position:absolute;top:8px;left:8px;font-size:10px;font-weight:800;padding:4px 8px;border-radius:8px;background:var(--pk)}
+.cbody{padding:10px 12px 12px}
+.ctag{font-size:11px;color:#ffb08a;font-weight:600}
+.ctitle{font-size:14px;font-weight:700;line-height:1.3;margin-top:4px}
+.empty{color:var(--mute);text-align:center;padding:30px;display:none}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+ background:rgba(9,9,15,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);z-index:9}
+.bar .in{max-width:760px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.bar .t{flex:1;font-size:13px;line-height:1.35}.bar .t b{display:block;font-size:14px}
+.back{display:inline-flex;gap:6px;align-items:center;color:var(--mute);font-size:14px;margin:6px 0 14px}
+.dhero{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;margin-bottom:18px}
+@media(min-width:560px){.dhero{grid-template-columns:170px 1fr}}
+.dimg{width:100%;aspect-ratio:3/4;border-radius:16px;background:#1b1b2a center/cover no-repeat;border:1px solid var(--line)}
+.dhero h1{font-size:clamp(22px,5.5vw,32px);margin:8px 0}
+.meta{color:var(--mute);font-size:13px}
+.sec{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 16px;margin:12px 0}
+.sec h3{margin:0 0 8px;font-size:15px;display:flex;gap:8px;align-items:center}
+.sec p{margin:0;color:#dedbe6;line-height:1.7;font-size:15px}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:12px 12px 12px 52px;margin:8px 0;background:#1a1a28;border:1px solid var(--line);border-radius:14px;line-height:1.55;font-size:15px}
+.steps li:before{content:counter(s);position:absolute;left:12px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:9px;
+ display:grid;place-items:center;font-weight:800;font-size:13px;background:linear-gradient(135deg,var(--or),var(--pk))}
+.prompt{position:relative;background:#0f0f18;border:1px dashed rgba(255,122,61,.55);border-radius:16px;padding:16px 16px 56px;margin:12px 0;
+ font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;line-height:1.65;white-space:pre-wrap;color:#ffe2d3}
+.prompt .lbl{display:block;font-family:'Poppins',sans-serif;font-size:12px;font-weight:700;color:#ffb08a;margin-bottom:8px;letter-spacing:.4px}
+.copy{position:absolute;right:12px;bottom:12px;font:600 13px 'Poppins',sans-serif;padding:9px 14px;border-radius:10px;border:0;cursor:pointer;color:#fff;
+ background:linear-gradient(135deg,var(--or),var(--pk))}
+.warn{background:rgba(255,196,61,.08);border-color:rgba(255,196,61,.35)}
+.warn h3{color:#ffd37a}
+.more h3{margin-top:26px}
+.foot{color:var(--mute);font-size:12px;text-align:center;margin-top:34px}
+"""
+
+FONT = '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">'
+SEARCH_SVG = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'
+IG_SVG = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg>'
 
 
-def page(title, body):
-    return (f'<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<title>{html.escape(title)}</title><style>{CSS}</style></head><body><div class="wrap">{body}</div></body></html>')
+def bar():
+    return (f'<div class="bar"><div class="in"><div class="t"><b>Roz ek FREE AI trick 🔥</b>Hindi mein, seedha kaam ki baat</div>'
+            f'<a class="btn" href="{IG}">{IG_SVG} Follow</a></div></div>')
+
+
+def page(title, body, desc="Har reel ka step-by-step guide - FREE AI tricks, Hindi mein."):
+    return (f'<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
+            f'<title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}"><meta name="theme-color" content="#09090f">'
+            f'<meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}">'
+            f'{FONT}<style>{CSS}</style></head><body><div class="wrap">{body}<div class="foot">© Jayant Ke Guides · {HANDLE}</div></div>{bar()}</body></html>')
+
+
+def parse_caption(cap):
+    """caption -> intro, blocks [(kind, data)]: para | steps | prompt | warn"""
+    lines = [l for l in cap.splitlines() if not l.strip().startswith("#")]
+    paras = [p.strip() for p in "\n".join(lines).split("\n\n") if p.strip()]
+    blocks, intro = [], ""
+    for i, p in enumerate(paras):
+        low = p.lower()
+        if re.search(r"comment (mein|karo)|dm (mein|karo)|likho,? (sabko|main)|follow karo", low) and len(p) < 160:
+            continue  # reel CTA - site has its own
+        if i == 0:
+            intro = p
+            continue
+        q = re.search(r'["“](.{25,}?)["”]', p, re.S)
+        if q and ("prompt" in low or len(q.group(1)) > 60):
+            before = p[:q.start()].strip().rstrip(":")
+            if before:
+                blocks.append(("para", before))
+            blocks.append(("prompt", q.group(1).strip()))
+            after = p[q.end():].strip()
+            if after:
+                blocks.append(("para", after))
+            continue
+        rows = p.splitlines()
+        items = [re.sub(r"^\s*(\d+[.)]|[-•])\s*", "", r).strip() for r in rows if re.match(r"^\s*(\d+[.)]|[-•])\s+", r)]
+        if len(items) >= 2:
+            head = "\n".join(r for r in rows if not re.match(r"^\s*(\d+[.)]|[-•])\s+", r)).strip().rstrip(":")
+            blocks.append(("steps", (head, items)))
+            continue
+        if low.startswith(("sach", "dhyan", "note", "zaroori", "warning")):
+            blocks.append(("warn", p.split(":", 1)[1].strip() if ":" in p[:12] else p))
+            continue
+        blocks.append(("para", p))
+    return intro, blocks
+
+
+def render_blocks(blocks):
+    out, n = [], 0
+    for kind, data in blocks:
+        if kind == "para":
+            n += 1
+            out.append(f'<div class="sec"><p>{html.escape(data).replace(chr(10), "<br>")}</p></div>')
+        elif kind == "steps":
+            head, items = data
+            lis = "".join(f"<li>{html.escape(x)}</li>" for x in items)
+            out.append(f'<div class="sec"><h3>✅ {html.escape(head or "Steps")}</h3><ol class="steps">{lis}</ol></div>')
+        elif kind == "prompt":
+            out.append(f'<div class="prompt"><span class="lbl">📋 PROMPT - copy karke paste karo</span><span class="ptxt">{html.escape(data)}</span>'
+                       '<button class="copy" onclick="cp(this)">Copy prompt</button></div>')
+        elif kind == "warn":
+            out.append(f'<div class="sec warn"><h3>⚠️ Sach baat</h3><p>{html.escape(data)}</p></div>')
+    return "".join(out)
+
+
+COPY_JS = """<script>function cp(b){const t=b.parentNode.querySelector('.ptxt').innerText;
+(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{b.textContent='Copied ✓'},()=>{
+const r=document.createRange();r.selectNodeContents(b.parentNode.querySelector('.ptxt'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Select ho gaya - copy karo'});
+setTimeout(()=>b.textContent='Copy prompt',2500)}</script>"""
+
+LIST_JS = """<script>const q=document.getElementById('q'),cs=[...document.querySelectorAll('.chip')],cards=[...document.querySelectorAll('.card')];let cat='all';
+function f(){const s=q.value.toLowerCase().trim();let n=0;cards.forEach(c=>{const ok=(cat==='all'||c.dataset.cat===cat)&&(!s||c.dataset.k.includes(s));c.style.display=ok?'':'none';n+=ok});
+document.querySelector('.empty').style.display=n?'none':'block'}
+q.addEventListener('input',f);cs.forEach(c=>c.onclick=()=>{cs.forEach(x=>x.classList.remove('on'));c.classList.add('on');cat=c.dataset.c;f()});</script>"""
+
+
+def thumbnails(items):
+    img = OUT / "img"
+    img.mkdir(exist_ok=True)
+    for it in items:
+        dst = img / f"{it['id']}.jpg"
+        if dst.exists():
+            continue
+        tmp = Path(f"/tmp/cover-{it['id']}.jpg")
+        r = subprocess.run([sys.executable, str(ROOT / "tools/build_reel.py"), str(it["spec_path"]), f"/tmp/cv-{it['id']}",
+                            "--cover-only", str(tmp)], capture_output=True, text=True)
+        if r.returncode == 0 and tmp.exists():
+            from PIL import Image
+            im = Image.open(tmp).convert("RGB")
+            im = im.crop((0, 120, 1080, 1560)).resize((540, 720))   # 3:4 like IG grid
+            im.save(dst, quality=78, optimize=True)
 
 
 def main():
@@ -29,22 +197,56 @@ def main():
             continue
         if not meta.get("permalink"):
             continue
-        cap = spec.get("caption", "")
-        cap = "\n".join(l for l in cap.splitlines() if not l.strip().startswith("#")).strip()
-        items.append((d.name, spec.get("title") or d.name, cap, meta["permalink"]))
+        items.append({"id": d.name, "title": spec.get("title") or d.name, "caption": spec.get("caption", ""),
+                      "link": meta["permalink"], "pillar": PILLARS.get(spec.get("pillar", ""), "AI tricks"),
+                      "badge": spec.get("cover_badge", ""), "spec_path": d / "spec.json"})
     OUT.mkdir(exist_ok=True)
     (OUT / "r").mkdir(exist_ok=True)
+    if "--no-img" not in sys.argv:
+        try:
+            thumbnails(items)
+        except Exception as e:
+            print("thumbnails skipped:", e)
+
+    def img_url(it, pre=""):
+        return f"{pre}img/{it['id']}.jpg" if (OUT / "img" / f"{it['id']}.jpg").exists() else ""
+
     cards = []
-    for rid, title, cap, link in items[:60]:
-        body = (f'<p><a href="../">← Saare guides</a></p><div class="card"><h2>{html.escape(title)}</h2>'
-                f'<div class="date">{rid[:10]}</div><pre>{html.escape(cap)}</pre>'
-                f'<a class="btn" href="{link}">Reel dekho</a></div>'
-                '<p class="sub">Roz aisi AI tricks: Instagram <a href="https://www.instagram.com/jayantkeguidess/">@jayantkeguidess</a> follow karo.</p>')
-        (OUT / "r" / f"{rid}.html").write_text(page(title, body), encoding="utf-8")
-        cards.append(f'<div class="card"><div class="date">{rid[:10]}</div><h2><a href="r/{rid}.html">{html.escape(title)}</a></h2></div>')
-    top = ('<div class="top"><h1>Jayant Ke Guides - AI Tricks</h1><p class="sub">Har reel ka poora step-by-step guide. '
-           'Sabse naya upar.</p><a class="btn" href="https://www.instagram.com/jayantkeguidess/">Instagram pe follow karo</a></div>')
-    (OUT / "index.html").write_text(page("Jayant Ke Guides - AI Tricks", top + "".join(cards)), encoding="utf-8")
+    for i, it in enumerate(items[:90]):
+        intro, blocks = parse_caption(it["caption"])
+        more = "".join(
+            f'<a class="card" href="{o["id"]}.html"><div class="thumb" style="background-image:url(\'{img_url(o, "../")}\')"></div>'
+            f'<div class="cbody"><div class="ctag">{html.escape(o["pillar"])}</div><div class="ctitle">{html.escape(o["title"])}</div></div></a>'
+            for o in [x for x in items if x["id"] != it["id"]][:4])
+        body = (f'<a class="back" href="../">← Saare guides</a>'
+                f'<div class="dhero"><div class="dimg" style="background-image:url(\'{img_url(it, "../")}\')"></div><div>'
+                f'<span class="pill">{html.escape(it["badge"] or it["pillar"])}</span><h1>{html.escape(it["title"])}</h1>'
+                f'<div class="meta">{it["id"][:10]} · {html.escape(it["pillar"])}</div></div></div>'
+                + (f'<p class="lead">{html.escape(intro)}</p>' if intro else "")
+                + render_blocks(blocks)
+                + f'<div style="display:flex;gap:10px;flex-wrap:wrap;margin:18px 0"><a class="btn" href="{it["link"]}">▶ Reel dekho</a>'
+                  f'<a class="btn ghost" href="{IG}">{IG_SVG} Aur tricks</a></div>'
+                + f'<div class="more"><h3>Ye bhi dekho 👇</h3><div class="grid">{more}</div></div>' + COPY_JS)
+        (OUT / "r" / f"{it['id']}.html").write_text(page(it["title"] + " - Jayant Ke Guides", body, intro[:150] or None or "AI guide"), encoding="utf-8")
+        key = (it["title"] + " " + it["pillar"] + " " + intro).lower()
+        cards.append(f'<a class="card" data-cat="{html.escape(it["pillar"])}" data-k="{html.escape(key)}" href="r/{it["id"]}.html">'
+                     f'<div class="thumb" style="background-image:url(\'{img_url(it)}\')">{"<span class=new>NEW</span>" if i < 3 else ""}</div>'
+                     f'<div class="cbody"><div class="ctag">{html.escape(it["pillar"])} · {it["id"][5:10]}</div>'
+                     f'<div class="ctitle">{html.escape(it["title"])}</div></div></a>')
+    cats = sorted({it["pillar"] for it in items})
+    chips = '<button class="chip on" data-c="all">Sab</button>' + "".join(
+        f'<button class="chip" data-c="{html.escape(c)}">{html.escape(c)}</button>' for c in cats)
+    top = (f'<div class="brand"><div class="logo">J</div>Jayant Ke Guides</div>'
+           f'<div class="hero"><span class="pill">🔥 Roz naya · 100% Hindi</span>'
+           f'<h1>FREE AI tricks jo <span class="grad">time aur paisa</span> bachaye</h1>'
+           f'<p class="lead">Har Instagram reel ka poora step-by-step guide - prompt copy karo, kaam ho gaya.</p>'
+           f'<a class="btn" href="{IG}">{IG_SVG} Instagram pe follow karo</a>'
+           f'<div class="stats"><div class="stat"><b>{len(items)}+</b><span>Guides</span></div>'
+           f'<div class="stat"><b>₹0</b><span>Sab free tools</span></div><div class="stat"><b>Roz</b><span>Naya trick</span></div></div></div>'
+           f'<div class="search">{SEARCH_SVG}<input id="q" placeholder="Search karo: resume, PPT, website..."></div>'
+           f'<div class="chips">{chips}</div><div class="grid">{"".join(cards)}</div>'
+           f'<div class="empty">Kuch nahi mila 🤔 doosra word try karo</div>' + LIST_JS)
+    (OUT / "index.html").write_text(page("Jayant Ke Guides - FREE AI Tricks Hindi mein", top), encoding="utf-8")
     (OUT / ".nojekyll").write_text("")
     (OUT / "CNAME").write_text("guide.jayantkeguides.in\n")  # custom domain (Cloudflare CNAME -> leasemyhost.github.io)
     print("guides:", len(items))
