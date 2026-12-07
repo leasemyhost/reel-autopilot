@@ -84,6 +84,9 @@ jobs:
           for a in $(gh release view youtube -R ${{ github.repository }} --json assets --jq '.assets[].name' 2>/dev/null); do
             [[ "${a:0:10}" < "$OLD" ]] && gh release delete-asset youtube "$a" -R ${{ github.repository }} -y || true
           done
+      - name: Guides site update (ManyChat DM link)
+        if: always()
+        run: python3 tools/make_guides.py || true
       - name: Insights
         if: always()
         run: cd tools && python3 insights.py || true
@@ -92,6 +95,6 @@ jobs:
         run: |
           git config user.name "reel-autopilot"
           git config user.email "reel-autopilot@users.noreply.github.com"
-          git add -A specs posted data
+          git add -A specs posted data docs
           git commit -m "post: ${{ steps.slot.outputs.slot }} $(date -u +%F)" || exit 0
           git pull --rebase && git push
