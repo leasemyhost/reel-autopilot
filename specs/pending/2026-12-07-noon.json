@@ -1,0 +1,366 @@
+{
+  "id": "2026-12-07-noon",
+  "topic": "Google Fake Call Detection India mein (Google blog 1 Dec 2026: 'expanding to India this month', Android 12+, 10 lakh+ suspected fake calls flagged): saved contact ke number se spoofed call pe warning; kaam karta jab dono phone pe Phone by Google + Google Messages RCS ON (Help Net Security, MakeUseOf); asli trick: mummy-papa ka phone bhi set karo, iPhone/doosra dialer = no warning; aadat: paise maange to kaato + saved number pe khud call; thagi pe 1930 / cybercrime.gov.in; sach: dheere rollout, guarantee nahi",
+  "title": "Papa ke number se fake call",
+  "hook": "Papa ke number se fake call? 3 settings abhi",
+  "benefit": "Viewer apne aur mummy-papa ke Android phone mein 3 settings (Android 12+, Phone by Google default, Messages RCS ON) check karke Google ki fake call warning pa sakega, aur 'paise maange to kaato, khud wapas call karo, 1930' wali aadat se apne parivaar ke paise thagi se bacha payega",
+  "trend": "Google fake call detection + Messages scam detection India rollout - Google blog 1 Dec 2026, Outlook Money 3 Dec, Asia Daily 4 Dec",
+  "handle": "Jayant Ke Guides",
+  "slot": "noon",
+  "pillar": "tech_news",
+  "cover": "Papa ka [FAKE] call",
+  "cover_badge": "SCAM ALERT",
+  "cover_sub": "3 settings, aaj hi",
+  "sources": [
+    "https://blog.google/security/new-android-security-features-dec-2026/",
+    "https://www.outlookmoney.com/news/google-adds-new-android-security-features-in-india-what-users-should-know",
+    "https://www.helpnetsecurity.com/2026/06/03/android-fake-call-detection-feature/",
+    "https://www.makeuseof.com/android-fake-call-detection-how-it-works/",
+    "https://asiadaily.org/news/22125/"
+  ],
+  "lines": [
+    {
+      "hi": "पापा के नंबर से फ़ेक कॉल? तीन सेटिंग्स अभी।",
+      "cap": "Papa ke number se [Fake] call?"
+    },
+    {
+      "hi": "स्क्रीन पे नाम पापा का, पर बोल रहा कोई और।",
+      "cap": "Naam papa ka, banda [Koi] aur"
+    },
+    {
+      "hi": "ठग नंबर नकली दिखा सकते हैं, इसे स्पूफ़िंग कहते हैं।",
+      "cap": "Nakli number = [Spoofing]"
+    },
+    {
+      "hi": "अब गूगल इसे पकड़ने वाला फ़ीचर, भारत में ला रहा है।",
+      "cap": "Google ka [Feature] ab India mein"
+    },
+    {
+      "hi": "नाम है फ़ेक कॉल डिटेक्शन, गूगल ने एक दिसंबर को बताया।",
+      "cap": "[Fake] Call Detection, 1 Dec"
+    },
+    {
+      "hi": "कॉन्टैक्ट का फ़ोन चुपचाप पक्का करता है, कि कॉल उसी से है।",
+      "cap": "Contact ka phone [Confirm] karta"
+    },
+    {
+      "hi": "पक्का नहीं हुआ, तो स्क्रीन पे वॉर्निंग, कॉल काट दो।",
+      "cap": "Confirm nahi = [Warning]"
+    },
+    {
+      "hi": "गूगल के मुताबिक, दस लाख से ज़्यादा फ़ेक कॉल पकड़ी जा चुकी हैं।",
+      "cap": "[10] lakh+ fake call pakdi"
+    },
+    {
+      "hi": "पर ये तभी चलेगा, जब तीन चीज़ें सही हों।",
+      "cap": "Par [3] cheezein zaroori"
+    },
+    {
+      "hi": "पहली, एंड्रॉयड बारह या उससे नया फ़ोन।",
+      "cap": "Android [12] ya naya"
+    },
+    {
+      "hi": "दूसरी, फ़ोन बाय गूगल ऐप, कॉल का डिफ़ॉल्ट ऐप हो।",
+      "cap": "Phone by Google [Default]"
+    },
+    {
+      "hi": "तीसरी, गूगल मैसेजेस में, आरसीएस चैट्स ऑन।",
+      "cap": "Google Messages: [RCS] ON"
+    },
+    {
+      "hi": "मैसेजेस खोलो, प्रोफ़ाइल, सेटिंग्स, आरसीएस चैट्स, ऑन।",
+      "cap": "Profile > Settings > [RCS]"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab"
+    },
+    {
+      "hi": "ये सेटिंग, सामने वाले के फ़ोन में भी होनी चाहिए।",
+      "cap": "Saamne wale ke phone mein [Bhi]"
+    },
+    {
+      "hi": "यानी मम्मी पापा का फ़ोन भी, आज ही सेट करो।",
+      "cap": "Mummy-papa ka phone [Aaj]"
+    },
+    {
+      "hi": "उनके पास आईफ़ोन या दूसरा कॉलिंग ऐप है, तो वॉर्निंग नहीं आएगी।",
+      "cap": "iPhone? [Warning] nahi aayegi"
+    },
+    {
+      "hi": "इसलिए एक आदत, जो हर फ़ोन पे काम आएगी।",
+      "cap": "Ek [Aadat] har phone pe"
+    },
+    {
+      "hi": "कोई अपना बनके पैसे माँगे, तो कॉल काटो।",
+      "cap": "Paise maange? Call [Kaato]"
+    },
+    {
+      "hi": "फिर अपने सेव किए नंबर पे, ख़ुद वापस कॉल करो।",
+      "cap": "Khud [Wapas] call karo"
+    },
+    {
+      "hi": "ठगी हो जाए, तो तुरंत एक नौ तीन शून्य पे कॉल करो।",
+      "cap": "Thagi hui? Turant [1930]"
+    },
+    {
+      "hi": "या साइबरक्राइम डॉट जीओवी डॉट इन पे शिकायत करो।",
+      "cap": "Shikayat: [cybercrime.gov.in]"
+    },
+    {
+      "hi": "सच भी सुनो, ये फ़ीचर धीरे धीरे आ रहा है, हर फ़ोन पे अभी नहीं।",
+      "cap": "Dheere [Rollout] har phone nahi"
+    },
+    {
+      "hi": "ये मदद है, गारंटी नहीं, शक हो तो कॉल काटो।",
+      "cap": "Madad hai, [Guarantee] nahi"
+    },
+    {
+      "hi": "ये रील फ़ैमिली ग्रुप में भेजो, ताकि मम्मी पापा तक पहुँचे।",
+      "cap": "Family group mein [Bhejo]"
+    },
+    {
+      "hi": "तुम्हारे घर कभी ऐसा कॉल आया? कमेंट में लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [CALL]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "phone · incoming call",
+        "title": "Fake Call Alert",
+        "subtitle": "Papa ka naam, call fake",
+        "badge": "SCAM WARNING",
+        "stat_label": "Settings",
+        "stat_from": 0,
+        "stat_to": 3,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "aaj hi karo",
+        "checklist_title": "Khatra kya hai",
+        "items": [
+          "01  Naam asli dikhe",
+          "02  Number nakli",
+          "03  Paise ki maang"
+        ],
+        "check_at": "l2+0.2",
+        "phone": {
+          "title": "PAPA",
+          "subtitle": "CALLING...",
+          "cta": "Fake call?",
+          "line": "Spoofed number"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        6
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Fake Call Detection",
+        "contact": "Papa",
+        "status": "incoming call",
+        "phone": {
+          "title": "WARNING",
+          "subtitle": "FAKE CALL?",
+          "cta": "Call kaato",
+          "line": "Google ka alert"
+        },
+        "messages": [
+          {
+            "text": "Papa calling...",
+            "mine": false,
+            "at": "l0+0.3"
+          },
+          {
+            "text": "Papa ka phone: confirm?",
+            "mine": true,
+            "at": "l2"
+          },
+          {
+            "text": "Koi call nahi chal raha",
+            "mine": false,
+            "at": "l3"
+          },
+          {
+            "text": "⚠ Fake call ho sakti hai",
+            "mine": false,
+            "at": "l3+1.2"
+          }
+        ],
+        "stamp": "Call kaato ✓",
+        "stamp_at": "l3+2"
+      }
+    },
+    {
+      "lines": [
+        7,
+        7
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Fake calls pakdi",
+        "from": 0,
+        "to": 10,
+        "style": "plain",
+        "sub": "lakh+ (Google, June se)",
+        "chips": [
+          "Android 12+",
+          "India: Dec"
+        ]
+      }
+    },
+    {
+      "lines": [
+        8,
+        12
+      ],
+      "card": "steps",
+      "params": {
+        "window": "3 cheezein zaroori",
+        "items": [
+          {
+            "title": "Android 12+",
+            "sub": "Settings > About",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "Phone by Google",
+            "sub": "Default calling app",
+            "at": "l2+0.3"
+          },
+          {
+            "title": "RCS chats ON",
+            "sub": "Google Messages",
+            "at": "l3+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        13,
+        16
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Sirf tumhara phone",
+          "lines": [
+            "Signal nahi aata",
+            "Warning nahi",
+            "Adhoora"
+          ]
+        },
+        "right": {
+          "title": "Dono phone set",
+          "lines": [
+            "Phone by Google",
+            "RCS ON",
+            "Warning milegi"
+          ]
+        },
+        "right_at": "l1+0.6",
+        "verdict": "Mummy-papa ka phone bhi"
+      }
+    },
+    {
+      "lines": [
+        17,
+        21
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "har phone ki aadat",
+        "heading": "Paise maange to",
+        "counter_fmt": "{n}/4 done",
+        "items": [
+          {
+            "name": "Call kaato",
+            "from": "Ruko",
+            "to": "Done",
+            "flip_at": "l1+0.4"
+          },
+          {
+            "name": "Saved number",
+            "from": "Dhundo",
+            "to": "Done",
+            "flip_at": "l2+0.3"
+          },
+          {
+            "name": "Khud call karo",
+            "from": "Ruko",
+            "to": "Done",
+            "flip_at": "l2+1.4"
+          },
+          {
+            "name": "Thagi? 1930",
+            "from": "Yaad",
+            "to": "Done",
+            "flip_at": "l3+0.4"
+          }
+        ],
+        "search": {
+          "text": "cybercrime.gov.in",
+          "at": "l4+0.3",
+          "tag": "Shikayat"
+        }
+      }
+    },
+    {
+      "lines": [
+        22,
+        23
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Har phone pe",
+            "sub": "Abhi nahi"
+          },
+          {
+            "title": "iPhone contact",
+            "sub": "Warning nahi"
+          },
+          {
+            "title": "Guarantee",
+            "sub": "Bas madad"
+          }
+        ],
+        "final": {
+          "title": "Shak ho? Kaato",
+          "sub": "Khud wapas call",
+          "bar_label": "Safe",
+          "at": "l1+0.8"
+        }
+      }
+    },
+    {
+      "lines": [
+        24,
+        26
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "CALL",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo CALL",
+        "dm_sub": "Har comment ka reply milega"
+      }
+    }
+  ],
+  "caption": "Papa ke number se fake call? Google Fake Call Detection ab India mein. 3 Android settings abhi check karo.\nFake call scam se bachne ka tarika, Hindi mein.\n\nYe kaam kaise karta hai: contact ka phone chupchap confirm karta hai ki call usi se hai. Confirm nahi hua to screen pe warning aati hai (Google, 1 Dec 2026).\n\n3 cheezein zaroori:\n1. Android 12 ya naya phone\n2. Phone by Google default calling app\n3. Google Messages mein RCS chats ON (Profile > Settings > RCS chats)\n\nAsli trick: ye sab saamne wale ke phone mein bhi hona chahiye. Mummy-papa ka phone bhi aaj set karo. iPhone ya doosra calling app ho to warning nahi aayegi.\n\nHar phone ki aadat: koi apna banke paise maange to call kaato, saved number pe khud wapas call karo. Thagi ho jaye to turant 1930 pe call karo ya cybercrime.gov.in pe shikayat.\n\nSach: feature dheere-dheere aa raha hai, har phone pe abhi nahi. Madad hai, guarantee nahi.\n\nTumhare ghar kabhi aisa call aaya? Comment mein CALL likho, sabko reply karunga.\n\n#aitools #cybersafety #fakecall #androidtips #techhindi"
+}

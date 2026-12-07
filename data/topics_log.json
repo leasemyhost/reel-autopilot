@@ -241,5 +241,12 @@
     "topic": "Fresher resume (0 experience) free Gemini app se 1 page PDF 5 minute mein: pehle 4 cheezein (padhai, college project, internship/course, job description); experience nahi to project hi experience (Internshala); exact prompt (meri details se fresher ka 1 page resume, JD ke keywords, simple layout, na photo na table, PDF file) - Gemini file generation PDF/Word sabhi users (Google blog 29 Apr 2026); ATS: photo/table/column se bacho, JD ke shabd, file naam Naam_Resume, PDF/docx (Naukri.com); sach: jo kiya nahi wo mat likho, interview mein wahi poochenge, guarantee nahi bas mauka, har job naya PDF",
     "pillar": "ai_banao",
     "hook": "Fresher ho? Resume 5 minute mein, free"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "noon",
+    "topic": "Google Fake Call Detection India mein (Google blog 1 Dec 2026: 'expanding to India this month', Android 12+, 10 lakh+ suspected fake calls flagged): saved contact ke number se spoofed call pe warning; kaam karta jab dono phone pe Phone by Google + Google Messages RCS ON (Help Net Security, MakeUseOf); asli trick: mummy-papa ka phone bhi set karo, iPhone/doosra dialer = no warning; aadat: paise maange to kaato + saved number pe khud call; thagi pe 1930 / cybercrime.gov.in; sach: dheere rollout, guarantee nahi",
+    "pillar": "tech_news",
+    "hook": "Papa ke number se fake call? 3 settings abhi"
   }
 ]
