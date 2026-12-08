@@ -1,8 +1,8 @@
 {
   "account": {
     "id": "17841451212571971",
-    "followers_count": 40,
-    "media_count": 50,
+    "followers_count": 41,
+    "media_count": 51,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -329,6 +329,15 @@
       "posted_at": "2026-12-07T07:37:36.867726Z",
       "permalink": "https://www.instagram.com/reel/Dgo6HP2teUo/",
       "error": "GET https://graph.facebook.com/v22.0/17944381374399487/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-08-evening",
+      "title": "Bank ko EMI letter, free AI",
+      "hook": "Loan 27 mahine lamba? Bank ko ye letter bhejo",
+      "topic": "EMI part 2 (series 7 Dec): repo hike ke baad (RBI 4 Dec 6%; kam se kam 12 bank ne repo-linked rate 0.5% badhaye - BoB, PNB, BOI, Indian Bank, IOB, Union, UCO, ICICI, Canara; Business Standard 5-6 Dec, Moneycontrol/Inshorts 7 Dec) bank ko application free ChatGPT/Gemini se: pehle 4 cheezein (naam, branch, loan type, chuna option), account number AI mein nahi - baad mein khud; prompt: manager ko application, 'EMI badhao, tenure nahi' (example), RBI 18 Aug 2023 circular (reset pe EMI/tenure/dono, fixed rate switch bank policy pe, prepayment kabhi bhi, quarterly statement), nayi EMI + bachi kisht likhit mein; asli trick (re-hook): usi chat mein 2 sawaal jodo - fixed rate option + charge, prepayment charge; bhejo: branch + receiving copy ya official website wala email; sach: AI galti, khud padho, OTP nahi, salah nahi",
+      "posted_at": "2026-12-08T13:28:04.801645Z",
+      "permalink": "https://www.instagram.com/reel/DgsHBKTNryL/",
+      "error": "GET https://graph.facebook.com/v22.0/18122663081591411/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     },
     {
       "id": "2026-12-08-morning",
