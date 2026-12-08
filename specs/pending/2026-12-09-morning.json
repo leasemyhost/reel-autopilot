@@ -1,0 +1,375 @@
+{
+  "id": "2026-12-09-morning",
+  "topic": "Budget part 2 (series 8 Dec): kal wali free Gemini budget sheet (gemini.google.com, file generation sabhi Gemini users - Google blog 29 Apr 2026; Sheets/Excel web pe) se bachat goal plan: kal wali chat kholo (side menu chats) ya kharche dobara daalo; prompt (goal ₹50,000 10 mahine, har mahine kitna alag, kami ho to kaunsa gair-zaroori kharcha kitna kam); example ₹5,000/mahina chahiye, bachat ₹3,900, kami ₹1,100, bahar khana aadha (₹1,250) -> bachat ₹5,150; asli trick (re-hook): 10 mahine ki tracking sheet (target, asli, kul), kisi mahine ₹2,000 kam -> baaki 7 mahine ~₹290 extra; aadat: salary aate hi pehle alag rakho; sach: AI jod galti (calculator), account/Aadhaar nahi, nivesh salah/guarantee nahi",
+  "title": "Bachat goal plan",
+  "hook": "Bachat goal? Tumhara plan 2 minute mein, free",
+  "benefit": "Viewer free Gemini mein apni budget sheet se ek bachat goal (jaise ₹50,000, 10 mahine) ka plan banayega - har mahine kitna alag rakhna, kaunsa gair-zaroori kharcha kitna kam karna - aur mahine-wise tracking sheet se goal track kar payega",
+  "trend": "Series part 2 (promised 8 Dec morning reel: 'part 2 kal subah 9 baje'); 9 Dec ko niche ka koi naya broad trend nahi mila",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "ai_banao",
+  "cover": "₹50,000 ka [GOAL]",
+  "cover_badge": "BUDGET PART 2",
+  "cover_sub": "Goal daalo → plan ready",
+  "seo_title": "Bachat Goal Plan Kaise Banaye Free Gemini AI Se - Hindi Mein",
+  "seo_desc": "Har mahine kitna bachana hai? Free Gemini mein budget sheet se bachat goal ka plan aur 10 mahine ki tracking sheet banao. Ready prompt aur example Hindi mein.",
+  "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini/",
+    "https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html"
+  ],
+  "lines": [
+    {
+      "hi": "बचत का गोल? तुम्हारा प्लान, दो मिनट में, फ़्री।",
+      "cap": "Bachat goal? [Plan] 2 min"
+    },
+    {
+      "hi": "कल हमने फ़्री जेमिनी से, घर की बजट शीट बनाई थी।",
+      "cap": "Kal ki [Budget] sheet"
+    },
+    {
+      "hi": "आज उसी शीट से, एक गोल पूरा करने का प्लान।",
+      "cap": "Aaj: ek [Goal] ka plan"
+    },
+    {
+      "hi": "जैसे दस महीने में, पचास हज़ार रुपये।",
+      "cap": "10 mahine, [₹50,000]"
+    },
+    {
+      "hi": "स्टेप वन। ब्राउज़र में जेमिनी डॉट गूगल डॉट कॉम पर, कल वाली चैट खोलो।",
+      "cap": "Step 1: [Kal wali] chat"
+    },
+    {
+      "hi": "चैट न मिले, तो साइड मेन्यू में पुरानी चैट्स देखो।",
+      "cap": "Side menu mein [Chats]"
+    },
+    {
+      "hi": "नई चैट है? तो पहले अपने ख़र्चे फिर से डाल दो।",
+      "cap": "Nayi chat? [Kharche] daalo"
+    },
+    {
+      "hi": "स्टेप टू। अब ये प्रॉम्प्ट लिखो।",
+      "cap": "Step 2: ye [Prompt]"
+    },
+    {
+      "hi": "मेरा गोल, दस महीने में पचास हज़ार।",
+      "cap": "Goal: [₹50,000] 10 mahine"
+    },
+    {
+      "hi": "हर महीने कितना अलग रखूँ, हिसाब दिखाओ।",
+      "cap": "Har mahine [Kitna]?"
+    },
+    {
+      "hi": "कमी हो, तो कौन सा ग़ैर-ज़रूरी ख़र्चा कितना कम करूँ।",
+      "cap": "Kaunsa kharcha [Kam]"
+    },
+    {
+      "hi": "जवाब सीधा है। पचास हज़ार भाग दस, यानी हर महीने पाँच हज़ार।",
+      "cap": "Har mahine [₹5,000]"
+    },
+    {
+      "hi": "पर कल की शीट में बचत थी, बस उनतालीस सौ।",
+      "cap": "Abhi bachat [₹3,900]"
+    },
+    {
+      "hi": "यानी हर महीने, ग्यारह सौ कम पड़ रहे हैं।",
+      "cap": "Kami [₹1,100]"
+    },
+    {
+      "hi": "जेमिनी कहेगा, बाहर का खाना पच्चीस सौ से आधा करो।",
+      "cap": "Bahar khana [Aadha]"
+    },
+    {
+      "hi": "साढ़े बारह सौ बचे, तो बचत हुई इक्यावन सौ पचास।",
+      "cap": "Bachat [₹5,150]"
+    },
+    {
+      "hi": "गोल पूरा, और ज़रूरी ख़र्चे वैसे के वैसे।",
+      "cap": "Goal [Pura] zaroori same"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab"
+    },
+    {
+      "hi": "उसी चैट में बोलो, दस महीने की ट्रैकिंग शीट बनाओ।",
+      "cap": "[Tracking] sheet banao"
+    },
+    {
+      "hi": "हर महीना, टारगेट, असली बचत, और अब तक कुल।",
+      "cap": "Target vs [Asli] bachat"
+    },
+    {
+      "hi": "किसी महीने दो हज़ार कम बचे, तो वही नंबर बताओ।",
+      "cap": "Kam bacha? [Batao]"
+    },
+    {
+      "hi": "जेमिनी बाकी सात महीनों में, हर महीने करीब दो सौ नब्बे ज़्यादा बाँट देगा।",
+      "cap": "Baaki 7 mahine [+₹290]"
+    },
+    {
+      "hi": "और एक आदत, सैलरी आते ही, पहले पाँच हज़ार अलग रख दो।",
+      "cap": "Pehle [Bachat] phir kharcha"
+    },
+    {
+      "hi": "अब सच भी सुनो। एआई जोड़ में ग़लती कर सकता है, कैलकुलेटर से मिलाओ।",
+      "cap": "Total [Calculator] se milao"
+    },
+    {
+      "hi": "बैंक अकाउंट नंबर, पासवर्ड, आधार, कभी मत डालो।",
+      "cap": "Account, [Aadhaar] mat daalo"
+    },
+    {
+      "hi": "ये हिसाब का तरीका है, निवेश की सलाह या गारंटी नहीं।",
+      "cap": "Hisaab hai, [Guarantee] nahi"
+    },
+    {
+      "hi": "पार्ट वन, बजट शीट वाली रील, प्रोफ़ाइल पे है।",
+      "cap": "Part 1 [Profile] pe"
+    },
+    {
+      "hi": "तुम्हारा गोल क्या है? कमेंट में गोल लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [GOAL]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        3
+      ],
+      "card": "hero",
+      "params": {
+        "window": "gemini.google.com",
+        "title": "Bachat ka Goal",
+        "subtitle": "Free AI, 2 minute",
+        "badge": "BUDGET PART 2",
+        "stat_label": "Har mahine chahiye",
+        "stat_from": 0,
+        "stat_to": 5000,
+        "stat_style": "inr",
+        "stat_at": "l3",
+        "stat_chip": "Example",
+        "checklist_title": "Kaise",
+        "items": [
+          "01  Kal wali chat",
+          "02  Goal prompt",
+          "03  Tracking sheet"
+        ],
+        "check_at": "l2+0.2",
+        "phone": {
+          "title": "₹50,000",
+          "subtitle": "10 MAHINE",
+          "cta": "Plan banao",
+          "line": "Bachat ka goal"
+        }
+      }
+    },
+    {
+      "lines": [
+        4,
+        6
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Free Gemini",
+        "items": [
+          {
+            "title": "Kal wali chat",
+            "sub": "gemini.google.com",
+            "at": "l0+0.4"
+          },
+          {
+            "title": "Nahi mili?",
+            "sub": "Side menu > chats",
+            "at": "l1+0.2"
+          },
+          {
+            "title": "Nayi chat?",
+            "sub": "Kharche dobara daalo",
+            "at": "l2+0.2"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        7,
+        10
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Goal prompt",
+        "window": "gemini.google.com",
+        "prompts": [
+          {
+            "text": "> Goal: ₹50,000, 10 mahine",
+            "at": "l1"
+          },
+          {
+            "text": "> Har mahine kitna rakhu?",
+            "at": "l2"
+          },
+          {
+            "text": "> Kaunsa kharcha kam karu?",
+            "at": "l3"
+          }
+        ],
+        "results": [
+          {
+            "text": "Plan ready",
+            "at": "l3+1.6"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Apna goal daalo",
+            "sub": "Example nahi"
+          },
+          {
+            "chip": "✓",
+            "title": "Usi chat mein",
+            "sub": "Sheet yaad hai",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        11,
+        13
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Har mahine chahiye",
+        "from": 0,
+        "to": 5000,
+        "style": "inr",
+        "sub": "abhi ₹3,900 · kami ₹1,100",
+        "chips": [
+          "₹50,000",
+          "10 mahine",
+          "Example"
+        ]
+      }
+    },
+    {
+      "lines": [
+        14,
+        16
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Abhi",
+          "lines": [
+            "Bahar khana ₹2,500",
+            "Bachat ₹3,900",
+            "Goal se kam"
+          ]
+        },
+        "right": {
+          "title": "Naya plan",
+          "lines": [
+            "Bahar khana ₹1,250",
+            "Bachat ₹5,150",
+            "Goal pura"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Zaroori kharche same"
+      }
+    },
+    {
+      "lines": [
+        17,
+        22
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Usi chat mein bolo",
+        "contact": "Gemini",
+        "status": "budget sheet",
+        "phone": {
+          "title": "ASLI",
+          "subtitle": "TRICK",
+          "cta": "Bolo",
+          "line": "Usi chat mein"
+        },
+        "messages": [
+          {
+            "text": "10 mahine ki tracking sheet",
+            "mine": true,
+            "at": "l1+0.3"
+          },
+          {
+            "text": "Target · Asli · Kul",
+            "mine": false,
+            "at": "l2"
+          },
+          {
+            "text": "Is mahine ₹2,000 kam bacha",
+            "mine": true,
+            "at": "l3"
+          },
+          {
+            "text": "Baaki 7 mahine +₹290",
+            "mine": false,
+            "at": "l4+0.5"
+          }
+        ],
+        "stamp": "Pehle bachat ✓",
+        "stamp_at": "l5+0.3"
+      }
+    },
+    {
+      "lines": [
+        23,
+        25
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "AI ka total",
+            "sub": "Calculator se milao"
+          },
+          {
+            "title": "Account / Aadhaar",
+            "sub": "Kabhi mat daalo"
+          },
+          {
+            "title": "Nivesh salah",
+            "sub": "Ye nahi hai"
+          }
+        ],
+        "final": {
+          "title": "Sirf hisaab",
+          "sub": "Faisla tumhara",
+          "bar_label": "Safe",
+          "at": "l2+1.2"
+        }
+      }
+    },
+    {
+      "lines": [
+        26,
+        28
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "GOAL",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Comment karo GOAL",
+        "dm_sub": "Part 1 profile pe"
+      }
+    }
+  ],
+  "caption": "Bachat goal? Free Gemini AI se budget sheet ko bachat plan banao, 2 minute mein.\nBachat kaise kare, saving plan Hindi mein, budget part 2.\n\nStep 1: gemini.google.com par kal wali budget chat kholo (side menu mein purani chats). Nayi chat ho to kharche dobara daalo.\nStep 2: prompt: \"Mera goal 10 mahine mein ₹50,000. Har mahine kitna alag rakhu, hisaab dikhao. Kami ho to kaunsa gair-zaroori kharcha kitna kam karu.\"\n\nExample: ₹50,000 / 10 = ₹5,000 har mahine. Kal ki sheet mein bachat ₹3,900, kami ₹1,100.\nBahar khana ₹2,500 se aadha = ₹1,250 bache, bachat ₹5,150. Zaroori kharche same.\n\nAsli trick: usi chat mein \"10 mahine ki tracking sheet banao - target, asli bachat, ab tak kul\". Kisi mahine ₹2,000 kam bache to wahi batao, Gemini baaki 7 mahine mein ~₹290 extra baant dega.\nAadat: salary aate hi pehle bachat alag, phir kharcha.\n\nSach: AI jod mein galti kar sakta hai, calculator se milao. Account number, password, Aadhaar mat daalo. Ye hisaab ka tarika hai, nivesh salah ya guarantee nahi.\n\nPart 1 (budget sheet) profile pe hai.\nTumhara goal kya hai? Comment mein GOAL likho, sabko reply karunga.\n\n#budget #geminiai #aitools #aitoolsforfree #chatgpthindi",
+  "article": "Budget sheet ban gayi, ab sawaal ye hai ki bachat badhe kaise. Sirf \"is mahine se bachaunga\" sochne se kuch nahi hota. Ek saaf goal chahiye, har mahine ka ek number chahiye, aur ye dekhne ka tarika chahiye ki tum track par ho ya nahi. Is guide mein seekho ki free Google Gemini mein apni budget sheet se bachat goal ka plan aur 10 mahine ki tracking sheet kaise banaye.\n\n## Ye kiske kaam ka hai\n\nJo bhi kisi cheez ke liye paisa jodna chahta hai: naya phone, bachche ki fees, tyohaar, ghar ka koi kaam, ya mushkil waqt ke liye thoda paisa. Naukri wale, ghar chalane wale, students, sabke kaam ka hai. Excel aana zaroori nahi, hisaab Gemini karta hai aur tum check karte ho.\n\n## Zaroori cheezein\n\n1. Ek Google account aur internet.\n2. Phone ya laptop ka browser. Gemini ke official blog ke hisaab se file banane ka feature sabhi Gemini users ke liye hai, aur Sheets/Excel jaisi files ka kaam web par hota hai. Isliye browser mein gemini.google.com kholo.\n3. Apna mahine ka budget: salary aur har kharcha. Part 1 mein jo budget sheet banayi thi, wahi kaam aayegi.\n4. Ek goal: kitne paise, kitne mahine mein. Jaise 10 mahine mein ₹50,000.\n\n## Step-by-step\n\n1. gemini.google.com par login karo. Kal wali budget chat side menu ki purani chats mein mil jaayegi. Usi chat mein kaam karo, taaki Gemini ko tumhare kharche pehle se pata hon.\n2. Chat nahi mili to nayi chat kholo aur pehle apni salary aur saare kharche dobara likh do.\n3. Neeche wala goal prompt bhejo.\n4. Gemini ka hisaab padho. Har mahine kitna chahiye, abhi kitna bachta hai, aur kami kitni hai.\n5. Jo kharcha kam karne ko kahe, khud socho ki wo sach mein kam ho sakta hai ya nahi. Zaroori cheezein (kiraya, ration, dawai, fees) mat kaato.\n6. Phir tracking sheet banwao aur download karo ya Drive mein rakho.\n\n## Copy karne layak prompt\n\nGoal prompt: \"Mera goal 10 mahine mein ₹50,000 jodna hai. Upar wale budget se batao har mahine kitna alag rakhna hoga. Agar abhi ki bachat kam hai, to kaunsa gair-zaroori kharcha kitna kam karu. Zaroori kharche mat kaato. Aasaan Hindi mein samjhao.\"\n\nTracking prompt: \"Ab 10 mahine ki tracking sheet banao. Columns: mahina, target bachat, asli bachat, ab tak kul, goal se kitna door. Google Sheets ya Excel file do.\"\n\nHar mahine ke baad: \"Is mahine asli bachat ₹____ hui. Sheet update karo aur agar kami hai to baaki mahino mein baant do.\"\n\n## Ek example\n\nSalary ₹25,000, kharcha ₹21,100, bachat ₹3,900 (part 1 wala example). Goal 10 mahine mein ₹50,000, yaani har mahine ₹5,000. Kami ₹1,100 ki hai. Agar bahar ka khana ₹2,500 se aadha kar do to ₹1,250 bachte hain aur bachat ₹5,150 ho jaati hai. Goal ke liye kaafi, aur zaroori kharche waise ke waise.\n\nAb maan lo teesre mahine kisi wajah se ₹2,000 kam bache. Ghabrao nahi. Ye kami baaki 7 mahino mein baant do: ₹2,000 / 7 = lagbhag ₹290 har mahine extra. Gemini ye hisaab tracking sheet mein khud jod deta hai, par ek baar calculator se zaroor milao.\n\nEk aadat jo sabse zyada farak dalti hai: salary aate hi bachat ka paisa pehle alag rakh do, phir baaki se ghar chalao. Mahine ke aakhir mein \"jo bacha wo bachat\" wala tareeka aksar kaam nahi karta.\n\n## 3 aam galtiyan\n\n1. Bahut bada goal rakh dena. Agar har mahine ki rakam tumhari bachat se bahut zyada hai, to ya to mahine badhao ya goal chhota karo. Chhota goal pura hona bade adhoore goal se behtar hai.\n2. AI ka hisaab bina check kiye maan lena. AI jod-ghatao mein galti kar sakta hai. Har total calculator se milao.\n3. Private jaankari daal dena. Bank account number, card number, password, OTP ya Aadhaar kisi AI chat mein mat likho. Plan ke liye sirf rakam kaafi hai.\n\n## FAQ\n\n**Kya ye free hai?**\nHaan, Google ke hisaab se file banane ka feature sabhi Gemini app users ke liye hai. Free account par use ki limit ho sakti hai.\n\n**Kal wali chat delete ho gayi to?**\nKoi baat nahi. Nayi chat mein salary aur kharche dobara likho, phir goal prompt bhejo. Result wahi milega.\n\n**Bacha hua paisa kahan rakhein?**\nYe guide sirf hisaab aur tracking ke baare mein hai. Paisa kahan rakhna ya nivesh karna hai, iske liye apne bank ya kisi registered salahkar se baat karo.\n\n## Sach bhi jaano\n\nYe guide hisaab rakhne ka tarika hai, nivesh ya financial salah nahi. Example ke number sirf samjhane ke liye hain, tumhare number alag honge. Goal pura hoga ya nahi ye tumhari kamai, kharche aur faislon par depend karta hai, koi guarantee nahi."
+}

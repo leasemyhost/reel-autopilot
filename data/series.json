@@ -1,13 +1,4 @@
 {
   "note": "open series - agla part kab aur kya. Script run pehle yahan dekhe; jo due hai wahi banaye.",
-  "open": [
-    {
-      "from": "2026-12-08-morning",
-      "due": "2026-12-09 morning",
-      "part": 2,
-      "title": "Budget part 2: isi sheet se bachat goal free AI se",
-      "angle": "Kal wali budget sheet (free Gemini, gemini.google.com) usi chat mein: ek goal (jaise ₹30,000, 10 mahine) -> har mahine kitna alag rakhna, kaunsa gair-zaroori kharcha kitna kam, mahine-wise tracking table; sirf math example, nivesh salah/guarantee nahi; account/Aadhaar mat daalo",
-      "promised_in": "reel line: 'पार्ट टू कल सुबह नौ बजे, इसी शीट से बचत का गोल।'"
-    }
-  ]
+  "open": []
 }

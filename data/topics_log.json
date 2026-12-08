@@ -276,5 +276,12 @@
     "topic": "EMI part 2 (series 7 Dec): repo hike ke baad (RBI 4 Dec 6%; kam se kam 12 bank ne repo-linked rate 0.5% badhaye - BoB, PNB, BOI, Indian Bank, IOB, Union, UCO, ICICI, Canara; Business Standard 5-6 Dec, Moneycontrol/Inshorts 7 Dec) bank ko application free ChatGPT/Gemini se: pehle 4 cheezein (naam, branch, loan type, chuna option), account number AI mein nahi - baad mein khud; prompt: manager ko application, 'EMI badhao, tenure nahi' (example), RBI 18 Aug 2023 circular (reset pe EMI/tenure/dono, fixed rate switch bank policy pe, prepayment kabhi bhi, quarterly statement), nayi EMI + bachi kisht likhit mein; asli trick (re-hook): usi chat mein 2 sawaal jodo - fixed rate option + charge, prepayment charge; bhejo: branch + receiving copy ya official website wala email; sach: AI galti, khud padho, OTP nahi, salah nahi",
     "pillar": "tech_news",
     "hook": "Loan 27 mahine lamba? Bank ko ye letter bhejo"
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "morning",
+    "topic": "Budget part 2 (series 8 Dec): kal wali free Gemini budget sheet (gemini.google.com, file generation sabhi Gemini users - Google blog 29 Apr 2026; Sheets/Excel web pe) se bachat goal plan: kal wali chat kholo (side menu chats) ya kharche dobara daalo; prompt (goal ₹50,000 10 mahine, har mahine kitna alag, kami ho to kaunsa gair-zaroori kharcha kitna kam); example ₹5,000/mahina chahiye, bachat ₹3,900, kami ₹1,100, bahar khana aadha (₹1,250) -> bachat ₹5,150; asli trick (re-hook): 10 mahine ki tracking sheet (target, asli, kul), kisi mahine ₹2,000 kam -> baaki 7 mahine ~₹290 extra; aadat: salary aate hi pehle alag rakho; sach: AI jod galti (calculator), account/Aadhaar nahi, nivesh salah/guarantee nahi",
+    "pillar": "ai_banao",
+    "hook": "Bachat goal? Tumhara plan 2 minute mein, free"
   }
 ]
