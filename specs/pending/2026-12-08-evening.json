@@ -1,0 +1,406 @@
+{
+  "id": "2026-12-08-evening",
+  "topic": "EMI part 2 (series 7 Dec): repo hike ke baad (RBI 4 Dec 6%; kam se kam 12 bank ne repo-linked rate 0.5% badhaye - BoB, PNB, BOI, Indian Bank, IOB, Union, UCO, ICICI, Canara; Business Standard 5-6 Dec, Moneycontrol/Inshorts 7 Dec) bank ko application free ChatGPT/Gemini se: pehle 4 cheezein (naam, branch, loan type, chuna option), account number AI mein nahi - baad mein khud; prompt: manager ko application, 'EMI badhao, tenure nahi' (example), RBI 18 Aug 2023 circular (reset pe EMI/tenure/dono, fixed rate switch bank policy pe, prepayment kabhi bhi, quarterly statement), nayi EMI + bachi kisht likhit mein; asli trick (re-hook): usi chat mein 2 sawaal jodo - fixed rate option + charge, prepayment charge; bhejo: branch + receiving copy ya official website wala email; sach: AI galti, khud padho, OTP nahi, salah nahi",
+  "title": "Bank ko EMI letter, free AI",
+  "hook": "Loan 27 mahine lamba? Bank ko ye letter bhejo",
+  "benefit": "Viewer free ChatGPT/Gemini se 2 minute mein bank manager ko apna option (EMI badhao / tenure / fixed rate / prepayment) likhit mein maangne wala application bana ke branch ya official email se bhej payega - bina jaane loan lamba hone se bach sakta hai aur bank ka likhit jawab (nayi EMI, charges) record mein rahega",
+  "trend": "Repo hike ke baad kam se kam 12 bank ne loan rate 0.5% badhaye - Moneycontrol/Inshorts 7 Dec 2026; Business Standard 5-6 Dec (BoB, PNB, Indian Bank, Union, IOB, UCO, BOI); RBI repo 6% - 4 Dec",
+  "handle": "Jayant Ke Guides",
+  "slot": "evening",
+  "pillar": "tech_news",
+  "series": {
+    "of": "2026-12-07-evening",
+    "part": 2
+  },
+  "cover": "Bank ko ye [LETTER] do",
+  "cover_badge": "EMI PART 2",
+  "cover_sub": "Free AI, 2 minute",
+  "seo_title": "Bank Ko EMI Application Kaise Likhe - Free AI Se Hindi Mein",
+  "seo_desc": "Repo rate badha, loan lamba ho raha hai? Free ChatGPT ya Gemini se bank ko EMI option ki application 2 minute mein likho. Ready prompt, RBI niyam Hindi mein.",
+  "sources": [
+    "https://inshorts.com/en/news/at-least-12-banks-hike-lending-rates--home-loan-emis-may-rise-1796642630306",
+    "https://www.business-standard.com/s/2gBVCJw",
+    "https://www.siasat.com/many-banks-raise-lending-rates-after-rbis-50-bps-hike-3593615/",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12529",
+    "https://x.com/RBI/status/2128721086288453795"
+  ],
+  "lines": [
+    {
+      "hi": "लोन सत्ताईस महीने लंबा? बैंक को ये लेटर भेजो।",
+      "cap": "Loan [27] mahine lamba?"
+    },
+    {
+      "hi": "कम से कम बारह बैंकों ने, लोन रेट आधा प्रतिशत बढ़ा दिए।",
+      "cap": "12+ bank: rate [+0.5%]"
+    },
+    {
+      "hi": "और कई बार ईएमआई वही रहती है, पर लोन चुपचाप लंबा हो जाता है।",
+      "cap": "EMI wahi, loan [Lamba]"
+    },
+    {
+      "hi": "कल हमने हिसाब निकाला था, आज बैंक से बात।",
+      "cap": "Kal hisaab, aaj [Application]"
+    },
+    {
+      "hi": "पहला पार्ट मिस किया? वो प्रोफ़ाइल पे है।",
+      "cap": "Part 1 [Profile] pe"
+    },
+    {
+      "hi": "आरबीआई नियम से, रेट बदले तो विकल्प तुम चुन सकते हो।",
+      "cap": "RBI niyam: tum [Chuno]"
+    },
+    {
+      "hi": "और लिखित में माँगोगे, तो रिकॉर्ड भी रहेगा।",
+      "cap": "Likhit mein = [Record]"
+    },
+    {
+      "hi": "अब फ़्री चैटजीपीटी या जेमिनी खोलो।",
+      "cap": "Free [ChatGPT] ya [Gemini]"
+    },
+    {
+      "hi": "पहले चार चीज़ें लिखो।",
+      "cap": "Pehle [4] cheezein"
+    },
+    {
+      "hi": "तुम्हारा नाम, बैंक ब्रांच, लोन का प्रकार, और तुम्हारा विकल्प।",
+      "cap": "Naam, branch, loan, [Option]"
+    },
+    {
+      "hi": "लोन अकाउंट नंबर एआई में मत डालो, वो बाद में खुद भरना।",
+      "cap": "Account no. [AI] mein nahi"
+    },
+    {
+      "hi": "फिर लिखो: बैंक मैनेजर के लिए, सीधा सा एप्लीकेशन बनाओ।",
+      "cap": "Prompt: [Application] banao"
+    },
+    {
+      "hi": "जैसे, मुझे ईएमआई बढ़ानी है, लोन की अवधि नहीं।",
+      "cap": "EMI badhao, [Tenure] nahi"
+    },
+    {
+      "hi": "आरबीआई के अठारह अगस्त, दो हज़ार तेईस वाले सर्कुलर का ज़िक्र करो।",
+      "cap": "RBI ka [Circular] 2023"
+    },
+    {
+      "hi": "और नई ईएमआई, बची किस्तें, लिखित में माँगो।",
+      "cap": "Nayi EMI [Likhit] mein"
+    },
+    {
+      "hi": "दस सेकंड में, पूरा एप्लीकेशन तैयार।",
+      "cap": "10 sec mein [Ready]"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par [Asli] trick ab"
+    },
+    {
+      "hi": "उसी चैट में लिखो, इसमें दो सवाल और जोड़ो।",
+      "cap": "Usi chat: 2 sawaal [Jodo]"
+    },
+    {
+      "hi": "फ़िक्स्ड रेट पे जाने का विकल्प है? उसका चार्ज कितना?",
+      "cap": "[Fixed] rate? Charge?"
+    },
+    {
+      "hi": "और लोन का कुछ हिस्सा पहले चुकाऊँ, तो कोई चार्ज लगेगा?",
+      "cap": "[Prepayment] pe charge?"
+    },
+    {
+      "hi": "जवाब लिखित में आया, तो बाद में कोई बहस नहीं।",
+      "cap": "Likhit jawab, [Bahas] nahi"
+    },
+    {
+      "hi": "अब एप्लीकेशन प्रिंट करो, ब्रांच में दो, और रिसीविंग लो।",
+      "cap": "Branch do, [Receiving] lo"
+    },
+    {
+      "hi": "या बैंक की ऑफ़िशियल वेबसाइट से ईमेल पता लेकर भेजो।",
+      "cap": "Ya [Official] email"
+    },
+    {
+      "hi": "भेजने से पहले खुद पढ़ो, एआई गलत भी लिख सकता है।",
+      "cap": "Bhejne se pehle [Padho]"
+    },
+    {
+      "hi": "और ईएमआई कम कराने वाला कॉल आए, तो ओटीपी कभी मत देना।",
+      "cap": "OTP [Kabhi] mat do"
+    },
+    {
+      "hi": "ये सलाह नहीं है, विकल्प अपने बजट से तय करो।",
+      "cap": "Salah nahi, [Budget] dekho"
+    },
+    {
+      "hi": "तुम ईएमआई बढ़ाओगे या लोन लंबा? कमेंट में लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment: [EMI] ya [Tenure]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "12+ banks · 5-7 Dec",
+        "title": "EMI Letter",
+        "subtitle": "Bank ko, free AI se",
+        "badge": "PART 2",
+        "stat_label": "Loan rate badha (bps)",
+        "stat_from": 0,
+        "stat_to": 50,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "12+ bank",
+        "checklist_title": "Aaj kya",
+        "items": [
+          "01  Option chuno",
+          "02  Letter likho",
+          "03  Bank ko do"
+        ],
+        "check_at": "l2+0.2",
+        "phone": {
+          "title": "BANK",
+          "subtitle": "LETTER",
+          "cta": "2 min",
+          "line": "Free ChatGPT / Gemini"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        6
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Chup raho",
+          "lines": [
+            "EMI wahi",
+            "Loan lamba",
+            "Koi record nahi"
+          ]
+        },
+        "right": {
+          "title": "Letter do",
+          "lines": [
+            "Tum chuno",
+            "Likhit jawab",
+            "Record pakka"
+          ]
+        },
+        "right_at": "l2+0.3",
+        "verdict": "RBI niyam: option tumhara"
+      }
+    },
+    {
+      "lines": [
+        7,
+        10
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "pehle ye likho",
+        "heading": "Ye 4 likho",
+        "counter_fmt": "{n}/4 ready",
+        "items": [
+          {
+            "name": "Tumhara naam",
+            "from": "?",
+            "to": "Likha",
+            "flip_at": "l2+0.2"
+          },
+          {
+            "name": "Bank branch",
+            "from": "?",
+            "to": "Likha",
+            "flip_at": "l2+1.0"
+          },
+          {
+            "name": "Loan type",
+            "from": "?",
+            "to": "Likha",
+            "flip_at": "l2+1.9"
+          },
+          {
+            "name": "Tumhara option",
+            "from": "?",
+            "to": "Likha",
+            "flip_at": "l2+2.9"
+          }
+        ],
+        "search": {
+          "text": "Account no. baad mein",
+          "at": "l3+0.2",
+          "tag": "AI mein nahi"
+        }
+      }
+    },
+    {
+      "lines": [
+        11,
+        15
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Free AI prompt",
+        "window": "chatgpt / gemini",
+        "prompts": [
+          {
+            "text": "> Bank manager ko application",
+            "at": "l0+0.3"
+          },
+          {
+            "text": "> EMI badhao, tenure nahi",
+            "at": "l1"
+          },
+          {
+            "text": "> RBI circular 18 Aug 2023",
+            "at": "l2"
+          },
+          {
+            "text": "> Nayi EMI likhit mein",
+            "at": "l3"
+          }
+        ],
+        "results": [
+          {
+            "text": "Application ready ✓",
+            "at": "l4"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Option tumhara",
+            "sub": "Example hai"
+          },
+          {
+            "chip": "✓",
+            "title": "10 sec",
+            "sub": "Poora draft",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        16,
+        20
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Asli trick",
+        "contact": "ChatGPT / Gemini",
+        "status": "likh raha hai...",
+        "phone": {
+          "title": "2 SAWAAL",
+          "subtitle": "JODO",
+          "cta": "Usi chat",
+          "line": "Likhit jawab"
+        },
+        "messages": [
+          {
+            "text": "Isme 2 sawaal aur jodo",
+            "mine": true,
+            "at": "l1+0.2"
+          },
+          {
+            "text": "Fixed rate option? Charge?",
+            "mine": true,
+            "at": "l2+0.2"
+          },
+          {
+            "text": "Prepayment pe charge?",
+            "mine": true,
+            "at": "l3+0.2"
+          },
+          {
+            "text": "Dono sawaal jod diye ✓",
+            "mine": false,
+            "at": "l3+2.2"
+          }
+        ],
+        "stamp": "Likhit = saaf baat",
+        "stamp_at": "l4+0.4"
+      }
+    },
+    {
+      "lines": [
+        21,
+        23
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Aise bhejo",
+        "items": [
+          {
+            "title": "Branch mein do",
+            "sub": "Receiving copy lo",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Ya official email",
+            "sub": "Bank website se pata",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "Pehle khud padho",
+            "sub": "AI galti kar sakta",
+            "at": "l2+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        24,
+        25
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "EMI kam call",
+            "sub": "OTP mat do"
+          },
+          {
+            "title": "Anjaan link",
+            "sub": "Click nahi"
+          },
+          {
+            "title": "Account no. AI mein",
+            "sub": "Mat daalo"
+          }
+        ],
+        "final": {
+          "title": "Faisla tumhara",
+          "sub": "Budget dekh ke",
+          "bar_label": "Safe",
+          "at": "l1+0.4"
+        }
+      }
+    },
+    {
+      "lines": [
+        26,
+        27
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "EMI",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "EMI ya Tenure?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Loan chupchaap lamba ho raha hai? Bank ko EMI application free ChatGPT ya Gemini se 2 minute mein likho.\nRepo rate hike ke baad home loan EMI, bank application, Hindi mein.\n\nKya hua: RBI ne 4 Dec ko repo rate 6% kiya. Kam se kam 12 bank (BoB, PNB, Bank of India, Indian Bank, Union Bank, IOB, Canara, ICICI aur kai aur) ne loan rate 0.5% badha diye.\n\nRBI niyam (18 Aug 2023 circular): rate reset pe tum chun sakte ho - EMI badhao, tenure badhao ya dono. Fixed rate ka option bank ki policy pe hai. Prepayment kabhi bhi kar sakte ho.\n\nKaise likho:\n1. Pehle 4 cheezein: naam, branch, loan type, tumhara option\n2. Free ChatGPT/Gemini: \"Bank manager ke liye application banao, mujhe EMI badhani hai, tenure nahi, RBI 18 Aug 2023 circular ka zikr karo, nayi EMI aur bachi kisht likhit mein maango\"\n3. Usi chat mein: \"Fixed rate option aur uska charge, aur prepayment charge ka sawaal bhi jodo\"\n4. Branch mein do aur receiving lo, ya bank website wale official email pe bhejo\n\nAccount number AI mein mat daalo, baad mein khud bharo. Bhejne se pehle padho, AI galti kar sakta hai. EMI kam karwane wale call pe OTP kabhi mat do. Ye salah nahi, option apne budget se chuno.\n\nPart 1 (EMI ka hisaab) profile pe hai.\nTum EMI badhaoge ya loan lamba? Comment mein likho, sabko reply karunga.\n\n#homeloan #emi #reporate #chatgpthindi #aitools",
+  "article": "4 December 2026 ko RBI ne repo rate 0.50% badha kar 6% kar diya. Uske baad 5 se 7 December ke beech kam se kam 12 banks ne apne repo-linked lending rate 0.50% badha diye, jaise Bank of Baroda, Punjab National Bank, Bank of India, Indian Bank, Union Bank of India, Indian Overseas Bank, UCO Bank, Canara Bank aur ICICI Bank. Agar tumhara home loan ya koi aur floating rate loan chal raha hai, to ab ya to EMI badhegi ya loan lamba hoga. Is guide mein samjho ki bank ko apna option likhit mein kaise bataye, aur free AI se ye application 2 minute mein kaise likhe.\n\n## Ye kiske kaam ka hai\n\nYe guide un logon ke liye hai jinka loan floating rate par hai, yaani rate repo ya kisi aur benchmark se juda hai. Kai baar rate badhne par bank EMI wahi rakhta hai aur loan ki avadhi (tenure) badha deta hai. Mahine ka budget to nahi bigadta, par poore loan par byaaj kaafi zyada lag sakta hai. RBI ke niyam ke hisaab se is mamle mein tumhare paas bhi choice hai.\n\n## RBI ka niyam kya kehta hai\n\nRBI ka 18 August 2023 ka circular \"Reset of Floating Interest Rate on Equated Monthly Instalments (EMI) based Personal Loans\" (October 2025 mein update hua) ye kehta hai:\n\n- Rate reset par borrower ko option milna chahiye: EMI badhao, tenure badhao, ya dono ka mix.\n- Bank apni Board approved policy ke hisaab se fixed rate par switch ka option de sakta hai. Ye ab bank ki marzi par hai.\n- Loan ka kuch hissa ya poora loan kabhi bhi pehle chukaya ja sakta hai. Charges maujooda niyam ke hisaab se lagte hain.\n- EMI ya tenure badhne ki jaankari bank ko turant deni hoti hai.\n- Bank har timahi (quarter) ek statement dega jisme ab tak ka principal aur byaaj, EMI, bachi EMIs aur saalana byaaj dar likhi ho.\n\n## Zaroori cheezein\n\n1. Tumhara poora naam aur phone number\n2. Bank ka naam aur branch\n3. Loan ka prakar (home loan, car loan, personal loan)\n4. Tumhara chuna hua option (EMI badhao, tenure badhao, dono, ya fixed rate ke baare mein jaankari)\n\nLoan account number, PAN ya Aadhaar AI chat mein mat daalo. Application ban jaane ke baad ye khud print copy ya email mein bharna.\n\n## Step-by-step\n\n1. Free ChatGPT app ya Gemini app (ya gemini.google.com) kholo.\n2. Neeche wala prompt copy karo aur apni details bharo.\n3. AI jo application de, use dhyan se padho. Galat baat ho to usi chat mein theek karwao.\n4. Usi chat mein fixed rate aur prepayment wale sawaal jodo (neeche dusra prompt).\n5. Application print karke branch mein do aur receiving copy (mohar ke saath) lo. Ya bank ki official website par diye gaye customer care email par bhejo, aur bheji hui email sambhal ke rakho.\n\n## Copy karne layak prompt\n\n\"Mere bank ke branch manager ke liye ek seedhi, vinamra application likho. Mera naam ____, bank ____, branch ____, loan ka prakar ____. Repo rate badhne ke baad mere loan ka rate badha hai. Mujhe EMI badhani hai, loan ki avadhi nahi. RBI ke 18 August 2023 ke circular (floating rate EMI loan reset) ka zikr karo. Bank se nayi EMI, bachi hui kishton ki sankhya aur naya rate likhit mein maango. Loan account number ki jagah ______ chhod do. Hindi aur English dono mein do.\"\n\nDusra prompt (usi chat mein): \"Isme do sawaal aur jodo: 1) Kya mere loan par fixed rate mein switch ka option hai, aur uska charge kitna hai? 2) Agar main loan ka kuch hissa pehle chukaun to koi charge lagega?\"\n\nAgar tumhe EMI nahi, tenure badhana hai, ya dono ka mix chahiye, to prompt mein wahi likho. Option tum chuno, AI nahi.\n\n## 3 aam galtiyan\n\n1. Account number, PAN, Aadhaar ya OTP AI chat mein daal dena. Ye kabhi mat karo.\n2. AI ka likha bina padhe bhej dena. AI galat tareekh, galat niyam ya galat naam likh sakta hai.\n3. Sirf phone pe baat karke maan lena ki kaam ho gaya. Likhit application aur receiving rakhoge to baad mein bahas nahi hogi.\n\n## FAQ\n\n**Kya bank meri application maanega?**\nRBI ka niyam option dene ko kehta hai, par final process aur approval bank ke hisaab se hota hai. Likhit jawab maango. Jawab na mile to bank ke grievance redressal officer se baat karo, aur zaroorat ho to RBI ke CMS portal (cms.rbi.org.in) par shikayat ki ja sakti hai.\n\n**EMI badhaun ya tenure, kya behtar hai?**\nLamba loan aam taur par zyada kul byaaj leta hai, badi EMI mahine ka budget tight karti hai. Part 1 wali reel ke tarike se dono ka hisaab nikaalo aur apne budget se faisla karo. Zaroorat ho to kisi qualified advisor se poocho.\n\n**Kya fixed rate mein switch karna zaroori hai?**\nNahi. Ye option bank ki policy par hai aur iska charge ho sakta hai. Pehle charge aur naya rate likhit mein poocho, phir socho.\n\n## Sach bhi jaano\n\nYe guide application likhne mein madad ke liye hai, financial ya legal salah nahi. Har bank ka process alag hota hai. AI galti kar sakta hai, isliye bhejne se pehle khud padho. Koi \"EMI kam karwa denge\" bol ke call kare to OTP, PIN ya card detail kabhi mat do. Thagi ho to 1930 par call karo ya cybercrime.gov.in par shikayat karo."
+}
