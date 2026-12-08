@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 40,
-    "media_count": 48,
+    "media_count": 49,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -329,6 +329,15 @@
       "posted_at": "2026-12-07T07:37:36.867726Z",
       "permalink": "https://www.instagram.com/reel/Dgo6HP2teUo/",
       "error": "GET https://graph.facebook.com/v22.0/17944381374399487/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-08-morning",
+      "title": "Ghar ka budget sheet",
+      "hook": "Paisa kahan gaya? Tumhara budget, 2 minute, free",
+      "topic": "Free Gemini (gemini.google.com, file generation - sabhi Gemini users, Google ka apna example 'budget ko Excel mein export') se ghar ka monthly budget Excel sheet 2 minute mein: pehle 1 mahine ke kharche likho (kiraya, ration, bijli, recharge, petrol, bahar khana, shopping), browser mein gemini.google.com (phone Chrome bhi), exact prompt (salary 25,000 + kharche, zaroori/gair-zaroori alag, total + bachat), download/Drive; example: kharcha 21,100, bachat 3,900; asli trick (re-hook): usi chat mein '3 kharche kam' - bahar khana aadha = 1,250/mahina = 15,000/saal; har mahine compare; sach: AI jod galat kar sakta (calculator), account/password/Aadhaar mat daalo, nivesh salah nahi; part 2 kal subah: bachat goal",
+      "posted_at": "2026-12-08T03:06:56.367830Z",
+      "permalink": "https://www.instagram.com/reel/Dgq_6vbMl6I/",
+      "error": "GET https://graph.facebook.com/v22.0/18360046639220071/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
