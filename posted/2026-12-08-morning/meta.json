@@ -1,0 +1,15 @@
+{
+  "title": "Ghar ka budget sheet",
+  "topic": "Free Gemini (gemini.google.com, file generation - sabhi Gemini users, Google ka apna example 'budget ko Excel mein export') se ghar ka monthly budget Excel sheet 2 minute mein: pehle 1 mahine ke kharche likho (kiraya, ration, bijli, recharge, petrol, bahar khana, shopping), browser mein gemini.google.com (phone Chrome bhi), exact prompt (salary 25,000 + kharche, zaroori/gair-zaroori alag, total + bachat), download/Drive; example: kharcha 21,100, bachat 3,900; asli trick (re-hook): usi chat mein '3 kharche kam' - bahar khana aadha = 1,250/mahina = 15,000/saal; har mahine compare; sach: AI jod galat kar sakta (calculator), account/password/Aadhaar mat daalo, nivesh salah nahi; part 2 kal subah: bachat goal",
+  "hook": "Paisa kahan gaya? Tumhara budget, 2 minute, free",
+  "slot": "morning",
+  "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini/",
+    "https://www.androidcentral.com/apps-software/gemini-can-now-generate-google-docs-pdf-word",
+    "https://www.neoteo.com/en/what-geminis-file-editor-can-edit-on-web-and-mobile"
+  ],
+  "id": "2026-12-08-morning",
+  "duration": 96.1,
+  "built_at": "2026-12-08T00:42:45.408417Z",
+  "status": "ready"
+}

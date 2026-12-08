@@ -1,0 +1,17 @@
+Paisa kahan gaya? Free Gemini AI se ghar ka monthly budget Excel sheet 2 minute mein banao.
+Ghar ka budget kaise banaye, salary ka hisaab, budget sheet Hindi mein.
+
+Step 1: ek mahine ke kharche likho - kiraya, ration, bijli, recharge, petrol, bahar khana, online shopping.
+Step 2: browser mein gemini.google.com kholo (phone ke Chrome mein bhi).
+Step 3: prompt: "Meri salary ₹25,000, neeche mere kharche. Excel budget sheet banao, zaroori aur gair-zaroori alag, neeche total aur mahine ki bachat."
+Gemini file bana deta hai - download karo ya Drive mein rakho.
+
+Asli trick: usi chat mein poocho "kaunse 3 kharche kam ho sakte hain, zaroori cheez mat kaato".
+Example: bahar khana ₹2,500 se aadha = ₹1,250/mahina = ₹15,000/saal.
+
+Sach: AI jod mein galti kar sakta hai, total calculator se milao. Bank account number, password, Aadhaar kabhi mat daalo. Ye hisaab ka tarika hai, nivesh salah nahi.
+
+Part 2 kal subah 9 baje: isi sheet se bachat goal.
+Tumhara sabse bada kharcha kya hai? Comment mein BUDGET likho, sabko reply karunga.
+
+#budget #geminiai #aitools #aitoolsforfree #chatgpthindi
