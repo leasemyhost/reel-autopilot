@@ -290,5 +290,12 @@
     "topic": "Viral AI video check (trend: Chennai Vandalur zoo / Arignar Anna Zoological Park se tiger bhaaga (Sat 6 Dec), AI-generated tiger videos viral - auto se mol-bhaav, biryani shop, brands ke ads; Scroll 7 Dec, Free Press Journal 8 Dec, Inshorts): free Gemini app / gemini.google.com mein + se video upload, 'kya ye AI se bana?' - SynthID (Google ka invisible watermark) audio+visual mein, kaunse segment (Google blog 18 Dec 2025: sab Gemini countries/languages); limit 90 sec, 100 MB, ~10 video checks/24h (Gemini Help); asli baat (re-hook): sirf Google AI pakadta hai, 'nahi mila' != asli (Gemini Help); 3 check: haath/akshar, Google Lens screenshot search, police/official page; paise maangne wala jaana-pehchana chehra -> saved number pe call; 1930/cybercrime.gov.in; sach: 100% nahi",
     "pillar": "tricks",
     "hook": "Tiger video asli hai? Free mein check karo"
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "evening",
+    "topic": "UPI/online payment SMS alert band ₹500 tak (1 Jan 2027): RBI niyam - ₹500 se upar SMS zaroori, ₹500 tak bank ki policy, email alert har electronic transaction ka (agar email registered); HDFC 1 Jan se UPI ≤₹500 SMS nahi, ICICI 7 Jan se electronic txn ≤₹500 (Angel One/Telangana Tribune 8 Dec, Upstox 8 Dec, Free Press Journal 29 Nov); 3 kaam: bank mein email check/update, bank app notification ON, bank mail spam se nikalo (Not spam); asli khatra (re-hook): chhoti katauti/bhoola auto-pay bina SMS chhoot jaati - hafte mein UPI history + statement milao; anjaan payment turant bank, 1930/cybercrime.gov.in; mummy-papa ka phone bhi; har bank alag - official site; 'SMS chalu karo' link/call pe OTP nahi",
+    "pillar": "tech_news",
+    "hook": "Warning: 1 January se ₹500 tak SMS band"
   }
 ]
