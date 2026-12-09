@@ -1,0 +1,18 @@
+Bachat goal? Free Gemini AI se budget sheet ko bachat plan banao, 2 minute mein.
+Bachat kaise kare, saving plan Hindi mein, budget part 2.
+
+Step 1: gemini.google.com par kal wali budget chat kholo (side menu mein purani chats). Nayi chat ho to kharche dobara daalo.
+Step 2: prompt: "Mera goal 10 mahine mein ₹50,000. Har mahine kitna alag rakhu, hisaab dikhao. Kami ho to kaunsa gair-zaroori kharcha kitna kam karu."
+
+Example: ₹50,000 / 10 = ₹5,000 har mahine. Kal ki sheet mein bachat ₹3,900, kami ₹1,100.
+Bahar khana ₹2,500 se aadha = ₹1,250 bache, bachat ₹5,150. Zaroori kharche same.
+
+Asli trick: usi chat mein "10 mahine ki tracking sheet banao - target, asli bachat, ab tak kul". Kisi mahine ₹2,000 kam bache to wahi batao, Gemini baaki 7 mahine mein ~₹290 extra baant dega.
+Aadat: salary aate hi pehle bachat alag, phir kharcha.
+
+Sach: AI jod mein galti kar sakta hai, calculator se milao. Account number, password, Aadhaar mat daalo. Ye hisaab ka tarika hai, nivesh salah ya guarantee nahi.
+
+Part 1 (budget sheet) profile pe hai.
+Tumhara goal kya hai? Comment mein GOAL likho, sabko reply karunga.
+
+#budget #geminiai #aitools #aitoolsforfree #chatgpthindi

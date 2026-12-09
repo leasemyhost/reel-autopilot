@@ -1,0 +1,17 @@
+{
+  "title": "Bachat goal plan",
+  "topic": "Budget part 2 (series 8 Dec): kal wali free Gemini budget sheet (gemini.google.com, file generation sabhi Gemini users - Google blog 29 Apr 2026; Sheets/Excel web pe) se bachat goal plan: kal wali chat kholo (side menu chats) ya kharche dobara daalo; prompt (goal ₹50,000 10 mahine, har mahine kitna alag, kami ho to kaunsa gair-zaroori kharcha kitna kam); example ₹5,000/mahina chahiye, bachat ₹3,900, kami ₹1,100, bahar khana aadha (₹1,250) -> bachat ₹5,150; asli trick (re-hook): 10 mahine ki tracking sheet (target, asli, kul), kisi mahine ₹2,000 kam -> baaki 7 mahine ~₹290 extra; aadat: salary aate hi pehle alag rakho; sach: AI jod galti (calculator), account/Aadhaar nahi, nivesh salah/guarantee nahi",
+  "hook": "Bachat goal? Tumhara plan 2 minute mein, free",
+  "slot": "morning",
+  "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini/",
+    "https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html"
+  ],
+  "id": "2026-12-09-morning",
+  "duration": 93.1,
+  "built_at": "2026-12-09T00:19:59.322282Z",
+  "status": "posted",
+  "media_id": "17960203113296228",
+  "permalink": "https://www.instagram.com/reel/DgtRviPp630/",
+  "posted_at": "2026-12-09T00:21:22.813162Z"
+}

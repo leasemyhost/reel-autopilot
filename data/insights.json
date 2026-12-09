@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 41,
-    "media_count": 51,
+    "media_count": 52,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -356,6 +356,15 @@
       "posted_at": "2026-12-08T07:36:40.214526Z",
       "permalink": "https://www.instagram.com/reel/DgreylWBF54/",
       "error": "GET https://graph.facebook.com/v22.0/18102108050439877/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-09-morning",
+      "title": "Bachat goal plan",
+      "hook": "Bachat goal? Tumhara plan 2 minute mein, free",
+      "topic": "Budget part 2 (series 8 Dec): kal wali free Gemini budget sheet (gemini.google.com, file generation sabhi Gemini users - Google blog 29 Apr 2026; Sheets/Excel web pe) se bachat goal plan: kal wali chat kholo (side menu chats) ya kharche dobara daalo; prompt (goal ₹50,000 10 mahine, har mahine kitna alag, kami ho to kaunsa gair-zaroori kharcha kitna kam); example ₹5,000/mahina chahiye, bachat ₹3,900, kami ₹1,100, bahar khana aadha (₹1,250) -> bachat ₹5,150; asli trick (re-hook): 10 mahine ki tracking sheet (target, asli, kul), kisi mahine ₹2,000 kam -> baaki 7 mahine ~₹290 extra; aadat: salary aate hi pehle alag rakho; sach: AI jod galti (calculator), account/Aadhaar nahi, nivesh salah/guarantee nahi",
+      "posted_at": "2026-12-09T00:21:22.813162Z",
+      "permalink": "https://www.instagram.com/reel/DgtRviPp630/",
+      "error": "GET https://graph.facebook.com/v22.0/17960203113296228/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
