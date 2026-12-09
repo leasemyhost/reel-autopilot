@@ -1,0 +1,17 @@
+{
+  "title": "₹500 tak SMS band",
+  "topic": "UPI/online payment SMS alert band ₹500 tak (1 Jan 2027): RBI niyam - ₹500 se upar SMS zaroori, ₹500 tak bank ki policy, email alert har electronic transaction ka (agar email registered); HDFC 1 Jan se UPI ≤₹500 SMS nahi, ICICI 7 Jan se electronic txn ≤₹500 (Angel One/Telangana Tribune 8 Dec, Upstox 8 Dec, Free Press Journal 29 Nov); 3 kaam: bank mein email check/update, bank app notification ON, bank mail spam se nikalo (Not spam); asli khatra (re-hook): chhoti katauti/bhoola auto-pay bina SMS chhoot jaati - hafte mein UPI history + statement milao; anjaan payment turant bank, 1930/cybercrime.gov.in; mummy-papa ka phone bhi; har bank alag - official site; 'SMS chalu karo' link/call pe OTP nahi",
+  "hook": "Warning: 1 January se ₹500 tak SMS band",
+  "slot": "evening",
+  "sources": [
+    "https://www.angelone.in/news/personal-finance/banks-to-stop-sms-alerts-for-small-transactions-from-january-2027-what-should-account-holders-know",
+    "https://www.telanganatribune.com/no-more-sms-for-small-upi-payments-hdfc-icici-banks-change-alert-rules-from-2027/",
+    "https://upstox.com/news/personal-finance/latest-updates/pay-49-99-or-499-your-bank-may-no-longer-sms-you-every-time-you-spend/article-204620/",
+    "https://www.freepressjournal.in/business/hdfc-bank-to-stop-sms-alerts-for-upi-payments-up-to-500-new-rules-effective-from-january-1",
+    "https://cybercrime.gov.in/"
+  ],
+  "id": "2026-12-09-evening",
+  "duration": 91.4,
+  "built_at": "2026-12-09T10:02:49.203366Z",
+  "status": "ready"
+}

@@ -1,0 +1,349 @@
+{
+  "id": "2026-12-09-evening",
+  "topic": "UPI/online payment SMS alert band ₹500 tak (1 Jan 2027): RBI niyam - ₹500 se upar SMS zaroori, ₹500 tak bank ki policy, email alert har electronic transaction ka (agar email registered); HDFC 1 Jan se UPI ≤₹500 SMS nahi, ICICI 7 Jan se electronic txn ≤₹500 (Angel One/Telangana Tribune 8 Dec, Upstox 8 Dec, Free Press Journal 29 Nov); 3 kaam: bank mein email check/update, bank app notification ON, bank mail spam se nikalo (Not spam); asli khatra (re-hook): chhoti katauti/bhoola auto-pay bina SMS chhoot jaati - hafte mein UPI history + statement milao; anjaan payment turant bank, 1930/cybercrime.gov.in; mummy-papa ka phone bhi; har bank alag - official site; 'SMS chalu karo' link/call pe OTP nahi",
+  "title": "₹500 tak SMS band",
+  "hook": "Warning: 1 January se ₹500 tak SMS band",
+  "benefit": "Viewer 1 January se pehle 3 settings (bank mein email, bank app notification, spam check) karke ₹500 tak ke har UPI payment ki khabar rakh payega aur hafte ke 2 minute ke check se chhoti anjaan katauti / bhoola auto-pay pakad ke paisa bacha payega",
+  "trend": "Banks stop SMS alerts for UPI/electronic payments up to ₹500 - HDFC 1 Jan, ICICI 7 Jan 2027; Angel One + Telangana Tribune + Upstox 8 Dec 2026, Free Press Journal 29 Nov 2026",
+  "handle": "Jayant Ke Guides",
+  "slot": "evening",
+  "pillar": "tech_news",
+  "cover": "Payment SMS [BAND]",
+  "cover_badge": "1 JAN NEW RULE",
+  "cover_sub": "₹500 tak, 3 kaam abhi",
+  "seo_title": "UPI SMS Alert Band ₹500 Tak 1 January Se - Ab Kya Kare, Hindi Mein",
+  "seo_desc": "1 January 2027 se HDFC, ICICI jaise bank ₹500 tak ke payment ka SMS nahi bhejenge. Email alert, app notification aur weekly check ke 3 aasaan steps Hindi mein.",
+  "sources": [
+    "https://www.angelone.in/news/personal-finance/banks-to-stop-sms-alerts-for-small-transactions-from-january-2027-what-should-account-holders-know",
+    "https://www.telanganatribune.com/no-more-sms-for-small-upi-payments-hdfc-icici-banks-change-alert-rules-from-2027/",
+    "https://upstox.com/news/personal-finance/latest-updates/pay-49-99-or-499-your-bank-may-no-longer-sms-you-every-time-you-spend/article-204620/",
+    "https://www.freepressjournal.in/business/hdfc-bank-to-stop-sms-alerts-for-upi-payments-up-to-500-new-rules-effective-from-january-1",
+    "https://cybercrime.gov.in/"
+  ],
+  "lines": [
+    {
+      "hi": "चेतावनी: एक जनवरी से, कई बैंकों में पाँच सौ रुपये तक का एसएमएस बंद।",
+      "cap": "Warning: [₹500] tak SMS band"
+    },
+    {
+      "hi": "एचडीएफसी बैंक, पाँच सौ रुपये तक के यूपीआई पेमेंट पे, एसएमएस नहीं भेजेगा।",
+      "cap": "HDFC: [UPI] ₹500 tak"
+    },
+    {
+      "hi": "आईसीआईसीआई बैंक भी, सात जनवरी से, ऐसा ही करेगा।",
+      "cap": "ICICI bhi 7 Jan se [Band]"
+    },
+    {
+      "hi": "आरबीआई के नियम में, पाँच सौ से ऊपर एसएमएस ज़रूरी है।",
+      "cap": "₹500 se upar SMS [Zaroori]"
+    },
+    {
+      "hi": "पर पाँच सौ तक, बैंक अपनी पॉलिसी से तय करेगा।",
+      "cap": "₹500 tak [Bank] ki marzi"
+    },
+    {
+      "hi": "मतलब निन्यानवे, एक सौ निन्यानवे, चार सौ निन्यानवे कटे, और फ़ोन चुप।",
+      "cap": "₹99, ₹199, ₹499... [Chup]"
+    },
+    {
+      "hi": "पर ईमेल अलर्ट हर पेमेंट का आएगा, अगर बैंक में ईमेल दर्ज है।",
+      "cap": "[Email] alert har payment"
+    },
+    {
+      "hi": "तो एक जनवरी से पहले, ये तीन काम कर लो।",
+      "cap": "1 Jan se pehle [3] kaam"
+    },
+    {
+      "hi": "पहला: बैंक ऐप या नेट बैंकिंग में, अपना ईमेल चेक करो।",
+      "cap": "1. Bank mein [Email] check"
+    },
+    {
+      "hi": "ईमेल नहीं है या पुराना है, तो वहीं अपडेट करो।",
+      "cap": "Purana? [Update] karo"
+    },
+    {
+      "hi": "दूसरा: फ़ोन की सेटिंग में, बैंक ऐप की नोटिफ़िकेशन ऑन रखो।",
+      "cap": "2. App [Notification] ON"
+    },
+    {
+      "hi": "तीसरा: बैंक का मेल, कहीं स्पैम में तो नहीं जा रहा?",
+      "cap": "3. Mail [Spam] mein?"
+    },
+    {
+      "hi": "स्पैम में मिले, तो खोलो और नॉट स्पैम दबाओ।",
+      "cap": "Not spam [Dabao]"
+    },
+    {
+      "hi": "पर असली खतरा अब समझो।",
+      "cap": "Par asli [Khatra] ab"
+    },
+    {
+      "hi": "छोटी कटौती, बिना एसएमएस के, आसानी से छूट जाती है।",
+      "cap": "Chhoti katauti [Chhoot] jaati"
+    },
+    {
+      "hi": "जैसे कोई भूला हुआ ऑटो-पे, या कोई अनजान पेमेंट।",
+      "cap": "Bhoola [Autopay] bhi"
+    },
+    {
+      "hi": "इसलिए हफ़्ते में एक बार, यूपीआई ऐप की हिस्ट्री खोलो।",
+      "cap": "Hafte mein 1 baar [History]"
+    },
+    {
+      "hi": "और बैंक स्टेटमेंट से मिलाओ, हर कटौती पहचानो।",
+      "cap": "Statement se [Milao]"
+    },
+    {
+      "hi": "कोई अनजान पेमेंट दिखे, तो तुरंत बैंक को बताओ।",
+      "cap": "Anjaan? Turant [Bank]"
+    },
+    {
+      "hi": "ठगी हो, तो एक नौ तीन शून्य पे कॉल करो, या साइबरक्राइम पोर्टल पे शिकायत।",
+      "cap": "[1930] ya cybercrime.gov.in"
+    },
+    {
+      "hi": "मम्मी-पापा का फ़ोन भी, आज ही सेट कर दो।",
+      "cap": "Mummy-papa ka [Phone] bhi"
+    },
+    {
+      "hi": "हर बैंक का नियम अलग हो सकता है, अपने बैंक की ऑफ़िशियल साइट देखो।",
+      "cap": "Apna bank: [Official] site"
+    },
+    {
+      "hi": "और एसएमएस चालू कराने का कॉल या लिंक आए, तो ओटीपी कभी मत देना।",
+      "cap": "SMS chalu link? [OTP] nahi"
+    },
+    {
+      "hi": "तुम्हारा बैंक कौन सा है? कमेंट में लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment: tumhara [Bank]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "HDFC 1 Jan · ICICI 7 Jan",
+        "title": "SMS Band",
+        "subtitle": "₹500 tak ke payment",
+        "badge": "1 JAN",
+        "stat_label": "SMS nahi - yahan tak",
+        "stat_from": 0,
+        "stat_to": 500,
+        "stat_style": "inr",
+        "stat_at": "l1",
+        "stat_chip": "UPI",
+        "checklist_title": "Aaj kya",
+        "items": [
+          "01  Kya badla",
+          "02  3 settings",
+          "03  Khatra"
+        ],
+        "check_at": "l2+0.2",
+        "phone": {
+          "title": "SMS",
+          "subtitle": "BAND",
+          "cta": "₹500 tak",
+          "line": "Email alert aayega"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "₹500 tak",
+          "lines": [
+            "SMS shayad nahi",
+            "Bank ki marzi"
+          ]
+        },
+        "right": {
+          "title": "₹500 se upar",
+          "lines": [
+            "SMS pakka",
+            "Email bhi"
+          ]
+        },
+        "right_at": "l0+0.8",
+        "verdict": "RBI niyam"
+      }
+    },
+    {
+      "lines": [
+        5,
+        6
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Paise kate, SMS nahi",
+        "from": 0,
+        "to": 499,
+        "style": "inr",
+        "sub": "Email alert har payment ka",
+        "chips": [
+          "₹99",
+          "₹199",
+          "₹499"
+        ]
+      }
+    },
+    {
+      "lines": [
+        7,
+        12
+      ],
+      "card": "steps",
+      "params": {
+        "window": "1 Jan se pehle",
+        "items": [
+          {
+            "title": "Email check",
+            "sub": "Bank app / net banking",
+            "at": "l1+0.2"
+          },
+          {
+            "title": "Notification ON",
+            "sub": "Phone settings",
+            "at": "l3+0.2"
+          },
+          {
+            "title": "Spam check",
+            "sub": "Not spam dabao",
+            "at": "l4+0.2"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        13,
+        15
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Asli khatra",
+        "contact": "Bank App",
+        "status": "notification",
+        "phone": {
+          "title": "CHHOTI",
+          "subtitle": "KATAUTI",
+          "cta": "Bina SMS",
+          "line": "Chhoot jaati hai"
+        },
+        "messages": [
+          {
+            "text": "₹199 debited",
+            "mine": false,
+            "at": "l1+0.2"
+          },
+          {
+            "text": "Auto-pay ₹99 debited",
+            "mine": false,
+            "at": "l2+0.2"
+          },
+          {
+            "text": "Ye maine kab kiya?",
+            "mine": true,
+            "at": "l2+1.6"
+          }
+        ],
+        "stamp": "Bina SMS = pata nahi",
+        "stamp_at": "l2+2.4"
+      }
+    },
+    {
+      "lines": [
+        16,
+        18
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "hafte mein 1 baar",
+        "heading": "Weekly check",
+        "counter_fmt": "{n}/3 done",
+        "items": [
+          {
+            "name": "UPI history",
+            "from": "?",
+            "to": "Dekha",
+            "flip_at": "l0+0.5"
+          },
+          {
+            "name": "Bank statement",
+            "from": "?",
+            "to": "Milaya",
+            "flip_at": "l1+0.3"
+          },
+          {
+            "name": "Har katauti",
+            "from": "?",
+            "to": "Pehchani",
+            "flip_at": "l1+1.5"
+          }
+        ],
+        "search": {
+          "text": "Anjaan payment?",
+          "at": "l2+0.2",
+          "tag": "Turant bank"
+        }
+      }
+    },
+    {
+      "lines": [
+        19,
+        22
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "OTP dena",
+            "sub": "Kabhi nahi"
+          },
+          {
+            "title": "SMS chalu link",
+            "sub": "Click nahi"
+          },
+          {
+            "title": "Anjaan call",
+            "sub": "Kaat do"
+          }
+        ],
+        "final": {
+          "title": "Thagi? 1930",
+          "sub": "cybercrime.gov.in",
+          "bar_label": "Safe",
+          "at": "l1+0.4"
+        }
+      }
+    },
+    {
+      "lines": [
+        23,
+        24
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "BANK",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Tumhara bank?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "1 January se ₹500 tak ke payment ka SMS band? Ye 3 settings abhi karo, warna chhoti katauti pata hi nahi chalegi.\nUPI SMS alert, HDFC ICICI new rule, bank email alert, Hindi mein.\n\nKya badla: RBI niyam mein ₹500 se upar ke online payment pe SMS zaroori hai. ₹500 tak bank apni policy se tay karega. HDFC Bank 1 January 2027 se ₹500 tak ke UPI payment pe SMS nahi bhejega, ICICI Bank 7 January se ₹500 tak ke electronic transaction pe. Email alert har payment ka aayega, agar bank mein email registered hai.\n\n1 January se pehle 3 kaam:\n1. Bank app ya net banking mein apna email check karo, purana ho to update karo\n2. Phone settings mein bank app ki notification ON rakho\n3. Bank ka mail spam mein ja raha ho to \"Not spam\" dabao\n\nHafte mein ek baar: UPI app ki history kholo, bank statement se milao. Anjaan payment dikhe to turant bank ko batao. Thagi ho to 1930 pe call karo ya cybercrime.gov.in pe shikayat.\n\nHar bank ka niyam alag ho sakta hai, apne bank ki official site dekho. \"SMS chalu karo\" wala call ya link aaye to OTP kabhi mat do. Mummy-papa ka phone bhi aaj hi set karo.\n\nTumhara bank kaun sa hai? Comment mein likho, sabko reply karunga.\n\n#upi #smsalert #hdfcbank #banknews #techhindi",
+  "article": "Agar tum roz UPI se chai, recharge ya sabzi ka payment karte ho, to har payment ke baad bank ka SMS aata hai. January 2027 se kai bank chhote payment ka ye SMS band kar rahe hain. Is guide mein samjho kya badla, kiske kaam ka hai, aur 1 January se pehle tumhe kaun se 3 kaam kar lene chahiye taaki koi bhi katauti tumse chhoot na jaaye.\n\n## Kya badla hai\n\nRBI ke naye niyam ke hisaab se bank ko har electronic banking transaction (UPI, card, net banking) pe jo ₹500 se zyada ka ho, turant SMS bhejna zaroori hai. ₹500 ya usse kam ke transaction pe SMS bhejna hai ya nahi, ye bank apni internal policy se tay kar sakta hai, aur in alerts ke liye customer se charge nahi le sakta. Saath hi, jis customer ka email bank mein registered hai, use har electronic transaction ka email alert milna chahiye.\n\nIsi ke baad bankon ne apne badlav bataye hain. News reports (Angel One, Telangana Tribune, Upstox, 8 December 2026) ke mutabik HDFC Bank 1 January 2027 se ₹500 tak ke UPI payment pe SMS nahi bhejega. ICICI Bank 7 January 2027 se ₹500 tak ke electronic banking transaction pe SMS band karega. Dono mein ₹500 se upar wale payment ka SMS pehle jaisa aata rahega, aur email alert har payment ka aayega. Baaki bank bhi aisa kar sakte hain, isliye apne bank ki official website ya notice zaroor dekho.\n\nDhyan rahe: payment karna bilkul pehle jaisa hai. Sirf chhote payment ki khabar SMS se nahi, email ya app notification se milegi.\n\n## Kiske kaam ka hai\n\nYe har us insaan ke kaam ka hai jo UPI ya debit card use karta hai. Sabse zyada asar unpe hoga jo sirf SMS dekh ke payment confirm karte hain, jaise ghar ke buzurg, keypad phone wale log, ya jinka email bank mein hai hi nahi.\n\n## Zaroori cheezein\n\n- Tumhara bank app ya net banking login\n- Ek chalu email ID jo tum roz kholte ho (Gmail theek hai)\n- Phone mein bank app aur UPI app\n\n## Step-by-step: 1 January se pehle 3 kaam\n\n**Step 1 - Email check karo.** Bank app ya net banking mein profile / contact details wala section kholo aur dekho kaun sa email registered hai. Email nahi hai ya purana hai, to wahin se update karo. App mein option na mile to branch jao. HDFC ne bhi customers ko registered email update karne ko kaha hai.\n\n**Step 2 - Bank app ki notification ON karo.** Phone ki Settings mein Apps ya Notifications mein jao, apna bank app chuno, aur notifications allow karo. Kai bank app payment pe turant notification dete hain, to SMS na bhi aaye to khabar mil jaayegi.\n\n**Step 3 - Spam check karo.** Gmail kholo, Spam folder mein bank ka naam search karo. Bank ka mail wahan mile to use kholo aur \"Not spam\" dabao. Isse aage ke alert Inbox mein aayenge.\n\n## Hafte ka 2 minute ka check\n\nBina SMS ke chhoti katauti aasaani se chhoot jaati hai, jaise koi bhoola hua auto-pay ya subscription. Isliye hafte mein ek baar UPI app ki history kholo aur bank statement (app mein mini statement) se milao. Har katauti pehchano. Koi payment samajh na aaye to turant bank ke official customer care se baat karo.\n\n## Copy karne layak checklist\n\n\"Is hafte: 1) UPI history dekhi, 2) bank statement milaya, 3) har ₹500 se kam ki katauti pehchani, 4) anjaan payment ho to bank ko bataya.\"\n\nIse phone ke notes mein save kar lo aur har Ravivar dekh lo.\n\n## 3 aam galtiyan\n\n1. **Email registered hi nahi.** Phir chhote payment ki koi bhi khabar nahi milegi. Aaj hi check karo.\n2. **Bank ka mail spam mein.** Alert aa raha hai, par tum dekh nahi rahe. Not spam dabao.\n3. **\"SMS chalu karwao\" wale call pe OTP dena.** Thag is badlav ka naam lekar call ya link bhej sakte hain. Bank kabhi OTP nahi maangta. OTP, PIN, password kisi ko mat do.\n\n## FAQ\n\n**Kya UPI payment band ho raha hai?**\nNahi. Payment pehle jaisa chalega. Sirf kuch bankon mein ₹500 tak ke payment ka SMS nahi aayega.\n\n**Kya main SMS wapas chalu karwa sakta hoon?**\n₹500 tak ka SMS bank ki policy pe hai. Apne bank ki official website, app ya branch se poochho. Kisi anjaan call ya link pe bharosa mat karo.\n\n**Galat payment kat gaya to kya karein?**\nTurant bank ke official customer care ya app se shikayat karo. Thagi lage to 1930 pe call karo ya cybercrime.gov.in pe shikayat darj karo. Jitna jaldi bataoge, utna achha.\n\n## Limit aur sach\n\nHar bank ka niyam aur tareekh alag ho sakti hai. Yahan jo bataya wo news reports aur RBI niyam ke basis pe hai, aakhri jaankari ke liye apne bank ka official notice dekho. Ye financial salah nahi hai, sirf apne paise pe nazar rakhne ka aasaan tareeka hai. Ghar ke buzurgon ka phone bhi aaj hi set kar do, kyunki unhe sabse zyada SMS ki aadat hoti hai."
+}
