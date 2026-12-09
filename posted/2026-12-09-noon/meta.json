@@ -1,0 +1,16 @@
+{
+  "title": "Viral video asli ya AI",
+  "topic": "Viral AI video check (trend: Chennai Vandalur zoo / Arignar Anna Zoological Park se tiger bhaaga (Sat 6 Dec), AI-generated tiger videos viral - auto se mol-bhaav, biryani shop, brands ke ads; Scroll 7 Dec, Free Press Journal 8 Dec, Inshorts): free Gemini app / gemini.google.com mein + se video upload, 'kya ye AI se bana?' - SynthID (Google ka invisible watermark) audio+visual mein, kaunse segment (Google blog 18 Dec 2025: sab Gemini countries/languages); limit 90 sec, 100 MB, ~10 video checks/24h (Gemini Help); asli baat (re-hook): sirf Google AI pakadta hai, 'nahi mila' != asli (Gemini Help); 3 check: haath/akshar, Google Lens screenshot search, police/official page; paise maangne wala jaana-pehchana chehra -> saved number pe call; 1930/cybercrime.gov.in; sach: 100% nahi",
+  "hook": "Tiger video asli hai? Free mein check karo",
+  "slot": "noon",
+  "sources": [
+    "https://support.google.com/gemini/answer/16722517?hl=en",
+    "https://blog.google/technology/ai/verify-google-ai-videos-gemini-app/",
+    "https://scroll.in/latest/1097576/chennais-escaped-tiger-haggles-with-auto-drivers-complains-about-potholes-as-memes-flood-internet",
+    "https://www.freepressjournal.in/india/chennais-escaped-zoo-tiger-becomes-instagram-sensation-as-brands-tap-into-ai-driven-moment-marketing"
+  ],
+  "id": "2026-12-09-noon",
+  "duration": 100.5,
+  "built_at": "2026-12-09T04:01:22.420126Z",
+  "status": "ready"
+}
