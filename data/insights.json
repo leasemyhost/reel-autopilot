@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 41,
-    "media_count": 52,
+    "media_count": 53,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -365,6 +365,15 @@
       "posted_at": "2026-12-09T00:21:22.813162Z",
       "permalink": "https://www.instagram.com/reel/DgtRviPp630/",
       "error": "GET https://graph.facebook.com/v22.0/17960203113296228/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-09-noon",
+      "title": "Viral video asli ya AI",
+      "hook": "Tiger video asli hai? Free mein check karo",
+      "topic": "Viral AI video check (trend: Chennai Vandalur zoo / Arignar Anna Zoological Park se tiger bhaaga (Sat 6 Dec), AI-generated tiger videos viral - auto se mol-bhaav, biryani shop, brands ke ads; Scroll 7 Dec, Free Press Journal 8 Dec, Inshorts): free Gemini app / gemini.google.com mein + se video upload, 'kya ye AI se bana?' - SynthID (Google ka invisible watermark) audio+visual mein, kaunse segment (Google blog 18 Dec 2025: sab Gemini countries/languages); limit 90 sec, 100 MB, ~10 video checks/24h (Gemini Help); asli baat (re-hook): sirf Google AI pakadta hai, 'nahi mila' != asli (Gemini Help); 3 check: haath/akshar, Google Lens screenshot search, police/official page; paise maangne wala jaana-pehchana chehra -> saved number pe call; 1930/cybercrime.gov.in; sach: 100% nahi",
+      "posted_at": "2026-12-09T07:28:48.120357Z",
+      "permalink": "https://www.instagram.com/reel/DguCrusvwNe/",
+      "error": "GET https://graph.facebook.com/v22.0/18079416662755438/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
