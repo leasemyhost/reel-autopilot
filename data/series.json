@@ -1,4 +1,12 @@
 {
   "note": "open series - agla part kab aur kya. Script run pehle yahan dekhe; jo due hai wahi banaye.",
-  "open": []
+  "open": [
+    {
+      "from": "2026-12-10-morning",
+      "part": 2,
+      "due": "2026-12-11-morning",
+      "promise": "Nano Banana 3 part 2: photo ka background transparent karne wali trick (free Gemini) - kal subah 9 baje",
+      "note": "Verify official: Google blog 8 Dec 'generate images with transparent backgrounds out of the box'; free users pe kaam karta hai ya nahi check karo"
+    }
+  ]
 }

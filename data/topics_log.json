@@ -297,5 +297,12 @@
     "topic": "UPI/online payment SMS alert band ₹500 tak (1 Jan 2027): RBI niyam - ₹500 se upar SMS zaroori, ₹500 tak bank ki policy, email alert har electronic transaction ka (agar email registered); HDFC 1 Jan se UPI ≤₹500 SMS nahi, ICICI 7 Jan se electronic txn ≤₹500 (Angel One/Telangana Tribune 8 Dec, Upstox 8 Dec, Free Press Journal 29 Nov); 3 kaam: bank mein email check/update, bank app notification ON, bank mail spam se nikalo (Not spam); asli khatra (re-hook): chhoti katauti/bhoola auto-pay bina SMS chhoot jaati - hafte mein UPI history + statement milao; anjaan payment turant bank, 1930/cybercrime.gov.in; mummy-papa ka phone bhi; har bank alag - official site; 'SMS chalu karo' link/call pe OTP nahi",
     "pillar": "tech_news",
     "hook": "Warning: 1 January se ₹500 tak SMS band"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "morning",
+    "topic": "Nano Banana 3 (Google, 8 Dec 2026, Gemini app - sabhi 18+ Gemini users, free bhi, limit plan ke hisaab se): photo se anjaan log/kooda/taar ek line prompt se hatao, baaki photo same; steps (Gemini app ya gemini.google.com > + > photo > saaf prompt 'peeche ke 2 log hatao, chehra/kapde/rang mat badlo'), usi chat mein sudhar; re-hook: naya editor Select tool se ek cheez chuno + Resize 9:16 status (editor rollout dheere, na dikhe to chat); sach: free roz limit (ginti nahi batate), SynthID chhupa watermark, sirf apni photo, ID photo edit nahi; part 2 kal: transparent background",
+    "pillar": "free_tools",
+    "hook": "Photo mein anjaan log? Nano Banana 3 se gayab, free"
   }
 ]
