@@ -283,5 +283,12 @@
     "topic": "Budget part 2 (series 8 Dec): kal wali free Gemini budget sheet (gemini.google.com, file generation sabhi Gemini users - Google blog 29 Apr 2026; Sheets/Excel web pe) se bachat goal plan: kal wali chat kholo (side menu chats) ya kharche dobara daalo; prompt (goal ₹50,000 10 mahine, har mahine kitna alag, kami ho to kaunsa gair-zaroori kharcha kitna kam); example ₹5,000/mahina chahiye, bachat ₹3,900, kami ₹1,100, bahar khana aadha (₹1,250) -> bachat ₹5,150; asli trick (re-hook): 10 mahine ki tracking sheet (target, asli, kul), kisi mahine ₹2,000 kam -> baaki 7 mahine ~₹290 extra; aadat: salary aate hi pehle alag rakho; sach: AI jod galti (calculator), account/Aadhaar nahi, nivesh salah/guarantee nahi",
     "pillar": "ai_banao",
     "hook": "Bachat goal? Tumhara plan 2 minute mein, free"
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "noon",
+    "topic": "Viral AI video check (trend: Chennai Vandalur zoo / Arignar Anna Zoological Park se tiger bhaaga (Sat 6 Dec), AI-generated tiger videos viral - auto se mol-bhaav, biryani shop, brands ke ads; Scroll 7 Dec, Free Press Journal 8 Dec, Inshorts): free Gemini app / gemini.google.com mein + se video upload, 'kya ye AI se bana?' - SynthID (Google ka invisible watermark) audio+visual mein, kaunse segment (Google blog 18 Dec 2025: sab Gemini countries/languages); limit 90 sec, 100 MB, ~10 video checks/24h (Gemini Help); asli baat (re-hook): sirf Google AI pakadta hai, 'nahi mila' != asli (Gemini Help); 3 check: haath/akshar, Google Lens screenshot search, police/official page; paise maangne wala jaana-pehchana chehra -> saved number pe call; 1930/cybercrime.gov.in; sach: 100% nahi",
+    "pillar": "tricks",
+    "hook": "Tiger video asli hai? Free mein check karo"
   }
 ]

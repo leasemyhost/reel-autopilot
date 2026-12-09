@@ -1,0 +1,348 @@
+{
+ "id": "2026-12-09-noon",
+ "topic": "Viral AI video check (trend: Chennai Vandalur zoo / Arignar Anna Zoological Park se tiger bhaaga (Sat 6 Dec), AI-generated tiger videos viral - auto se mol-bhaav, biryani shop, brands ke ads; Scroll 7 Dec, Free Press Journal 8 Dec, Inshorts): free Gemini app / gemini.google.com mein + se video upload, 'kya ye AI se bana?' - SynthID (Google ka invisible watermark) audio+visual mein, kaunse segment (Google blog 18 Dec 2025: sab Gemini countries/languages); limit 90 sec, 100 MB, ~10 video checks/24h (Gemini Help); asli baat (re-hook): sirf Google AI pakadta hai, 'nahi mila' != asli (Gemini Help); 3 check: haath/akshar, Google Lens screenshot search, police/official page; paise maangne wala jaana-pehchana chehra -> saved number pe call; 1930/cybercrime.gov.in; sach: 100% nahi",
+ "title": "Viral video asli ya AI",
+ "hook": "Tiger video asli hai? Free mein check karo",
+ "benefit": "Viewer koi bhi viral video (jaise Chennai tiger wale AI videos) forward karne se pehle free Gemini + Google Lens + official source se 2 minute mein check kar payega, fake news aage bhejne aur AI video wali paise ki thagi se bachega",
+ "trend": "Chennai Vandalur zoo tiger escape + AI tiger videos/memes viral - Scroll 7 Dec 2026, Free Press Journal 8 Dec 2026, Inshorts/Asianet",
+ "handle": "Jayant Ke Guides",
+ "slot": "noon",
+ "pillar": "tricks",
+ "cover": "Ye video [AI] hai?",
+ "cover_badge": "FREE CHECK",
+ "cover_sub": "Upload karo → sach pata",
+ "seo_title": "AI Video Kaise Pehchane Free Gemini Se - Asli Ya Fake Hindi Mein",
+ "seo_desc": "Viral video asli hai ya AI se bana? Free Gemini mein SynthID check, Google Lens search aur 3 aasan jaanch se 2 minute mein pata karo. Steps, prompt Hindi mein.",
+ "sources": [
+  "https://support.google.com/gemini/answer/16722517?hl=en",
+  "https://blog.google/technology/ai/verify-google-ai-videos-gemini-app/",
+  "https://scroll.in/latest/1097576/chennais-escaped-tiger-haggles-with-auto-drivers-complains-about-potholes-as-memes-flood-internet",
+  "https://www.freepressjournal.in/india/chennais-escaped-zoo-tiger-becomes-instagram-sensation-as-brands-tap-into-ai-driven-moment-marketing"
+ ],
+ "lines": [
+  {
+   "hi": "ये टाइगर वीडियो असली है? फ़्री में चेक करो।",
+   "cap": "Tiger video [Asli] hai?"
+  },
+  {
+   "hi": "चेन्नई के वंडलूर ज़ू से, एक टाइगर बाहर निकला।",
+   "cap": "Chennai zoo se [Tiger] nikla"
+  },
+  {
+   "hi": "और इंटरनेट पे आ गए, ऑटो वाले से मोल-भाव करते टाइगर के वीडियो।",
+   "cap": "Auto wale se [Mol-bhaav]"
+  },
+  {
+   "hi": "ये सब एआई से बने थे। पर फ़ैमिली ग्रुप में, लोग इन्हें सच मान लेते हैं।",
+   "cap": "Ye sab [AI] se bane"
+  },
+  {
+   "hi": "आज सीखो, कोई भी वायरल वीडियो, फ़ॉरवर्ड करने से पहले कैसे जाँचें।",
+   "cap": "Forward se pehle [Check]"
+  },
+  {
+   "hi": "स्टेप वन। फ़्री जेमिनी ऐप खोलो, या जेमिनी डॉट गूगल डॉट कॉम।",
+   "cap": "Step 1: free [Gemini]"
+  },
+  {
+   "hi": "प्लस बटन दबाओ, और वो वीडियो अपलोड करो।",
+   "cap": "Plus dabao, [Video] upload"
+  },
+  {
+   "hi": "फिर पूछो, क्या ये वीडियो एआई से बना है?",
+   "cap": "Pucho: [AI] se bana?"
+  },
+  {
+   "hi": "जेमिनी वीडियो में, गूगल का छुपा हुआ वॉटरमार्क ढूँढता है, नाम है सिंथ आईडी।",
+   "cap": "Chhupa watermark [SynthID]"
+  },
+  {
+   "hi": "मिल गया, तो बताएगा, किन सेकंड्स में एआई वाला हिस्सा है।",
+   "cap": "Kis [Second] pe AI"
+  },
+  {
+   "hi": "लिमिट याद रखो। वीडियो नब्बे सेकंड से छोटा, और सौ एमबी तक।",
+   "cap": "90 sec, [100MB] tak"
+  },
+  {
+   "hi": "पर असली बात अब आती है।",
+   "cap": "Par asli [Baat] ab"
+  },
+  {
+   "hi": "जेमिनी सिर्फ़, गूगल के एआई से बने वीडियो पक्के तौर पर पकड़ता है।",
+   "cap": "Sirf [Google] AI pakdega"
+  },
+  {
+   "hi": "किसी और ऐप से बना हो, तो जवाब आएगा, वॉटरमार्क नहीं मिला।",
+   "cap": "Watermark [Nahi] mila"
+  },
+  {
+   "hi": "इसका मतलब ये नहीं, कि वीडियो असली है।",
+   "cap": "Matlab [Asli] nahi"
+  },
+  {
+   "hi": "इसलिए ये तीन चेक और करो।",
+   "cap": "3 check [Aur] karo"
+  },
+  {
+   "hi": "पहला, ध्यान से देखो। हाथ, उँगलियाँ, बोर्ड पे लिखे अक्षर, अजीब तो नहीं?",
+   "cap": "1: Haath, [Akshar] dekho"
+  },
+  {
+   "hi": "दूसरा, स्क्रीनशॉट लो, और गूगल लेंस से सर्च करो।",
+   "cap": "2: Google [Lens] search"
+  },
+  {
+   "hi": "सिर्फ़ मीम पेज दिखें, और कोई बड़ी न्यूज़ साइट नहीं, तो शक करो।",
+   "cap": "Sirf meme? [Shak] karo"
+  },
+  {
+   "hi": "तीसरा, देखो पुलिस या सरकारी ऑफ़िशियल पेज ने क्या बोला है।",
+   "cap": "3: [Official] page dekho"
+  },
+  {
+   "hi": "तीनों में शक हो, तो फ़ॉरवर्ड मत करो।",
+   "cap": "Shak? [Forward] mat karo"
+  },
+  {
+   "hi": "ये ट्रिक सिर्फ़ टाइगर के लिए नहीं है।",
+   "cap": "Sirf tiger [Nahi]"
+  },
+  {
+   "hi": "किसी जाने-पहचाने चेहरे का वीडियो पैसे माँगे, तो भी यही जाँच करो।",
+   "cap": "Paise maange? [Check]"
+  },
+  {
+   "hi": "और पैसे भेजने से पहले, उस इंसान को सेव्ड नंबर पे ख़ुद फ़ोन करो।",
+   "cap": "Khud [Call] karo"
+  },
+  {
+   "hi": "सच भी सुनो। दिन में करीब दस वीडियो ही चेक होते हैं, तो ज़रूरी वाले ही डालो।",
+   "cap": "Din mein ~[10] check"
+  },
+  {
+   "hi": "और कोई भी टूल सौ प्रतिशत पक्का नहीं, आख़िरी फ़ैसला तुम्हारा।",
+   "cap": "[100%] pakka nahi"
+  },
+  {
+   "hi": "तुम्हारे ग्रुप में टाइगर वाला वीडियो आया था? कमेंट में असली या एआई लिखो।",
+   "cap": "Comment [ASLI] ya AI"
+  },
+  {
+   "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+   "cap": "Aise tricks ke liye [Follow] karo"
+  }
+ ],
+ "sections": [
+  {
+   "lines": [
+    0,
+    4
+   ],
+   "card": "hero",
+   "params": {
+    "window": "Viral video check",
+    "title": "Asli ya AI?",
+    "subtitle": "Free check, 2 minute",
+    "badge": "VIRAL TIGER",
+    "stat_label": "Video limit (sec)",
+    "stat_from": 0,
+    "stat_to": 90,
+    "stat_style": "num",
+    "stat_at": "l3",
+    "stat_chip": "Free",
+    "checklist_title": "Kaise",
+    "items": [
+     "01  Gemini check",
+     "02  Aankh se dekho",
+     "03  Lens + official"
+    ],
+    "check_at": "l4",
+    "phone": {
+     "title": "TIGER",
+     "subtitle": "VIDEO",
+     "cta": "Check karo",
+     "line": "Asli ya AI?"
+    },
+    "coin_symbol": "?"
+   }
+  },
+  {
+   "lines": [
+    5,
+    7
+   ],
+   "card": "steps",
+   "params": {
+    "window": "Free Gemini",
+    "items": [
+     {
+      "title": "Gemini kholo",
+      "sub": "App ya website",
+      "at": "l0+0.4"
+     },
+     {
+      "title": "+ dabao",
+      "sub": "Video upload",
+      "at": "l1+0.2"
+     },
+     {
+      "title": "Pucho",
+      "sub": "AI se bana hai?",
+      "at": "l2+0.2"
+     }
+    ]
+   }
+  },
+  {
+   "lines": [
+    8,
+    10
+   ],
+   "card": "chat",
+   "params": {
+    "label": "Gemini ka jawab",
+    "contact": "Gemini",
+    "status": "video check",
+    "phone": {
+     "title": "SYNTH",
+     "subtitle": "ID",
+     "cta": "Check",
+     "line": "Chhupa watermark"
+    },
+    "messages": [
+     {
+      "text": "Kya ye video AI se bana?",
+      "mine": true,
+      "at": "l0+0.2"
+     },
+     {
+      "text": "SynthID check kar raha hoon",
+      "mine": false,
+      "at": "l0+1.5"
+     },
+     {
+      "text": "10-20 sec: Google AI",
+      "mine": false,
+      "at": "l1+0.4"
+     }
+    ],
+    "stamp": "90 sec · 100 MB",
+    "stamp_at": "l2+0.4"
+   }
+  },
+  {
+   "lines": [
+    11,
+    14
+   ],
+   "card": "compare",
+   "params": {
+    "left": {
+     "title": "Watermark mila",
+     "lines": [
+      "Google AI se bana",
+      "Pakka AI"
+     ]
+    },
+    "right": {
+     "title": "Nahi mila",
+     "lines": [
+      "Doosra AI ho sakta",
+      "Asli pakka nahi"
+     ]
+    },
+    "right_at": "l2",
+    "verdict": "Aur check zaroori"
+   }
+  },
+  {
+   "lines": [
+    15,
+    20
+   ],
+   "card": "terminal",
+   "params": {
+    "label": "3 aur check",
+    "window": "Forward se pehle",
+    "prompts": [
+     {
+      "text": "> 1. Haath, akshar dekho",
+      "at": "l1"
+     },
+     {
+      "text": "> 2. Google Lens search",
+      "at": "l2"
+     },
+     {
+      "text": "> 3. Official page dekho",
+      "at": "l4"
+     }
+    ],
+    "results": [
+     {
+      "text": "Shak? Forward nahi",
+      "at": "l5+0.3"
+     }
+    ],
+    "cards": [
+     {
+      "title": "Sirf meme pages",
+      "sub": "Shak karo"
+     },
+     {
+      "chip": "✓",
+      "title": "Badi news site",
+      "sub": "Bharosa badhe",
+      "green": true
+     }
+    ]
+   }
+  },
+  {
+   "lines": [
+    21,
+    25
+   ],
+   "card": "crosses",
+   "params": {
+    "items": [
+     {
+      "title": "Paise maange video",
+      "sub": "Pehle check"
+     },
+     {
+      "title": "Bina call kiye",
+      "sub": "Paise mat bhejo"
+     },
+     {
+      "title": "Ek tool pe bharosa",
+      "sub": "100% pakka nahi"
+     }
+    ],
+    "final": {
+     "title": "Saved number pe call",
+     "sub": "Phir faisla",
+     "bar_label": "Safe",
+     "at": "l4+0.6"
+    }
+   }
+  },
+  {
+   "lines": [
+    26,
+    27
+   ],
+   "card": "cta",
+   "params": {
+    "keyword": "ASLI",
+    "name": "Jayant Ke Guides",
+    "initials": "JK",
+    "dm_text": "Comment: ASLI ya AI",
+    "dm_sub": "Sabko reply karunga"
+   }
+  }
+ ],
+ "caption": "Tiger video asli hai ya AI? Viral video ko free Gemini AI se 2 minute mein check karo.\nAI video kaise pehchane, fake video check, Chennai tiger video, Hindi mein.\n\nChennai ke Vandalur zoo se tiger nikla, aur turant AI wale tiger videos viral ho gaye: auto wale se mol-bhaav, biryani shop. Family group mein log inhe sach maan lete hain.\n\nStep 1: free Gemini app ya gemini.google.com kholo.\nStep 2: + dabao, video upload karo (90 second se chhota, 100 MB tak).\nStep 3: pucho \"Kya ye video AI se bana hai?\" Gemini Google ka chhupa watermark SynthID dhoondhta hai aur batata hai kis hisse mein mila.\n\nAsli baat: Gemini sirf Google AI se bane video pakka pakadta hai. \"Watermark nahi mila\" ka matlab asli nahi.\nIsliye 3 check aur:\n1. Haath, ungliyan, board ke akshar dhyan se dekho\n2. Screenshot lo, Google Lens se search karo\n3. Police ya sarkari official page ne kya bola\n\nShak ho to forward mat karo. Kisi jaane-pehchane chehre ka video paise maange, to saved number pe khud call karo. Thagi ho to 1930 ya cybercrime.gov.in.\n\nSach: roz ~10 video check ki limit hai, koi tool 100% pakka nahi.\n\nTumhare group mein tiger wala video aaya tha? Comment mein ASLI ya AI likho, sabko reply karunga.\n\n#aitools #geminiai #fakevideo #chennaitiger #aitoolsforfree",
+ "article": "Chennai ke paas Vandalur zoo (Arignar Anna Zoological Park) se ek tiger bahar nikla, aur do din ke andar Instagram aur WhatsApp par us tiger ke \"videos\" bhar gaye. Kisi mein tiger auto wale se mol-bhaav kar raha hai, kisi mein bike wale se lift maang raha hai, kisi mein biryani ki dukaan par khada hai. Ye sab AI se bane videos the. Mazak tak theek hai, lekin family group mein bahut log aise videos ko sach maan kar aage bhej dete hain. Ye guide har us insaan ke kaam ki hai jiske phone mein roz viral videos aate hain: koi bhi video forward karne se pehle 2 minute mein kaise check karo ki wo asli hai ya AI se bana.\n\n## Zaroori cheezein\n\n1. Ek Google account (personal Gmail chalega).\n2. Free Gemini app (Android ya iPhone) ya browser mein gemini.google.com.\n3. Jis video ko check karna hai, wo phone mein download/save hona chahiye.\n4. Google Lens (Android mein Google app ke andar, iPhone mein Google app mein).\n\n## Step-by-step: Gemini se video check\n\nStep 1: Gemini app kholo, ya computer/phone ke browser mein gemini.google.com par jaao aur Google account se sign in karo.\n\nStep 2: Chat box ke paas plus (+) ya \"Add files\" button dabao aur video upload karo. Ek baar mein ek hi file jaati hai.\n\nStep 3: Neeche wala prompt likho aur bhejo.\n\nStep 4: Gemini video ke picture aur awaaz dono mein SynthID dhoondhta hai. SynthID Google ka chhupa hua (invisible) watermark hai jo Google ke AI tools apne banaye content mein daalte hain. Agar mila, to Gemini bata deta hai ki kaunse hisse (kaunse second) mein Google AI wala content hai, jaise \"audio mein 10-20 second ke beech SynthID mila, visuals mein nahi\".\n\nLimit: video 90 second se chhota aur 100 MB tak hona chahiye. Google ke help page ke hisaab se 24 ghante mein lagbhag 10 video checks hi milte hain, isliye zaroori videos hi daalo.\n\n## Copy karne layak prompts\n\n\"Kya ye video AI se bana hai? Google AI ka SynthID watermark check karo aur batao kaunse hisse mein mila.\"\n\n\"Is video mein aisi kya cheezein hain jo AI se bani lag sakti hain? Haath, chehra, likhe hue akshar aur background dekh kar batao.\"\n\nDoosra prompt sirf andaza deta hai, sabut nahi. Isse sirf ye pata chalta hai ki kahan dhyan se dekhna hai.\n\n## Sabse zaroori baat: \"watermark nahi mila\" ka matlab asli nahi\n\nGemini ka ye check sirf Google ke AI se bane content ko pakadta hai. Agar video kisi aur company ke AI app se bana hai, to jawab aayega ki SynthID nahi mila. Iska matlab ye nahi ki video asli hai. Google khud apne help page par yahi likhta hai. Isliye Gemini ke saath ye 3 check bhi karo:\n\n1. Dhyan se dekho: haath aur ungliyan, chehre ke kinare, dukaan ke board par likhe akshar. AI videos mein akshar aksar ulte-seedhe ya bematlab hote hain, cheezein ek doosre mein ghul jaati hain, aur jaanwar ya insaan ki chaal ajeeb lagti hai.\n\n2. Google Lens: video ka screenshot lo, Google Lens se search karo. Agar ye scene kisi badi news website par asli photo/video ke roop mein dikhe to bharosa badhta hai. Agar sirf meme pages aur reels dikhen, to shak karo.\n\n3. Official source: badi khabar (jaanwar bhaagna, haadsa, naya niyam) ho to dekho ki police, zila prashasan, forest department ya sarkari official page ne kya bola hai.\n\nTeeno mein shak ho to video forward mat karo.\n\n## Ye sirf tiger ke liye nahi\n\nYahi tarika har viral video par kaam aata hai. Khaas kar agar kisi jaane-pehchane chehre (rishtedaar, dost, ya mashhoor insaan) ka video aaye jismein paise bhejne ko kaha jaaye. Aise mein paise bhejne se pehle us insaan ko khud unke saved number par call karo. Thagi ho jaaye to 1930 par call karo ya cybercrime.gov.in par shikayat karo.\n\n## 3 aam galtiyan\n\n1. \"Watermark nahi mila\" sun kar video ko asli maan lena. Ye sirf Google AI ka check hai.\n2. Lamba video seedha daal dena. 90 second se lamba ho to zaroori hissa trim karke daalo.\n3. Sirf ek tool pe bharosa. Gemini, aankh se check, Google Lens aur official source, chaaron milakar faisla karo.\n\n## FAQ\n\nKya Gemini ka AI video check free hai?\nHaan, free Google account se Gemini app ya gemini.google.com par chalta hai, lekin roz ki limit hai (lagbhag 10 video checks, 24 ghante mein).\n\nKya Gemini ChatGPT ya doosre apps se bane video pakad leta hai?\nNahi. Ye check Google ke SynthID watermark par chalta hai, isliye sirf Google AI ka content pakka pehchanta hai. Doosre apps ke liye aankh se check, Google Lens aur official source dekho.\n\nPhoto ya audio bhi check ho sakta hai?\nHaan, Google ke help page ke hisaab se image aur audio bhi isi tarah upload karke poochh sakte ho, unki alag limit hai.\n\n## Sach aur limit\n\nKoi bhi tool 100% pakka nahi hai. Watermark bahut zyada edit ke baad kamzor ho sakta hai, aur Gemini kabhi-kabhi \"saaf nahi keh sakte\" bhi bolta hai. Ye guide jaanch ka tarika hai, kisi video ke asli ya nakli hone ki guarantee nahi. Aakhri faisla tumhara, aur shak ho to forward na karna hi sabse safe hai."
+}
