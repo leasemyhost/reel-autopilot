@@ -1,0 +1,382 @@
+{
+  "id": "2026-12-10-noon",
+  "topic": "WhatsApp Scam Alert India (Meta + SEBI, 8 Dec 2026, phased rollout, default OFF): anjaan number se stock tip/paisa double message pe reply se pehle chat pause, sender kahan se + common groups dikhata, block/report ya continue; jaanch phone pe (on-device), E2E encrypted; on karo: WhatsApp update > Settings > Account > Scam Alert ON (na dikhe to kuch din baad); re-hook: mummy-papa ke phone mein bhi aaj on; sach: abhi sirf English messages, calls cover nahi, saved contacts check nahi, galat warning ho sakti; SEBI: bina maange tip / bahut munafa = khatra; thagi pe 1930 / cybercrime.gov.in",
+  "title": "WhatsApp Scam Alert on karo",
+  "hook": "WhatsApp mein Scam Alert off hai? 1 minute mein on karo",
+  "benefit": "Viewer 1 minute mein apne aur ghar walon ke WhatsApp mein naya Scam Alert on kar payega, taaki anjaan number se nakli stock tip / paisa double wala message aaye to reply se pehle chat ruk jaaye - aur jaanega ki ye kahan kaam nahi karta (Hindi msg, calls, contacts) aur thagi pe 1930",
+  "trend": "WhatsApp Scam Alert India launch (Meta + SEBI, 8 Dec 2026) - Beebom 8 Dec, Gizmotimes + Startuppedia 9 Dec 2026, BusinessToday 9 Dec (WhatsApp news)",
+  "handle": "Jayant Ke Guides",
+  "slot": "noon",
+  "pillar": "tech_news",
+  "cover": "WhatsApp ka [SCAM] alert",
+  "cover_badge": "DEFAULT OFF",
+  "cover_sub": "1 minute mein ON karo",
+  "seo_title": "WhatsApp Scam Alert Kaise On Kare - Naya Feature India Mein Hindi",
+  "seo_desc": "WhatsApp ka naya Scam Alert default off hai. 1 minute mein Settings > Account se on karo, ye kya karta hai, kahan kaam nahi karta aur thagi par kya karein, Hindi mein.",
+  "sources": [
+    "https://gadgets.beebom.com/news/whatsapp-scam-alert-rolls-out-in-india",
+    "https://www.gizmotimes.com/news/whatsapp-scam-alert-india/57859",
+    "https://ppc.land/whatsapps-opt-in-scam-alert-pauses-chats-from-suspicious-strangers/",
+    "https://startuppedia.in/trending/whatsapp-sebi-announce-scam-alert-in-india-a-feature-that-flags-suspicious-messages-from-unknown-numbers-12879652",
+    "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/",
+    "https://www.notebookcheck.net/WhatsApp-Scam-Alert-The-AI-only-checks-strangers-not-your-contacts.1369816.0.html"
+  ],
+  "lines": [
+    {
+      "hi": "तुम्हारे व्हाट्सऐप में, स्कैम अलर्ट बंद पड़ा है!",
+      "cap": "WhatsApp mein [Scam Alert] off"
+    },
+    {
+      "hi": "आठ दिसंबर को व्हाट्सऐप ने, भारत में स्कैम अलर्ट शुरू किया।",
+      "cap": "WhatsApp: Scam Alert [8 Dec]"
+    },
+    {
+      "hi": "सेबी के साथ मिलकर, नकली निवेश वाले मैसेज से बचाने के लिए।",
+      "cap": "SEBI ke saath, [Nakli] tips"
+    },
+    {
+      "hi": "पर ये अपने आप चालू नहीं होता, खुद ऑन करना पड़ता है।",
+      "cap": "Default [Off], khud [On] karo"
+    },
+    {
+      "hi": "ये करता क्या है?",
+      "cap": "Ye karta [Kya] hai?"
+    },
+    {
+      "hi": "कोई अनजान नंबर, स्टॉक टिप या पैसे डबल वाला मैसेज भेजे,",
+      "cap": "Anjaan number, [Stock] tip"
+    },
+    {
+      "hi": "तो व्हाट्सऐप जवाब देने से पहले, वो चैट रोक देगा।",
+      "cap": "Reply se pehle chat [Rukegi]"
+    },
+    {
+      "hi": "और बताएगा, वो इंसान कहाँ से मैसेज कर रहा है।",
+      "cap": "Batayega: [Kahan] se message"
+    },
+    {
+      "hi": "और तुम दोनों किन ग्रुप्स में साथ हो।",
+      "cap": "Kaunse [Group] saath hain"
+    },
+    {
+      "hi": "फिर तुम ब्लॉक और रिपोर्ट करो, या चाहो तो बात जारी रखो।",
+      "cap": "[Block] karo ya baat jaari"
+    },
+    {
+      "hi": "ये जाँच तुम्हारे फ़ोन पर ही होती है, चैट एन्क्रिप्टेड रहती है।",
+      "cap": "Jaanch [Phone] pe hi"
+    },
+    {
+      "hi": "ऑन कैसे करें? बस एक मिनट।",
+      "cap": "On kaise? Bas [1] minute"
+    },
+    {
+      "hi": "स्टेप एक: प्ले स्टोर या ऐप स्टोर से, व्हाट्सऐप अपडेट करो।",
+      "cap": "[Step] [1:] WhatsApp update"
+    },
+    {
+      "hi": "स्टेप दो: सेटिंग्स खोलो, फिर अकाउंट दबाओ।",
+      "cap": "[Step] [2:] Settings, Account"
+    },
+    {
+      "hi": "स्टेप तीन: स्कैम अलर्ट चुनो, और बटन ऑन कर दो।",
+      "cap": "[Step] [3:] Scam Alert [On]"
+    },
+    {
+      "hi": "ऑप्शन न दिखे, तो ये धीरे-धीरे आ रहा है, कुछ दिन बाद फिर देखना।",
+      "cap": "Na dikhe? [Dheere] aa raha"
+    },
+    {
+      "hi": "पर असली काम अब है।",
+      "cap": "Par asli [Kaam] ab"
+    },
+    {
+      "hi": "मम्मी-पापा के फ़ोन में भी, आज ही ये ऑन कर दो।",
+      "cap": "Mummy-papa ke phone mein [On]"
+    },
+    {
+      "hi": "नकली स्टॉक टिप वाले मैसेज, किसी को भी फँसा सकते हैं।",
+      "cap": "Nakli tip [Kisi] ko bhi"
+    },
+    {
+      "hi": "सच भी जान लो: अभी ये सिर्फ़ इंग्लिश मैसेज समझता है।",
+      "cap": "Abhi sirf [English] samjhe"
+    },
+    {
+      "hi": "और फ़ोन कॉल पर, ये काम नहीं करता।",
+      "cap": "Phone [Call] pe nahi"
+    },
+    {
+      "hi": "सेव किए कॉन्टैक्ट के मैसेज, ये नहीं जाँचता।",
+      "cap": "Saved [Contact] check nahi"
+    },
+    {
+      "hi": "और कभी-कभी सही मैसेज पर भी, चेतावनी दे सकता है।",
+      "cap": "Kabhi [Galat] warning bhi"
+    },
+    {
+      "hi": "इसलिए अलर्ट न आए, तब भी बिना माँगे निवेश टिप, और बहुत ज़्यादा मुनाफ़े का वादा, मतलब खतरा।",
+      "cap": "Bina maange [Tip] = khatra"
+    },
+    {
+      "hi": "ठगी हो जाए, तो तुरंत एक नौ तीन शून्य पर कॉल करो।",
+      "cap": "Thagi? Turant [1930] call"
+    },
+    {
+      "hi": "तुमने ऑन किया? कमेंट में ऑन लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [ON]"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        3
+      ],
+      "card": "hero",
+      "params": {
+        "window": "WhatsApp · Scam Alert",
+        "title": "Scam Alert",
+        "subtitle": "Default OFF hai",
+        "badge": "8 DEC",
+        "stat_label": "On karne ka time (min)",
+        "stat_from": 0,
+        "stat_to": 1,
+        "stat_style": "plain",
+        "stat_at": "l2",
+        "stat_chip": "FREE",
+        "checklist_title": "Aaj kya",
+        "items": [
+          "01  Ye kya karta",
+          "02  Kaise on karo",
+          "03  Iska sach"
+        ],
+        "check_at": "l3+0.2",
+        "phone": {
+          "title": "SCAM",
+          "subtitle": "ALERT",
+          "cta": "Settings > Account",
+          "line": "Khud ON karo"
+        }
+      }
+    },
+    {
+      "lines": [
+        4,
+        6
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Anjaan number se",
+        "contact": "+XX unknown",
+        "status": "Scam Alert ON",
+        "phone": {
+          "title": "CHAT",
+          "subtitle": "PAUSED",
+          "cta": "Pehle check",
+          "line": "Reply se pehle"
+        },
+        "messages": [
+          {
+            "text": "Stock tip! Paisa double",
+            "mine": false,
+            "at": "l1+0.2"
+          },
+          {
+            "text": "Group join karo abhi",
+            "mine": false,
+            "at": "l1+1.2"
+          }
+        ],
+        "stamp": "Chat paused",
+        "stamp_at": "l2+0.6"
+      }
+    },
+    {
+      "lines": [
+        7,
+        10
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Scam Alert",
+        "heading": "Alert batayega",
+        "counter_fmt": "{n}/4 saaf",
+        "items": [
+          {
+            "name": "Kahan se msg",
+            "from": "?",
+            "to": "Dikhega",
+            "flip_at": "l0+0.4"
+          },
+          {
+            "name": "Common group",
+            "from": "?",
+            "to": "Dikhega",
+            "flip_at": "l1+0.4"
+          },
+          {
+            "name": "Block, report",
+            "from": "?",
+            "to": "1 tap",
+            "flip_at": "l2+0.4"
+          },
+          {
+            "name": "Jaanch",
+            "from": "?",
+            "to": "Phone pe",
+            "flip_at": "l3+0.4"
+          }
+        ],
+        "search": {
+          "text": "End-to-end encrypted",
+          "at": "l3+1.2",
+          "tag": "Chat private"
+        }
+      }
+    },
+    {
+      "lines": [
+        11,
+        15
+      ],
+      "card": "steps",
+      "params": {
+        "window": "1 minute",
+        "items": [
+          {
+            "title": "WhatsApp update",
+            "sub": "Play Store / App Store",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "Settings > Account",
+            "sub": "Account dabao",
+            "at": "l2+0.3"
+          },
+          {
+            "title": "Scam Alert ON",
+            "sub": "Na dikhe? Kuch din baad",
+            "at": "l3+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        16,
+        18
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Alert OFF",
+          "lines": [
+            "Chat seedha",
+            "Tip pe bharosa",
+            "Jaldi reply"
+          ]
+        },
+        "right": {
+          "title": "Alert ON",
+          "lines": [
+            "Chat rukegi",
+            "Pehle warning",
+            "Sochne ka time"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Ghar ke har phone mein"
+      }
+    },
+    {
+      "lines": [
+        19,
+        22
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Hindi msg",
+            "sub": "Abhi sirf English"
+          },
+          {
+            "title": "Phone call",
+            "sub": "Cover nahi"
+          },
+          {
+            "title": "Saved contact",
+            "sub": "Check nahi"
+          }
+        ],
+        "cross_at": [
+          "l0+0.6",
+          "l1+0.4",
+          "l2+0.4"
+        ],
+        "final": {
+          "title": "Galat warning bhi",
+          "sub": "Kabhi-kabhi",
+          "bar_label": "Sach",
+          "at": "l3+0.3"
+        }
+      }
+    },
+    {
+      "lines": [
+        23,
+        24
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Yaad rakho",
+        "window": "Safety",
+        "prompts": [
+          {
+            "text": "> Bina maange tip = khatra",
+            "at": "l0+0.3"
+          },
+          {
+            "text": "> Bahut munafa = khatra",
+            "at": "l0+2.5"
+          }
+        ],
+        "results": [
+          {
+            "text": "Thagi? Call 1930",
+            "at": "l1+0.3"
+          }
+        ],
+        "cards": [
+          {
+            "title": "1930",
+            "sub": "Cyber helpline"
+          },
+          {
+            "chip": "✓",
+            "title": "cybercrime.gov.in",
+            "sub": "Shikayat",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        25,
+        25
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "ON",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Scam Alert on kiya?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "WhatsApp ka naya Scam Alert tumhare phone mein OFF pada hai. 1 minute mein on karo.\nWhatsApp Scam Alert kaise on kare, WhatsApp new feature India, Hindi mein.\n\n8 December 2026 ko WhatsApp ne SEBI ke saath India mein Scam Alert shuru kiya. Ye apne aap on nahi hota.\n\nYe kya karta hai: anjaan number se stock tip ya \"paisa double\" jaisa message aaye, to reply se pehle chat ruk jaati hai. Alert batata hai sender kahan se message kar raha hai aur tum dono kaunse groups mein saath ho. Phir block + report karo ya baat jaari rakho. Jaanch tumhare phone pe hi hoti hai.\n\nOn kaise karein:\n1. Play Store / App Store se WhatsApp update karo\n2. Settings > Account\n3. Scam Alert > ON\nOption na dikhe to rollout dheere ho raha hai, kuch din baad phir dekho.\n\nMummy-papa ke phone mein bhi aaj hi on kar do.\n\nSach: abhi sirf English messages samajhta hai, phone calls cover nahi, saved contacts ke message check nahi karta, kabhi sahi message pe bhi warning de sakta hai. Alert na aaye tab bhi bina maange investment tip aur bahut zyada munafe ka vaada = khatra. Thagi ho jaaye to turant 1930 pe call karo ya cybercrime.gov.in pe shikayat.\n\nTumne on kiya? Comment mein ON likho, sabko reply karunga.\n\n#whatsappscamalert #whatsapp #scamalert #cybersafety #techhindi",
+  "article": "WhatsApp Scam Alert kya hai aur kiske kaam ka hai\n\n8 December 2026 ko WhatsApp ne India mein ek naya safety feature shuru kiya jiska naam hai Scam Alert. Meta ne ise SEBI (share market ka regulator) ke saath mil kar announce kiya, kyunki India mein nakli stock tip, \"paisa double\" aur fake investment group wale message bahut aate hain. Seedhi baat: agar koi anjaan number tumhe aisa message bhejta hai jo scam jaisa lagta hai, to Scam Alert us chat ko tumhare reply karne se pehle rok deta hai aur ek warning dikhata hai.\n\nYe feature har us insaan ke kaam ka hai jo WhatsApp chalata hai. Khaas kar ghar ke bade log, jo share market ya \"jaldi munafa\" wale message pe bharosa kar lete hain, aur naye users jinhe anjaan groups mein add kar diya jaata hai.\n\nSabse zaroori baat: Scam Alert default mein OFF hota hai. Matlab jab tak tum khud on nahi karoge, ye kaam nahi karega.\n\nKya chahiye\n\nBas teen cheezein. Ek, WhatsApp ka latest version. Do, ek minute ka time. Teen, thoda sabar, kyunki ye feature dheere-dheere sabke account mein aa raha hai (phased rollout). Koi paisa nahi lagta.\n\nStep-by-step: Scam Alert kaise on karein\n\nStep 1: Play Store (Android) ya App Store (iPhone) kholo, WhatsApp search karo aur Update dabao.\n\nStep 2: WhatsApp kholo aur Settings mein jao. Android pe upar teen dot dabake Settings milta hai, iPhone pe neeche Settings tab hota hai.\n\nStep 3: Account par tap karo.\n\nStep 4: Scam Alert chuno aur uska button ON kar do.\n\nAgar Account ke andar Scam Alert ka option nahi dikh raha, to ghabrao mat. Iska matlab hai ki rollout abhi tumhare account tak nahi pahuncha. Kuch din baad WhatsApp phir update karke dekho.\n\nScam Alert on hone ke baad kya hota hai\n\nJab koi anjaan number (jo tumhare contacts mein save nahi hai) aisa message bhejta hai jo fraud jaisa lagta hai, to WhatsApp chat ko pause kar deta hai. Alert mein tumhe dikhega ki sender kahan se message kar raha hai aur tum dono kaunse groups mein saath ho. Iske baad tumhare paas do raaste hain: sender ko block aur report karo, ya agar tum use jaante ho to baat jaari rakho aur chat ko trusted mark kar do.\n\nWhatsApp ke mutabik ye jaanch tumhare phone par hi hoti hai aur chats end-to-end encrypted rehti hain. WhatsApp tumhari taraf se kisi ko report nahi karta, faisla tumhara hota hai.\n\nGhar walon ke liye ek kaam\n\nIs reel ka asli fayda tab hai jab tum ise sirf apne phone mein nahi, mummy-papa, dada-dadi aur ghar ke har phone mein on karo. Unke phone mein upar wale 4 steps khud karke do. Saath mein unhe ek line yaad kara do: \"anjaan number se paise ya share ka tip aaye to pehle mujhse poochna\".\n\nTeen aam galtiyan\n\n1. Ye sochna ki feature apne aap chalu hai. Nahi, ye OFF aata hai, khud on karna padta hai.\n\n2. Alert nahi aaya to message ko sach maan lena. Scam Alert har scam nahi pakad sakta. SEBI ke chairman ne bhi kaha hai ki bina maange aaye investment message se savdhaan raho.\n\n3. Warning aate hi ghabra jaana. Kabhi-kabhi sahi message par bhi warning aa sakti hai. Agar tum sender ko jaante ho to chat ko trusted mark kar sakte ho.\n\nFAQ\n\nKya WhatsApp Scam Alert Hindi messages par kaam karta hai?\nAbhi nahi. Shuruaat mein ye sirf English messages samajhta hai. WhatsApp ne 2027 mein aur bhashayein jodne ki baat kahi hai.\n\nKya Scam Alert on karne se WhatsApp meri chat padh lega?\nWhatsApp ke mutabik nahi. Jaanch tumhare phone par hoti hai aur chats end-to-end encrypted rehti hain.\n\nMere WhatsApp mein Scam Alert ka option kyun nahi dikh raha?\nFeature dheere-dheere roll out ho raha hai. WhatsApp update karo aur kuch din baad Settings > Account mein phir dekho.\n\nLimit aur sach\n\nScam Alert ek madad hai, guarantee nahi. Ye phone calls ko cover nahi karta, saved contacts ke message check nahi karta, aur abhi sirf English samajhta hai. Isliye ye niyam hamesha yaad rakho: bina maange aaya investment tip, aur bahut zyada ya pakka munafe ka vaada, dono khatre ki nishani hain. Kisi bhi link pe click karne, app download karne ya paise bhejne se pehle ruko.\n\nAgar thagi ho jaaye to der mat karo. Turant 1930 (National Cyber Crime Helpline) par call karo ya cybercrime.gov.in par shikayat darj karo, aur apne bank ko bhi turant batao. Jitni jaldi shikayat, utna achha.\n\nYe article sirf jaankari ke liye hai, ye koi investment salah nahi hai."
+}

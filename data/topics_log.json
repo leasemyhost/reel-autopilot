@@ -304,5 +304,12 @@
     "topic": "Nano Banana 3 (Google, 8 Dec 2026, Gemini app - sabhi 18+ Gemini users, free bhi, limit plan ke hisaab se): photo se anjaan log/kooda/taar ek line prompt se hatao, baaki photo same; steps (Gemini app ya gemini.google.com > + > photo > saaf prompt 'peeche ke 2 log hatao, chehra/kapde/rang mat badlo'), usi chat mein sudhar; re-hook: naya editor Select tool se ek cheez chuno + Resize 9:16 status (editor rollout dheere, na dikhe to chat); sach: free roz limit (ginti nahi batate), SynthID chhupa watermark, sirf apni photo, ID photo edit nahi; part 2 kal: transparent background",
     "pillar": "free_tools",
     "hook": "Photo mein anjaan log? Nano Banana 3 se gayab, free"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "noon",
+    "topic": "WhatsApp Scam Alert India (Meta + SEBI, 8 Dec 2026, phased rollout, default OFF): anjaan number se stock tip/paisa double message pe reply se pehle chat pause, sender kahan se + common groups dikhata, block/report ya continue; jaanch phone pe (on-device), E2E encrypted; on karo: WhatsApp update > Settings > Account > Scam Alert ON (na dikhe to kuch din baad); re-hook: mummy-papa ke phone mein bhi aaj on; sach: abhi sirf English messages, calls cover nahi, saved contacts check nahi, galat warning ho sakti; SEBI: bina maange tip / bahut munafa = khatra; thagi pe 1930 / cybercrime.gov.in",
+    "pillar": "tech_news",
+    "hook": "WhatsApp mein Scam Alert off hai? 1 minute mein on karo"
   }
 ]
