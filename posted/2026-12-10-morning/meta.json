@@ -1,0 +1,16 @@
+{
+  "title": "Photo se anjaan log gayab",
+  "topic": "Nano Banana 3 (Google, 8 Dec 2026, Gemini app - sabhi 18+ Gemini users, free bhi, limit plan ke hisaab se): photo se anjaan log/kooda/taar ek line prompt se hatao, baaki photo same; steps (Gemini app ya gemini.google.com > + > photo > saaf prompt 'peeche ke 2 log hatao, chehra/kapde/rang mat badlo'), usi chat mein sudhar; re-hook: naya editor Select tool se ek cheez chuno + Resize 9:16 status (editor rollout dheere, na dikhe to chat); sach: free roz limit (ginti nahi batate), SynthID chhupa watermark, sirf apni photo, ID photo edit nahi; part 2 kal: transparent background",
+  "hook": "Photo mein anjaan log? Nano Banana 3 se gayab, free",
+  "slot": "morning",
+  "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+    "https://9to5google.com/2026/12/08/nano-banana-3-launch/",
+    "https://www.notebookcheck.net/Gemini-s-Nano-Banana-3-edits-photos-object-by-object-even-for-free.1472705.0.html",
+    "https://support.google.com/gemini/answer/14286560"
+  ],
+  "id": "2026-12-10-morning",
+  "duration": 101.0,
+  "built_at": "2026-12-10T00:09:32.110542Z",
+  "status": "ready"
+}

@@ -1,0 +1,389 @@
+{
+  "id": "2026-12-10-morning",
+  "topic": "Nano Banana 3 (Google, 8 Dec 2026, Gemini app - sabhi 18+ Gemini users, free bhi, limit plan ke hisaab se): photo se anjaan log/kooda/taar ek line prompt se hatao, baaki photo same; steps (Gemini app ya gemini.google.com > + > photo > saaf prompt 'peeche ke 2 log hatao, chehra/kapde/rang mat badlo'), usi chat mein sudhar; re-hook: naya editor Select tool se ek cheez chuno + Resize 9:16 status (editor rollout dheere, na dikhe to chat); sach: free roz limit (ginti nahi batate), SynthID chhupa watermark, sirf apni photo, ID photo edit nahi; part 2 kal: transparent background",
+  "title": "Photo se anjaan log gayab",
+  "hook": "Photo mein anjaan log? Nano Banana 3 se gayab, free",
+  "benefit": "Viewer apni kisi bhi achhi photo se peeche ke anjaan log, kooda, taar ya gaadi free Gemini (Nano Banana 3) mein ek line likh ke hata payega - editing app ya studio ke bina - aur status ke liye 9:16 size bana payega",
+  "trend": "Google Nano Banana 3 launch - Google blog + 9to5Google + TechCrunch 8 Dec 2026, Notebookcheck 9 Dec 2026",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "free_tools",
+  "cover": "Photo se log [GAYAB]",
+  "cover_badge": "NANO BANANA 3",
+  "cover_sub": "Ek line likho → photo saaf",
+  "seo_title": "Photo Se Anjaan Log Kaise Hataye Free Gemini Nano Banana 3 Se",
+  "seo_desc": "Photo mein peeche anjaan log ya kooda? Free Gemini Nano Banana 3 se ek line likh ke hatao. Steps, ready prompt aur free limit ka sach Hindi mein.",
+  "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+    "https://9to5google.com/2026/12/08/nano-banana-3-launch/",
+    "https://www.notebookcheck.net/Gemini-s-Nano-Banana-3-edits-photos-object-by-object-even-for-free.1472705.0.html",
+    "https://support.google.com/gemini/answer/14286560"
+  ],
+  "lines": [
+    {
+      "hi": "फ़ोटो में अनजान लोग? नैनो बनाना थ्री से गायब!",
+      "cap": "Photo mein [Anjaan] log? [Gayab]"
+    },
+    {
+      "hi": "गूगल ने आठ दिसंबर को, जेमिनी में नैनो बनाना थ्री लॉन्च किया।",
+      "cap": "Google: Nano Banana [3] 8 [Dec]"
+    },
+    {
+      "hi": "अठारह साल से ऊपर, हर जेमिनी यूज़र के लिए, फ़्री में भी।",
+      "cap": "18+ sabke liye, [Free] bhi"
+    },
+    {
+      "hi": "मतलब फ़ोटो की एक चीज़ बदलो, बाकी फ़ोटो वैसी ही रहे।",
+      "cap": "Ek cheez badlo, baaki [Same]"
+    },
+    {
+      "hi": "पहले ऐसी एडिटिंग के लिए, ऐप सीखना पड़ता था, या स्टूडियो जाना पड़ता था।",
+      "cap": "Pehle: app seekho ya [Studio]"
+    },
+    {
+      "hi": "अब बस एक लाइन लिखो, हिंदी में भी।",
+      "cap": "Ab bas [1] line [Likho]"
+    },
+    {
+      "hi": "स्टेप एक: जेमिनी ऐप खोलो, या जेमिनी डॉट गूगल डॉट कॉम।",
+      "cap": "[Step] [1:] Gemini app kholo"
+    },
+    {
+      "hi": "स्टेप दो: प्लस दबाओ, और अपनी फ़ोटो डालो।",
+      "cap": "[Step] [2:] + dabao, photo daalo"
+    },
+    {
+      "hi": "स्टेप तीन: जो हटाना है, वो साफ़-साफ़ लिखो।",
+      "cap": "[Step] [3:] Saaf likho kya hatana"
+    },
+    {
+      "hi": "जैसे ये लिखो: पीछे खड़े दोनों अनजान लोगों को हटा दो।",
+      "cap": "\"Peeche ke [2] log hatao\""
+    },
+    {
+      "hi": "मेरा चेहरा, कपड़े और रंग, बिल्कुल मत बदलना।",
+      "cap": "Chehra, kapde [Mat] badlo"
+    },
+    {
+      "hi": "कुछ ही सेकंड में, नई फ़ोटो तैयार।",
+      "cap": "Kuch second mein [Ready]"
+    },
+    {
+      "hi": "पसंद न आए, तो उसी चैट में बोलो, क्या ठीक करना है।",
+      "cap": "Pasand nahi? [Phir] bolo"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab"
+    },
+    {
+      "hi": "नया एडिटर फ़ोटो की हर चीज़ अलग-अलग पहचानता है।",
+      "cap": "Har cheez [Alag] pehchaane"
+    },
+    {
+      "hi": "सेलेक्ट टूल से, बस वो चीज़ चुनो, और बदलाव लिखो।",
+      "cap": "[Select] karo, badlav likho"
+    },
+    {
+      "hi": "पीछे का कूड़ेदान, बिजली के तार, या खड़ी गाड़ी, सब हटा सकते हो।",
+      "cap": "Kooda, taar, gaadi [Hatao]"
+    },
+    {
+      "hi": "और रीसाइज़ से फ़ोटो को नौ बटा सोलह करो, स्टेटस के लिए।",
+      "cap": "[Resize] [9:16] status ke liye"
+    },
+    {
+      "hi": "ये नया एडिटर धीरे-धीरे सबके पास आ रहा है।",
+      "cap": "Naya editor [Dheere] aa raha"
+    },
+    {
+      "hi": "न दिखे, तो चैट में फ़ोटो डालकर, वही लाइन लिखो।",
+      "cap": "Na dikhe? [Chat] mein likho"
+    },
+    {
+      "hi": "सच भी जान लो: फ़्री में रोज़ की लिमिट है, गिनती गूगल नहीं बताता।",
+      "cap": "Free mein roz [Limit]"
+    },
+    {
+      "hi": "हर एडिट की हुई फ़ोटो में, गूगल का छुपा वॉटरमार्क रहता है।",
+      "cap": "Chhupa [Watermark] rehta"
+    },
+    {
+      "hi": "सिर्फ़ अपनी फ़ोटो एडिट करो, किसी और की फ़ोटो से झूठ मत फैलाओ।",
+      "cap": "Sirf [Apni] photo"
+    },
+    {
+      "hi": "और आधार या पासपोर्ट वाली फ़ोटो, कभी एडिट मत करना।",
+      "cap": "ID photo [Edit] nahi"
+    },
+    {
+      "hi": "पार्ट टू कल सुबह नौ बजे: फ़ोटो का बैकग्राउंड ट्रांसपेरेंट करने वाली ट्रिक।",
+      "cap": "[Part] [2] kal subah 9 baje"
+    },
+    {
+      "hi": "तुम किस फ़ोटो से क्या हटाओगे? कमेंट में लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment: kya [Hatana] hai"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        3
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Gemini · Nano Banana 3",
+        "title": "Photo Clean",
+        "subtitle": "Anjaan log gayab",
+        "badge": "8 DEC",
+        "stat_label": "Prompt (lines)",
+        "stat_from": 0,
+        "stat_to": 1,
+        "stat_style": "plain",
+        "stat_at": "l2",
+        "stat_chip": "FREE",
+        "checklist_title": "Aaj kya",
+        "items": [
+          "01  Photo daalo",
+          "02  1 line likho",
+          "03  Photo ready"
+        ],
+        "check_at": "l3+0.2",
+        "phone": {
+          "title": "PHOTO",
+          "subtitle": "CLEAN",
+          "cta": "Ek line likho",
+          "line": "Baaki photo same"
+        }
+      }
+    },
+    {
+      "lines": [
+        4,
+        5
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "App seekho",
+            "Studio jao",
+            "Ghanton kaam"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "1 line likho",
+            "Hindi bhi",
+            "Free"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Bas ek line"
+      }
+    },
+    {
+      "lines": [
+        6,
+        8
+      ],
+      "card": "steps",
+      "params": {
+        "window": "3 steps",
+        "items": [
+          {
+            "title": "Gemini kholo",
+            "sub": "App ya gemini.google.com",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "+ dabao",
+            "sub": "Apni photo daalo",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "Saaf likho",
+            "sub": "Kya hatana hai",
+            "at": "l2+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        9,
+        12
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Ye likho",
+        "window": "gemini.google.com",
+        "prompts": [
+          {
+            "text": "> Peeche ke 2 log hatao",
+            "at": "l0+0.3"
+          },
+          {
+            "text": "> Chehra, kapde mat badlo",
+            "at": "l1"
+          }
+        ],
+        "results": [
+          {
+            "text": "Nayi photo ready",
+            "at": "l2+0.3"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Saaf likho",
+            "sub": "Kya hatana"
+          },
+          {
+            "chip": "✓",
+            "title": "Usi chat mein",
+            "sub": "Phir bolo",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        13,
+        17
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Select tool",
+        "heading": "Peeche kya hai?",
+        "counter_fmt": "{n}/4 hata",
+        "items": [
+          {
+            "name": "Kooda daan",
+            "from": "Hai",
+            "to": "Hata",
+            "flip_at": "l3+0.3"
+          },
+          {
+            "name": "Bijli ke taar",
+            "from": "Hai",
+            "to": "Hata",
+            "flip_at": "l3+1.3"
+          },
+          {
+            "name": "Khadi gaadi",
+            "from": "Hai",
+            "to": "Hata",
+            "flip_at": "l3+2.3"
+          },
+          {
+            "name": "Anjaan log",
+            "from": "Hai",
+            "to": "Hata",
+            "flip_at": "l2+0.6"
+          }
+        ],
+        "search": {
+          "text": "Resize 9:16",
+          "at": "l4+0.2",
+          "tag": "Status ready"
+        }
+      }
+    },
+    {
+      "lines": [
+        18,
+        19
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Editor nahi dikha?",
+        "contact": "Gemini",
+        "status": "online",
+        "phone": {
+          "title": "EDITOR",
+          "subtitle": "ROLLOUT",
+          "cta": "Dheere aa raha",
+          "line": "Chat bhi chalega"
+        },
+        "messages": [
+          {
+            "text": "[Photo]",
+            "mine": true,
+            "at": "l1+0.1"
+          },
+          {
+            "text": "Peeche ke 2 log hatao",
+            "mine": true,
+            "at": "l1+0.8"
+          },
+          {
+            "text": "Ye rahi nayi photo",
+            "mine": false,
+            "at": "l1+2.0"
+          }
+        ],
+        "stamp": "Chat bhi chalega",
+        "stamp_at": "l1+2.6"
+      }
+    },
+    {
+      "lines": [
+        20,
+        23
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Unlimited",
+            "sub": "Roz limit hai"
+          },
+          {
+            "title": "Kisi aur ki",
+            "sub": "Photo nahi"
+          },
+          {
+            "title": "ID photo",
+            "sub": "Edit nahi"
+          }
+        ],
+        "cross_at": [
+          "l0+0.6",
+          "l2+0.4",
+          "l3+0.4"
+        ],
+        "final": {
+          "title": "Chhupa watermark",
+          "sub": "Har edit mein",
+          "bar_label": "Sach",
+          "at": "l1+0.3"
+        }
+      }
+    },
+    {
+      "lines": [
+        24,
+        26
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "PHOTO",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Kya hatana hai?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Photo mein anjaan log ya peeche kooda? Free Gemini Nano Banana 3 se ek line likh ke hatao.\nNano Banana 3 photo edit, Gemini AI photo editing Hindi mein.\n\nGoogle ne 8 December 2026 ko Gemini mein Nano Banana 3 launch kiya. 18 saal se upar har Gemini user ke liye, free plan pe bhi (limit plan ke hisaab se).\n\n3 steps:\n1. Gemini app ya gemini.google.com kholo\n2. + dabao, apni photo daalo\n3. Saaf likho: \"Peeche khade dono anjaan logon ko hata do. Mera chehra, kapde aur rang bilkul mat badalna.\"\n\nPasand na aaye to usi chat mein bolo kya theek karna hai. Naye editor mein Select tool se ek cheez chuno, Resize se 9:16 status size. Naya editor dheere-dheere aa raha hai, na dikhe to chat wala tarika chalega.\n\nSach: free mein roz ki limit hai. Har edit ki hui photo mein Google ka chhupa SynthID watermark rehta hai. Sirf apni photo edit karo, Aadhaar/passport photo nahi.\n\nPart 2 kal subah 9 baje: background transparent wali trick.\nTum kis photo se kya hatane wale ho? Comment karo, sabko reply karunga.\n\n#nanobanana3 #geminiai #aitools #aiphotoediting #aihindi",
+  "article": "Shaadi, trip ya family function ki koi photo hoti hai jo bilkul perfect hai, bas peeche koi anjaan aadmi khada hai, ya kone mein kooda daan dikh raha hai. Pehle aisi photo theek karne ke liye editing app seekhna padta tha ya studio jaana padta tha. Ab Google ke free Gemini app mein ye kaam ek line likh ke ho jaata hai. Is guide mein samjho Nano Banana 3 kya hai, kiske kaam ka hai, aur photo se faltu cheez kaise hatani hai, step by step.\n\n## Nano Banana 3 kya hai\n\nNano Banana 3 Google ka naya image model hai jo 8 December 2026 ko Gemini app mein aaya. Google ke official blog ke mutabik 18 saal ya usse upar ke sabhi Gemini users ise use kar sakte hain, bas kitni photo bana ya edit kar sakte ho ye tumhare plan pe depend karta hai. Iski khaas baat ye hai ki ye photo ki alag-alag cheezein pehchaanta hai, isliye tum ek cheez badal sakte ho aur baaki photo waisi hi rehti hai.\n\nSaath mein Gemini ka image section bhi naya bana hai. Naye editor mein Restyle, Select, Resize aur Erase jaise tools hain. Ye editor dheere-dheere sabke paas aa raha hai, isliye ho sakta hai tumhe abhi na dikhe. Tab bhi chat mein photo daal ke likhne wala tarika kaam karta hai.\n\n## Kiske kaam ka hai\n\nYe har us insaan ke kaam ka hai jiske phone mein aisi photos hain jinmein peeche kuch faltu aa gaya: anjaan log, bijli ke taar, khadi gaadi, kooda daan, ya deewar ka daag. WhatsApp DP, status, ya family album ke liye photo saaf karni ho to ye sabse aasaan tarika hai.\n\n## Zaroori cheezein\n\n1. Gemini app (Android ya iPhone) ya computer pe gemini.google.com\n2. Google account, umar 18 saal ya usse zyada (photo edit karna 18 se kam umar walon ke liye nahi hai)\n3. Jo photo theek karni hai, wo phone ki gallery mein\n\n## Step by step\n\nStep 1: Gemini app kholo, ya browser mein gemini.google.com par jao aur Google account se login karo.\n\nStep 2: Neeche chat box ke paas + button dabao aur gallery se apni photo chuno.\n\nStep 3: Saaf-saaf likho kya hatana hai aur kya nahi badalna. Jitna saaf likhoge, result utna achha aayega.\n\nStep 4: Kuch second mein nayi photo aa jaayegi. Pasand na aaye to usi chat mein agla message likho, jaise \"left side wala hissa thoda dhundhla lag raha hai, theek karo\".\n\nStep 5: Photo pe tap karke download karo.\n\nAgar tumhe naya image editor dikh raha hai, to photo kholo, Select tool se us cheez ko chuno jo badalni hai, aur likho kya karna hai. Resize se photo ko 9:16 kar sakte ho, jo WhatsApp status aur Instagram story ke liye sahi size hai.\n\n## Copy karne layak prompts\n\nAnjaan log hatane ke liye:\n\"Is photo mein peeche khade dono anjaan logon ko hata do. Mera chehra, kapde, rang aur background ki baaki cheezein bilkul mat badalna.\"\n\nTaar ya kooda hatane ke liye:\n\"Photo ke upar dikh rahe bijli ke taar aur right side ka kooda daan hata do. Baaki photo bilkul waisi hi rakho.\"\n\nStatus ke liye:\n\"Is photo ko 9:16 size mein kar do, mera chehra beech mein rahe, kuch bhi mat katna.\"\n\n## 3 aam galtiyan\n\n1. Gol-mol likhna. \"Photo achhi kar do\" likhoge to AI apne hisaab se bahut kuch badal dega. Hamesha batao kya hatana hai aur kya nahi badalna.\n2. Ek hi baar mein 5 kaam. Ek message mein ek ya do badlav maango. Phir agla.\n3. Original photo delete kar dena. AI kabhi-kabhi chehra ya haath thoda badal deta hai. Original hamesha sambhal ke rakho.\n\n## FAQ\n\nKya Nano Banana 3 free hai?\nHaan, Google ke mutabik 18+ ke sabhi Gemini users ke paas access hai. Free plan mein roz ki limit hai, aur Google iski exact ginti nahi batata. Paid plans (Google AI Plus, Pro) mein limit zyada hai.\n\nNaya editor mere phone mein kyun nahi dikh raha?\nGoogle ise dheere-dheere roll out kar raha hai. Tab tak chat mein photo daal ke wahi prompt likho.\n\nKya edited photo pe watermark aata hai?\nGemini mein bani ya edit hui har photo mein Google ka SynthID naam ka chhupa digital watermark hota hai, jo aankh se nahi dikhta. Isse pata chal sakta hai ki photo AI se edit hui hai.\n\n## Limit aur sach\n\nYe tool photo saaf karne ke liye hai, jhooth banane ke liye nahi. Sirf apni ya apne parivar ki photo (unki marzi se) edit karo. Kisi aur ki photo badal ke social media pe galat baat mat failao. Aadhaar, passport, ya kisi bhi form wali ID photo kabhi AI se edit mat karo, wahan asli photo hi chahiye. Free limit roz khatam ho sakti hai, isliye pehle wahi photo theek karo jo sabse zaroori hai. Kal ke part 2 mein photo ka background transparent karne wali trick aayegi."
+}
