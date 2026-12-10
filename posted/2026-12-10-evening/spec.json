@@ -128,6 +128,10 @@
     {
       "hi": "रोज़ एक एआई ट्रिक, जो तुम्हारा टाइम बचाए।",
       "cap": "Roz 1 [AI] trick, time bachao"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
     }
   ],
   "sections": [
@@ -395,7 +399,7 @@
     {
       "lines": [
         25,
-        26
+        27
       ],
       "card": "cta",
       "params": {

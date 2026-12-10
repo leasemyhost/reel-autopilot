@@ -1,0 +1,17 @@
+{
+  "title": "Gemini + Claude, dono free",
+  "topic": "Google Year in Search 2026 India (9 Dec): top 10 trending mein Google Gemini #9, Claude #10 (gold rate, IPL ke saath; Republic/Storyboard18/Gogi 9 Dec, Zoom News 10 Dec); dono free: Gemini app/gemini.google.com, Claude app/claude.ai free plan, Google login; ek kaam (3 din chhutti email) ek hi prompt dono mein, 3 check (chhota/saaf, tareekh sahi, apni bhasha); asli trick (re-hook): ek ka jawab dusre mein paste 'galti, kami, faltu baat dhoondo aur sudharo' + ulta; resume/shikayat patra/notes pe bhi; sach: dono galti kar sakte, khud padho, free limit (Claude 5 ghante reset - support.claude.com), Aadhaar/bank/OTP nahi",
+  "hook": "2026 ka top search: Gemini, Claude. Dono free",
+  "slot": "evening",
+  "sources": [
+    "https://www.republicworld.com/tech/google-year-in-search-2026-gold-prices-ipl-gemini-and-claude-among-india-s-top-trending-searches-2026-12-09-142899",
+    "https://www.storyboard18.com/how-it-works/google-year-in-search-2026-gold-rates-ipl-dhurandhar-the-revenge-and-gemini-among-indias-top-trending-searches-ws-lo-116407.htm",
+    "https://www.gogi.in/google-search-trends-india-2026.html",
+    "https://www.zoomnews.in/en/news-detail/google-india-reveals-top-search-trends-of-2026-gold-rate-tops-the-list.html",
+    "https://support.claude.com/en/articles/8602283-about-free-claude-usage"
+  ],
+  "id": "2026-12-10-evening",
+  "duration": 102.9,
+  "built_at": "2026-12-10T10:04:37.794987Z",
+  "status": "ready"
+}
