@@ -1,0 +1,18 @@
+{
+  "title": "WhatsApp Scam Alert on karo",
+  "topic": "WhatsApp Scam Alert India (Meta + SEBI, 8 Dec 2026, phased rollout, default OFF): anjaan number se stock tip/paisa double message pe reply se pehle chat pause, sender kahan se + common groups dikhata, block/report ya continue; jaanch phone pe (on-device), E2E encrypted; on karo: WhatsApp update > Settings > Account > Scam Alert ON (na dikhe to kuch din baad); re-hook: mummy-papa ke phone mein bhi aaj on; sach: abhi sirf English messages, calls cover nahi, saved contacts check nahi, galat warning ho sakti; SEBI: bina maange tip / bahut munafa = khatra; thagi pe 1930 / cybercrime.gov.in",
+  "hook": "WhatsApp mein Scam Alert off hai? 1 minute mein on karo",
+  "slot": "noon",
+  "sources": [
+    "https://gadgets.beebom.com/news/whatsapp-scam-alert-rolls-out-in-india",
+    "https://www.gizmotimes.com/news/whatsapp-scam-alert-india/57859",
+    "https://ppc.land/whatsapps-opt-in-scam-alert-pauses-chats-from-suspicious-strangers/",
+    "https://startuppedia.in/trending/whatsapp-sebi-announce-scam-alert-in-india-a-feature-that-flags-suspicious-messages-from-unknown-numbers-12879652",
+    "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/",
+    "https://www.notebookcheck.net/WhatsApp-Scam-Alert-The-AI-only-checks-strangers-not-your-contacts.1369816.0.html"
+  ],
+  "id": "2026-12-10-noon",
+  "duration": 99.0,
+  "built_at": "2026-12-10T04:04:56.716220Z",
+  "status": "ready"
+}
