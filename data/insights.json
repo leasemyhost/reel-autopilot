@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 41,
-    "media_count": 56,
+    "media_count": 57,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -383,6 +383,15 @@
       "posted_at": "2026-12-09T07:28:48.120357Z",
       "permalink": "https://www.instagram.com/reel/DguCrusvwNe/",
       "error": "GET https://graph.facebook.com/v22.0/18079416662755438/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-10-evening",
+      "title": "Gemini + Claude, dono free",
+      "hook": "2026 ka top search: Gemini, Claude. Dono free",
+      "topic": "Google Year in Search 2026 India (9 Dec): top 10 trending mein Google Gemini #9, Claude #10 (gold rate, IPL ke saath; Republic/Storyboard18/Gogi 9 Dec, Zoom News 10 Dec); dono free: Gemini app/gemini.google.com, Claude app/claude.ai free plan, Google login; ek kaam (3 din chhutti email) ek hi prompt dono mein, 3 check (chhota/saaf, tareekh sahi, apni bhasha); asli trick (re-hook): ek ka jawab dusre mein paste 'galti, kami, faltu baat dhoondo aur sudharo' + ulta; resume/shikayat patra/notes pe bhi; sach: dono galti kar sakte, khud padho, free limit (Claude 5 ghante reset - support.claude.com), Aadhaar/bank/OTP nahi",
+      "posted_at": "2026-12-10T13:28:05.273786Z",
+      "permalink": "https://www.instagram.com/reel/DgxQlKzBSk7/",
+      "error": "GET https://graph.facebook.com/v22.0/17916348348577830/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     },
     {
       "id": "2026-12-10-morning",
