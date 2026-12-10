@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 41,
-    "media_count": 54,
+    "media_count": 55,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -383,6 +383,15 @@
       "posted_at": "2026-12-09T07:28:48.120357Z",
       "permalink": "https://www.instagram.com/reel/DguCrusvwNe/",
       "error": "GET https://graph.facebook.com/v22.0/18079416662755438/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-10-morning",
+      "title": "Photo se anjaan log gayab",
+      "hook": "Photo mein anjaan log? Nano Banana 3 se gayab, free",
+      "topic": "Nano Banana 3 (Google, 8 Dec 2026, Gemini app - sabhi 18+ Gemini users, free bhi, limit plan ke hisaab se): photo se anjaan log/kooda/taar ek line prompt se hatao, baaki photo same; steps (Gemini app ya gemini.google.com > + > photo > saaf prompt 'peeche ke 2 log hatao, chehra/kapde/rang mat badlo'), usi chat mein sudhar; re-hook: naya editor Select tool se ek cheez chuno + Resize 9:16 status (editor rollout dheere, na dikhe to chat); sach: free roz limit (ginti nahi batate), SynthID chhupa watermark, sirf apni photo, ID photo edit nahi; part 2 kal: transparent background",
+      "posted_at": "2026-12-10T03:28:45.985244Z",
+      "permalink": "https://www.instagram.com/reel/DgwMBOktF8e/",
+      "error": "GET https://graph.facebook.com/v22.0/18124021315959518/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
