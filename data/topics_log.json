@@ -311,5 +311,12 @@
     "topic": "WhatsApp Scam Alert India (Meta + SEBI, 8 Dec 2026, phased rollout, default OFF): anjaan number se stock tip/paisa double message pe reply se pehle chat pause, sender kahan se + common groups dikhata, block/report ya continue; jaanch phone pe (on-device), E2E encrypted; on karo: WhatsApp update > Settings > Account > Scam Alert ON (na dikhe to kuch din baad); re-hook: mummy-papa ke phone mein bhi aaj on; sach: abhi sirf English messages, calls cover nahi, saved contacts check nahi, galat warning ho sakti; SEBI: bina maange tip / bahut munafa = khatra; thagi pe 1930 / cybercrime.gov.in",
     "pillar": "tech_news",
     "hook": "WhatsApp mein Scam Alert off hai? 1 minute mein on karo"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "evening",
+    "topic": "Google Year in Search 2026 India (9 Dec): top 10 trending mein Google Gemini #9, Claude #10 (gold rate, IPL ke saath; Republic/Storyboard18/Gogi 9 Dec, Zoom News 10 Dec); dono free: Gemini app/gemini.google.com, Claude app/claude.ai free plan, Google login; ek kaam (3 din chhutti email) ek hi prompt dono mein, 3 check (chhota/saaf, tareekh sahi, apni bhasha); asli trick (re-hook): ek ka jawab dusre mein paste 'galti, kami, faltu baat dhoondo aur sudharo' + ulta; resume/shikayat patra/notes pe bhi; sach: dono galti kar sakte, khud padho, free limit (Claude 5 ghante reset - support.claude.com), Aadhaar/bank/OTP nahi",
+    "pillar": "tricks",
+    "hook": "2026 ka top search: Gemini, Claude. Dono free"
   }
 ]

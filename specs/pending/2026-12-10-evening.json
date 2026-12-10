@@ -1,0 +1,412 @@
+{
+  "id": "2026-12-10-evening",
+  "topic": "Google Year in Search 2026 India (9 Dec): top 10 trending mein Google Gemini #9, Claude #10 (gold rate, IPL ke saath; Republic/Storyboard18/Gogi 9 Dec, Zoom News 10 Dec); dono free: Gemini app/gemini.google.com, Claude app/claude.ai free plan, Google login; ek kaam (3 din chhutti email) ek hi prompt dono mein, 3 check (chhota/saaf, tareekh sahi, apni bhasha); asli trick (re-hook): ek ka jawab dusre mein paste 'galti, kami, faltu baat dhoondo aur sudharo' + ulta; resume/shikayat patra/notes pe bhi; sach: dono galti kar sakte, khud padho, free limit (Claude 5 ghante reset - support.claude.com), Aadhaar/bank/OTP nahi",
+  "title": "Gemini + Claude, dono free",
+  "hook": "2026 ka top search: Gemini, Claude. Dono free",
+  "benefit": "Viewer free Gemini aur free Claude dono mein ek hi prompt daal ke apne kaam (chhutti email, resume, shikayat patra) ka behtar jawab chun payega, aur ek AI ka jawab dusre se cross-check karwa ke galti bhejne se pehle pakad payega",
+  "trend": "Google Year in Search 2026 India - Gemini #9, Claude #10 top trending; Republic World + Storyboard18 + Gogi 9 Dec 2026, Zoom News 10 Dec 2026",
+  "handle": "Jayant Ke Guides",
+  "slot": "evening",
+  "pillar": "tricks",
+  "cover": "Gemini + Claude [FREE]",
+  "cover_badge": "2026 TOP SEARCH",
+  "cover_sub": "Ek prompt, do AI",
+  "seo_title": "Gemini vs Claude Free Mein Kaise Use Kare - 2 AI Ek Prompt Trick Hindi",
+  "seo_desc": "Google Year in Search 2026 mein Gemini aur Claude India ke top trending. Dono free AI mein ek prompt daalo, jawab milao aur cross-check karo. Steps Hindi mein.",
+  "sources": [
+    "https://www.republicworld.com/tech/google-year-in-search-2026-gold-prices-ipl-gemini-and-claude-among-india-s-top-trending-searches-2026-12-09-142899",
+    "https://www.storyboard18.com/how-it-works/google-year-in-search-2026-gold-rates-ipl-dhurandhar-the-revenge-and-gemini-among-indias-top-trending-searches-ws-lo-116407.htm",
+    "https://www.gogi.in/google-search-trends-india-2026.html",
+    "https://www.zoomnews.in/en/news-detail/google-india-reveals-top-search-trends-of-2026-gold-rate-tops-the-list.html",
+    "https://support.claude.com/en/articles/8602283-about-free-claude-usage"
+  ],
+  "lines": [
+    {
+      "hi": "दो हज़ार छब्बीस का टॉप सर्च: जेमिनी, क्लॉड। दोनों फ़्री।",
+      "cap": "2026 top search: [Gemini] [Claude]"
+    },
+    {
+      "hi": "गूगल ईयर इन सर्च में, भारत के टॉप दस ट्रेंडिंग में, नौवें पे जेमिनी, दसवें पे क्लॉड।",
+      "cap": "Google: 9th Gemini, 10th [Claude]"
+    },
+    {
+      "hi": "आज इन दोनों से एक ही काम करवा के, सबसे अच्छा जवाब लेना सीखो।",
+      "cap": "Ek kaam, [Best] jawab"
+    },
+    {
+      "hi": "सोने का भाव और आईपीएल के साथ, ये दो एआई भी टॉप टेन में आए।",
+      "cap": "Gold, IPL ke saath [AI]"
+    },
+    {
+      "hi": "पर असली फ़ायदा, दोनों को साथ इस्तेमाल करने में है।",
+      "cap": "Dono saath = [Fayda]"
+    },
+    {
+      "hi": "पहला: जेमिनी ऐप, या जेमिनी डॉट गूगल डॉट कॉम खोलो।",
+      "cap": "1. [Gemini] app kholo"
+    },
+    {
+      "hi": "दूसरा: क्लॉड ऐप, या क्लॉड डॉट एआई खोलो, फ़्री प्लान से।",
+      "cap": "2. [Claude] free plan"
+    },
+    {
+      "hi": "दोनों में, गूगल अकाउंट से लॉगिन हो जाता है।",
+      "cap": "Google account se [Login]"
+    },
+    {
+      "hi": "अब एक काम चुनो, जैसे तीन दिन की छुट्टी की एप्लिकेशन।",
+      "cap": "Kaam: [Chhutti] application"
+    },
+    {
+      "hi": "ये प्रॉम्प्ट दोनों में डालो: मेरे मैनेजर को, तीन दिन की छुट्टी का ईमेल लिखो।",
+      "cap": "Prompt: 3 din [Chhutti] email"
+    },
+    {
+      "hi": "वजह: घर में शादी, तारीख़ बारह से चौदह, भाषा सरल और विनम्र।",
+      "cap": "Wajah, tareekh, [Saral] bhasha"
+    },
+    {
+      "hi": "बिल्कुल एक जैसा प्रॉम्प्ट, ताकि तुलना सही हो।",
+      "cap": "Same prompt, [Sahi] tulna"
+    },
+    {
+      "hi": "अब दोनों जवाब साथ रखो, और तीन चीज़ें देखो।",
+      "cap": "Dono jawab, [3] check"
+    },
+    {
+      "hi": "कौन छोटा और साफ़ है, और किसमें तारीख़ सही है।",
+      "cap": "Chhota, saaf, [Tareekh] sahi"
+    },
+    {
+      "hi": "और किसकी भाषा, तुम्हारे बोलने जैसी लगती है।",
+      "cap": "Bhasha [Tumhari] jaisi"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "जेमिनी का जवाब कॉपी करो, और क्लॉड में पेस्ट करो।",
+      "cap": "Gemini ka jawab [Claude] mein"
+    },
+    {
+      "hi": "लिखो: इसमें गलती, कमी, या फ़ालतू बात ढूँढो, और सुधारो।",
+      "cap": "Galti, [Kami] dhoondo"
+    },
+    {
+      "hi": "फिर क्लॉड का जवाब, जेमिनी से ऐसे ही चेक करवाओ।",
+      "cap": "Ulta bhi: [Gemini] se check"
+    },
+    {
+      "hi": "एक एआई की चूक, दूसरा पकड़ सकता है।",
+      "cap": "Ek ki chook, [Dusra] pakde"
+    },
+    {
+      "hi": "पर सच भी सुनो: दोनों एआई गलती कर सकते हैं, भेजने से पहले ख़ुद पढ़ो।",
+      "cap": "Dono [Galti] kar sakte"
+    },
+    {
+      "hi": "फ़्री प्लान में लिमिट है, क्लॉड की लिमिट हर पाँच घंटे में रीसेट होती है।",
+      "cap": "Free [Limit] 5 ghante reset"
+    },
+    {
+      "hi": "और आधार, बैंक नंबर, या ओटीपी, किसी एआई में मत डालो।",
+      "cap": "Aadhaar, OTP [Mat] daalo"
+    },
+    {
+      "hi": "यही तरीका, रिज़्यूमे, शिकायत पत्र, और प्रोजेक्ट नोट्स पे भी चलाओ।",
+      "cap": "Resume, [Shikayat] patra, notes"
+    },
+    {
+      "hi": "हर ज़रूरी काम में: दो एआई, एक प्रॉम्प्ट, एक चेक।",
+      "cap": "2 AI, 1 prompt, 1 [Check]"
+    },
+    {
+      "hi": "तुम कौन सा चलाते हो, जेमिनी या क्लॉड? कमेंट करो, सबको रिप्लाई करूँगा।",
+      "cap": "Gemini ya Claude? [Comment] karo"
+    },
+    {
+      "hi": "रोज़ एक एआई ट्रिक, जो तुम्हारा टाइम बचाए।",
+      "cap": "Roz 1 [AI] trick, time bachao"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Google Year in Search 2026",
+        "title": "Gemini + Claude",
+        "subtitle": "India top 10 mein",
+        "badge": "9 DEC",
+        "stat_label": "Kharcha (free plan)",
+        "stat_from": 0,
+        "stat_to": 0,
+        "stat_style": "inr",
+        "stat_at": "l1",
+        "stat_chip": "FREE",
+        "checklist_title": "Aaj kya",
+        "items": [
+          "01  Dono kholo",
+          "02  Ek prompt",
+          "03  Cross-check"
+        ],
+        "check_at": "l2+0.3",
+        "phone": {
+          "title": "GEMINI",
+          "subtitle": "+ CLAUDE",
+          "cta": "Dono free",
+          "line": "Ek prompt, do AI"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "India top 10 trending",
+        "from": 0,
+        "to": 10,
+        "style": "plain",
+        "sub": "#9 Gemini, #10 Claude",
+        "chips": [
+          "Gold rate",
+          "IPL",
+          "AI"
+        ]
+      }
+    },
+    {
+      "lines": [
+        5,
+        7
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Dono free",
+        "items": [
+          {
+            "title": "Gemini app",
+            "sub": "gemini.google.com",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Claude app",
+            "sub": "claude.ai - free plan",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "Google se login",
+            "sub": "Dono mein",
+            "at": "l2+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        8,
+        11
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Ek hi prompt",
+        "window": "Prompt",
+        "prompts": [
+          {
+            "text": "> 3 din chhutti ka email",
+            "at": "l1+0.3"
+          },
+          {
+            "text": "> Wajah: ghar mein shaadi",
+            "at": "l2+0.2"
+          },
+          {
+            "text": "> 12-14, saral bhasha",
+            "at": "l2+2.0"
+          }
+        ],
+        "results": [
+          {
+            "text": "Dono mein same paste",
+            "at": "l3+0.2"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Gemini",
+            "sub": "Jawab 1"
+          },
+          {
+            "chip": "✓",
+            "title": "Claude",
+            "sub": "Jawab 2",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        12,
+        14
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Jawab 1",
+          "lines": [
+            "Chhota, saaf?",
+            "Tareekh sahi?",
+            "Tumhari bhasha?"
+          ]
+        },
+        "right": {
+          "title": "Jawab 2",
+          "lines": [
+            "Chhota, saaf?",
+            "Tareekh sahi?",
+            "Tumhari bhasha?"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Jo behtar, wahi lo"
+      }
+    },
+    {
+      "lines": [
+        15,
+        19
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Asli trick",
+        "contact": "Claude",
+        "status": "Cross-check",
+        "phone": {
+          "title": "AI",
+          "subtitle": "CHECK",
+          "cta": "Galti dhoondo",
+          "line": "Dusre AI se"
+        },
+        "messages": [
+          {
+            "text": "[Gemini ka jawab paste]",
+            "mine": true,
+            "at": "l1+0.3"
+          },
+          {
+            "text": "Isme galti, kami dhoondo",
+            "mine": true,
+            "at": "l2+0.3"
+          },
+          {
+            "text": "Tareekh dobara check karo",
+            "mine": false,
+            "at": "l2+2.6"
+          }
+        ],
+        "stamp": "Ulta bhi karo",
+        "stamp_at": "l3+0.3"
+      }
+    },
+    {
+      "lines": [
+        20,
+        22
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "AI galti",
+            "sub": "Khud padho"
+          },
+          {
+            "title": "Free limit",
+            "sub": "Claude: 5 ghante"
+          },
+          {
+            "title": "Aadhaar, OTP",
+            "sub": "Kabhi nahi"
+          }
+        ],
+        "cross_at": [
+          "l0+0.6",
+          "l1+0.4",
+          "l2+0.4"
+        ],
+        "final": {
+          "title": "Bhejna tumhare haath",
+          "sub": "Aakhri check",
+          "bar_label": "Sach",
+          "at": "l2+2.5"
+        }
+      }
+    },
+    {
+      "lines": [
+        23,
+        24
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "2 AI method",
+        "heading": "Yahan bhi chalao",
+        "counter_fmt": "{n}/4 ready",
+        "items": [
+          {
+            "name": "Chhutti email",
+            "initial": "C",
+            "from": "1 AI",
+            "to": "2 AI",
+            "flip_at": "l0+0.3"
+          },
+          {
+            "name": "Resume",
+            "initial": "R",
+            "from": "1 AI",
+            "to": "2 AI",
+            "flip_at": "l0+1.3"
+          },
+          {
+            "name": "Shikayat patra",
+            "initial": "S",
+            "from": "1 AI",
+            "to": "2 AI",
+            "flip_at": "l0+2.3"
+          },
+          {
+            "name": "Project notes",
+            "initial": "P",
+            "from": "1 AI",
+            "to": "2 AI",
+            "flip_at": "l0+3.6"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        25,
+        26
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "GEMINI / CLAUDE",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Tum kaunsa use karte ho?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Gemini aur Claude, 2026 mein India ke top 10 Google trending search mein. Dono free, ek saath use karo.\nGemini vs Claude Hindi mein, free AI tools ka asli tarika.\n\nGoogle Year in Search 2026 (9 Dec) mein India ki top trending list mein Google Gemini 9th aur Claude 10th number pe hai, gold rate aur IPL ke saath.\n\nTarika:\n1. Gemini app ya gemini.google.com kholo\n2. Claude app ya claude.ai kholo (free plan)\n3. Dono mein bilkul same prompt daalo (jaise 3 din chhutti ka email)\n4. Dono jawab milao: chhota, tareekh sahi, tumhari bhasha\n5. Asli trick: Gemini ka jawab Claude mein paste karke bolo \"isme galti, kami dhoondo aur sudharo\" - phir ulta bhi\n\nSach: dono AI galti kar sakte hain, bhejne se pehle khud padho. Free plan mein limit hai (Claude ki har 5 ghante mein reset). Aadhaar, bank number, OTP kisi AI mein mat daalo.\n\nTum kaunsa use karte ho, Gemini ya Claude? Comment karo, sabko reply karunga.\n\n#aitools #geminiai #claudeai #chatgpthindi #yearinsearch",
+  "article": "Google ne 9 December 2026 ko apna \"Year in Search 2026\" India report jaari kiya. Is saal India ki top 10 trending searches mein gold rate, IPL aur World Cup ke saath do AI tools bhi aaye: Google Gemini (9th) aur Claude (10th). Matlab bahut log in dono ke baare mein jaanna chahte hain. Achhi baat ye hai ki dono ka free plan hai, aur dono ko saath use karne ka ek simple tarika tumhara kaam aur behtar bana sakta hai.\n\nYe guide un sabke liye hai jo email, application, resume, shikayat patra ya padhai ke notes likhte hain - student, naukri dhoondne wale, office wale, ya ghar ka koi bhi kaam karne wale.\n\n## Ye tarika kya hai\n\nIdea seedha hai: ek hi kaam do alag AI se karwao, dono jawab milao, aur phir ek AI ka jawab doosre se check karwao. Har AI ka likhne ka tarika alag hota hai. Kabhi ek chhota aur saaf likhta hai, kabhi doosra tareekh ya naam sahi pakadta hai. Dono ko saamne rakhne se tumhe chunne ka mauka milta hai, aur cross-check se galti bhejne se pehle pakadne ka chance badhta hai.\n\n## Zaroori cheezein\n\n- Ek smartphone ya computer, internet ke saath\n- Ek Google account (dono mein Google se login ho jaata hai)\n- Gemini: Gemini app (Android/iPhone) ya browser mein gemini.google.com\n- Claude: Claude app ya browser mein claude.ai, free plan\n\n## Step-by-step\n\n1. Gemini app ya gemini.google.com kholo aur Google account se login karo.\n2. Claude app ya claude.ai kholo, \"Continue with Google\" se login karo. Free plan apne aap milta hai.\n3. Ek kaam chuno. Example: office mein 3 din ki chhutti ka email.\n4. Neeche wala prompt copy karo aur dono mein bilkul same paste karo. Same prompt zaroori hai, tabhi tulna sahi hogi.\n5. Dono jawab padho aur 3 cheezein dekho: kaunsa chhota aur saaf hai, kis mein tareekh aur naam sahi hain, aur kiski bhasha tumhare bolne jaisi lagti hai.\n6. Ab asli trick: Gemini ka jawab copy karke Claude mein paste karo aur neeche wala \"check prompt\" likho. Phir ulta karo - Claude ka jawab Gemini mein check karwao.\n7. Jo sabse behtar lage, use khud padho, apni detail theek karo, phir bhejo.\n\n## Copy karne layak prompt\n\nKaam wala prompt:\n\n\"Mere manager ko 3 din ki chhutti ka email likho. Wajah: ghar mein shaadi. Tareekh: 12 se 14 tak. Bhasha saral aur vinamra rakho, 6-8 line se zyada nahi. Mera naam [naam] aur manager ka naam [naam] hai.\"\n\nCheck prompt (doosre AI mein):\n\n\"Ye email kisi aur AI ne likha hai. Isme galti, kami ya faltu baat dhoondo, list mein batao, aur phir sudhra hua email do.\"\n\nYahi do prompt resume summary, bijli/paani ki shikayat ka patra, ya college project ke notes ke liye bhi chalte hain - bas pehle prompt mein kaam aur detail badal do.\n\n## 3 aam galtiyan\n\n1. Dono mein alag-alag prompt daalna. Phir tulna bekaar ho jaati hai, kyunki farak prompt ka hai, AI ka nahi.\n2. AI ka jawab bina padhe bhej dena. AI tareekh, naam ya number galat likh sakta hai. Har baar khud padho.\n3. Prompt mein private jaankari daalna. Aadhaar number, bank account, card number ya OTP kabhi kisi AI chat mein mat daalo. Naam ki jagah [naam] likh ke baad mein khud bharo.\n\n## FAQ\n\n**Kya Gemini aur Claude sach mein free hain?**\nHaan, dono ka free plan hai. Par free plan mein use ki limit hoti hai. Claude ke help page ke mutabik free usage ki limit session ke hisaab se hai aur har 5 ghante mein reset hoti hai; kitne message milenge ye demand pe depend karta hai. Gemini ke free plan mein bhi kuch features ki roz ki limit hoti hai.\n\n**Gemini aur Claude mein kaunsa better hai?**\nKoi ek jawab nahi hai - kaam pe depend karta hai. Isi liye ye tarika: dono se same kaam karwao aur apne kaam ke hisaab se khud dekho kaunsa behtar laga.\n\n**Kya Claude Hindi samajhta hai?**\nHaan, Hindi mein likh sakte ho. Anthropic ne Feb 2026 mein bataya tha ki wo Hindi samet 10 Indian bhashaon par kaam behtar kar raha hai. Phir bhi jawab khud padh ke check karo.\n\n## Limit aur sach\n\n- Dono AI galti kar sakte hain. Cross-check galti kam karta hai, khatam nahi karta. Aakhri faisla aur zimmedari tumhari.\n- Free plan mein limit hai. Zaroori kaam ho to pehle wahi karo.\n- Ye tarika sarkari, kanooni ya medical kagaz ka vikalp nahi hai - wahan official form aur jaankar se hi salah lo.\n- Google Year in Search ki ranking trending searches ki hai (jinme sabse zyada uchaal aaya), sabse zyada search kiye gaye shabd nahi."
+}
