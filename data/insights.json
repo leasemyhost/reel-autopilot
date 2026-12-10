@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 41,
-    "media_count": 55,
+    "media_count": 56,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -392,6 +392,15 @@
       "posted_at": "2026-12-10T03:28:45.985244Z",
       "permalink": "https://www.instagram.com/reel/DgwMBOktF8e/",
       "error": "GET https://graph.facebook.com/v22.0/18124021315959518/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-10-noon",
+      "title": "WhatsApp Scam Alert on karo",
+      "hook": "WhatsApp mein Scam Alert off hai? 1 minute mein on karo",
+      "topic": "WhatsApp Scam Alert India (Meta + SEBI, 8 Dec 2026, phased rollout, default OFF): anjaan number se stock tip/paisa double message pe reply se pehle chat pause, sender kahan se + common groups dikhata, block/report ya continue; jaanch phone pe (on-device), E2E encrypted; on karo: WhatsApp update > Settings > Account > Scam Alert ON (na dikhe to kuch din baad); re-hook: mummy-papa ke phone mein bhi aaj on; sach: abhi sirf English messages, calls cover nahi, saved contacts check nahi, galat warning ho sakti; SEBI: bina maange tip / bahut munafa = khatra; thagi pe 1930 / cybercrime.gov.in",
+      "posted_at": "2026-12-10T07:27:47.586971Z",
+      "permalink": "https://www.instagram.com/reel/DgwnYiVBPfq/",
+      "error": "GET https://graph.facebook.com/v22.0/18136184458705862/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
