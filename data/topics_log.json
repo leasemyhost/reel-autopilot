@@ -318,5 +318,12 @@
     "topic": "Google Year in Search 2026 India (9 Dec): top 10 trending mein Google Gemini #9, Claude #10 (gold rate, IPL ke saath; Republic/Storyboard18/Gogi 9 Dec, Zoom News 10 Dec); dono free: Gemini app/gemini.google.com, Claude app/claude.ai free plan, Google login; ek kaam (3 din chhutti email) ek hi prompt dono mein, 3 check (chhota/saaf, tareekh sahi, apni bhasha); asli trick (re-hook): ek ka jawab dusre mein paste 'galti, kami, faltu baat dhoondo aur sudharo' + ulta; resume/shikayat patra/notes pe bhi; sach: dono galti kar sakte, khud padho, free limit (Claude 5 ghante reset - support.claude.com), Aadhaar/bank/OTP nahi",
     "pillar": "tricks",
     "hook": "2026 ka top search: Gemini, Claude. Dono free"
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "morning",
+    "topic": "Nano Banana 3 part 2 (series 10 Dec): free Gemini (Google blog 8 Dec 2026 - 'stickers, icons, assets on transparent backgrounds, pull subjects out of existing images', 18+ sabhi Gemini users, limit plan ke hisaab se) se apni photo ka background hata ke transparent PNG: Menu > Images (web: left Images), + photo, prompt 'background hata do, sirf mujhe rakho, transparent background, chehra/kapde mat badlo', Download full size PNG; re-hook: rangeen background pe rakh ke check, check-dibbe = nakli, usi chat mein 'asli transparent PNG'; bina photo sticker/logo/icon; sach: free roz limit, 18+, dheere rollout, SynthID, sirf apni photo",
+    "pillar": "free_tools",
+    "hook": "Stop! Background hatane ke paise mat do, Nano Banana 3 free hai"
   }
 ]

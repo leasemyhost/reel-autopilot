@@ -1,0 +1,388 @@
+{
+  "id": "2026-12-11-morning",
+  "topic": "Nano Banana 3 part 2 (series 10 Dec): free Gemini (Google blog 8 Dec 2026 - 'stickers, icons, assets on transparent backgrounds, pull subjects out of existing images', 18+ sabhi Gemini users, limit plan ke hisaab se) se apni photo ka background hata ke transparent PNG: Menu > Images (web: left Images), + photo, prompt 'background hata do, sirf mujhe rakho, transparent background, chehra/kapde mat badlo', Download full size PNG; re-hook: rangeen background pe rakh ke check, check-dibbe = nakli, usi chat mein 'asli transparent PNG'; bina photo sticker/logo/icon; sach: free roz limit, 18+, dheere rollout, SynthID, sirf apni photo",
+  "title": "Photo ka background gayab",
+  "hook": "Stop! Background hatane ke paise mat do, Nano Banana 3 free hai",
+  "benefit": "Viewer apni photo se background hata ke transparent PNG free Gemini (Nano Banana 3) mein ek line likh ke bana payega aur use PPT, shaadi card ya poster mein laga payega - Photoshop ya dukaan ke bina",
+  "trend": "Google Nano Banana 3 launch - Google blog 8 Dec 2026 (updated 9 Dec), Notebookcheck + Droidfeats 9 Dec 2026",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "free_tools",
+  "cover": "Background [GAYAB]",
+  "cover_badge": "NANO BANANA 3",
+  "cover_sub": "Photo → transparent PNG",
+  "seo_title": "Photo Ka Background Kaise Hataye Free - Gemini Nano Banana 3",
+  "seo_desc": "Photo ka background hatana hai? Free Gemini Nano Banana 3 se ek line likh ke transparent PNG banao. Steps, ready prompt, asli PNG check aur limit Hindi mein.",
+  "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "https://www.notebookcheck.net/Gemini-s-Nano-Banana-3-edits-photos-object-by-object-even-for-free.1472705.0.html",
+    "https://droidfeats.com/how-to-create-nano-banana-3-transparent-backgrounds-in-gemini/"
+  ],
+  "lines": [
+    {
+      "hi": "रुको! बैकग्राउंड हटाने के पैसे मत दो।",
+      "cap": "Background hatane ke [Paise] mat do"
+    },
+    {
+      "hi": "नैनो बनाना थ्री से, फ़्री में, बस एक लाइन लिखकर।",
+      "cap": "[Nano] Banana 3 se, [Free]"
+    },
+    {
+      "hi": "कल वाली रील का पार्ट टू, जैसा वादा किया था।",
+      "cap": "Kal ka [Part] 2, jaisa vaada"
+    },
+    {
+      "hi": "आज तुम्हारी फ़ोटो से, बिना बैकग्राउंड वाली पीएनजी बनेगी।",
+      "cap": "Bina background [PNG] photo"
+    },
+    {
+      "hi": "इसे पीपीटी, शादी के कार्ड, या पोस्टर में, कहीं भी लगा सकते हो।",
+      "cap": "PPT, card, [Poster] mein lagao"
+    },
+    {
+      "hi": "पहले: फ़ोटोशॉप सीखो, या दुकान पर जाकर बनवाओ।",
+      "cap": "Pehle: Photoshop ya [Dukaan]"
+    },
+    {
+      "hi": "अब: जेमिनी में फ़ोटो डालो, और एक लाइन लिखो।",
+      "cap": "Ab: Gemini mein [1] line"
+    },
+    {
+      "hi": "स्टेप एक: जेमिनी ऐप में मेन्यू खोलो, और इमेजेस चुनो।",
+      "cap": "[Step] [1:] Menu > Images"
+    },
+    {
+      "hi": "कंप्यूटर पर, जेमिनी डॉट गूगल डॉट कॉम में, बाईं तरफ़ इमेजेस है।",
+      "cap": "Computer: left mein [Images]"
+    },
+    {
+      "hi": "स्टेप दो: प्लस दबाओ, और अपनी फ़ोटो डालो।",
+      "cap": "[Step] [2:] + dabao, photo daalo"
+    },
+    {
+      "hi": "स्टेप तीन: ये लाइन लिखो।",
+      "cap": "[Step] [3:] Ye line likho"
+    },
+    {
+      "hi": "बैकग्राउंड हटा दो, सिर्फ़ मुझे रखो, ट्रांसपेरेंट बैकग्राउंड पर।",
+      "cap": "Sirf mujhe, [Transparent] bg"
+    },
+    {
+      "hi": "मेरा चेहरा और कपड़े, बिल्कुल मत बदलना।",
+      "cap": "Chehra, kapde [Mat] badlo"
+    },
+    {
+      "hi": "फिर डाउनलोड फ़ुल साइज़ दबाओ, फ़ाइल पीएनजी में सेव होगी।",
+      "cap": "[Download] full size: PNG"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है: चेक करना।",
+      "cap": "Ab check karo, asli [Trick]"
+    },
+    {
+      "hi": "पीएनजी को किसी रंगीन बैकग्राउंड पर रखकर देखो।",
+      "cap": "Rangeen background pe [Rakho]"
+    },
+    {
+      "hi": "पीछे चेक वाले डिब्बे दिखें, तो वो असली ट्रांसपेरेंट नहीं है।",
+      "cap": "Check dibbe dikhe? [Nakli]"
+    },
+    {
+      "hi": "तब उसी चैट में बोलो: असली ट्रांसपेरेंट पीएनजी बनाओ।",
+      "cap": "Phir bolo: asli [PNG] banao"
+    },
+    {
+      "hi": "बिना फ़ोटो के भी बनता है, जैसे लिखो: ट्रांसपेरेंट बैकग्राउंड पर गुलाब का स्टिकर।",
+      "cap": "[Bina] photo: gulab sticker"
+    },
+    {
+      "hi": "दुकान का लोगो, पढ़ाई के आइकन, या कार्ड के फूल, सब ऐसे ही।",
+      "cap": "Logo, icon, [Phool] sab"
+    },
+    {
+      "hi": "सच भी जान लो: फ़्री में रोज़ की लिमिट है, गिनती गूगल नहीं बताता।",
+      "cap": "Free mein roz [Limit]"
+    },
+    {
+      "hi": "ये अठारह साल से ऊपर वालों के लिए है, और धीरे-धीरे सबके पास आ रहा है।",
+      "cap": "Sirf [18+] ke liye, dheere aa raha"
+    },
+    {
+      "hi": "हर फ़ोटो में गूगल का छुपा वॉटरमार्क रहता है।",
+      "cap": "Chhupa [Watermark] rehta"
+    },
+    {
+      "hi": "और सिर्फ़ अपनी फ़ोटो, किसी और की फ़ोटो बिना पूछे नहीं।",
+      "cap": "Sirf [Apni] photo"
+    },
+    {
+      "hi": "तुम ये फ़ोटो कहाँ लगाओगे? कमेंट में लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment: kahan [Lagaoge]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        4
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Gemini · Nano Banana 3",
+        "title": "No Background",
+        "subtitle": "Transparent PNG",
+        "badge": "PART 2",
+        "stat_label": "Prompt (lines)",
+        "stat_from": 0,
+        "stat_to": 1,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "FREE",
+        "checklist_title": "Kahan lagao",
+        "items": [
+          "01  PPT slide",
+          "02  Shaadi card",
+          "03  Poster"
+        ],
+        "check_at": "l4+0.2",
+        "phone": {
+          "title": "PHOTO",
+          "subtitle": "PNG",
+          "cta": "Background gayab",
+          "line": "Sirf tum bache"
+        }
+      }
+    },
+    {
+      "lines": [
+        5,
+        6
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Photoshop seekho",
+            "Dukaan jao",
+            "Paise do"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "Photo daalo",
+            "1 line likho",
+            "Free"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Bas ek line"
+      }
+    },
+    {
+      "lines": [
+        7,
+        10
+      ],
+      "card": "steps",
+      "params": {
+        "window": "3 steps",
+        "items": [
+          {
+            "title": "Menu > Images",
+            "sub": "Gemini app ya web",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "+ dabao",
+            "sub": "Apni photo daalo",
+            "at": "l2+0.3"
+          },
+          {
+            "title": "Ye line likho",
+            "sub": "Neeche dekho",
+            "at": "l3+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        11,
+        13
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Ye likho",
+        "window": "gemini.google.com",
+        "prompts": [
+          {
+            "text": "> Sirf mujhe rakho",
+            "at": "l0+0.3"
+          },
+          {
+            "text": "> Transparent background",
+            "at": "l0+1.6"
+          },
+          {
+            "text": "> Chehra mat badlo",
+            "at": "l1"
+          }
+        ],
+        "results": [
+          {
+            "text": "Download full size: PNG",
+            "at": "l2+0.3"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Saaf likho",
+            "sub": "Kya rakhna"
+          },
+          {
+            "chip": "✓",
+            "title": "PNG file",
+            "sub": "Full size",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        14,
+        17
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Asli ya nakli?",
+        "contact": "Gemini",
+        "status": "online",
+        "phone": {
+          "title": "PNG",
+          "subtitle": "CHECK",
+          "cta": "Rangeen pe rakho",
+          "line": "Dibbe = nakli"
+        },
+        "messages": [
+          {
+            "text": "[PNG]",
+            "mine": true,
+            "at": "l1+0.1"
+          },
+          {
+            "text": "Peeche check dibbe dikhe",
+            "mine": true,
+            "at": "l2+0.2"
+          },
+          {
+            "text": "Asli transparent PNG banao",
+            "mine": true,
+            "at": "l3+0.1"
+          },
+          {
+            "text": "Ye rahi nayi PNG",
+            "mine": false,
+            "at": "l3+1.6"
+          }
+        ],
+        "stamp": "Asli PNG",
+        "stamp_at": "l3+2.2"
+      }
+    },
+    {
+      "lines": [
+        18,
+        19
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Bina photo bhi",
+        "heading": "Kya banaoge?",
+        "counter_fmt": "{n}/4 ready",
+        "items": [
+          {
+            "name": "Gulab sticker",
+            "from": "Idea",
+            "to": "PNG",
+            "flip_at": "l0+1.5"
+          },
+          {
+            "name": "Dukaan logo",
+            "from": "Idea",
+            "to": "PNG",
+            "flip_at": "l1+0.3"
+          },
+          {
+            "name": "Padhai icon",
+            "from": "Idea",
+            "to": "PNG",
+            "flip_at": "l1+1.0"
+          },
+          {
+            "name": "Card ke phool",
+            "from": "Idea",
+            "to": "PNG",
+            "flip_at": "l1+1.8"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        20,
+        23
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Unlimited",
+            "sub": "Roz limit hai"
+          },
+          {
+            "title": "18 se kam",
+            "sub": "Nahi milega"
+          },
+          {
+            "title": "Kisi aur ki",
+            "sub": "Photo nahi"
+          }
+        ],
+        "cross_at": [
+          "l0+0.6",
+          "l1+0.4",
+          "l3+0.4"
+        ],
+        "final": {
+          "title": "Chhupa watermark",
+          "sub": "Har photo mein",
+          "bar_label": "Sach",
+          "at": "l2+0.3"
+        }
+      }
+    },
+    {
+      "lines": [
+        24,
+        25
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "PNG",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Kahan lagaoge?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Photo ka background hatane ke paise mat do. Free Gemini Nano Banana 3 se ek line likho, transparent PNG ready.\nPhoto background remove free, Nano Banana 3 transparent PNG Hindi mein.\n\nKal ke part 1 ka vaada: aaj background wali trick.\n\n3 steps:\n1. Gemini app mein Menu > Images (computer pe gemini.google.com, left side Images)\n2. + dabao, apni photo daalo\n3. Likho: \"Background hata do, sirf mujhe rakho, transparent background par. Mera chehra aur kapde bilkul mat badalna.\"\nPhir Download full size dabao, file PNG mein aayegi.\n\nCheck zaroor karo: PNG ko kisi rangeen background pe rakho. Peeche check wale dibbe dikhe to wo asli transparent nahi hai. Usi chat mein bolo \"asli transparent PNG banao\".\n\nBina photo ke bhi chalta hai: \"transparent background par gulab ka sticker\" likho. Logo, icon, card ke phool sab aise.\n\nSach: free mein roz ki limit hai (Google ginti nahi batata), 18+ ke liye hai aur dheere-dheere sabke paas aa raha hai. Har photo mein Google ka chhupa SynthID watermark rehta hai. Sirf apni photo use karo.\n\nTum ye PNG kahan lagaoge? Comment karo, sabko reply karunga.\n\n#nanobanana3 #geminiai #aitools #backgroundremove #aihindi",
+  "article": "PPT mein apni photo lagani ho, shaadi ke card pe parivar ki photo chipkani ho, ya poster pe sirf tumhara chehra chahiye, har jagah ek hi dikkat aati hai: photo ke peeche ka kamra, deewar ya bheed. Pehle iske liye Photoshop seekhna padta tha ya kisi dukaan pe jaake paise dekar banwana padta tha. Ab Google ke free Gemini app mein Nano Banana 3 se ye kaam ek line likh ke ho jaata hai. Ye guide kal ki Nano Banana 3 wali guide ka part 2 hai, aur isme samjhoge ki apni photo ka background hata ke transparent PNG kaise banate hain.\n\n## Transparent PNG kya hai aur kiske kaam ka\n\nTransparent PNG ek aisi photo file hai jisme sirf tum (ya jo cheez chahiye) hoti hai, peeche koi rang ya background nahi hota. Isliye use kisi bhi slide, card ya poster pe rakho, wo wahan ke design mein ghul jaati hai, safed dabba nahi dikhta. Students ke liye PPT aur project, ghar walon ke liye shaadi ya birthday card, aur chhote kaam walon ke liye logo aur poster, sabke kaam ki cheez hai.\n\n## Nano Banana 3 aur transparent background\n\nGoogle ne 8 December 2026 ko Nano Banana 3 launch kiya. Google ke official blog ke mutabik isse transparent background par stickers, icons aur assets banaye ja sakte hain, aur maujooda photo se subject ko alag nikala ja sakta hai. Gemini app mein ye 18 saal ya usse upar ke users ke liye hai, free plan pe bhi, bas limit tumhare plan ke hisaab se hai. Rollout dheere-dheere ho raha hai, isliye ho sakta hai kuch accounts mein abhi na dikhe.\n\n## Zaroori cheezein\n\n1. Gemini app (Android ya iPhone) ya computer pe gemini.google.com\n2. Google account, umar 18 saal ya usse zyada\n3. Ek saaf photo jisme tum seedhe dikh rahe ho, roshni achhi ho\n\n## Step by step\n\nStep 1: Gemini app kholo, upar Menu dabao aur Images chuno. Computer pe gemini.google.com kholo, left side mein Images milega.\n\nStep 2: + button dabao aur gallery se apni photo chuno.\n\nStep 3: Neeche wala prompt likho aur bhejo. Kuch second mein nayi photo aayegi.\n\nStep 4: Photo pe tap karo aur Download full size dabao. File PNG format mein save hoti hai.\n\nStep 5: Check karo. PNG ko kisi rangeen slide ya rangeen photo ke upar rakho. Agar sirf tum dikh rahe ho aur peeche wahi rang hai, to photo sahi hai. Agar peeche safed-grey check wale chhote dibbe dikh rahe hain, to wo dibbe photo mein chhap gaye hain aur ye asli transparent nahi hai.\n\nStep 6: Aisa ho to usi chat mein likho \"ye asli transparent nahi hai, asli transparent background wali PNG banao\" aur dobara download karke check karo.\n\n## Copy karne layak prompts\n\nApni photo ke liye:\n\"Is photo ka background hata do, sirf mujhe rakho, transparent background par. Mera chehra, kapde aur rang bilkul mat badalna.\"\n\nParivar ki photo ke liye:\n\"Is photo se background hata do, sirf ye teen log rakho, transparent background par. Kisi ka chehra mat badalna.\"\n\nBina photo ke sticker:\n\"Transparent background par laal gulab ka sticker, safed border ke saath.\"\n\n## 3 aam galtiyan\n\n1. Dhundhli ya andheri photo daalna. Jitni saaf photo, utne saaf kinare. Baal aur haath ke kinare kharab photo mein kat jaate hain.\n2. Sirf \"background hatao\" likhna. Saath mein likho kya rakhna hai aur kya nahi badalna, warna AI chehra ya kapde bhi thoda badal sakta hai.\n3. Check kiye bina use karna. Har PNG ko rangeen background pe rakh ke dekho, warna card ya PPT mein safed dibbe dikhenge.\n\n## FAQ\n\nKya ye sach mein free hai?\nGoogle ke mutabik 18+ ke sabhi Gemini users ke paas Nano Banana 3 hai. Free plan mein roz ki limit hai aur Google exact ginti nahi batata. Paid plans mein limit zyada hai.\n\nMere app mein Images ya Nano Banana 3 nahi dikh raha, kya karoon?\nGoogle ise dheere-dheere sabke paas la raha hai. App update karo, ya browser mein gemini.google.com try karo.\n\nKya PNG pe watermark aata hai?\nGemini se bani ya edit hui photo mein Google ka SynthID naam ka chhupa digital watermark hota hai jo aankh se nahi dikhta. Isse pata chal sakta hai ki photo AI se bani hai.\n\n## Limit aur sach\n\nYe trick apni photo ke liye hai. Kisi aur ki photo bina poochhe edit karke post mat karo, aur kisi bhi photo se jhoothi baat mat failao. Aadhaar, passport ya sarkari form wali photo ke liye AI wali photo use mat karo, wahan asli photo hi chahiye. AI kabhi-kabhi baal ya ungliyon ke kinare galat bana deta hai, isliye original photo hamesha sambhal ke rakho aur final PNG dhyan se dekh ke hi use karo."
+}
