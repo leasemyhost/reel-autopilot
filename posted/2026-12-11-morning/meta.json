@@ -1,0 +1,18 @@
+{
+  "title": "Photo ka background gayab",
+  "topic": "Nano Banana 3 part 2 (series 10 Dec): free Gemini (Google blog 8 Dec 2026 - 'stickers, icons, assets on transparent backgrounds, pull subjects out of existing images', 18+ sabhi Gemini users, limit plan ke hisaab se) se apni photo ka background hata ke transparent PNG: Menu > Images (web: left Images), + photo, prompt 'background hata do, sirf mujhe rakho, transparent background, chehra/kapde mat badlo', Download full size PNG; re-hook: rangeen background pe rakh ke check, check-dibbe = nakli, usi chat mein 'asli transparent PNG'; bina photo sticker/logo/icon; sach: free roz limit, 18+, dheere rollout, SynthID, sirf apni photo",
+  "hook": "Stop! Background hatane ke paise mat do, Nano Banana 3 free hai",
+  "slot": "morning",
+  "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "https://www.notebookcheck.net/Gemini-s-Nano-Banana-3-edits-photos-object-by-object-even-for-free.1472705.0.html",
+    "https://droidfeats.com/how-to-create-nano-banana-3-transparent-backgrounds-in-gemini/"
+  ],
+  "id": "2026-12-11-morning",
+  "duration": 97.8,
+  "built_at": "2026-12-11T00:37:00.465879Z",
+  "status": "posted",
+  "media_id": "17927798982225395",
+  "permalink": "https://www.instagram.com/reel/DgydSHCBT2_/",
+  "posted_at": "2026-12-11T00:38:11.093880Z"
+}

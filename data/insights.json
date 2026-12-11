@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 42,
-    "media_count": 57,
+    "media_count": 58,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -410,6 +410,15 @@
       "posted_at": "2026-12-10T07:27:47.586971Z",
       "permalink": "https://www.instagram.com/reel/DgwnYiVBPfq/",
       "error": "GET https://graph.facebook.com/v22.0/18136184458705862/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-11-morning",
+      "title": "Photo ka background gayab",
+      "hook": "Stop! Background hatane ke paise mat do, Nano Banana 3 free hai",
+      "topic": "Nano Banana 3 part 2 (series 10 Dec): free Gemini (Google blog 8 Dec 2026 - 'stickers, icons, assets on transparent backgrounds, pull subjects out of existing images', 18+ sabhi Gemini users, limit plan ke hisaab se) se apni photo ka background hata ke transparent PNG: Menu > Images (web: left Images), + photo, prompt 'background hata do, sirf mujhe rakho, transparent background, chehra/kapde mat badlo', Download full size PNG; re-hook: rangeen background pe rakh ke check, check-dibbe = nakli, usi chat mein 'asli transparent PNG'; bina photo sticker/logo/icon; sach: free roz limit, 18+, dheere rollout, SynthID, sirf apni photo",
+      "posted_at": "2026-12-11T00:38:11.093880Z",
+      "permalink": "https://www.instagram.com/reel/DgydSHCBT2_/",
+      "error": "GET https://graph.facebook.com/v22.0/17927798982225395/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
