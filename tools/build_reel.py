@@ -37,6 +37,11 @@ def setup(spec, B):
     G["secs"] = [(s["lines"][0], s["lines"][1], CARDS[s["card"]], s.get("params", {})) for s in spec["sections"]]
     G["starts"] = [B[a] for a, *_ in G["secs"]]
     E.HANDLE = spec.get("handle", os.environ.get("REEL_HANDLE", E.HANDLE))
+    G["v3"] = spec.get("style", "v3") == "v3"   # 13 Dec 2026: motion-graphics style is default
+    if G["v3"]:
+        import v3
+        v3.setup(spec, B)
+        G["V3"] = v3
 
 
 def section_layer(si, t):
@@ -56,6 +61,9 @@ def section_layer(si, t):
 def render_frame(args):
     i, out_dir = args
     t = i / E.FPS
+    if G.get("v3"):
+        G["V3"].frame(t).save(out_dir / f"f_{i:05d}.png", compress_level=1)
+        return i
     starts, B = G["starts"], G["B"]
     frame = E.draw_background(t)
     si = max(k for k, s in enumerate(starts) if t >= s)
@@ -84,6 +92,8 @@ def render_frame(args):
 
 
 def collect_events():
+    if G.get("v3"):
+        return G["V3"].events()
     B, ev = G["B"], []
     for si, (a, b, fn, p) in enumerate(G["secs"]):
         fn(None, 0, [B[k] for k in range(a, b + 2)], ev, p)
@@ -228,7 +238,7 @@ def main():
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(E.FPS), "-i", str(fdir / "f_%05d.png"),
                         "-i", str(bdir / "voice.wav"), "-i", str(td / "music.wav"), "-i", str(td / "sfx.wav"),
                         "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "medium",
-                        "-crf", "20", "-pix_fmt", "yuv420p", "-profile:v", "high", "-c:a", "aac", "-b:a", "192k",
+                        "-crf", "22", "-pix_fmt", "yuv420p", "-profile:v", "high", "-c:a", "aac", "-b:a", "192k",
                         "-ar", str(E.SR), "-t", f"{total:.2f}", "-movflags", "+faststart", str(bdir / "reel.mp4")], check=True)
     shutil.rmtree(fdir)
     make_cover(spec, B, bdir / "cover.jpg")

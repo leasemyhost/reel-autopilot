@@ -113,6 +113,21 @@ Goal: roz 3 reels (har reel 1-2 min) (subah 9, dopahar 1, shaam 7 IST) - views a
      Ready reel na mile to wahi build + post kar deta hai (fallback).
    - Isliye ye Claude run slot se kam se kam 3 ghante pehle spec push kare (05:20 / 09:20 / 15:20 IST).
 
+## VIDEO STYLE v3 - motion graphics (Jayant, 13 Dec 2026: "abse video aisi honi chahiye")
+Engine `engine/v3.py` ab default hai (spec mein `"style": "v2"` likhne par hi purana dark style). Har LINE = ek scene:
+- Upar: chhota kicker + **BADA headline** + sub. Headline `cap` ke `[keyword]` se banta hai: `[ ]` se pehle ke shabd = kicker,
+  `[keyword]` = BADA orange headline (1-2 shabd!), baad ke shabd = sub. Isliye har `cap` mein EK chhota punchy `[keyword]` rakho
+  (jaise `Background hatane ke [Paise] mat do`). `Step 1:` wali line pe apne aap "STEP 01" pill lagta hai.
+- Beech: animated visual section ke card se apne aap: hero/steps/list -> checklist ticks, terminal -> typing terminal,
+  "likho/prompt/bolo/search" wali step line -> prompt box mein typing + cursor click, stats/big_number -> counter,
+  negative line (nahi/mat/galti/pehle/limit/scam/sach...) -> ORANGE scene + X/!/clock icon tile + circle-wipe transition,
+  pehli line -> icon tile (focus brackets), aakhri line -> Instagram end card + SAVE/FOLLOW + confetti.
+- Neeche: 3-3 shabd ke caption chunks, bolte hue shabd pe highlight pill.
+- Zaroorat ho to kisi line pe khud visual do: `"v": {"type": "chat", "title": "Gemini", "text": "..."}` /
+  `{"type": "terminal", "rows": [..]}` / `{"type": "check", "items": [..], "upto": 2}` / `{"type": "count", "from": 0, "to": 500, "label": ".."}` /
+  `{"type": "icon", "sym": "₹"}` / `{"type": "no", "sym": "x"}`.
+- Pacing: har line 2-4 sec ki ho (lambi line = boring scene). 1-2 min ke liye ~22-30 lines.
+
 ## Weekly review (Sunday run)
 `data/insights.json` padho: views, reach, avg watch time, shares, saves. Top 3 aur bottom 3 reels ke hooks/topics
 compare karo, `data/learnings.md` update karo (kaunse pillars, hooks, lengths chal rahe hain). Agle hafte usi hisaab se.
