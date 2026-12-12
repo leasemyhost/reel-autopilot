@@ -325,5 +325,12 @@
     "topic": "Nano Banana 3 part 2 (series 10 Dec): free Gemini (Google blog 8 Dec 2026 - 'stickers, icons, assets on transparent backgrounds, pull subjects out of existing images', 18+ sabhi Gemini users, limit plan ke hisaab se) se apni photo ka background hata ke transparent PNG: Menu > Images (web: left Images), + photo, prompt 'background hata do, sirf mujhe rakho, transparent background, chehra/kapde mat badlo', Download full size PNG; re-hook: rangeen background pe rakh ke check, check-dibbe = nakli, usi chat mein 'asli transparent PNG'; bina photo sticker/logo/icon; sach: free roz limit, 18+, dheere rollout, SynthID, sirf apni photo",
     "pillar": "free_tools",
     "hook": "Stop! Background hatane ke paise mat do, Nano Banana 3 free hai"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "morning",
+    "topic": "WhatsApp SIM binding update (DoT letter/order 10 Dec 2026): 31 Dec 2026 tak bane existing accounts ka 1 Jan ko achanak lock nahi; graded non-intrusive rollout - app khud background SIM check, in-app notice/guidance, phir phased restrictions, aakhir mein SIM binding zaroori (ThePrint 11 Dec, Gizbot 11 Dec, 91mobiles 11 Dec, MyMobileIndia 12 Dec); apps WhatsApp, Telegram, Signal, Snapchat, Arattai, ShareChat, Josh, JioChat; 3 kaam: Settings > photo pe number dekho + wahi SIM isi phone mein, recharge chalu, Settings > Chats > Chat backup > Back up; notice app ke andar hi; re-hook: 'SIM verify karo warna band' call + 6 ankon ka code = fraud, code mat do, 1930; sach: transition kitna lamba sarkar ne nahi bataya, 6 ghante web logout fixed nahi (risk-based); part 2 kal subah: 2-step verification. (4 Dec evening reel ka follow-up/correction)",
+    "pillar": "tech_news",
+    "hook": "Warning: WhatsApp ka SIM rule badla, ye 3 kaam abhi karo"
   }
 ]
