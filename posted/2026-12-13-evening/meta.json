@@ -1,0 +1,18 @@
+{
+  "title": "Aadhaar email free 31 Dec tak",
+  "topic": "Aadhaar App se email add/update free 31 Dec 2026 tak (UIDAI/PIB 3 Jul 2026: 'free service via Aadhaar App only, effective 1 July 2026 for six months'; aam taur pe ₹75 - AngelOne 1 Jul, NewsDrum 4 Dec, Geekman 12 Dec): fayda - har Aadhaar authentication pe real-time email alert (PIB); steps: UIDAI Aadhaar App update, Aadhaar no + mobile OTP login, Services > Email, naye email pe OTP, face authentication, submit + request number; re-hook: Security > Authentication History (kab/kahan use), anjaan entry pe 1947; sach: free sirf app (center pe charges), link pe paise = thagi, OTP mat do, email zaroori nahi, deadline badhegi ya nahi pakka nahi; part 2 kal shaam: biometric lock.",
+  "hook": "Warning: tumhare Aadhaar ka ye kaam 31 Dec tak free",
+  "slot": "evening",
+  "sources": [
+    "https://www.uidai.gov.in/images/UIDAI_Enables_Free_Email_Update_in_Aadhaar.pdf",
+    "https://newsonair.gov.in/uidai-enables-free-email-updates-in-aadhaar-directly-through-aadhaar-app/",
+    "https://www.angelone.in/news/economy/aadhaar-email-updates-via-mobile-app-now-free-from-today-july-1-2026-uidai-waives-75-fee-for-6-months",
+    "https://www.newsdrum.in/personal-finance/aadhaar-free-email-update-december-31-2026-uidai-app-online-process-12866121",
+    "https://www.analyticsinsight.net/news/aadhaar-update-change-email-free-till-december-31",
+    "https://www.geekman.in/aadhaar-app-hidden-features/"
+  ],
+  "id": "2026-12-13-evening",
+  "duration": 91.8,
+  "built_at": "2026-12-13T10:09:00.867082Z",
+  "status": "ready"
+}

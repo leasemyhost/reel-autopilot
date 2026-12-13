@@ -1,0 +1,19 @@
+Aadhaar mein email jodna 31 December tak free hai, Aadhaar App se. Uske baad ₹75 lag sakte hain.
+Aadhaar email update kaise kare, 2 minute mein, Hindi mein.
+
+Fayda: jab bhi tumhara Aadhaar verification (authentication) mein use hoga, email pe alert aayega (UIDAI).
+
+Kaise karo:
+1. Play Store / App Store se UIDAI wala Aadhaar App update karo, Aadhaar number + OTP se login.
+2. Services > Email wala option, apna chalu email likho, us email pe OTP aayega.
+3. OTP daalo, face scan karo, submit. Request number sambhal ke rakho.
+
+Asli trick: App > Security > Authentication History. Yahan dikhega Aadhaar kab, kahan use hua. Anjaan entry dikhe to UIDAI helpline 1947.
+
+Dhyan rakho: free sirf Aadhaar App mein hai, center pe nahi. Koi link bhejkar paise maange to thagi hai. OTP kisi ko mat do.
+Sach: email jodna zaroori nahi, par alert ke liye kaam ka hai. Date aage badhegi ya nahi, pakka nahi.
+
+Part 2 kal shaam 7 baje: Aadhaar ka biometric lock.
+Tumhare ghar mein kitne Aadhaar hain? Comment karo, sabko reply karunga.
+
+#aadhaar #aadhaarupdate #uidai #techhindi #cybersafety
