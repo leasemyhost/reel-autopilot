@@ -353,5 +353,12 @@
     "topic": "Aadhaar App se email add/update free 31 Dec 2026 tak (UIDAI/PIB 3 Jul 2026: 'free service via Aadhaar App only, effective 1 July 2026 for six months'; aam taur pe ₹75 - AngelOne 1 Jul, NewsDrum 4 Dec, Geekman 12 Dec): fayda - har Aadhaar authentication pe real-time email alert (PIB); steps: UIDAI Aadhaar App update, Aadhaar no + mobile OTP login, Services > Email, naye email pe OTP, face authentication, submit + request number; re-hook: Security > Authentication History (kab/kahan use), anjaan entry pe 1947; sach: free sirf app (center pe charges), link pe paise = thagi, OTP mat do, email zaroori nahi, deadline badhegi ya nahi pakka nahi; part 2 kal shaam: biometric lock.",
     "hook": "Warning: tumhare Aadhaar ka ye kaam 31 Dec tak free",
     "pillar": "tech_news"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "morning",
+    "topic": "Series Part 2 (13 Dec morning SIM rule reel ka follow-up): WhatsApp two-step verification - Settings > Account > Two-step verification > Turn on/Enable, 6 ank ka PIN do baar, optional email (PIN bhoolne pe reset link), Save/Done; PIN SMS wale 6-digit registration code se alag; hafte mein ek baar PIN reminder; email nahi to PIN reset ke liye intezaar (din ka number reel mein nahi); galti: birthday/123456 PIN, PIN kisi ko batana; sach: fraud se poori chhutti nahi, code+PIN kisi ko nahi, 1930. Sources: WhatsApp Help Center (About two-step verification; About registration and two-step verification), Malwarebytes Sep 2025.",
+    "hook": "Stop! WhatsApp pe 6 ank ka taala abhi lagao",
+    "pillar": "tricks"
   }
 ]

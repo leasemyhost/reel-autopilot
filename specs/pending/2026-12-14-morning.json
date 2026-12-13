@@ -1,0 +1,406 @@
+{
+  "id": "2026-12-14-morning",
+  "topic": "Series Part 2 (13 Dec morning SIM rule reel ka follow-up): WhatsApp two-step verification - Settings > Account > Two-step verification > Turn on/Enable, 6 ank ka PIN do baar, optional email (PIN bhoolne pe reset link), Save/Done; PIN SMS wale 6-digit registration code se alag; hafte mein ek baar PIN reminder; email nahi to PIN reset ke liye intezaar (din ka number reel mein nahi); galti: birthday/123456 PIN, PIN kisi ko batana; sach: fraud se poori chhutti nahi, code+PIN kisi ko nahi, 1930. Sources: WhatsApp Help Center (About two-step verification; About registration and two-step verification), Malwarebytes Sep 2025.",
+  "title": "WhatsApp ka doosra taala",
+  "hook": "Stop! WhatsApp pe 6 ank ka taala abhi lagao",
+  "benefit": "Viewer 1 minute mein apne (aur mummy-papa ke) WhatsApp pe two-step verification PIN laga payega, taaki scam call pe galti se code de bhi de to thag uska account na khol paaye",
+  "trend": "WhatsApp SIM binding rule update (DoT letter 10 Dec 2026, ThePrint/91mobiles/Gizbot 11 Dec) - series Part 2, fraud call se bachav",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "tricks",
+  "cover": "WhatsApp ka [TAALA]",
+  "cover_badge": "PART 2 · FREE",
+  "cover_sub": "6 ank PIN, 1 minute",
+  "seo_title": "WhatsApp Two Step Verification Kaise On Kare - 6 Ank PIN Hindi",
+  "seo_desc": "WhatsApp two step verification on karo 1 minute mein: Settings, Account, 6 ank ka PIN aur email. Scam call se account bachao. Aam galtiyan aur FAQ Hindi mein.",
+  "sources": [
+    "https://whatsapp.com/faq/general/26000021?l=en",
+    "https://faq.whatsapp.com/506595211487528/?locale=en_US",
+    "https://www.malwarebytes.com/?p=306053"
+  ],
+  "lines": [
+    {
+      "hi": "रुको! व्हाट्सऐप पर छह अंकों का ताला लगाओ।",
+      "cap": "Stop! WhatsApp pe [Taala] lagao",
+      "v": {
+        "type": "icon",
+        "sym": "PIN"
+      }
+    },
+    {
+      "hi": "एक मिनट का काम, और बिल्कुल फ़्री।",
+      "cap": "1 minute, bilkul [Free]"
+    },
+    {
+      "hi": "कल बताया था, ठग कॉल करके छह अंकों का कोड माँगते हैं।",
+      "cap": "Kal: thag [Code] maangte"
+    },
+    {
+      "hi": "मान लो, गलती से वो कोड दे दिया।",
+      "cap": "Galti se code [De] diya?"
+    },
+    {
+      "hi": "बिना दूसरे ताले के, तुम्हारा व्हाट्सऐप उनके फ़ोन में खुल सकता है।",
+      "cap": "Bina taala: account [Unka]",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "दूसरा ताला हो, तो उन्हें तुम्हारा पिन भी चाहिए।",
+      "cap": "Taala hai? [PIN] bhi chahiye"
+    },
+    {
+      "hi": "इस ताले का नाम है, टू-स्टेप वेरिफ़िकेशन।",
+      "cap": "Naam: [Two-step] verification"
+    },
+    {
+      "hi": "ये पिन एसएमएस वाले कोड से अलग है, सिर्फ़ तुम्हें पता होता है।",
+      "cap": "PIN sirf [Tumhe] pata",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 6,
+        "label": "ank ka PIN"
+      }
+    },
+    {
+      "hi": "स्टेप एक: व्हाट्सऐप में सेटिंग्स खोलो।",
+      "cap": "Step 1: [Settings] kholo"
+    },
+    {
+      "hi": "स्टेप दो: अकाउंट पर टैप करो।",
+      "cap": "Step 2: [Account] pe tap"
+    },
+    {
+      "hi": "स्टेप तीन: टू-स्टेप वेरिफ़िकेशन चुनो, और टर्न ऑन दबाओ।",
+      "cap": "Step 3: Two-step [ON] karo"
+    },
+    {
+      "hi": "स्टेप चार: छह अंकों का पिन लिखो, फिर दोबारा लिखो।",
+      "cap": "Step 4: 6 ank ka [PIN]"
+    },
+    {
+      "hi": "स्टेप पाँच: अपना ईमेल डालो, ये छोड़ना मत।",
+      "cap": "Step 5: [Email] daalo"
+    },
+    {
+      "hi": "फिर सेव या डन दबाओ। ताला लग गया।",
+      "cap": "Save dabao, [Done]",
+      "v": {
+        "type": "check",
+        "items": [
+          "Settings",
+          "Account",
+          "Turn on",
+          "PIN x2",
+          "Email"
+        ],
+        "upto": 5,
+        "title": "Two-step ON"
+      }
+    },
+    {
+      "hi": "पर असली गलती अब आती है।",
+      "cap": "Asli [Galti] ab"
+    },
+    {
+      "hi": "पिन में जन्मतिथि, या एक दो तीन चार पाँच छह मत रखना।",
+      "cap": "Birthday, 123456 [Mat]"
+    },
+    {
+      "hi": "पिन किसी को मत बताना, कॉल पर भी नहीं।",
+      "cap": "PIN kisi ko [Mat] batao"
+    },
+    {
+      "hi": "ईमेल नहीं डाला और पिन भूल गए, तो अकाउंट के लिए इंतज़ार करना पड़ सकता है।",
+      "cap": "Email nahi? [Intezaar]",
+      "v": {
+        "type": "no",
+        "sym": "clock"
+      }
+    },
+    {
+      "hi": "ईमेल डाला है, तो पिन रीसेट का लिंक ईमेल पर आता है।",
+      "cap": "Email pe reset [Link]",
+      "v": {
+        "type": "icon",
+        "sym": "@"
+      }
+    },
+    {
+      "hi": "हफ़्ते में एक बार, व्हाट्सऐप तुमसे पिन पूछेगा।",
+      "cap": "Hafte mein 1 baar [PIN]"
+    },
+    {
+      "hi": "घबराना मत, ये बस पिन याद रखवाने के लिए है।",
+      "cap": "Ghabrao mat, [Yaad] ke liye",
+      "v": {
+        "type": "icon",
+        "sym": "ok"
+      }
+    },
+    {
+      "hi": "सच भी जान लो: ये ताला, ठगों से पूरी छुट्टी नहीं है।",
+      "cap": "Sach: [Poori] chhutti nahi"
+    },
+    {
+      "hi": "कोड और पिन, दोनों किसी को मत देना।",
+      "cap": "Code, PIN: [Kisi] ko nahi"
+    },
+    {
+      "hi": "ठगी हो जाए, तो एक नौ तीन शून्य पर कॉल करो।",
+      "cap": "Thagi? Call [1930]"
+    },
+    {
+      "hi": "मम्मी-पापा के व्हाट्सऐप पर भी, आज ये ताला लगा दो।",
+      "cap": "Mummy-papa ka [Phone] bhi"
+    },
+    {
+      "hi": "लगा लिया? कमेंट में डन लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Laga liya? [DONE] likho"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        1
+      ],
+      "card": "hero",
+      "params": {
+        "window": "WhatsApp · Part 2",
+        "title": "Doosra Taala",
+        "subtitle": "Two-step verification",
+        "badge": "FREE",
+        "stat_label": "PIN",
+        "stat_from": 0,
+        "stat_to": 6,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "ANK",
+        "checklist_title": "1 minute",
+        "items": [
+          "01  Settings",
+          "02  Account",
+          "03  6 ank PIN"
+        ],
+        "check_at": "l1+0.3",
+        "phone": {
+          "title": "WHATSAPP",
+          "subtitle": "LOCK",
+          "cta": "PIN lagao",
+          "line": "Part 2"
+        }
+      }
+    },
+    {
+      "lines": [
+        2,
+        5
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Bina taala",
+          "lines": [
+            "Code diya?",
+            "Account unka"
+          ]
+        },
+        "right": {
+          "title": "Taala ON",
+          "lines": [
+            "Code diya?",
+            "PIN bhi chahiye"
+          ]
+        },
+        "right_at": "l3",
+        "verdict": "Doosra taala lagao"
+      }
+    },
+    {
+      "lines": [
+        6,
+        7
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Two-step PIN",
+        "from": 0,
+        "to": 6,
+        "style": "plain",
+        "sub": "ank - sirf tumhe pata",
+        "chips": [
+          "SMS code se alag",
+          "Free"
+        ]
+      }
+    },
+    {
+      "lines": [
+        8,
+        13
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "5 step",
+        "window": "WhatsApp > Settings",
+        "prompts": [
+          {
+            "text": "> Settings",
+            "at": "l0+0.3"
+          },
+          {
+            "text": "> Account",
+            "at": "l1+0.3"
+          },
+          {
+            "text": "> Two-step > Turn on",
+            "at": "l2+0.3"
+          },
+          {
+            "text": "> PIN ****** x2",
+            "at": "l3+0.3"
+          },
+          {
+            "text": "> Email daalo",
+            "at": "l4+0.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "Save ✓",
+            "at": "l5+0.5"
+          }
+        ],
+        "cards": [
+          {
+            "title": "6 ank PIN",
+            "sub": "Do baar likho"
+          },
+          {
+            "chip": "✓",
+            "title": "Email",
+            "sub": "Mat chhodo",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        14,
+        18
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Birthday PIN",
+            "sub": "Mat rakho"
+          },
+          {
+            "title": "123456",
+            "sub": "Mat rakho"
+          },
+          {
+            "title": "PIN batana",
+            "sub": "Call pe bhi nahi"
+          }
+        ],
+        "cross_at": [
+          "l1+0.6",
+          "l1+1.6",
+          "l2+0.6"
+        ],
+        "final": {
+          "title": "Email daalo",
+          "sub": "Reset link milega",
+          "bar_label": "Bachav",
+          "at": "l4+0.3"
+        }
+      }
+    },
+    {
+      "lines": [
+        19,
+        20
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Hafte mein 1 baar",
+        "contact": "WhatsApp",
+        "status": "reminder",
+        "phone": {
+          "title": "PIN",
+          "subtitle": "CHECK",
+          "cta": "Yaad rakho",
+          "line": "Weekly"
+        },
+        "messages": [
+          {
+            "text": "Apna PIN daalo",
+            "mine": false,
+            "at": "l0+0.4"
+          },
+          {
+            "text": "******",
+            "mine": true,
+            "at": "l1+0.3"
+          }
+        ],
+        "stamp": "SAFE",
+        "stamp_at": "l1+1.2"
+      }
+    },
+    {
+      "lines": [
+        21,
+        23
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Sach",
+        "items": [
+          {
+            "title": "Code mat do",
+            "sub": "Kabhi nahi",
+            "at": "l1+0.2"
+          },
+          {
+            "title": "PIN mat do",
+            "sub": "Kisi ko nahi",
+            "at": "l1+1.2"
+          },
+          {
+            "title": "Thagi? 1930",
+            "sub": "cybercrime.gov.in",
+            "at": "l2+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        24,
+        26
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "DONE",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Taala laga liya?",
+        "dm_sub": "DONE likho, reply milega"
+      }
+    }
+  ],
+  "caption": "WhatsApp hack se bachna hai? 1 minute mein two-step verification ka 6 ank wala PIN lagao, bilkul free.\nWhatsApp two step verification kaise on kare, Hindi mein. Part 2.\n\nKyun: scam call pe galti se 6 ankon ka code de diya, to bina PIN account unke phone mein khul sakta hai. Two-step ON ho to unhe tumhara PIN bhi chahiye.\n\n5 step:\n1. WhatsApp > Settings\n2. Account\n3. Two-step verification > Turn on\n4. 6 ank ka PIN likho, phir dobara\n5. Email daalo (PIN bhoole to reset link isi pe aata hai) > Save/Done\n\nGalti mat karna: birthday ya 123456 PIN mat rakho. PIN kisi ko mat batao, call pe bhi nahi. Email nahi daala aur PIN bhool gaye to account ke liye intezaar karna pad sakta hai.\n\nHafte mein ek baar WhatsApp PIN poochega, ghabrao mat, ye yaad rakhwane ke liye hai.\n\nSach: ye taala fraud se poori chhutti nahi. Code aur PIN dono kisi ko mat do. Thagi ho to 1930 ya cybercrime.gov.in.\n\nMummy-papa ke phone pe bhi aaj laga do. Laga liya? Comment mein DONE likho, sabko reply karunga.\n\n#whatsapp #whatsapptips #cybersafety #techhindi #whatsappsecurity",
+  "article": "Kal (13 December) humne WhatsApp SIM binding rule ke baare mein bataya tha aur ek khatra bhi: thag call karke \"SIM verify karo, warna WhatsApp band\" bolte hain aur phir tumhare phone par aaya 6 ankon ka code maangte hain. Is guide mein dekhte hain WhatsApp ka doosra taala, yani two-step verification. Ye ek baar lagao, phir galti se code de bhi diya to thag ke liye tumhara account kholna mushkil ho jaata hai.\n\n## Two-step verification kya hai aur kiske kaam ka hai\n\nTwo-step verification WhatsApp ka ek free security feature hai. Isme tum apna ek 6 ank ka PIN banate ho. Jab bhi koi tumhara number kisi naye phone par WhatsApp mein register karta hai, to SMS wale code ke baad ye PIN bhi maanga jaata hai. WhatsApp Help Center ke mutabik ye PIN us 6 ank ke registration code se alag hai jo SMS ya call par aata hai. Matlab SMS code thag ke paas chala bhi gaya, to bhi unhe tumhara PIN chahiye, jo sirf tumhe pata hai.\n\nYe har WhatsApp user ke kaam ka hai, khaas kar ghar ke bade log jinhe fraud call sabse zyada aate hain.\n\n## Zaroori cheezein\n\n- WhatsApp ka latest version (Play Store ya App Store se update)\n- Ek 6 ank ka PIN jo tum yaad rakh sako, par koi aur guess na kar sake\n- Tumhara email address (optional, par zaroor daalo)\n\n## Step-by-step: 1 minute mein taala lagao\n\n**Step 1 - Settings kholo.** Android par upar right mein teen dot dabao, phir Settings. iPhone par neeche Settings (gear icon).\n\n**Step 2 - Account par tap karo.**\n\n**Step 3 - Two-step verification chuno** aur \"Turn on\" (kuch phone par \"Enable\" ya \"Set up PIN\") dabao.\n\n**Step 4 - 6 ank ka PIN likho**, phir confirm karne ke liye dobara wahi PIN likho.\n\n**Step 5 - Email daalo.** WhatsApp email maangega. Ye optional hai, par chhodo mat. Agar kabhi PIN bhool gaye, to reset ka link isi email par aata hai. iPhone par email ka verification code bhi daalna pad sakta hai.\n\n**Step 6 - Save ya Done dabao.** Bas, taala lag gaya. Baad mein PIN ya email badalna ho to wahi jagah jaao: Settings > Account > Two-step verification.\n\n## Copy karne layak checklist (ghar walon ke liye)\n\nYe message family group mein bhej sakte ho:\n\n\"WhatsApp kholo > Settings > Account > Two-step verification > Turn on > 6 ank ka PIN do baar > Email daalo > Save. PIN aur SMS code kisi ko mat batana, call par bhi nahi.\"\n\n## Hafte mein ek baar PIN kyun poochta hai\n\nTaala lagane ke baad WhatsApp kabhi-kabhi (Help Center ke hisaab se hafte mein lagbhag ek baar) tumse PIN poochega. Ye koi error ya hacking nahi hai. Ye bas isliye hai ki tum PIN bhool na jao. Sahi PIN daalo aur aage badho.\n\n## 3 aam galtiyan\n\n1. **Aasaan PIN rakhna.** 123456, 000000, apni janam tithi ya gaadi ka number PIN mat banao. Thag sabse pehle yahi try karte hain.\n2. **Email skip karna.** Email nahi daala aur PIN bhool gaye, to account wapas lene ke liye intezaar karna pad sakta hai. Email ho to reset link turant aata hai.\n3. **PIN kisi ko batana.** Koi bhi, chahe wo khud ko WhatsApp, bank ya sarkar ka aadmi bataye, PIN ya SMS code maange to call kaat do. Asli company kabhi ye nahi maangti.\n\n## FAQ\n\n**WhatsApp two-step verification ka PIN kitne ank ka hota hai?**\n6 ank ka. Ye tum khud banate ho aur ye SMS wale registration code se alag hota hai.\n\n**WhatsApp PIN bhool gaye to kya karein?**\nPIN wali screen par \"Forgot PIN?\" dabao. Email daala tha to reset link email par aayega. Email nahi daala tha to kuch samay intezaar karna pad sakta hai, isliye abhi email jod do.\n\n**Kya two-step verification lagane ke baad WhatsApp kabhi hack nahi hoga?**\nAisa koi guarantee nahi hai. Ye ek extra taala hai jo khatra kaafi kam karta hai. Phir bhi SMS code aur PIN dono kisi ko mat do, anjaan link par click mat karo.\n\n## Limit aur sach\n\nTwo-step verification free hai aur ek minute ka kaam hai, par ye har fraud se poori chhutti nahi hai. Agar tumne khud code aur PIN dono de diye, to taala kaam nahi aayega. Ye jaankari WhatsApp Help Center ke official pages par based hai; menu ke naam app version ke hisaab se thode alag ho sakte hain. Thagi ho jaaye to turant 1930 par call karo ya cybercrime.gov.in par shikayat karo. Aur haan, mummy-papa ke phone par bhi aaj ye taala laga dena."
+}
