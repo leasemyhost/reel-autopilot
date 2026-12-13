@@ -1,0 +1,338 @@
+{
+  "id": "2026-12-13-evening",
+  "topic": "Aadhaar App se email add/update free 31 Dec 2026 tak (UIDAI/PIB 3 Jul 2026: 'free service via Aadhaar App only, effective 1 July 2026 for six months'; aam taur pe ₹75 - AngelOne 1 Jul, NewsDrum 4 Dec, Geekman 12 Dec): fayda - har Aadhaar authentication pe real-time email alert (PIB); steps: UIDAI Aadhaar App update, Aadhaar no + mobile OTP login, Services > Email, naye email pe OTP, face authentication, submit + request number; re-hook: Security > Authentication History (kab/kahan use), anjaan entry pe 1947; sach: free sirf app (center pe charges), link pe paise = thagi, OTP mat do, email zaroori nahi, deadline badhegi ya nahi pakka nahi; part 2 kal shaam: biometric lock.",
+  "title": "Aadhaar email free 31 Dec tak",
+  "hook": "Warning: tumhare Aadhaar ka ye kaam 31 Dec tak free",
+  "benefit": "Viewer 31 Dec se pehle Aadhaar App se free mein apna email jod payega (baad mein ₹75 lag sakte), har Aadhaar use pe email alert payega, aur Authentication History se dekh payega ki uska Aadhaar kab-kahan use hua - gadbad dikhe to 1947",
+  "trend": "Aadhaar App free email update ki deadline 31 Dec 2026 (UIDAI/PIB 3 Jul 2026: 1 Jul se 6 mahine) - NewsDrum 4 Dec, Geekman 12 Dec 2026; 18 din baaki",
+  "handle": "Jayant Ke Guides",
+  "slot": "evening",
+  "pillar": "tech_news",
+  "cover": "Aadhaar ka ye kaam [FREE]",
+  "cover_badge": "31 DEC TAK",
+  "cover_sub": "Phir ₹75 lag sakte",
+  "seo_title": "Aadhaar Me Email Update Kaise Kare Free - 31 December 2026 Tak",
+  "seo_desc": "Aadhaar App se email jodna 31 December 2026 tak free hai. Step-by-step tarika, email alert ka fayda, Authentication History check aur fraud se bachav Hindi mein.",
+  "sources": [
+    "https://www.uidai.gov.in/images/UIDAI_Enables_Free_Email_Update_in_Aadhaar.pdf",
+    "https://newsonair.gov.in/uidai-enables-free-email-updates-in-aadhaar-directly-through-aadhaar-app/",
+    "https://www.angelone.in/news/economy/aadhaar-email-updates-via-mobile-app-now-free-from-today-july-1-2026-uidai-waives-75-fee-for-6-months",
+    "https://www.newsdrum.in/personal-finance/aadhaar-free-email-update-december-31-2026-uidai-app-online-process-12866121",
+    "https://www.analyticsinsight.net/news/aadhaar-update-change-email-free-till-december-31",
+    "https://www.geekman.in/aadhaar-app-hidden-features/"
+  ],
+  "lines": [
+    {
+      "hi": "रुको! आधार का ये काम, इकतीस दिसंबर तक फ़्री।",
+      "cap": "Aadhaar ka ye kaam [Free]"
+    },
+    {
+      "hi": "उसके बाद, इसके पचहत्तर रुपये लग सकते हैं।",
+      "cap": "31 Dec ke baad [75] rupaye"
+    },
+    {
+      "hi": "काम है: आधार में अपना ईमेल जोड़ना।",
+      "cap": "Aadhaar mein [Email] jodo"
+    },
+    {
+      "hi": "यूआईडीएआई ने, आधार ऐप से ये सेवा, एक जुलाई से छह महीने के लिए मुफ़्त की थी।",
+      "cap": "1 July se 6 mahine [Free]"
+    },
+    {
+      "hi": "यानी अब सिर्फ़ अठारह दिन बचे हैं।",
+      "cap": "Bas [18] din baaki"
+    },
+    {
+      "hi": "पर ईमेल जोड़ने से फ़ायदा क्या है?",
+      "cap": "Email se [Fayda] kya?"
+    },
+    {
+      "hi": "जब भी तुम्हारा आधार वेरिफ़िकेशन में इस्तेमाल होगा, तुम्हें ईमेल आएगा।",
+      "cap": "Aadhaar use hua? [Email] aayega"
+    },
+    {
+      "hi": "तुम्हारे नाम से कहीं गड़बड़ हो, तो तुम्हें तुरंत पता चलेगा।",
+      "cap": "Gadbad? Turant [Pata]"
+    },
+    {
+      "hi": "तो ऐसे जोड़ो, बस दो मिनट लगेंगे।",
+      "cap": "Aise jodo, [2] minute"
+    },
+    {
+      "hi": "स्टेप एक: प्ले स्टोर से, यूआईडीएआई वाला आधार ऐप अपडेट करो।",
+      "cap": "Step 1: [Aadhaar] app update"
+    },
+    {
+      "hi": "आधार नंबर और मोबाइल ओटीपी से लॉगिन करो।",
+      "cap": "Aadhaar + OTP se [Login]"
+    },
+    {
+      "hi": "स्टेप दो: सर्विसेज़ में जाकर, ईमेल वाला ऑप्शन दबाओ।",
+      "cap": "Step 2: Services > [Email]"
+    },
+    {
+      "hi": "अपना चालू ईमेल लिखो, उस पर एक ओटीपी आएगा।",
+      "cap": "Email likho, [OTP] aayega"
+    },
+    {
+      "hi": "स्टेप तीन: ओटीपी डालो, फिर कैमरे से चेहरा स्कैन करो।",
+      "cap": "Step 3: [Face] scan"
+    },
+    {
+      "hi": "सबमिट करो, और रिक्वेस्ट नंबर संभाल के रखो।",
+      "cap": "Submit, [Number] save karo"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "ऐप के सिक्योरिटी हिस्से में, ऑथेंटिकेशन हिस्ट्री खोलो।",
+      "cap": "Security > [History] kholo"
+    },
+    {
+      "hi": "यहाँ दिखेगा, तुम्हारा आधार कब और कहाँ इस्तेमाल हुआ।",
+      "cap": "Kab, kahan: [Sab] dikhega"
+    },
+    {
+      "hi": "कोई अनजान एंट्री दिखे, तो एक नौ चार सात पर कॉल करो।",
+      "cap": "Anjaan entry? [1947] call"
+    },
+    {
+      "hi": "ध्यान रखो: ये फ़्री सिर्फ़ आधार ऐप में है, सेंटर पर नहीं।",
+      "cap": "Free sirf [App] mein"
+    },
+    {
+      "hi": "कोई लिंक भेजकर ईमेल अपडेट के पैसे माँगे, तो वो ठगी है।",
+      "cap": "Link pe paise? [Thagi]"
+    },
+    {
+      "hi": "और ओटीपी किसी को भी मत बताना।",
+      "cap": "OTP kisi ko [Mat] do"
+    },
+    {
+      "hi": "सच भी जान लो: ईमेल जोड़ना ज़रूरी नहीं, पर अलर्ट के लिए काम का है।",
+      "cap": "Zaroori nahi, par [Kaam] ka"
+    },
+    {
+      "hi": "तारीख़ आगे बढ़ेगी या नहीं, ये पक्का नहीं, इसलिए अभी कर लो।",
+      "cap": "Aaj hi [Kar] lo"
+    },
+    {
+      "hi": "मम्मी-पापा का आधार भी, आज ही चेक कर देना।",
+      "cap": "Mummy-papa ka [Aadhaar] bhi"
+    },
+    {
+      "hi": "कल शाम सात बजे पार्ट टू: आधार का बायोमेट्रिक लॉक।",
+      "cap": "Kal 7 baje: [Part] 2"
+    },
+    {
+      "hi": "तुम्हारे घर में कितने आधार हैं? कमेंट में लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Ghar mein kitne? [Comment]"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Aadhaar App · Email",
+        "title": "Email Update FREE",
+        "subtitle": "UIDAI, Aadhaar App",
+        "badge": "31 DEC",
+        "stat_label": "Baad mein",
+        "stat_from": 0,
+        "stat_to": 75,
+        "stat_style": "inr",
+        "stat_at": "l1",
+        "stat_chip": "LAG SAKTE",
+        "checklist_title": "Abhi karo",
+        "items": [
+          "01  App update",
+          "02  Email + OTP",
+          "03  Face scan"
+        ],
+        "check_at": "l2+0.3",
+        "phone": {
+          "title": "AADHAAR",
+          "subtitle": "EMAIL",
+          "cta": "31 Dec tak free",
+          "line": "Phir ₹75"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Free: 1 July se 6 mahine",
+        "from": 0,
+        "to": 18,
+        "style": "count",
+        "sub": "din baaki (31 Dec tak)",
+        "chips": [
+          "Sirf app",
+          "Email",
+          "₹0"
+        ]
+      }
+    },
+    {
+      "lines": [
+        5,
+        7
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Email alert",
+        "contact": "UIDAI alert",
+        "status": "email",
+        "phone": {
+          "title": "ALERT",
+          "subtitle": "EMAIL",
+          "cta": "Turant pata",
+          "line": "Aadhaar use hua"
+        },
+        "messages": [
+          {
+            "text": "Aadhaar authentication hua",
+            "mine": false,
+            "at": "l1+0.3"
+          },
+          {
+            "text": "Ye maine nahi kiya?",
+            "mine": true,
+            "at": "l2+0.3"
+          },
+          {
+            "text": "Turant pata chala ✓",
+            "mine": true,
+            "at": "l2+1.5"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        8,
+        14
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Aadhaar App",
+        "items": [
+          {
+            "title": "App update + login",
+            "sub": "Aadhaar no. + OTP",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "Services > Email",
+            "sub": "Email pe OTP",
+            "at": "l3+0.3"
+          },
+          {
+            "title": "OTP + face scan",
+            "sub": "Submit, number save",
+            "at": "l5+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        15,
+        18
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Asli trick",
+        "window": "Aadhaar App > Security",
+        "prompts": [
+          {
+            "text": "> Authentication History",
+            "at": "l1+0.3"
+          },
+          {
+            "text": "> Kab, kahan use hua",
+            "at": "l2+0.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "Anjaan entry? 1947",
+            "at": "l3+0.5"
+          }
+        ],
+        "cards": [
+          {
+            "title": "History",
+            "sub": "Har use dikhe"
+          },
+          {
+            "chip": "✓",
+            "title": "Helpline",
+            "sub": "1947",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        19,
+        23
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Free sirf App",
+            "sub": "Center pe nahi"
+          },
+          {
+            "title": "Link pe paise? Na",
+            "sub": "Thagi hai"
+          },
+          {
+            "title": "OTP apne paas",
+            "sub": "Kisi ko nahi"
+          }
+        ],
+        "cross_at": [
+          "l0+0.8",
+          "l1+0.6",
+          "l2+0.4"
+        ],
+        "final": {
+          "title": "31 Dec se pehle",
+          "sub": "Abhi kar lo",
+          "bar_label": "Sach",
+          "at": "l4+0.3"
+        }
+      }
+    },
+    {
+      "lines": [
+        24,
+        26
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "PART 2",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Ghar mein kitne Aadhaar?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Aadhaar mein email jodna 31 December tak free hai, Aadhaar App se. Uske baad ₹75 lag sakte hain.\nAadhaar email update kaise kare, 2 minute mein, Hindi mein.\n\nFayda: jab bhi tumhara Aadhaar verification (authentication) mein use hoga, email pe alert aayega (UIDAI).\n\nKaise karo:\n1. Play Store / App Store se UIDAI wala Aadhaar App update karo, Aadhaar number + OTP se login.\n2. Services > Email wala option, apna chalu email likho, us email pe OTP aayega.\n3. OTP daalo, face scan karo, submit. Request number sambhal ke rakho.\n\nAsli trick: App > Security > Authentication History. Yahan dikhega Aadhaar kab, kahan use hua. Anjaan entry dikhe to UIDAI helpline 1947.\n\nDhyan rakho: free sirf Aadhaar App mein hai, center pe nahi. Koi link bhejkar paise maange to thagi hai. OTP kisi ko mat do.\nSach: email jodna zaroori nahi, par alert ke liye kaam ka hai. Date aage badhegi ya nahi, pakka nahi.\n\nPart 2 kal shaam 7 baje: Aadhaar ka biometric lock.\nTumhare ghar mein kitne Aadhaar hain? Comment karo, sabko reply karunga.\n\n#aadhaar #aadhaarupdate #uidai #techhindi #cybersafety",
+  "article": "Aadhaar mein email jodna ya badalna abhi free hai, lekin sirf 31 December 2026 tak aur sirf Aadhaar App se. UIDAI ne ye seva 1 July 2026 se chhe mahine ke liye muft ki thi (PIB press release, 3 July 2026). Aam taur pe email update ke liye ₹75 lagte hain, isliye deadline ke baad ye fees phir se lag sakti hai, jab tak UIDAI tareekh aage na badhaye. Ye guide har us insaan ke kaam ki hai jiske paas Aadhaar aur ek smartphone hai: naukri wale, students, ghar ke bade, sab.\n\n## Email jodne ka fayda kya hai?\n\nUIDAI ke mutabik, email judne ke baad jab bhi tumhara Aadhaar kisi authentication (verification) mein use hota hai, tumhe real-time email alert milta hai. Matlab agar tumhare naam se kahin bank, SIM ya kisi aur jagah Aadhaar verification hua, to tumhe turant pata chal jaata hai. Ye misuse ko apne aap nahi rokta, par gadbad jaldi pakadne ka ek aasaan tareeka hai.\n\n## Kya-kya chahiye\n\n1. Smartphone (Android ya iPhone) jismein UIDAI ka official Aadhaar App ho. Play Store ya App Store pe developer ka naam \"Unique Identification Authority of India\" dekh lo.\n2. Aadhaar se juda mobile number, kyunki login OTP usi pe aata hai.\n3. Ek chalu email ID jiska inbox tum khol sako, kyunki OTP us email pe bhi aata hai.\n4. Achhi roshni, kyunki aakhir mein phone ke camera se face authentication hota hai.\n\n## Step-by-step tarika\n\n1. Play Store ya App Store kholo aur Aadhaar App ko update karo (naya install bhi kar sakte ho).\n2. App kholo, Aadhaar number daalo aur mobile pe aaya OTP daal ke login karo.\n3. Services wale hisse mein jao aur Email wala option chuno (kuch versions mein iska naam Email ID ya Email Add/Update hota hai).\n4. Apna chalu email address likho. Us email pe ek OTP aayega, use app mein daalo.\n5. Details ek baar dhyan se padho, phir camera se apna chehra scan karo (face authentication).\n6. Submit dabao. Tumhe ek request number milega, uska screenshot le lo. App mein request ka status track kar sakte ho.\n\n## Asli trick: Authentication History\n\nEmail jodne ke baad Aadhaar App ke Security hisse mein Authentication History kholo. Yahan dikhta hai ki tumhara Aadhaar kab, kis tarike se (OTP, fingerprint ya face) aur kis agency ne use kiya. Koi entry anjaan lage, to UIDAI helpline 1947 pe call karo. Isi Security hisse mein Biometric Lock bhi hota hai, uske baare mein part 2 mein detail se baat karenge.\n\n## Kaam ki line (copy karke rakh lo)\n\nAgar ghar ke bade khud nahi kar paate, to unke phone pe ye checklist bhej do: \"Aadhaar App update karo, Aadhaar number aur OTP se login, Services mein Email, apna email likho, email ka OTP daalo, chehra scan karo, submit. 31 December se pehle.\"\n\n## 3 aam galtiyan\n\n1. Kisi aur ka ya band pada email daal dena. Alert usi pe jayega, isliye wahi email do jo tum roz dekhte ho.\n2. Kisi website ya WhatsApp link pe \"Aadhaar email update\" ke paise de dena. Ye seva Aadhaar App mein free hai. Link bhejkar paise maangne wala thag ho sakta hai.\n3. OTP kisi ko bata dena. Mobile ya email ka OTP sirf tumhare liye hai, koi sarkari aadmi ise phone pe nahi maangta.\n\n## FAQ\n\n**Aadhaar mein email update free hai kya?**\nHaan, 1 July 2026 se chhe mahine ke liye, yaani 31 December 2026 tak, sirf Aadhaar App se. Aadhaar center pe update karoge to wahan ke niyam aur charges lagenge.\n\n**Kya Aadhaar mein email jodna zaroori hai?**\nNahi, ye zaroori nahi hai. Par isse har authentication ka email alert milta hai, isliye suraksha ke liye kaam ka hai.\n\n**Email update hone mein kitna time lagta hai?**\nRequest turant submit ho jaati hai aur request number mil jaata hai. Update kab dikhega, uska status app mein track karte raho.\n\n## Limit aur sach\n\nFree waali chhoot UIDAI ne chhe mahine ke liye di thi. 31 December ke baad tareekh badhegi ya nahi, abhi pakka nahi hai, isliye intezaar mat karo. Email alert sirf jaankari deta hai, ye kisi galat use ko apne aap nahi rokta. App ke menu ke naam version ke hisaab se thode alag ho sakte hain. Koi bhi shak ho to sirf official UIDAI website ya 1947 helpline pe bharosa karo."
+}

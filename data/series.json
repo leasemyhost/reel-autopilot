@@ -12,6 +12,12 @@
       "due": "2026-12-14",
       "slot": "noon",
       "promise": "Part 2 kal dopahar 1 baje: isi project report se viva ke 10 sawaal - free Gemini (usi chat mein report se 10 viva sawaal + chhote jawab, phir Gemini Live se mock viva practice; features official Google source se verify karo). Project report reel (13 Dec noon) ka follow-up."
+    },
+    {
+      "from": "2026-12-13-evening",
+      "due": "2026-12-14",
+      "slot": "evening",
+      "promise": "Part 2 kal shaam 7 baje: Aadhaar ka biometric lock - Aadhaar App > Security > Biometric Lock on/off (fingerprint se fraud rokna; zarurat pe unlock karke phir lock). Aadhaar email reel (13 Dec evening) ka follow-up; steps official UIDAI source se verify karo."
     }
   ]
 }

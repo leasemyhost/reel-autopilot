@@ -346,5 +346,12 @@
     "topic": "Free Claude (support.claude.com 'Create and edit files': Free plan mein bhi code execution + file creation, Settings > Capabilities toggle, iOS/Android/web, PDF/xlsx/docx/pptx, chat se download; MacRumors 11 Feb 2026 free tier file creation) se 2027 ka personal printable calendar PDF 2 minute mein - ghar ke birthday, saalgirah, bill ki tareekh chhapi hui; steps: kaagaz pe list, Claude app/claude.ai free, Settings > Capabilities file creation ON, exact prompt (2027 calendar PDF A4 har mahina 1 page, tareekhon pe naam, Ravivar laal, notes jagah), download + print; asli trick (re-hook): usi chat mein poore saal ka 1 page calendar - fridge/family WhatsApp group; sach: tyohaar/chhutti date AI galat de sakta - panchang/sarkari list se milao, Aadhaar/bank/OTP nahi, free limit",
     "pillar": "tricks",
     "hook": "2027 ka calendar mat khareedo, free mein banao"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "evening",
+    "topic": "Aadhaar App se email add/update free 31 Dec 2026 tak (UIDAI/PIB 3 Jul 2026: 'free service via Aadhaar App only, effective 1 July 2026 for six months'; aam taur pe ₹75 - AngelOne 1 Jul, NewsDrum 4 Dec, Geekman 12 Dec): fayda - har Aadhaar authentication pe real-time email alert (PIB); steps: UIDAI Aadhaar App update, Aadhaar no + mobile OTP login, Services > Email, naye email pe OTP, face authentication, submit + request number; re-hook: Security > Authentication History (kab/kahan use), anjaan entry pe 1947; sach: free sirf app (center pe charges), link pe paise = thagi, OTP mat do, email zaroori nahi, deadline badhegi ya nahi pakka nahi; part 2 kal shaam: biometric lock.",
+    "hook": "Warning: tumhare Aadhaar ka ye kaam 31 Dec tak free",
+    "pillar": "tech_news"
   }
 ]
