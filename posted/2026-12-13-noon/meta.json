@@ -1,0 +1,14 @@
+{
+  "title": "Project report free Gemini se",
+  "topic": "Free Gemini file generation (Google blog 29 Apr 2026: sabhi Gemini app users globally, PDF/Docs/.docx; Workspace Updates 29 Oct 2026: chat mein preview + edit, PDF web + mobile, baaki formats web only) se college/office project report PDF 5 minute mein: pehle 4 cheezein (vishay, college/class, naam, pages), Gemini app, exact prompt (10 page PDF - title page, index, parichay, 4 chapter, nishkarsh, references; aasaan Hindi/English), chat se download, Word ke liye browser gemini.google.com; asli trick (re-hook): usi chat mein apne notes/survey data paste, 'chapter 3 mein table' - apna kaam, copy nahi; sach: AI references/link galat bana sakta - har link kholo, viva ke liye har page khud padho; part 2 kal 1 baje: isi report se viva ke 10 sawaal",
+  "hook": "Project report: 3 ghante ka kaam, ab 5 minute, free",
+  "slot": "noon",
+  "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini",
+    "https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html"
+  ],
+  "id": "2026-12-13-noon",
+  "duration": 98.4,
+  "built_at": "2026-12-13T03:58:50.337612Z",
+  "status": "ready"
+}

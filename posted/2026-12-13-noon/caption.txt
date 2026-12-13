@@ -1,0 +1,18 @@
+Project report free AI se: title page, index, chapters wali PDF 5 minute mein, free Gemini se.
+College project report ya office report, typing aur formatting ke 3 ghante bachao.
+
+Pehle 4 cheezein likho: vishay, college/class, naam, kitne page.
+
+Gemini app mein ye prompt likho:
+"Mere vishay [apna vishay] par 10 page ki project report ki PDF banao. Title page (naam, class, college), index, parichay, 4 chapter, nishkarsh aur references. Aasaan Hindi mein."
+
+PDF chat mein hi khulegi, wahin se download. Word file chahiye to browser mein gemini.google.com kholo.
+
+Asli trick: usi chat mein apne notes ya survey ke aankde paste karo aur likho "chapter 3 mein mere ye aankde table banakar daalo". Report tumhari banegi, copy nahi.
+
+Sach: AI references aur link galat bhi bana deta hai, har link khol ke check karo. Viva mein jawab tumhe dena hai, isliye har page khud padho.
+
+Part 2 kal dopahar 1 baje: isi report se viva ke 10 sawaal.
+Tumhari report kis vishay pe hai? Comment karo, sabko reply karunga.
+
+#projectreport #geminiai #aitoolsforfree #aihindi #studenthacks
