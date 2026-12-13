@@ -1,0 +1,14 @@
+{
+  "title": "2027 calendar free Claude se",
+  "topic": "Free Claude (support.claude.com 'Create and edit files': Free plan mein bhi code execution + file creation, Settings > Capabilities toggle, iOS/Android/web, PDF/xlsx/docx/pptx, chat se download; MacRumors 11 Feb 2026 free tier file creation) se 2027 ka personal printable calendar PDF 2 minute mein - ghar ke birthday, saalgirah, bill ki tareekh chhapi hui; steps: kaagaz pe list, Claude app/claude.ai free, Settings > Capabilities file creation ON, exact prompt (2027 calendar PDF A4 har mahina 1 page, tareekhon pe naam, Ravivar laal, notes jagah), download + print; asli trick (re-hook): usi chat mein poore saal ka 1 page calendar - fridge/family WhatsApp group; sach: tyohaar/chhutti date AI galat de sakta - panchang/sarkari list se milao, Aadhaar/bank/OTP nahi, free limit",
+  "hook": "2027 ka calendar mat khareedo, free mein banao",
+  "slot": "weekly",
+  "sources": [
+    "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+    "https://www.macrumors.com/2026/02/11/anthropic-claude-more-free-features/"
+  ],
+  "id": "2026-12-13-weekly",
+  "duration": 85.3,
+  "built_at": "2026-12-13T04:54:11.215272Z",
+  "status": "ready"
+}
