@@ -1,8 +1,8 @@
 {
   "account": {
     "id": "17841451212571971",
-    "followers_count": 40,
-    "media_count": 60,
+    "followers_count": 41,
+    "media_count": 61,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -419,6 +419,15 @@
       "posted_at": "2026-12-11T00:38:11.093880Z",
       "permalink": "https://www.instagram.com/reel/DgydSHCBT2_/",
       "error": "GET https://graph.facebook.com/v22.0/17927798982225395/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-13-evening",
+      "title": "Aadhaar email free 31 Dec tak",
+      "hook": "Warning: tumhare Aadhaar ka ye kaam 31 Dec tak free",
+      "topic": "Aadhaar App se email add/update free 31 Dec 2026 tak (UIDAI/PIB 3 Jul 2026: 'free service via Aadhaar App only, effective 1 July 2026 for six months'; aam taur pe ₹75 - AngelOne 1 Jul, NewsDrum 4 Dec, Geekman 12 Dec): fayda - har Aadhaar authentication pe real-time email alert (PIB); steps: UIDAI Aadhaar App update, Aadhaar no + mobile OTP login, Services > Email, naye email pe OTP, face authentication, submit + request number; re-hook: Security > Authentication History (kab/kahan use), anjaan entry pe 1947; sach: free sirf app (center pe charges), link pe paise = thagi, OTP mat do, email zaroori nahi, deadline badhegi ya nahi pakka nahi; part 2 kal shaam: biometric lock.",
+      "posted_at": "2026-12-13T13:28:09.543945Z",
+      "permalink": "https://www.instagram.com/reel/Dg4-_ddT6Hi/",
+      "error": "GET https://graph.facebook.com/v22.0/18137866939740819/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     },
     {
       "id": "2026-12-13-morning",
