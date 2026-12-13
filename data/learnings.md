@@ -168,3 +168,61 @@ Autopilot total (main): ~3,650 views / 10 reels (22-mor, 22-noon purane page pe,
 3. ai_banao: **Fresher resume, 0 experience, free AI se** - resume (1.1K) + job email (1.1K) ka naya angle, naya hook.
 4. ai_kamai: **Website client part 2** - demo ke baad rate kaise bolo + client ko live link kaise do (realistic math, guarantee nahi).
 5. ai_banao: **Birthday/anniversary invite card + WhatsApp video invite** free Gemini se (shaadi card 807 ka follow-up, har ghar ka use).
+
+## Weekly review - 13 Dec 2026 (week 4: 7 - 13 Dec)
+
+**Data status: is hafte views/reach/watch time/shares/saves - KUCH NAHI mila.**
+- Graph API per-reel insights abhi bhi blocked (`(#10) Application does not have permission`, 50/50 reels) - 4 hafte se.
+- Pichhle 2 review mein fallback vidIQ public play counts the; is baar vidIQ account ke **credits khatam** (har paid call "Not enough credits"). Isliye top 3 / bottom 3 ranking possible nahi. Koi pillar flop declare nahi kiya, PLAYBOOK pillars unchanged.
+
+**Followers:** 39 (6 Dec, vidIQ) -> **41** (13 Dec, Graph API account field) = **+2** (pichhle hafte +8, usse pehle +13 - growth dheemi).
+**Posts:** 17 reels (7-10 Dec 12/12, 11 Dec sirf morning, 13 Dec 3 + ek extra "weekly"). **5 slot miss: 11 Dec noon + evening, 12 Dec teeno** - na posted/ mein, na errors.log mein entry. Scheduled task / spec push check karna.
+
+| Reel | Pillar | Hook | Len |
+|---|---|---|---|
+| 07 mor Fresher resume | ai_banao | "Fresher ho? Resume 5 minute mein, free" | 98s |
+| 07 noon Papa ke number se fake call | tech_news | "Papa ke number se fake call? 3 settings abhi" | 92s |
+| 07 eve Repo rate / EMI | tech_news | "Repo rate badha: ₹1,600 EMI ya ₹11 lakh byaaj?" | 96s |
+| 08 mor Ghar ka budget sheet | ai_banao | "Paisa kahan gaya? Tumhara budget, 2 minute, free" | 96s |
+| 08 noon English practice | tricks | "English atakti hai? Roz 10 minute, free AI" | 99s |
+| 08 eve Bank ko EMI letter | tech_news | "Loan 27 mahine lamba? Bank ko ye letter bhejo" | 90s |
+| 09 mor Bachat goal plan | ai_banao | "Bachat goal? Tumhara plan 2 minute mein, free" | 93s |
+| 09 noon Viral video asli ya AI | tricks | "Tiger video asli hai? Free mein check karo" | 100s |
+| 09 eve ₹500 tak SMS band | tech_news | "Warning: 1 January se ₹500 tak SMS band" | 91s |
+| 10 mor Photo se anjaan log gayab | free_tools | "Photo mein anjaan log? Nano Banana 3 se gayab, free" | 101s |
+| 10 noon WhatsApp Scam Alert | tech_news | "WhatsApp mein Scam Alert off hai? 1 minute mein on karo" | 99s |
+| 10 eve Gemini + Claude dono free | tricks | "2026 ka top search: Gemini, Claude. Dono free" | 103s |
+| 11 mor Photo background gayab | free_tools | "Stop! Background hatane ke paise mat do..." | 98s |
+| 13 mor WhatsApp SIM rule badla | tech_news | "Warning: WhatsApp ka SIM rule badla, ye 3 kaam abhi karo" | 98s |
+| 13 weekly 2027 calendar | tricks | "2027 ka calendar mat khareedo, free mein banao" | 85s |
+| 13 noon Project report | ai_banao | "Project report: 3 ghante ka kaam, ab 5 minute, free" | 98s |
+| 13 eve Aadhaar email free 31 Dec | tech_news | "Warning: tumhare Aadhaar ka ye kaam 31 Dec tak free" | 92s |
+
+### Jo bina views ke dikh raha hai (structure check)
+- **Pillar mix PLAYBOOK se hat gaya:** tech_news 7/17 (41%, target 20%), ai_banao 4/17 (24%, target 40%), tricks 4, free_tools 2. 6 Dec review ne sabse strong "AI se banao" bola tha, lekin is hafte news double ho gayi. Agle hafte wapas 40/25/20/15.
+- **Dukaandaar-only: 0** - 6 Dec ka niyam follow hua.
+- **Hook repetition naya:** "Warning: ..." 3 baar (9 eve, 13 mor, 13 eve) aur "___? ... 2 minute, free" 3 baar (budget, bachat, resume). Ek hi opening hafte mein max 2 baar.
+- **Paisa/finance cluster** (repo rate, EMI letter, budget, bachat) - 4 reels ek hafte mein. Financial advice line ke paas hai; sirf "kaise check/likho" rakho, "kya karo" nahi.
+- Length sab 85-103s (60-120s rule mein). Inline visuals (`v`: check/chat/terminal) sirf 2/17 reels mein - har reel mein 2-3 line pe visual daalo, warna scenes ek jaise lagte hain.
+- 3 open series (13 Dec ke Part 2 - WhatsApp 2-step, viva sawaal, Aadhaar biometric lock) kal due hain: series se return viewer banta hai ya nahi, ye next review mein dekhna (agar data mile).
+
+### Double down (pichhle data ke hisaab se, is hafte confirm nahi ho saka)
+1. **AI se banao, broad audience** - naukri/padhai/ghar ki final cheez (resume, PPT, project report, card). Hafte mein 8-9.
+2. **Sabke phone/paise wali news + deadline** - official source only, **max 3-4/hafta** (is hafte 7 ho gayi).
+3. Series format (Part 2 kal) - continue, lekin har reel apne aap mein poori ho.
+
+### Band / kam karo
+- News pillar ko 20% pe wapas (shaam wali trending reel + max 1-2 aur).
+- "Warning:" opening max 2/hafta. Paisa/EMI topics max 2/hafta.
+- Dukaandaar-only (max 2) aur "feature X free" announcement - pichhla niyam jaari.
+
+### Fix (Jayant ke liye) - IMPORTANT
+- **Data ke bina review andha hai.** Do mein se ek karo: (a) Meta token mein `instagram_manage_insights` + Page `read_insights` add karke regenerate (best - reach/watch time/shares/saves sab milega), ya (b) vidIQ credits top-up (sirf public views).
+- 11 Dec noon/evening + 12 Dec ke 3 slot kyun miss hue - scheduled task runs / Actions logs check karo.
+
+### Agle hafte ke 5 topic ideas (post se pehle facts official source se verify)
+1. ai_banao: **Naye saal 2027 ka greeting card + WhatsApp video wish, free Gemini se** - shaadi card (807) ka follow-up, har ghar ka use, 25-31 Dec trend.
+2. tech_news: **1 January 2027 se kya-kya badal raha hai - ek checklist** (SIM binding, ₹500 SMS, Aadhaar free update deadline - sirf official notification wale) - hafte ki ek news reel mein sab, "kya karna hai" ke saath.
+3. ai_kamai: **Website client part 2** - demo ke baad rate kaise bolo + client ko live link kaise do (6 Dec se pending; realistic math, guarantee nahi).
+4. ai_banao: **Bachchon ka school project chart/model idea + printable PDF, free Gemini se** - parents + students dono broad audience (project report ka school version).
+5. tricks: **Naye saal ka 30 din ka plan (naukri prep / padhai / fitness nahi) ek prompt se, Gemini/ChatGPT free** - resolution trend, deliverable = printable plan.
