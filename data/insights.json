@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 40,
-    "media_count": 59,
+    "media_count": 60,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -428,6 +428,15 @@
       "posted_at": "2026-12-13T03:28:05.932086Z",
       "permalink": "https://www.instagram.com/reel/Dg36UgggNg4/",
       "error": "GET https://graph.facebook.com/v22.0/18138974251670676/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-13-noon",
+      "title": "Project report free Gemini se",
+      "hook": "Project report: 3 ghante ka kaam, ab 5 minute, free",
+      "topic": "Free Gemini file generation (Google blog 29 Apr 2026: sabhi Gemini app users globally, PDF/Docs/.docx; Workspace Updates 29 Oct 2026: chat mein preview + edit, PDF web + mobile, baaki formats web only) se college/office project report PDF 5 minute mein: pehle 4 cheezein (vishay, college/class, naam, pages), Gemini app, exact prompt (10 page PDF - title page, index, parichay, 4 chapter, nishkarsh, references; aasaan Hindi/English), chat se download, Word ke liye browser gemini.google.com; asli trick (re-hook): usi chat mein apne notes/survey data paste, 'chapter 3 mein table' - apna kaam, copy nahi; sach: AI references/link galat bana sakta - har link kholo, viva ke liye har page khud padho; part 2 kal 1 baje: isi report se viva ke 10 sawaal",
+      "posted_at": "2026-12-13T07:28:59.652571Z",
+      "permalink": "https://www.instagram.com/reel/Dg4V5Z8Balq/",
+      "error": "GET https://graph.facebook.com/v22.0/18068561315543507/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     },
     {
       "id": "2026-12-13-weekly",
