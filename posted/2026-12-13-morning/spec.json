@@ -1,0 +1,353 @@
+{
+  "id": "2026-12-13-morning",
+  "topic": "WhatsApp SIM binding update (DoT letter/order 10 Dec 2026): 31 Dec 2026 tak bane existing accounts ka 1 Jan ko achanak lock nahi; graded non-intrusive rollout - app khud background SIM check, in-app notice/guidance, phir phased restrictions, aakhir mein SIM binding zaroori (ThePrint 11 Dec, Gizbot 11 Dec, 91mobiles 11 Dec, MyMobileIndia 12 Dec); apps WhatsApp, Telegram, Signal, Snapchat, Arattai, ShareChat, Josh, JioChat; 3 kaam: Settings > photo pe number dekho + wahi SIM isi phone mein, recharge chalu, Settings > Chats > Chat backup > Back up; notice app ke andar hi; re-hook: 'SIM verify karo warna band' call + 6 ankon ka code = fraud, code mat do, 1930; sach: transition kitna lamba sarkar ne nahi bataya, 6 ghante web logout fixed nahi (risk-based); part 2 kal subah: 2-step verification. (4 Dec evening reel ka follow-up/correction)",
+  "title": "WhatsApp SIM rule badla",
+  "hook": "Warning: WhatsApp ka SIM rule badla, ye 3 kaam abhi karo",
+  "benefit": "Viewer ko pata chalega ki 1 January ko uska WhatsApp achanak band nahi hoga, par 3 kaam (number/SIM check, recharge, chat backup) karke aage ki pabandi se bachega aur 'SIM verify karo, code batao' wale fraud call se apna account bachayega",
+  "trend": "DoT ne SIM binding rule naram kiya - Ministry of Communications letter 10 Dec 2026; ThePrint + Beebom + 91mobiles + Gizbot 11 Dec, MyMobileIndia 12 Dec 2026",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "tech_news",
+  "cover": "WhatsApp [RULE] badla",
+  "cover_badge": "1 JAN UPDATE",
+  "cover_sub": "3 kaam abhi karo",
+  "seo_title": "WhatsApp SIM Binding Rule Kya Hai - 1 January 2027 Naya Update",
+  "seo_desc": "WhatsApp SIM binding rule 10 December ko naram hua. 31 December tak wale account achanak band nahi honge. Kya badla, 3 zaroori kaam aur fraud call se bachav Hindi mein.",
+  "sources": [
+    "https://theprint.in/tech/dot-eases-sim-binding-rule-messaging-app-users-registered-by-31-dec-can-continue-without-sim-in-phone/3123566/",
+    "https://www.gizbot.com/apps/sim-binding-graded-rollout-whatsapp-telegram-dot-130281.html",
+    "https://www.91mobiles.com/hub/sim-binding-rules-whatsapp-messaging-apps-relaxed/",
+    "https://gadgets.beebom.com/news/whatsapp-sim-binding-rules-relaxed-india",
+    "https://www.mymobileindia.com/sim-binding-rules-explained-government-eases-implementation-ahead-of-december-31-2026-deadline-for-whatsapp-telegram-and-signal-users/"
+  ],
+  "lines": [
+    {
+      "hi": "रुको! व्हाट्सऐप का सिम रूल बदल गया।",
+      "cap": "WhatsApp [SIM] rule badla"
+    },
+    {
+      "hi": "एक जनवरी से पहले, ये तीन काम कर लो।",
+      "cap": "1 Jan se pehle [3] kaam"
+    },
+    {
+      "hi": "चार दिसंबर को बताया था, सिम नहीं तो व्हाट्सऐप रुक सकता है।",
+      "cap": "4 Dec: SIM nahi to [Ruk] sakta"
+    },
+    {
+      "hi": "अब दस दिसंबर को, सरकार ने ये नियम नरम कर दिया।",
+      "cap": "10 Dec: niyam [Naram] hua"
+    },
+    {
+      "hi": "जिनका अकाउंट इकतीस दिसंबर तक बना है, उनका अचानक लॉक नहीं होगा।",
+      "cap": "31 Dec tak account? [Lock] nahi"
+    },
+    {
+      "hi": "व्हाट्सऐप, टेलीग्राम, सिग्नल, स्नैपचैट, सब पर यही नियम है।",
+      "cap": "WhatsApp, Telegram, [Signal] sab"
+    },
+    {
+      "hi": "पर नियम ख़त्म नहीं हुआ, बस धीरे-धीरे लागू होगा।",
+      "cap": "Niyam [Khatam] nahi hua"
+    },
+    {
+      "hi": "पहले ऐप खुद, पीछे से तुम्हारा सिम चेक करेगा।",
+      "cap": "Pehle app khud [Check] karega"
+    },
+    {
+      "hi": "फिर ऐप के अंदर, सिम जोड़ने का नोटिस आएगा।",
+      "cap": "Phir app mein [Notice]"
+    },
+    {
+      "hi": "बात न मानी, तो धीरे-धीरे फ़ीचर्स पर रोक लग सकती है।",
+      "cap": "Na maana to [Rok] lag sakti"
+    },
+    {
+      "hi": "तो ये तीन काम, आज ही कर लो।",
+      "cap": "Ye [3] kaam aaj hi"
+    },
+    {
+      "hi": "स्टेप एक: सेटिंग्स में, अपनी फ़ोटो पर टैप करके नंबर देखो।",
+      "cap": "Step 1: Apna [Number] dekho"
+    },
+    {
+      "hi": "वही सिम, इसी फ़ोन में होनी चाहिए।",
+      "cap": "Wahi SIM, [Isi] phone mein"
+    },
+    {
+      "hi": "स्टेप दो: उस नंबर का रिचार्ज चालू रखो।",
+      "cap": "Step 2: [Recharge] chalu rakho"
+    },
+    {
+      "hi": "स्टेप तीन: सेटिंग्स, चैट्स, चैट बैकअप में जाकर, बैक अप दबाओ।",
+      "cap": "Step 3: Chat [Backup] lo"
+    },
+    {
+      "hi": "ऐप में सिम जोड़ने का नोटिस आए, तो ऐप के अंदर ही पूरा करो।",
+      "cap": "Notice? [App] ke andar hi"
+    },
+    {
+      "hi": "पर असली ख़तरा अब आता है।",
+      "cap": "Asli [Khatra] ab"
+    },
+    {
+      "hi": "ठग फ़ोन करेंगे: सिम वेरिफ़ाई करो, वरना व्हाट्सऐप बंद।",
+      "cap": "\"SIM verify karo\" [Call]"
+    },
+    {
+      "hi": "फिर बोलेंगे, आया हुआ छह अंकों का कोड बताओ।",
+      "cap": "6 ankon ka [Code] maangenge"
+    },
+    {
+      "hi": "वो कोड किसी को मत देना, वरना अकाउंट उनका।",
+      "cap": "Code [Mat] do"
+    },
+    {
+      "hi": "सिम वाला काम ऐप खुद करेगा, किसी कॉल पर नहीं।",
+      "cap": "App khud karega, [Call] pe nahi"
+    },
+    {
+      "hi": "ठगी हो जाए, तो एक नौ तीन शून्य पर कॉल करो।",
+      "cap": "Thagi? Call [1930]"
+    },
+    {
+      "hi": "सच भी जान लो: पूरा नियम कब तक लागू होगा, सरकार ने अभी नहीं बताया।",
+      "cap": "Kab tak? [Pakka] nahi"
+    },
+    {
+      "hi": "वेब पर हर छह घंटे वाला लॉगआउट भी, अब तय नहीं है।",
+      "cap": "Web: 6 ghante [Fixed] nahi"
+    },
+    {
+      "hi": "मम्मी-पापा के फ़ोन में भी, आज ये चेक कर देना।",
+      "cap": "Mummy-papa ka [Phone] bhi"
+    },
+    {
+      "hi": "कल सुबह नौ बजे पार्ट टू: व्हाट्सऐप पर दूसरा ताला लगाना।",
+      "cap": "Kal 9 baje: [Part] 2"
+    },
+    {
+      "hi": "तुम्हारे घर में कितने व्हाट्सऐप हैं? कमेंट में लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Ghar mein kitne? [Comment]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        1
+      ],
+      "card": "hero",
+      "params": {
+        "window": "WhatsApp · SIM rule",
+        "title": "SIM Rule Update",
+        "subtitle": "10 Dec, DoT",
+        "badge": "1 JAN",
+        "stat_label": "Kaam",
+        "stat_from": 0,
+        "stat_to": 3,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "AAJ HI",
+        "checklist_title": "Abhi karo",
+        "items": [
+          "01  Number dekho",
+          "02  Recharge chalu",
+          "03  Chat backup"
+        ],
+        "check_at": "l1+0.3",
+        "phone": {
+          "title": "WHATSAPP",
+          "subtitle": "SIM",
+          "cta": "Rule badla",
+          "line": "Lock nahi, par..."
+        }
+      }
+    },
+    {
+      "lines": [
+        2,
+        5
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "4 Dec",
+          "lines": [
+            "SIM nahi?",
+            "App ruk sakta"
+          ]
+        },
+        "right": {
+          "title": "10 Dec",
+          "lines": [
+            "31 Dec tak account",
+            "Achanak lock nahi"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Niyam naram"
+      }
+    },
+    {
+      "lines": [
+        6,
+        9
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Dheere-dheere",
+        "items": [
+          {
+            "title": "App khud check",
+            "sub": "Peeche se SIM",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "App mein notice",
+            "sub": "SIM jodo",
+            "at": "l2+0.3"
+          },
+          {
+            "title": "Phir rok",
+            "sub": "Na maana to",
+            "at": "l3+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        10,
+        15
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "3 kaam",
+        "window": "WhatsApp > Settings",
+        "prompts": [
+          {
+            "text": "> Photo pe tap: number",
+            "at": "l1+0.3"
+          },
+          {
+            "text": "> Recharge chalu",
+            "at": "l3+0.3"
+          },
+          {
+            "text": "> Chats > Chat backup",
+            "at": "l4+0.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "Back up ✓",
+            "at": "l4+2.0"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Wahi SIM",
+            "sub": "Isi phone mein"
+          },
+          {
+            "chip": "✓",
+            "title": "Notice?",
+            "sub": "App mein hi",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        16,
+        21
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Ye call = thagi",
+        "contact": "Anjaan number",
+        "status": "calling...",
+        "phone": {
+          "title": "FRAUD",
+          "subtitle": "ALERT",
+          "cta": "Code mat do",
+          "line": "Thagi? 1930"
+        },
+        "messages": [
+          {
+            "text": "SIM verify karo, warna band",
+            "mine": false,
+            "at": "l1+0.2"
+          },
+          {
+            "text": "6 ankon ka code batao",
+            "mine": false,
+            "at": "l2+0.2"
+          },
+          {
+            "text": "Nahi. Code kisi ko nahi",
+            "mine": true,
+            "at": "l3+0.2"
+          }
+        ],
+        "stamp": "FRAUD",
+        "stamp_at": "l4+0.3"
+      }
+    },
+    {
+      "lines": [
+        22,
+        24
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Kab tak",
+            "sub": "Pakka nahi"
+          },
+          {
+            "title": "6 ghante logout",
+            "sub": "Ab fixed nahi"
+          },
+          {
+            "title": "Sirf tum",
+            "sub": "Ghar wale bhi"
+          }
+        ],
+        "cross_at": [
+          "l0+0.8",
+          "l1+0.6",
+          "l2+0.4"
+        ],
+        "final": {
+          "title": "Notice app mein hi",
+          "sub": "Call pe nahi",
+          "bar_label": "Sach",
+          "at": "l2+1.2"
+        }
+      }
+    },
+    {
+      "lines": [
+        25,
+        27
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "PART 2",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Ghar mein kitne WhatsApp?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "WhatsApp SIM rule badla: 1 January ko tumhara account achanak band nahi hoga. Par ye 3 kaam abhi kar lo.\nWhatsApp SIM binding rule ka naya update, 10 December, Hindi mein.\n\nKya badla: sarkar (DoT) ne niyam naram kiya. Jinka account 31 December 2026 tak bana hai, unka achanak lock nahi. Pehle app khud SIM check karega, phir app ke andar notice aayega, na maana to dheere-dheere features pe rok.\n\n3 kaam aaj hi:\n1. Settings > apni photo pe tap > number dekho. Wahi SIM isi phone mein ho.\n2. Us number ka recharge chalu rakho.\n3. Settings > Chats > Chat backup > Back up.\nSIM jodne ka notice aaye to app ke andar hi poora karo.\n\nFraud se bacho: \"SIM verify karo warna WhatsApp band\" wala call aaye aur 6 ankon ka code maange, to code kisi ko mat do. Thagi ho to 1930 ya cybercrime.gov.in.\n\nSach: poora niyam kab tak lagu hoga, sarkar ne abhi nahi bataya. Har 6 ghante web logout ab fixed nahi hai.\n\nPart 2 kal subah 9 baje: WhatsApp pe doosra taala.\nTumhare ghar mein kitne WhatsApp hain? Comment karo, sabko reply karunga.\n\n#whatsapp #simbinding #whatsappnewrule #techhindi #cybersafety",
+  "article": "4 December ko humne bataya tha ki naye SIM binding niyam ki wajah se 1 January 2027 se WhatsApp jaise apps us phone par ruk sakte hain jismein registered SIM na ho. Ab 10 December 2026 ko Department of Telecommunications (DoT) ne messaging apps ko naya letter bheja aur ye niyam naram kar diya. Is guide mein aasaan Hindi mein samjho ki kya badla, kya nahi badla, aur tumhe abhi kaunse 3 kaam kar lene chahiye.\n\n## SIM binding kya hai aur kiske kaam ki baat hai\n\nSIM binding ka matlab hai ki tumhara WhatsApp (ya Telegram, Signal) account us SIM se juda rahe jis number se account bana hai. Sarkar ka kehna hai ki isse cyber fraud kam hoga, kyunki thag doosre ke number par chalne wale account mushkil se bana payenge. Ye niyam WhatsApp, Telegram, Signal, Snapchat, Arattai, ShareChat, Josh aur JioChat jaise apps par hai. Matlab lagbhag har smartphone user par iska asar hai.\n\n## 10 December ko kya badla\n\nKhabaron ke hisaab se (ThePrint, Gizbot, 91mobiles, Beebom - 11 December, MyMobileIndia - 12 December), DoT ne kaha ki jo log 31 December 2026 tak in apps par account bana chuke hain, unke liye \"graded, non-intrusive\" tareeka apnaya jaaye. Seedhi bhasha mein:\n\n1. 1 January ko existing account achanak lock nahi hoga.\n2. Pehle app khud peeche se (automatically) tumhara SIM check karne ki koshish karega.\n3. Phir app ke andar notice aur madad (in-app guidance) milegi ki SIM kaise jodna hai.\n4. Agar user baat na maane, to dheere-dheere kuch features par rok lag sakti hai, aur aakhir mein app chalane ke liye SIM binding zaroori ho sakti hai.\n\nWeb aur desktop par pehle har 6 ghante mein logout ki baat thi. Ab ye fixed schedule nahi hai; khatre ke hisaab se (jaise ajeeb jagah se login) logout ho sakta hai.\n\n## Kya nahi badla\n\nNiyam khatam nahi hua hai. Apps ko SIM binding lagani hi hai, bas tareeka dheere-dheere hoga. Ye transition kitne din chalega, sarkar ne abhi nahi bataya. Isliye ise \"chhutti\" mat samjho, \"thoda time mila hai\" samjho.\n\n## Zaroori cheezein\n\n- Tumhara phone aur usmein WhatsApp ka latest version\n- Wo SIM jis number se WhatsApp bana hai\n- Thoda internet, chat backup ke liye\n\n## Step-by-step: 3 kaam aaj hi\n\n**Step 1 - Apna number dekho.** WhatsApp kholo, Settings mein jaao aur upar apni profile photo par tap karo. Wahan jo number likha hai, wahi SIM isi phone mein lagi honi chahiye. Agar tumne number badal liya hai, to naya account mat banao; Settings > Account > Change number se number badlo taaki chats aur groups saath rahein.\n\n**Step 2 - Recharge chalu rakho.** Jis number par WhatsApp hai, uska recharge band na hone do. Agar app SIM check kare aur number band mile, to aage dikkat ho sakti hai.\n\n**Step 3 - Chat backup lo.** Settings > Chats > Chat backup mein jaao aur \"Back up\" dabao. Kuch bhi ho, tumhari chats aur photos surakshit rahengi.\n\n**Bonus:** Jab app ke andar SIM jodne ka notice aaye, to app ke andar hi steps poore karo. Kisi link, SMS ya call ke kehne par nahi.\n\n## Asli khatra: fraud call\n\nHar naye niyam ke saath thag bhi naya bahana dhoondhte hain. Tumhe call aa sakta hai: \"SIM verify karo, warna kal se WhatsApp band.\" Phir wo kahenge ki tumhare phone par aaya 6 ankon ka code batao. Ye code tumhare WhatsApp account ki chaabi hai. Code diya, to account unka. Yaad rakho: SIM wala kaam app khud karega, kisi call par nahi. Thagi ho jaaye to turant 1930 par call karo ya cybercrime.gov.in par shikayat karo.\n\n## 3 aam galtiyan\n\n1. **\"Rule hat gaya\" samajhna.** Niyam naram hua hai, khatam nahi. Notice aaye to nazarandaz mat karo.\n2. **Purane band number par WhatsApp chalana.** Number band ho gaya to account par khatra badhta hai. Change number ka use karo.\n3. **Ghar walon ko bhool jaana.** Mummy-papa aur dadi-dada ke phone par fraud call ka khatra sabse zyada hai. Unka number, recharge aur backup bhi aaj check karo.\n\n## FAQ\n\n**Kya 1 January 2027 se WhatsApp band ho jayega?**\nJinka account 31 December 2026 tak bana hai, unka achanak lock nahi hoga (DoT, 10 December). App pehle check karega aur notice dega.\n\n**Kya WhatsApp chalane ke liye SIM usi phone mein honi zaroori hai?**\nLambe samay mein SIM binding zaroori ho sakti hai. Abhi ke liye sabse surakshit yahi hai ki registered SIM usi phone mein rahe aur chalu rahe.\n\n**Koi call karke SIM verify karne ko kahe to kya karein?**\nCall kaat do. Koi code ya OTP mat batao. SIM jodne ka kaam app ke andar hota hai. Thagi ho to 1930 ya cybercrime.gov.in.\n\n## Limit aur sach\n\nYe jaankari 10 December 2026 ke DoT letter par aayi news reports par based hai. Har app apne hisaab se alag samay par notice la sakta hai, aur niyam aage phir badal sakte hain. Koi bhi bada faisla karne se pehle app ke andar aaya official notice padho. Kal subah 9 baje part 2 mein dekhenge WhatsApp par doosra taala, yani two-step verification, kaise lagate hain."
+}

@@ -1,0 +1,19 @@
+WhatsApp SIM rule badla: 1 January ko tumhara account achanak band nahi hoga. Par ye 3 kaam abhi kar lo.
+WhatsApp SIM binding rule ka naya update, 10 December, Hindi mein.
+
+Kya badla: sarkar (DoT) ne niyam naram kiya. Jinka account 31 December 2026 tak bana hai, unka achanak lock nahi. Pehle app khud SIM check karega, phir app ke andar notice aayega, na maana to dheere-dheere features pe rok.
+
+3 kaam aaj hi:
+1. Settings > apni photo pe tap > number dekho. Wahi SIM isi phone mein ho.
+2. Us number ka recharge chalu rakho.
+3. Settings > Chats > Chat backup > Back up.
+SIM jodne ka notice aaye to app ke andar hi poora karo.
+
+Fraud se bacho: "SIM verify karo warna WhatsApp band" wala call aaye aur 6 ankon ka code maange, to code kisi ko mat do. Thagi ho to 1930 ya cybercrime.gov.in.
+
+Sach: poora niyam kab tak lagu hoga, sarkar ne abhi nahi bataya. Har 6 ghante web logout ab fixed nahi hai.
+
+Part 2 kal subah 9 baje: WhatsApp pe doosra taala.
+Tumhare ghar mein kitne WhatsApp hain? Comment karo, sabko reply karunga.
+
+#whatsapp #simbinding #whatsappnewrule #techhindi #cybersafety

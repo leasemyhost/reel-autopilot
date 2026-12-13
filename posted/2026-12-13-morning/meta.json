@@ -1,0 +1,17 @@
+{
+  "title": "WhatsApp SIM rule badla",
+  "topic": "WhatsApp SIM binding update (DoT letter/order 10 Dec 2026): 31 Dec 2026 tak bane existing accounts ka 1 Jan ko achanak lock nahi; graded non-intrusive rollout - app khud background SIM check, in-app notice/guidance, phir phased restrictions, aakhir mein SIM binding zaroori (ThePrint 11 Dec, Gizbot 11 Dec, 91mobiles 11 Dec, MyMobileIndia 12 Dec); apps WhatsApp, Telegram, Signal, Snapchat, Arattai, ShareChat, Josh, JioChat; 3 kaam: Settings > photo pe number dekho + wahi SIM isi phone mein, recharge chalu, Settings > Chats > Chat backup > Back up; notice app ke andar hi; re-hook: 'SIM verify karo warna band' call + 6 ankon ka code = fraud, code mat do, 1930; sach: transition kitna lamba sarkar ne nahi bataya, 6 ghante web logout fixed nahi (risk-based); part 2 kal subah: 2-step verification. (4 Dec evening reel ka follow-up/correction)",
+  "hook": "Warning: WhatsApp ka SIM rule badla, ye 3 kaam abhi karo",
+  "slot": "morning",
+  "sources": [
+    "https://theprint.in/tech/dot-eases-sim-binding-rule-messaging-app-users-registered-by-31-dec-can-continue-without-sim-in-phone/3123566/",
+    "https://www.gizbot.com/apps/sim-binding-graded-rollout-whatsapp-telegram-dot-130281.html",
+    "https://www.91mobiles.com/hub/sim-binding-rules-whatsapp-messaging-apps-relaxed/",
+    "https://gadgets.beebom.com/news/whatsapp-sim-binding-rules-relaxed-india",
+    "https://www.mymobileindia.com/sim-binding-rules-explained-government-eases-implementation-ahead-of-december-31-2026-deadline-for-whatsapp-telegram-and-signal-users/"
+  ],
+  "id": "2026-12-13-morning",
+  "duration": 98.5,
+  "built_at": "2026-12-13T00:02:19.570745Z",
+  "status": "ready"
+}
