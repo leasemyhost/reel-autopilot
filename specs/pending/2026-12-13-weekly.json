@@ -1,0 +1,353 @@
+{
+  "id": "2026-12-13-weekly",
+  "topic": "Free Claude (support.claude.com 'Create and edit files': Free plan mein bhi code execution + file creation, Settings > Capabilities toggle, iOS/Android/web, PDF/xlsx/docx/pptx, chat se download; MacRumors 11 Feb 2026 free tier file creation) se 2027 ka personal printable calendar PDF 2 minute mein - ghar ke birthday, saalgirah, bill ki tareekh chhapi hui; steps: kaagaz pe list, Claude app/claude.ai free, Settings > Capabilities file creation ON, exact prompt (2027 calendar PDF A4 har mahina 1 page, tareekhon pe naam, Ravivar laal, notes jagah), download + print; asli trick (re-hook): usi chat mein poore saal ka 1 page calendar - fridge/family WhatsApp group; sach: tyohaar/chhutti date AI galat de sakta - panchang/sarkari list se milao, Aadhaar/bank/OTP nahi, free limit",
+  "title": "2027 calendar free Claude se",
+  "hook": "2027 ka calendar mat khareedo, free mein banao",
+  "benefit": "Viewer free Claude se apna 2027 printable calendar PDF 2 minute mein bana payega jisme ghar ke saare birthday, saalgirah aur bill ki tareekhein chhapi hon - calendar khareedne ka paisa aur birthday/bill bhoolne ki pareshani bachegi, aur galat tyohaar date se bachega",
+  "trend": "Naya saal 2027 (18 din baad) - calendar season; Claude India Year in Search 2026 #10 (9 Dec)",
+  "handle": "Jayant Ke Guides",
+  "ig": "@jayantkeguides",
+  "slot": "weekly",
+  "pillar": "tricks",
+  "cover": "2027 calendar [FREE]",
+  "cover_badge": "CLAUDE AI TRICK",
+  "cover_sub": "Sab birthday chhape hue",
+  "seo_title": "2027 Calendar Kaise Banaye Free AI Se - Birthday Ke Saath PDF",
+  "seo_desc": "Free Claude AI se 2027 ka apna printable calendar PDF banao, ghar ke birthday, saalgirah aur bill ki tareekh ke saath. Ready prompt aur steps Hindi mein.",
+  "sources": [
+    "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+    "https://www.macrumors.com/2026/02/11/anthropic-claude-more-free-features/"
+  ],
+  "lines": [
+    {
+      "hi": "२०२७ का कैलेंडर मत ख़रीदो, फ़्री में बनाओ।",
+      "cap": "2027 calendar mat [Khareedo]"
+    },
+    {
+      "hi": "तुम्हारे घर के सारे बर्थडे, उसी कैलेंडर में छपे हुए।",
+      "cap": "Ghar ke sab [Birthday] usi mein"
+    },
+    {
+      "hi": "फ़्री क्लॉड से, प्रिंट करने वाली पीडीएफ़, दो मिनट में।",
+      "cap": "Free Claude se [PDF] ready"
+    },
+    {
+      "hi": "दुकान वाला कैलेंडर तुम्हारी तारीख़ें नहीं जानता।",
+      "cap": "Dukaan wala [Calendar] nahi jaanta"
+    },
+    {
+      "hi": "बर्थडे, सालगिरह, बिजली का बिल, सब याद रखना पड़ता है।",
+      "cap": "Sab yaad [Rakhna] padta"
+    },
+    {
+      "hi": "पहले कागज़ पर बस अपनी तारीख़ें लिख लो।",
+      "cap": "Pehle kagaz pe [Likho]",
+      "v": {
+        "type": "check",
+        "items": [
+          "Birthday",
+          "Saalgirah",
+          "Bill ki tareekh"
+        ],
+        "upto": 0,
+        "title": "Kagaz pe likho"
+      }
+    },
+    {
+      "hi": "किसका बर्थडे, किसकी सालगिरह, और हर महीने कौन सा बिल।",
+      "cap": "Naam + [Tareekh] + bill",
+      "v": {
+        "type": "check",
+        "items": [
+          "Birthday",
+          "Saalgirah",
+          "Bill ki tareekh"
+        ],
+        "upto": 3,
+        "title": "Kagaz pe likho"
+      }
+    },
+    {
+      "hi": "स्टेप एक: क्लॉड ऐप खोलो, या ब्राउज़र में क्लॉड डॉट एआई, फ़्री अकाउंट।",
+      "cap": "Step 1: [Claude] app kholo"
+    },
+    {
+      "hi": "स्टेप दो: सेटिंग्स में कैपेबिलिटीज़ खोलो, फ़ाइल बनाने वाला बटन ऑन करो।",
+      "cap": "Step 2: File wala [Button] on"
+    },
+    {
+      "hi": "स्टेप तीन: ये प्रॉम्प्ट लिखो।",
+      "cap": "Step 3: Ye [Prompt] likho"
+    },
+    {
+      "hi": "साल दो हज़ार सत्ताईस का कैलेंडर पीडीएफ़ बनाओ, ए-फ़ोर, हर महीना एक पेज।",
+      "cap": "2027 calendar [PDF] banao"
+    },
+    {
+      "hi": "इन तारीख़ों पर नाम लिखो, फिर अपनी लिस्ट पेस्ट कर दो।",
+      "cap": "Apni [List] paste karo"
+    },
+    {
+      "hi": "रविवार लाल रंग में, और नीचे नोट्स के लिए ख़ाली जगह।",
+      "cap": "Ravivar [Laal] rang mein"
+    },
+    {
+      "hi": "स्टेप चार: फ़ाइल चैट में बनेगी, डाउनलोड करो, और प्रिंट।",
+      "cap": "Step 4: [Save] + print"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "उसी चैट में लिखो: पूरे साल का एक पेज वाला कैलेंडर भी बनाओ।",
+      "cap": "Poora saal [1] [Page] mein"
+    },
+    {
+      "hi": "ये फ़्रिज पर लगाओ, या परिवार के व्हाट्सऐप ग्रुप में भेज दो।",
+      "cap": "Fridge pe ya [Group] mein"
+    },
+    {
+      "hi": "अब किसी का बर्थडे भूलोगे, तो बहाना नहीं चलेगा।",
+      "cap": "Ab [Bahana] nahi chalega"
+    },
+    {
+      "hi": "सच भी सुनो: त्योहार और छुट्टी की तारीख़ एआई ग़लत भी लिख देता है।",
+      "cap": "Sach: Tyohaar [Galat] ho sakte"
+    },
+    {
+      "hi": "इसलिए त्योहार अपने पंचांग या सरकारी छुट्टी लिस्ट से मिलाओ।",
+      "cap": "Panchang se [Milao]"
+    },
+    {
+      "hi": "आधार, बैंक नंबर या ओटीपी, चैट में कभी मत डालो।",
+      "cap": "Aadhaar, OTP [Mat] daalo"
+    },
+    {
+      "hi": "फ़्री प्लान में लिमिट है, ख़त्म हो जाए तो कुछ घंटे बाद फिर चलेगा।",
+      "cap": "Free [Limit] hai, ruko"
+    },
+    {
+      "hi": "तुम्हारे कैलेंडर में सबसे पहला बर्थडे किसका? कमेंट करो, सबको रिप्लाई करूँगा।",
+      "cap": "Pehla birthday kiska? [Comment]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        3
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Claude · Calendar 2027",
+        "title": "Calendar 2027",
+        "subtitle": "Free Claude se",
+        "badge": "PDF",
+        "stat_label": "Minute",
+        "stat_from": 60,
+        "stat_to": 2,
+        "stat_style": "plain",
+        "stat_at": "l2",
+        "stat_chip": "FREE",
+        "checklist_title": "Tumhara apna",
+        "items": [
+          "01  Birthdays",
+          "02  Saalgirah",
+          "03  Bill dates"
+        ],
+        "check_at": "l1+0.3",
+        "phone": {
+          "title": "2027",
+          "subtitle": "CALENDAR",
+          "cta": "PDF ready",
+          "line": "Birthday · Bill · Notes"
+        }
+      }
+    },
+    {
+      "lines": [
+        4,
+        6
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Dukaan wala",
+          "lines": [
+            "Tumhari tareekh nahi",
+            "Sab yaad rakho"
+          ]
+        },
+        "right": {
+          "title": "Claude se",
+          "lines": [
+            "Har birthday chhapa",
+            "2 minute"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Birthday · Saalgirah · Bill"
+      }
+    },
+    {
+      "lines": [
+        7,
+        9
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Shuru karo",
+        "items": [
+          {
+            "title": "Claude app",
+            "sub": "Ya claude.ai",
+            "at": "l0+0.4"
+          },
+          {
+            "title": "Settings",
+            "sub": "Capabilities",
+            "at": "l1+0.4"
+          },
+          {
+            "title": "File banana ON",
+            "sub": "Free plan mein bhi",
+            "at": "l1+1.6"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        10,
+        13
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Ye prompt likho",
+        "window": "Claude",
+        "prompts": [
+          {
+            "text": "> 2027 calendar PDF, A4",
+            "at": "l0+0.3"
+          },
+          {
+            "text": "> In tareekhon pe naam likho",
+            "at": "l1+0.3"
+          },
+          {
+            "text": "> Ravivar laal, notes jagah",
+            "at": "l2+0.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "Calendar-2027.pdf ✓",
+            "at": "l3+0.6"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Free plan",
+            "sub": "Claude"
+          },
+          {
+            "chip": "✓",
+            "title": "PDF",
+            "sub": "Download + print",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        14,
+        17
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Asli trick",
+        "contact": "Claude",
+        "status": "online",
+        "phone": {
+          "title": "POORA SAAL",
+          "subtitle": "1 PAGE",
+          "cta": "Fridge pe",
+          "line": "Family group mein"
+        },
+        "messages": [
+          {
+            "text": "Poore saal ka 1 page calendar bhi banao",
+            "mine": true,
+            "at": "l1+0.2"
+          },
+          {
+            "text": "Ye raha 1 page PDF ✓",
+            "mine": false,
+            "at": "l1+2.2"
+          },
+          {
+            "text": "Family group mein bhej diya",
+            "mine": true,
+            "at": "l2+0.6"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        18,
+        21
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Tyohaar date",
+            "sub": "Galat ho sakti"
+          },
+          {
+            "title": "Aadhaar / OTP",
+            "sub": "Kabhi nahi"
+          },
+          {
+            "title": "Free limit",
+            "sub": "Kuch ghante ruko"
+          }
+        ],
+        "cross_at": [
+          "l0+0.8",
+          "l2+0.4",
+          "l3+0.4"
+        ],
+        "final": {
+          "title": "Panchang se milao",
+          "sub": "Ya sarkari list",
+          "bar_label": "Sach",
+          "at": "l1+0.8"
+        }
+      }
+    },
+    {
+      "lines": [
+        22,
+        23
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "COMMENT",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Pehla birthday kiska?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "2027 calendar free AI se banao, ghar ke saare birthday aur bill ki tareekh ke saath.\nFree Claude se printable PDF, 2 minute mein.\nDukaan wala calendar tumhari tareekhein nahi jaanta, ye wala jaanta hai.\n\nPehle kaagaz pe likho: kiska birthday, kiski saalgirah, har mahine kaunsa bill.\n\nStep 1: Claude app kholo ya browser mein claude.ai (free account).\nStep 2: Settings > Capabilities > file banane wala option ON.\nStep 3: Ye prompt likho:\n\"Saal 2027 ka calendar PDF banao, A4, har mahina ek page. In tareekhon pe naam likho: [apni list paste karo]. Ravivar laal rang mein, neeche notes ke liye khali jagah.\"\nStep 4: File chat mein banegi, download karo aur print.\n\nAsli trick: usi chat mein likho \"poore saal ka 1 page wala calendar bhi banao\". Fridge pe lagao ya family WhatsApp group mein bhejo.\n\nSach: tyohaar aur chhutti ki tareekh AI galat bhi likh deta hai, apne panchang ya sarkari holiday list se milao. Aadhaar, bank number, OTP chat mein mat daalo. Free plan mein limit hai.\n\nTumhare calendar mein sabse pehla birthday kiska hai? Comment karo, sabko reply karunga.\n\n#calendar2027 #claudeai #aitoolsforfree #aihindi #newyear2027",
+  "article": "Naya saal aane wala hai aur har ghar mein ek calendar lagta hai. Par dukaan se liya calendar tumhari apni tareekhein nahi jaanta: mummy ka birthday, shaadi ki saalgirah, bijli ka bill kab bharna hai. Is guide mein dekhenge ki free Claude AI se 2027 ka apna printable calendar PDF kaise banta hai, jisme ye saari tareekhein pehle se chhapi hon.\n\nYe kya hai aur kiske kaam ka hai\n\nClaude, Anthropic company ka AI assistant hai. Claude ke official help page ke hisaab se \"code execution and file creation\" feature Free plan mein bhi hai, aur ye web, Android aur iPhone app teeno pe chalta hai. Isse Claude chat ke andar hi PDF, Word (.docx), Excel (.xlsx) aur PowerPoint (.pptx) files bana deta hai, jinhe tum seedha download kar sakte ho.\n\nYe tarika har ghar ke kaam ka hai: parivaar ke birthday yaad rakhne wale, har mahine bill ya EMI ki tareekh bhoolne wale, aur jo log calendar fridge ya deewar pe lagate hain.\n\nShuru karne se pehle ye cheezein likh lo\n\n1. Parivaar aur doston ke birthday: naam aur tareekh.\n2. Saalgirah (anniversary) ki tareekhein.\n3. Har mahine aane wale kaam: bijli bill, mobile recharge, school fees, EMI ki tareekh.\n4. Calendar kis size mein chahiye: A4 page sabse aasaan hai, ghar ke printer ya photocopy dukaan dono pe chhap jaata hai.\n\nStep-by-step tarika\n\nStep 1: Phone mein Claude app kholo, ya computer pe browser mein claude.ai. Google account ya email se free account bana lo.\n\nStep 2: File banane wala option on karo. App mein side menu kholo, phir Settings, phir Capabilities. Wahan \"Code execution and file creation\" (naye layout mein \"Create and edit files\") ka button on karo. Kai accounts mein ye pehle se on hota hai.\n\nStep 3: Naya chat kholo aur neeche wala prompt bhejo. Brackets mein apni list paste karo.\n\nStep 4: Claude calendar ki PDF file bana ke chat mein dikhayega. Use khol ke dekho. Kuch badalna ho to usi chat mein likho, jaise \"Papa ka birthday 14 nahi 15 August hai\" ya \"naam thoda bada likho\". Theek lage to Download dabao aur print karwa lo.\n\nCopy karne layak prompts\n\nPrompt 1 (mahine wala calendar):\n\"Saal 2027 ka calendar PDF banao, A4 size, har mahina ek page. In tareekhon pe naam likho: [12 March - Mummy ka birthday, 5 June - shaadi ki saalgirah, har mahine 10 tareekh - bijli bill]. Ravivar laal rang mein, har page ke neeche notes ke liye khali jagah. Mahino ke naam Hindi aur English dono mein.\"\n\nPrompt 2 (asli trick, ek page mein poora saal):\n\"Isi list se poore saal 2027 ka ek page wala calendar bhi banao, jisme birthday wali tareekhein gol ghere mein hon.\"\n\nYe ek page wala calendar fridge pe lagao, ya parivaar ke WhatsApp group mein bhej do taaki sabko pata rahe.\n\nPrompt 3 (Excel copy):\n\"Saari tareekhon ki ek Excel file bhi banao: naam, tareekh, kya hai (birthday/saalgirah/bill).\"\n\n3 aam galtiyan\n\n1. Tyohaar ki tareekh AI pe chhod dena. Holi, Diwali jaise tyohaar har saal alag tareekh pe aate hain aur AI galat tareekh likh sakta hai. Isliye prompt mein maine tyohaar nahi daale. Chahiye to apne panchang ya sarkari holiday list se dekh ke khud jodo.\n\n2. Bina check kiye print karwana. Print se pehle har mahine ka page khol ke dekho: 2027 mein tareekh sahi din pe hai ya nahi, aur har naam ki spelling theek hai ya nahi.\n\n3. Zaroorat se zyada personal jaankari daalna. Calendar ke liye sirf naam aur tareekh kaafi hai. Aadhaar number, bank account, OTP ya password kabhi bhi kisi AI chat mein mat daalo.\n\nFAQ\n\nKya Claude se calendar banana sach mein free hai?\nHaan, Claude ke help page ke hisaab se file creation Free plan mein bhi milta hai. Par Free plan mein use ki limit hoti hai. Limit khatam ho jaaye to kuch ghante baad dobara chalega, isliye ek hi chat mein sudhaar karwao.\n\nKya ye phone pe ban jaata hai?\nHaan, Claude ka Android aur iPhone app dono mein file bana sakte ho. Download dabane pe PDF phone ke viewer mein khulegi, wahan se save ya share kar lo.\n\nCalendar print kaise karwayein?\nPDF ko WhatsApp ya email se photocopy dukaan pe bhej do aur A4 pe print bolo. Mahine wale 12 page hain, saal wala 1 page. Mote kagaz pe chhapwaoge to zyada chalega.\n\nLimit aur sach\n\nAI galti kar sakta hai: din, tareekh aur naam hamesha khud check karo. Tyohaar aur chhutti ki tareekh sirf panchang ya official list se lo. Free plan ki usage limit hai. Ye tarika time aur calendar ka kharcha bachata hai, bas itna hi - koi kamai ka vaada nahi."
+}
