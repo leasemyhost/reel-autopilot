@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 40,
-    "media_count": 58,
+    "media_count": 59,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -419,6 +419,15 @@
       "posted_at": "2026-12-11T00:38:11.093880Z",
       "permalink": "https://www.instagram.com/reel/DgydSHCBT2_/",
       "error": "GET https://graph.facebook.com/v22.0/17927798982225395/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-13-morning",
+      "title": "WhatsApp SIM rule badla",
+      "hook": "Warning: WhatsApp ka SIM rule badla, ye 3 kaam abhi karo",
+      "topic": "WhatsApp SIM binding update (DoT letter/order 10 Dec 2026): 31 Dec 2026 tak bane existing accounts ka 1 Jan ko achanak lock nahi; graded non-intrusive rollout - app khud background SIM check, in-app notice/guidance, phir phased restrictions, aakhir mein SIM binding zaroori (ThePrint 11 Dec, Gizbot 11 Dec, 91mobiles 11 Dec, MyMobileIndia 12 Dec); apps WhatsApp, Telegram, Signal, Snapchat, Arattai, ShareChat, Josh, JioChat; 3 kaam: Settings > photo pe number dekho + wahi SIM isi phone mein, recharge chalu, Settings > Chats > Chat backup > Back up; notice app ke andar hi; re-hook: 'SIM verify karo warna band' call + 6 ankon ka code = fraud, code mat do, 1930; sach: transition kitna lamba sarkar ne nahi bataya, 6 ghante web logout fixed nahi (risk-based); part 2 kal subah: 2-step verification. (4 Dec evening reel ka follow-up/correction)",
+      "posted_at": "2026-12-13T03:28:05.932086Z",
+      "permalink": "https://www.instagram.com/reel/Dg36UgggNg4/",
+      "error": "GET https://graph.facebook.com/v22.0/18138974251670676/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
