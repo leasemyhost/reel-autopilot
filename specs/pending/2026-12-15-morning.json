@@ -1,0 +1,377 @@
+{
+  "id": "2026-12-15-morning",
+  "topic": "Gemini app se YouTube video (English lecture/tutorial) ke aasaan Hindi notes minton mein: YouTube > Share > Copy link, Gemini app mein paste + 'is video ke aasaan Hindi mein notes banao'; asli trick: har point ke saath video ka minute maango (timestamps) taaki seedha wahi hissa dekho; pehle vs ab (1 ghanta video + 30 min notes vs minton mein). Sach: Gemini Apps Activity ON zaroori (support.google.com/gemini/answer/16622858), sirf supported public YouTube content, AI galti kar sakta hai - numbers/naam video mein check karo. 'Free' claim nahi kiya (official page plan nahi batata). Part 2 kal: notes se 10 sawaal ka mock test.",
+  "title": "Video ke Hindi notes",
+  "hook": "1 ghante ka video, 2 minute mein notes",
+  "benefit": "Viewer kisi bhi lambe English lecture/tutorial ka link Gemini app mein daal ke minton mein aasaan Hindi notes (har point ke video-minute ke saath) le payega - padhai/naukri ki taiyari mein har video pe ~1 ghanta bachega",
+  "trend": "Evergreen pillar (AI se banao - padhai/naukri). Aaj ke niche trends: WhatsApp SIM binding (Reuters 12 Dec) 13-14 Dec ko cover ho chuka; Gemini agent (9to5Google 14 Dec) India mein abhi nahi",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "tricks",
+  "cover": "Video ke [NOTES] 2 min",
+  "cover_badge": "GEMINI TRICK",
+  "cover_sub": "English video, Hindi notes",
+  "seo_title": "YouTube Video Ke Notes Kaise Banaye Gemini Se - Hindi Mein 2 Minute",
+  "seo_desc": "Lamba English YouTube lecture? Gemini app mein link paste karke aasaan Hindi notes banao, har point ke minute ke saath. Exact prompt, steps, galtiyan aur FAQ Hindi mein.",
+  "sources": [
+    "https://support.google.com/gemini/answer/16622858",
+    "https://www.tomsguide.com/how-to-use-google-gemini-to-summarize-a-youtube-video"
+  ],
+  "lines": [
+    {
+      "hi": "एक घंटे का वीडियो, दो मिनट में नोट्स।",
+      "cap": "1 ghante ka video, 2 min [Notes]",
+      "v": {
+        "type": "icon",
+        "sym": "YT"
+      }
+    },
+    {
+      "hi": "वो भी हिंदी में, चाहे वीडियो अंग्रेज़ी में हो।",
+      "cap": "English video, notes [Hindi] mein"
+    },
+    {
+      "hi": "पढ़ाई हो या नौकरी की तैयारी, लंबे वीडियो में घंटों निकल जाते हैं।",
+      "cap": "Lambe video mein [Ghante] barbaad",
+      "v": {
+        "type": "no",
+        "sym": "clock"
+      }
+    },
+    {
+      "hi": "तुम्हारे फ़ोन का जेमिनी ऐप, ये काम मिनटों में कर देगा।",
+      "cap": "Gemini app: [Minton] mein"
+    },
+    {
+      "hi": "बस तीन चीज़ें चाहिए।",
+      "cap": "Bas [3 cheezein] chahiye"
+    },
+    {
+      "hi": "जेमिनी ऐप, गूगल अकाउंट से लॉगिन, और यूट्यूब वीडियो का लिंक।",
+      "cap": "Gemini, login, video [Link]",
+      "v": {
+        "type": "check",
+        "items": [
+          "Gemini app",
+          "Google login",
+          "YouTube link"
+        ],
+        "upto": 3,
+        "title": "Bas ye chahiye"
+      }
+    },
+    {
+      "hi": "स्टेप एक: यूट्यूब पर वीडियो खोलो, शेयर दबाओ, कॉपी लिंक चुनो।",
+      "cap": "Step 1: Share > [Copy link]"
+    },
+    {
+      "hi": "स्टेप दो: जेमिनी ऐप खोलो, और लिंक चिपकाओ।",
+      "cap": "Step 2: Gemini mein [Paste]"
+    },
+    {
+      "hi": "स्टेप तीन: साथ में लिखो, इस वीडियो के आसान हिंदी में नोट्स बनाओ।",
+      "cap": "Step 3: likho [Hindi notes]"
+    },
+    {
+      "hi": "भेजो दबाओ, और पूरे वीडियो का निचोड़ तैयार।",
+      "cap": "Send dabao, [Notes] ready"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "सिर्फ़ नोट्स मत माँगो, टाइम भी माँगो।",
+      "cap": "Notes ke saath [Time] maango"
+    },
+    {
+      "hi": "लिखो: हर ज़रूरी बात के साथ, वीडियो का मिनट भी बताओ।",
+      "cap": "Likho: har point ka [Minute]",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Har point ke saath video ka minute bhi batao"
+      }
+    },
+    {
+      "hi": "अब जो हिस्सा समझ न आए, सीधे वहीं जाओ, पूरा वीडियो दोबारा नहीं।",
+      "cap": "Seedha [Wahi] jao"
+    },
+    {
+      "hi": "पहले: एक घंटा वीडियो, फिर नोट्स लिखने में आधा घंटा।",
+      "cap": "Pehle: [90 min] lagte",
+      "v": {
+        "type": "no",
+        "sym": "clock"
+      }
+    },
+    {
+      "hi": "अब: नोट्स मिनटों में, बाकी समय याद करने में।",
+      "cap": "Ab: [Minton] mein notes",
+      "v": {
+        "type": "count",
+        "from": 90,
+        "to": 2,
+        "label": "minute"
+      }
+    },
+    {
+      "hi": "सच भी जान लो।",
+      "cap": "Sach bhi [Jaan] lo"
+    },
+    {
+      "hi": "जेमिनी में ऐक्टिविटी चालू रखो, बंद हो तो यूट्यूब वाला काम नहीं चलेगा।",
+      "cap": "Gemini Activity [ON] rakho"
+    },
+    {
+      "hi": "हर वीडियो पर नहीं चलता, पब्लिक वीडियो ही लो।",
+      "cap": "Sirf [Public] video"
+    },
+    {
+      "hi": "और एआई गलती कर सकता है, ज़रूरी नंबर और नाम वीडियो में चेक कर लो।",
+      "cap": "Numbers [Check] karo",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "कल सुबह नौ बजे पार्ट दो: इन्हीं नोट्स से दस सवाल का मॉक टेस्ट।",
+      "cap": "Part 2 kal: [Mock test]",
+      "v": {
+        "type": "icon",
+        "sym": "2"
+      }
+    },
+    {
+      "hi": "तुम किस वीडियो के नोट्स बनाओगे? कमेंट में लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Kaunsa video? [Comment] karo"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        1
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Gemini · YouTube",
+        "title": "Video > Notes",
+        "subtitle": "English video, Hindi notes",
+        "badge": "2 MIN",
+        "stat_label": "Video",
+        "stat_from": 60,
+        "stat_to": 2,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "MIN",
+        "checklist_title": "3 step",
+        "items": [
+          "01  Copy link",
+          "02  Gemini",
+          "03  Hindi notes"
+        ],
+        "check_at": "l1+0.3",
+        "phone": {
+          "title": "VIDEO",
+          "subtitle": "NOTES",
+          "cta": "Link chipkao",
+          "line": "Part 1"
+        }
+      }
+    },
+    {
+      "lines": [
+        2,
+        5
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Bas ye chahiye",
+        "heading": "Taiyari check",
+        "counter_fmt": "{n}/3 ready",
+        "items": [
+          {
+            "name": "Gemini app",
+            "from": "?",
+            "to": "Ready",
+            "flip_at": "l3+0.3"
+          },
+          {
+            "name": "Google login",
+            "from": "?",
+            "to": "Ready",
+            "flip_at": "l3+1.3"
+          },
+          {
+            "name": "YouTube link",
+            "from": "?",
+            "to": "Ready",
+            "flip_at": "l3+2.6"
+          }
+        ],
+        "search": {
+          "text": "1 ghante ka lecture",
+          "at": "l0",
+          "tag": "Time nahi"
+        }
+      }
+    },
+    {
+      "lines": [
+        6,
+        9
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "3 step",
+        "window": "YouTube > Gemini",
+        "prompts": [
+          {
+            "text": "> Share > Copy link",
+            "at": "l0+0.4"
+          },
+          {
+            "text": "> Gemini > Paste",
+            "at": "l1+0.3"
+          },
+          {
+            "text": "> Hindi notes banao",
+            "at": "l2+0.5"
+          }
+        ],
+        "results": [
+          {
+            "text": "Notes ready ✓",
+            "at": "l3+0.4"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Link",
+            "sub": "Copy karo"
+          },
+          {
+            "chip": "✓",
+            "title": "Hindi notes",
+            "sub": "Aasaan bhasha",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        10,
+        13
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Asli trick",
+        "contact": "Gemini",
+        "status": "online",
+        "phone": {
+          "title": "PROMPT",
+          "subtitle": "COPY KARO",
+          "cta": "Send",
+          "line": "Time ke saath"
+        },
+        "messages": [
+          {
+            "text": "[link] Hindi notes banao",
+            "mine": true,
+            "at": "l1"
+          },
+          {
+            "text": "Har point ka minute bhi batao",
+            "mine": true,
+            "at": "l2"
+          },
+          {
+            "text": "04:10 Pehla point...",
+            "at": "l2+2.2"
+          },
+          {
+            "text": "17:45 Doosra point...",
+            "at": "l3"
+          }
+        ],
+        "stamp": "TIME ✓",
+        "stamp_at": "l3+1.5"
+      }
+    },
+    {
+      "lines": [
+        14,
+        15
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "1 ghanta video",
+            "30 min notes"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "Link chipkao",
+            "Notes minton mein"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Baaki time: yaad karo"
+      }
+    },
+    {
+      "lines": [
+        16,
+        19
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Sach",
+        "items": [
+          {
+            "title": "Activity ON",
+            "sub": "Warna nahi chalega",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "Public video",
+            "sub": "Har video nahi",
+            "at": "l2+0.3"
+          },
+          {
+            "title": "Check karo",
+            "sub": "Number, naam",
+            "at": "l3+0.4"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        20,
+        22
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "NOTES",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Kaunsa video?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "1 ghante ka YouTube video? YouTube notes minton mein, Gemini se. English lecture ho to bhi aasaan Hindi mein.\nYouTube video ke notes kaise banaye, Gemini app se, Hindi mein.\n\n3 step:\n1. YouTube pe video kholo > Share > Copy link\n2. Gemini app kholo, link paste karo\n3. Saath mein likho: \"Is video ke aasaan Hindi mein notes banao\"\n\nAsli trick: ye bhi likho \"har zaroori point ke saath video ka minute bhi batao\". Jo hissa samajh na aaye, seedha wahi minute kholo, poora video dobara nahi.\n\nPehle: 1 ghanta video + aadha ghanta notes likhna. Ab: notes minton mein, baaki time yaad karne mein.\n\nSach: Gemini Apps Activity ON honi chahiye, warna YouTube wala kaam nahi chalega. Har video pe nahi chalta, public video lo. AI galti kar sakta hai, zaroori number aur naam video mein check karo.\n\nPart 2 kal subah 9 baje: inhi notes se 10 sawaal ka mock test.\n\nTum kis video ke notes banaoge? Comment mein likho, sabko reply karunga.\n\n#aitools #geminihindi #studytips #youtubenotes #aihindi",
+  "article": "Padhai ho ya naukri ki taiyari, aajkal sabse zyada seekhna YouTube se hota hai. Par dikkat ye hai ki achha lecture aksar ek ghante ka hota hai, aur kai baar English mein. Poora dekho, phir notes likho, to aadha din nikal jaata hai. Is guide mein dekhte hain ki Google ke Gemini app se kisi YouTube video ke aasaan Hindi notes kaise banaye, aur har point ke saath video ka minute bhi kaise lo, taaki jo hissa samajh na aaye seedha wahi dekh sako.\n\n## Ye kya hai aur kiske kaam ka hai\n\nGemini app YouTube ke public videos ke baare mein sawaal ka jawab de sakta hai. Google ke Gemini Help page par likha hai ki tum Gemini se video dhundwa sakte ho aur phir uske baare mein pooch sakte ho, jaise \"Summarize the first video\". Tum video ka link bhi chipka sakte ho aur notes maang sakte ho.\n\nYe un sab ke kaam ka hai jo YouTube se seekhte hain: school-college ke students, competitive exam ki taiyari wale, naukri ke liye nayi skill (Excel, coding, spoken English) seekhne wale, aur wo log jinhe English video samajhne mein mushkil hoti hai.\n\n## Zaroori cheezein\n\n- Gemini app (Android ya iPhone) ya browser mein gemini.google.com\n- Google account se login\n- Gemini Apps Activity ON. Google ke help page ke mutabik Activity off ho to ye YouTube wala feature kaam nahi karta.\n- Jis video ke notes chahiye, uska link\n\n## Step-by-step\n\n**Step 1 - Link copy karo.** YouTube app mein video kholo, video ke neeche Share dabao, phir Copy link.\n\n**Step 2 - Gemini kholo.** Gemini app kholo (ya gemini.google.com). Neeche chat box mein link paste karo.\n\n**Step 3 - Prompt likho.** Link ke saath ek line likho (neeche ready prompt hai) aur Send dabao.\n\n**Step 4 - Notes padho aur save karo.** Jawab aane ke baad usko copy karke apne notes app ya Google Docs mein rakh lo.\n\n## Copy karne layak prompt\n\nSimple notes ke liye:\n\n\"Is video ke aasaan Hindi mein notes banao. Chhote points mein likho, mushkil English shabdon ka matlab bracket mein do.\"\n\nAsli trick, time ke saath:\n\n\"Is video ke aasaan Hindi mein notes banao. Har zaroori point ke saath video ka minute bhi batao (jaise 04:10). Aakhir mein 5 line ka saar do.\"\n\nTimestamp wale notes ka fayda ye hai ki jo point samajh na aaye, tum video mein seedha us minute par jaa sakte ho. Poora video dobara dekhne ki zarurat nahi.\n\n## Pehle vs ab\n\nPehle: ek ghante ka lecture dekho, phir aadha ghanta notes likho. Ab: link chipkao, notes kuch hi der mein, aur bacha hua time revision aur practice mein lagao. Dhyan rahe, notes video ki jagah nahi lete. Unhe ek naksha samjho jo batata hai ki kya zaroori hai aur kahan hai.\n\n## 3 aam galtiyan\n\n1. **Activity off rakhna.** Gemini Apps Activity band hai to YouTube wala kaam nahi chalega. Gemini app mein profile photo par jaa kar Activity check karo.\n2. **Private ya unsupported video daalna.** Gemini sirf supported public YouTube content ke baare mein bata sakta hai. Har video par ye nahi chalta. Na chale to doosra video try karo.\n3. **AI ke notes par aankh band karke bharosa.** AI galti kar sakta hai. Exam ya kaam ke liye zaroori number, formula, naam aur date video mein ek baar check kar lo. Timestamp isi kaam aate hain.\n\n## FAQ\n\n**Kya Gemini English video ke notes Hindi mein de sakta hai?**\nHaan, tum prompt mein saaf likho \"aasaan Hindi mein notes banao\". Notes ki bhasha tum chun sakte ho.\n\n**Gemini YouTube video ka summary kyun nahi de raha?**\nSabse pehle check karo ki Gemini Apps Activity ON hai aur tum login ho. Video public hona chahiye. Phir bhi na chale to wo video supported nahi ho sakta, doosra try karo.\n\n**Kya ye Gemini Live mein bhi chalta hai?**\nNahi. Google ke help page ke hisaab se ye feature Live chat aur Google Messages wale Gemini mein available nahi hai. Normal Gemini chat use karo.\n\n## Limit aur sach\n\nYe tarika time bachata hai, par samajhne ka kaam tumhe hi karna hai. Har video par nahi chalta, aur AI se galti ho sakti hai, isliye zaroori facts video mein check karo. Feature aur menu ke naam app version ke hisaab se thode badal sakte hain. Part 2 mein hum inhi notes se 10 sawaal ka mock test banayenge, taaki padha hua yaad bhi rahe."
+}

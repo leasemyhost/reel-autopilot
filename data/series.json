@@ -1,4 +1,12 @@
 {
   "note": "open series - agla part kab aur kya. Script run pehle yahan dekhe; jo due hai wahi banaye.",
-  "open": []
+  "open": [
+    {
+      "from": "2026-12-15-morning",
+      "part": 2,
+      "due": "2026-12-16-morning",
+      "promise": "Inhi YouTube video ke Gemini notes se 10 sawaal ka mock test (kal subah 9 baje)",
+      "note": "Reel mein bola: 'kal subah nau baje part do: inhi notes se dus sawaal ka mock test'"
+    }
+  ]
 }
