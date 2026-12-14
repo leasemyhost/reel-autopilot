@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 41,
-    "media_count": 63,
+    "media_count": 64,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -455,6 +455,15 @@
       "posted_at": "2026-12-13T04:55:43.216854Z",
       "permalink": "https://www.instagram.com/reel/Dg4EXDfhADR/",
       "error": "GET https://graph.facebook.com/v22.0/17995605980865068/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-14-evening",
+      "title": "Aadhaar biometric lock",
+      "hook": "Stop! Tumhara Aadhaar angootha clone ho sakta hai",
+      "topic": "Series Part 2 (13 Dec evening Aadhaar email reel ka follow-up): Aadhaar biometric lock - khatra: AePS (bank mitra machine) pe Aadhaar no + angootha se paise, Karnataka CID/Bengaluru police case: kaagazon se nishaan copy, OTP nahi aata (Deccan Herald); lock ON = fingerprint/iris/face auth fail, error 330 (UIDAI FAQ); steps: Aadhaar App login > Security > Biometric Lock > ON + confirm (Geekman 12 Dec 2026, BS 28 Jan 2026 one-click lock), ya myAadhaar website; registered mobile zaroori (UIDAI); re-hook: KYC/ration/SIM ke liye pehle unlock, kaam, phir turant lock; sach: OTP thagi nahi rokta, OTP mat do, paise kate to bank + 1930; unlock duration ka number reel mein nahi (verified nahi).",
+      "posted_at": "2026-12-14T13:28:07.275522Z",
+      "permalink": "https://www.instagram.com/reel/Dg7jxhXh0-v/",
+      "error": "GET https://graph.facebook.com/v22.0/18106916699650245/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     },
     {
       "id": "2026-12-14-morning",
