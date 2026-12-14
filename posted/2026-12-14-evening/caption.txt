@@ -1,0 +1,21 @@
+Tumhara Aadhaar wala angootha clone ho sakta hai. Aadhaar biometric lock free mein lagao, Aadhaar App se, 2 minute mein.
+Aadhaar biometric lock kaise kare, Hindi mein.
+
+Khatra: AePS (bank mitra ki machine) pe Aadhaar number + angootha se paise nikalte hain. Karnataka police ne aise case pakde jahan thagon ne kaagazon se angoothe ke nishaan copy kiye. Aise paise nikle to OTP bhi nahi aata.
+
+Lock ON ho to fingerprint, iris aur face se Aadhaar authentication nahi hota (UIDAI).
+
+Kaise lagao:
+1. UIDAI wala Aadhaar App kholo, login karo.
+2. Security > Biometric Lock.
+3. ON karo, confirm. (App nahi hai to myAadhaar website pe bhi option hai.)
+
+Asli baat: bank KYC, ration ya SIM ke liye angootha lagana ho to pehle app se unlock, kaam karo, phir turant dobara lock.
+
+Dhyan rakho: Aadhaar se mobile number juda hona chahiye.
+Sach: ye taala OTP wali thagi nahi rokta. OTP kisi ko mat do. Paise kate to turant bank aur 1930 pe call.
+
+Mummy-papa ke Aadhaar pe bhi aaj hi lock lagwa do.
+Tumne lock lagaya? Comment mein Haan ya Na likho, sabko reply karunga.
+
+#aadhaar #aadhaarbiometriclock #uidai #cybersafety #techhindi

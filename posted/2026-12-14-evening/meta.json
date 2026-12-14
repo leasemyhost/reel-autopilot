@@ -1,0 +1,19 @@
+{
+  "title": "Aadhaar biometric lock",
+  "topic": "Series Part 2 (13 Dec evening Aadhaar email reel ka follow-up): Aadhaar biometric lock - khatra: AePS (bank mitra machine) pe Aadhaar no + angootha se paise, Karnataka CID/Bengaluru police case: kaagazon se nishaan copy, OTP nahi aata (Deccan Herald); lock ON = fingerprint/iris/face auth fail, error 330 (UIDAI FAQ); steps: Aadhaar App login > Security > Biometric Lock > ON + confirm (Geekman 12 Dec 2026, BS 28 Jan 2026 one-click lock), ya myAadhaar website; registered mobile zaroori (UIDAI); re-hook: KYC/ration/SIM ke liye pehle unlock, kaam, phir turant lock; sach: OTP thagi nahi rokta, OTP mat do, paise kate to bank + 1930; unlock duration ka number reel mein nahi (verified nahi).",
+  "hook": "Stop! Tumhara Aadhaar angootha clone ho sakta hai",
+  "slot": "evening",
+  "sources": [
+    "https://www.uidai.gov.in/925-faqs/aadhaar-online-services/biometric-lock-unlock/11684-what-happens-when-biometric-is-locked.html",
+    "https://www.uidai.gov.in/925-faqs/aadhaar-online-services/biometric-lock-unlock/11686-who-and-when-to-lock-biometrics.html",
+    "https://uidai.gov.in/en/925-faqs/aadhaar-online-services/biometric-lock-unlock/11685-how-to-unlock-locked-biometrics.html",
+    "https://www.business-standard.com/industry/news/technology-uidai-launches-updated-aadhaar-app-126012801509_1.html",
+    "https://www.geekman.in/aadhaar-app-hidden-features/",
+    "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Flock-aadhaar-biometrics-to-prevent-fraud-experts-2798402",
+    "https://deccanherald.com/india/telecom-ministry-drops-plan-mandating-whatsapp-other-apps-to-link-sim-card-4249801"
+  ],
+  "id": "2026-12-14-evening",
+  "duration": 87.7,
+  "built_at": "2026-12-14T10:01:55.641855Z",
+  "status": "ready"
+}
