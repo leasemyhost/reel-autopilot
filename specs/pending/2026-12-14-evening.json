@@ -1,0 +1,346 @@
+{
+  "id": "2026-12-14-evening",
+  "topic": "Series Part 2 (13 Dec evening Aadhaar email reel ka follow-up): Aadhaar biometric lock - khatra: AePS (bank mitra machine) pe Aadhaar no + angootha se paise, Karnataka CID/Bengaluru police case: kaagazon se nishaan copy, OTP nahi aata (Deccan Herald); lock ON = fingerprint/iris/face auth fail, error 330 (UIDAI FAQ); steps: Aadhaar App login > Security > Biometric Lock > ON + confirm (Geekman 12 Dec 2026, BS 28 Jan 2026 one-click lock), ya myAadhaar website; registered mobile zaroori (UIDAI); re-hook: KYC/ration/SIM ke liye pehle unlock, kaam, phir turant lock; sach: OTP thagi nahi rokta, OTP mat do, paise kate to bank + 1930; unlock duration ka number reel mein nahi (verified nahi).",
+  "title": "Aadhaar biometric lock",
+  "hook": "Stop! Tumhara Aadhaar angootha clone ho sakta hai",
+  "benefit": "Viewer 2 minute mein Aadhaar App se free biometric lock laga payega taaki uske angoothe ke nishaan se AePS pe bina OTP paise na nikal sakein, aur jaanega ki KYC/ration ke waqt unlock karke phir lock kaise kare",
+  "trend": "Aadhaar series part 2 (13 Dec evening promise); Aadhaar App features + 31 Dec free email deadline - Geekman 12 Dec 2026; WhatsApp SIM rule badlav (DoT, Deccan Herald 10 Dec 2026) se phone/ID security abhi charcha mein",
+  "handle": "Jayant Ke Guides",
+  "slot": "evening",
+  "pillar": "tech_news",
+  "cover": "Angootha [CLONE]",
+  "cover_badge": "AADHAAR LOCK",
+  "cover_sub": "2 minute mein taala lagao",
+  "seo_title": "Aadhaar Biometric Lock Kaise Kare - Aadhaar App Se Free, 2 Minute Mein",
+  "seo_desc": "Aadhaar biometric lock kaise lagaye aur KYC ke waqt unlock kaise kare, Aadhaar App se free. AePS fingerprint fraud se bachav, steps aur aam galtiyan Hindi mein.",
+  "sources": [
+    "https://www.uidai.gov.in/925-faqs/aadhaar-online-services/biometric-lock-unlock/11684-what-happens-when-biometric-is-locked.html",
+    "https://www.uidai.gov.in/925-faqs/aadhaar-online-services/biometric-lock-unlock/11686-who-and-when-to-lock-biometrics.html",
+    "https://uidai.gov.in/en/925-faqs/aadhaar-online-services/biometric-lock-unlock/11685-how-to-unlock-locked-biometrics.html",
+    "https://www.business-standard.com/industry/news/technology-uidai-launches-updated-aadhaar-app-126012801509_1.html",
+    "https://www.geekman.in/aadhaar-app-hidden-features/",
+    "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Flock-aadhaar-biometrics-to-prevent-fraud-experts-2798402", "https://deccanherald.com/india/telecom-ministry-drops-plan-mandating-whatsapp-other-apps-to-link-sim-card-4249801"
+  ],
+  "lines": [
+    {
+      "hi": "रुको! तुम्हारा आधार वाला अँगूठा, क्लोन हो सकता है।",
+      "cap": "Aadhaar angootha [Clone] ho sakta"
+    },
+    {
+      "hi": "और बिना ओटीपी के, खाते से पैसे निकल सकते हैं।",
+      "cap": "Bina OTP [Paise] nikal sakte"
+    },
+    {
+      "hi": "इसे रोकने का ताला, आधार ऐप में फ़्री है।",
+      "cap": "Taala Aadhaar app mein [Free]"
+    },
+    {
+      "hi": "पहले समझो, ये होता कैसे है।",
+      "cap": "Pehle samjho [Kaise]"
+    },
+    {
+      "hi": "बैंक मित्र की मशीन पर, आधार नंबर और अँगूठे से पैसे निकलते हैं।",
+      "cap": "Aadhaar + angootha = [Paise]"
+    },
+    {
+      "hi": "इसे ए ई पी एस कहते हैं।",
+      "cap": "Isko kehte [AePS]"
+    },
+    {
+      "hi": "कर्नाटक पुलिस ने ऐसे केस पकड़े, जहाँ ठगों ने कागज़ों से अँगूठे के निशान कॉपी किए।",
+      "cap": "Kaagaz se nishaan [Copy]"
+    },
+    {
+      "hi": "ऐसे पैसे निकलें, तो ओटीपी भी नहीं आता।",
+      "cap": "OTP bhi [Nahi] aata"
+    },
+    {
+      "hi": "इसका इलाज है: बायोमेट्रिक लॉक।",
+      "cap": "Ilaaj: [Biometric] lock"
+    },
+    {
+      "hi": "लॉक चालू हो, तो अँगूठा, आँख या चेहरे से आधार वेरिफ़िकेशन होगा ही नहीं।",
+      "cap": "Angootha, aankh, chehra [Band]"
+    },
+    {
+      "hi": "ऐसे लगाओ, बस दो मिनट।",
+      "cap": "Aise lagao, [2] minute"
+    },
+    {
+      "hi": "स्टेप एक: यूआईडीएआई वाला आधार ऐप खोलो, और लॉगिन करो।",
+      "cap": "Step 1: Aadhaar app [Login]"
+    },
+    {
+      "hi": "स्टेप दो: सिक्योरिटी में जाकर, बायोमेट्रिक लॉक दबाओ।",
+      "cap": "Step 2: Security > [Lock]"
+    },
+    {
+      "hi": "स्टेप तीन: इसे ऑन करो, और कन्फ़र्म करो।",
+      "cap": "Step 3: [On] karo"
+    },
+    {
+      "hi": "ऐप नहीं है, तो माय आधार वेबसाइट पर भी ये ऑप्शन है।",
+      "cap": "Ya [myAadhaar] website"
+    },
+    {
+      "hi": "पर असली बात अब आती है।",
+      "cap": "Asli [Baat] ab"
+    },
+    {
+      "hi": "बैंक के-वाई-सी, राशन या सिम के लिए अँगूठा लगाना हो, तो?",
+      "cap": "KYC, ration, SIM? [Angootha]"
+    },
+    {
+      "hi": "पहले ऐप से अनलॉक करो, काम करो।",
+      "cap": "Pehle [Unlock] phir kaam"
+    },
+    {
+      "hi": "और काम होते ही, दोबारा लॉक कर दो।",
+      "cap": "Phir turant [Lock]"
+    },
+    {
+      "hi": "लॉक भूल गए, तो ताला खुला ही रह सकता है।",
+      "cap": "Bhoole? Taala [Khula]"
+    },
+    {
+      "hi": "ध्यान रखो: आधार से मोबाइल नंबर जुड़ा होना चाहिए।",
+      "cap": "Mobile [Linked] zaroori"
+    },
+    {
+      "hi": "सच भी जान लो: ये ताला, ओटीपी वाली ठगी नहीं रोकता।",
+      "cap": "OTP thagi [Nahi] rukti"
+    },
+    {
+      "hi": "इसलिए ओटीपी किसी को मत देना।",
+      "cap": "OTP kisi ko [Mat] do"
+    },
+    {
+      "hi": "पैसे कट जाएँ, तो तुरंत बैंक और एक नौ तीन शून्य पर कॉल करो।",
+      "cap": "Paise kate? [1930] call"
+    },
+    {
+      "hi": "मम्मी-पापा के आधार पर भी, आज ही ताला लगवा देना।",
+      "cap": "Mummy-papa ka [Aadhaar] bhi"
+    },
+    {
+      "hi": "तुमने लॉक लगाया? कमेंट में हाँ या ना लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Lock lagaya? [Comment]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Aadhaar App · Security",
+        "title": "Biometric LOCK",
+        "subtitle": "UIDAI, Aadhaar App",
+        "badge": "FREE",
+        "stat_label": "OTP alert",
+        "stat_from": 0,
+        "stat_to": 0,
+        "stat_style": "count",
+        "stat_at": "l1",
+        "stat_chip": "NAHI AATA",
+        "checklist_title": "Taala lagao",
+        "items": [
+          "01  App login",
+          "02  Security",
+          "03  Lock ON"
+        ],
+        "check_at": "l2+0.3",
+        "phone": {
+          "title": "AADHAAR",
+          "subtitle": "LOCK",
+          "cta": "2 minute",
+          "line": "Angootha safe"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        7
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Kaise hota hai",
+        "contact": "Bank mitra machine",
+        "status": "AePS",
+        "phone": {
+          "title": "AePS",
+          "subtitle": "ANGOOTHA",
+          "cta": "Bina OTP",
+          "line": "Paise nikle"
+        },
+        "messages": [
+          {
+            "text": "Aadhaar no. + angootha",
+            "mine": false,
+            "at": "l1+0.3"
+          },
+          {
+            "text": "Nishaan kaagaz se copy",
+            "mine": false,
+            "at": "l3+0.3"
+          },
+          {
+            "text": "Mujhe OTP nahi aaya?",
+            "mine": true,
+            "at": "l4+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        8,
+        9
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Fingerprint",
+            "sub": "Band"
+          },
+          {
+            "title": "Iris (aankh)",
+            "sub": "Band"
+          },
+          {
+            "title": "Face",
+            "sub": "Band"
+          }
+        ],
+        "cross_at": [
+          "l1+0.3",
+          "l1+1.0",
+          "l1+1.7"
+        ],
+        "final": {
+          "title": "Lock ON",
+          "sub": "Biometric auth band",
+          "bar_label": "UIDAI",
+          "at": "l1+2.4"
+        }
+      }
+    },
+    {
+      "lines": [
+        10,
+        14
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Aadhaar App",
+        "items": [
+          {
+            "title": "App kholo + login",
+            "sub": "UIDAI wala app",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "Security > Lock",
+            "sub": "Biometric Lock",
+            "at": "l2+0.3"
+          },
+          {
+            "title": "ON + confirm",
+            "sub": "Ya myAadhaar site",
+            "at": "l3+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        15,
+        19
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Kaam ke waqt",
+          "lines": [
+            "Bank KYC",
+            "Ration",
+            "SIM"
+          ]
+        },
+        "right": {
+          "title": "Kaise karo",
+          "lines": [
+            "Unlock",
+            "Kaam karo",
+            "Phir LOCK"
+          ]
+        },
+        "right_at": "l2+0.3",
+        "verdict": "Lock bhoolna mat"
+      }
+    },
+    {
+      "lines": [
+        20,
+        23
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Sach",
+        "window": "Dhyan rakho",
+        "prompts": [
+          {
+            "text": "> Mobile Aadhaar se juda",
+            "at": "l0+0.4"
+          },
+          {
+            "text": "> OTP kisi ko nahi",
+            "at": "l2+0.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "Paise kate? Bank + 1930",
+            "at": "l3+0.4"
+          }
+        ],
+        "cards": [
+          {
+            "title": "OTP thagi",
+            "sub": "Lock nahi rokta"
+          },
+          {
+            "chip": "✓",
+            "title": "Helpline",
+            "sub": "1930",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        24,
+        26
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "LOCK",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Lock lagaya? Haan/Na",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Tumhara Aadhaar wala angootha clone ho sakta hai. Aadhaar biometric lock free mein lagao, Aadhaar App se, 2 minute mein.\nAadhaar biometric lock kaise kare, Hindi mein.\n\nKhatra: AePS (bank mitra ki machine) pe Aadhaar number + angootha se paise nikalte hain. Karnataka police ne aise case pakde jahan thagon ne kaagazon se angoothe ke nishaan copy kiye. Aise paise nikle to OTP bhi nahi aata.\n\nLock ON ho to fingerprint, iris aur face se Aadhaar authentication nahi hota (UIDAI).\n\nKaise lagao:\n1. UIDAI wala Aadhaar App kholo, login karo.\n2. Security > Biometric Lock.\n3. ON karo, confirm. (App nahi hai to myAadhaar website pe bhi option hai.)\n\nAsli baat: bank KYC, ration ya SIM ke liye angootha lagana ho to pehle app se unlock, kaam karo, phir turant dobara lock.\n\nDhyan rakho: Aadhaar se mobile number juda hona chahiye.\nSach: ye taala OTP wali thagi nahi rokta. OTP kisi ko mat do. Paise kate to turant bank aur 1930 pe call.\n\nMummy-papa ke Aadhaar pe bhi aaj hi lock lagwa do.\nTumne lock lagaya? Comment mein Haan ya Na likho, sabko reply karunga.\n\n#aadhaar #aadhaarbiometriclock #uidai #cybersafety #techhindi",
+  "article": "Aadhaar biometric lock ek free suraksha setting hai jo UIDAI deta hai. Iske chalu hone par tumhare fingerprint, iris (aankh) ya chehre se koi bhi Aadhaar authentication nahi ho sakta. UIDAI ke FAQ ke mutabik lock ke dauraan aisi koshish error code 330 ke saath fail ho jaati hai. Ye guide har us insaan ke kaam ki hai jiske paas Aadhaar hai, khaaskar ghar ke bade log jinka bank khata Aadhaar se juda hai.\n\n## Ye zaroori kyun hai?\n\nGaon aur kasbon mein bank mitra (business correspondent) ki machine pe sirf Aadhaar number, bank ka naam aur angootha lagakar paise nikal jaate hain. Is system ko AePS (Aadhaar Enabled Payment System) kehte hain. Karnataka CID aur Bengaluru police ne aise maamle pakde the jahan thagon ne property jaise sarkari kaagazon se angoothe ke nishaan copy karke silicone ki chhaap banayi aur AePS se paise nikaale (Deccan Herald). Is tarah ke len-den mein OTP nahi aata, isliye log der se samajh paate hain. Biometric lock chalu ho to aisi biometric authentication hi fail ho jaati hai.\n\n## Kya-kya chahiye\n\n1. Aadhaar se juda (registered) mobile number. UIDAI ke hisaab se lock/unlock ke liye ye zaroori hai.\n2. UIDAI ka official Aadhaar App (developer: Unique Identification Authority of India), ya phir myAadhaar website.\n3. Do minute ka samay.\n\n## Step-by-step tarika (Aadhaar App)\n\n1. Play Store ya App Store se Aadhaar App update karo aur login karo.\n2. Security wale hisse mein jao.\n3. Biometric Lock ka option dabao.\n4. Lock ON karo aur confirm karo.\n\nApp ke version ke hisaab se menu ke naam thode alag ho sakte hain. App nahi chalana aata to myAadhaar website pe login karke bhi Lock/Unlock Biometrics ka option milta hai. Mobile number Aadhaar se juda nahi hai to nazdeeki Aadhaar centre jaana hoga.\n\n## Asli baat: unlock karo, kaam karo, phir lock\n\nLock ke baad bhi kai kaam mein angootha ya chehra chahiye hota hai, jaise bank KYC, ration, nayi SIM ya Aadhaar App mein face scan wali update. Aise mein pehle app se biometric unlock karo, kaam poora karo, aur turant wapas lock kar do. Sabse badi galti yahi hai ki log unlock karke dobara lock karna bhool jaate hain.\n\n## Ghar ke badon ke liye checklist (copy karke bhej do)\n\n\"Aadhaar App kholo, login karo, Security mein jao, Biometric Lock ON karo. Bank ya ration mein angootha lagana ho to pehle unlock, kaam ke baad phir lock. OTP kisi ko mat dena.\"\n\n## 3 aam galtiyan\n\n1. Unlock karke lock bhool jaana. Kaam ke baad wahi screen dobara kholo aur lock ON karo.\n2. Ye sochna ki lock se har thagi ruk jaayegi. Ye sirf biometric authentication rokta hai. OTP ya UPI PIN wali thagi alag hai, isliye OTP aur PIN kabhi kisi ko mat do.\n3. Kisi anjaan app ya link se lock lagana. Sirf UIDAI ka Aadhaar App ya myAadhaar website use karo. Koi phone pe \"lock lagwa dunga\" bolke OTP maange to wo thag hai.\n\n## FAQ\n\n**Aadhaar biometric lock free hai kya?**\nHaan, Aadhaar App aur myAadhaar website pe lock aur unlock karne ka koi charge nahi hai.\n\n**Lock ke baad bank ya ration mein angootha kaam karega?**\nNahi. Lock ON rehne tak fingerprint, iris aur face se authentication fail hogi. Pehle unlock karo, phir lagao.\n\n**Paise kat gaye to kya karein?**\nTurant apne bank ko call karke khata freeze karwao aur cyber crime helpline 1930 pe ya cybercrime.gov.in pe shikayat karo. Aadhaar se judi madad ke liye UIDAI helpline 1947 hai.\n\n## Limit aur sach\n\nBiometric lock sirf biometric (angootha, aankh, chehra) authentication rokta hai, OTP wali ya call wali thagi nahi. Unlock kitni der khula rehta hai, ye app ke version pe nirbhar ho sakta hai, isliye kaam ke baad khud lock check karo. Ye jaankari UIDAI ke official FAQ aur khabron pe aadhaarit hai. Koi shak ho to sirf uidai.gov.in ya 1947 pe bharosa karo."
+}

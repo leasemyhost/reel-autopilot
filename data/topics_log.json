@@ -367,5 +367,12 @@
     "topic": "Series Part 2 (13 Dec noon project report reel ka follow-up): free Gemini se apni project report se viva ke 10 sambhavit sawaal + 2 line jawab - kal wali chat kholo ya + se report PDF upload (free users: PDF/DOCX upload web+Android+iOS, ~50 page, upload ki usage limit - 9to5Google 25 Feb 2025); prompt (10 sawaal, 2 line jawab report se hi, aasaan se mushkil), copy mein likho; asli trick (re-hook): Gemini Live (free Android+iOS - TechRadar 20 May 2025; app mein input box ke right Live icon) mein bolkar mock viva - 'tum mere teacher ho, ek-ek sawaal poocho, jawab ke baad batao kya chhoota'; roz 5 min x 3 din; sach: teacher doosre sawaal bhi poochenge, ratna nahi samjho, AI jawab galat ho sakta - kitaab se milao, free upload limit; koi pass/number guarantee nahi. Sources: 9to5Google 20/25 Feb 2025 (free doc upload), TechRadar 20 May 2025 (Gemini Live free).",
     "hook": "Tumhara viva: 10 sawaal pehle hi, free AI se",
     "pillar": "ai_banao"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "evening",
+    "topic": "Series Part 2 (13 Dec evening Aadhaar email reel ka follow-up): Aadhaar biometric lock - khatra: AePS (bank mitra machine) pe Aadhaar no + angootha se paise, Karnataka CID/Bengaluru police case: kaagazon se nishaan copy, OTP nahi aata (Deccan Herald); lock ON = fingerprint/iris/face auth fail, error 330 (UIDAI FAQ); steps: Aadhaar App login > Security > Biometric Lock > ON + confirm (Geekman 12 Dec 2026, BS 28 Jan 2026 one-click lock), ya myAadhaar website; registered mobile zaroori (UIDAI); re-hook: KYC/ration/SIM ke liye pehle unlock, kaam, phir turant lock; sach: OTP thagi nahi rokta, OTP mat do, paise kate to bank + 1930; unlock duration ka number reel mein nahi (verified nahi).",
+    "hook": "Stop! Tumhara Aadhaar angootha clone ho sakta hai",
+    "pillar": "tech_news"
   }
 ]
