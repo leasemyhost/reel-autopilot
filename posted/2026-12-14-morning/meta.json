@@ -1,0 +1,15 @@
+{
+  "title": "WhatsApp ka doosra taala",
+  "topic": "Series Part 2 (13 Dec morning SIM rule reel ka follow-up): WhatsApp two-step verification - Settings > Account > Two-step verification > Turn on/Enable, 6 ank ka PIN do baar, optional email (PIN bhoolne pe reset link), Save/Done; PIN SMS wale 6-digit registration code se alag; hafte mein ek baar PIN reminder; email nahi to PIN reset ke liye intezaar (din ka number reel mein nahi); galti: birthday/123456 PIN, PIN kisi ko batana; sach: fraud se poori chhutti nahi, code+PIN kisi ko nahi, 1930. Sources: WhatsApp Help Center (About two-step verification; About registration and two-step verification), Malwarebytes Sep 2025.",
+  "hook": "Stop! WhatsApp pe 6 ank ka taala abhi lagao",
+  "slot": "morning",
+  "sources": [
+    "https://whatsapp.com/faq/general/26000021?l=en",
+    "https://faq.whatsapp.com/506595211487528/?locale=en_US",
+    "https://www.malwarebytes.com/?p=306053"
+  ],
+  "id": "2026-12-14-morning",
+  "duration": 88.8,
+  "built_at": "2026-12-14T02:40:15.657328Z",
+  "status": "ready"
+}

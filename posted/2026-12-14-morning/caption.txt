@@ -1,0 +1,21 @@
+WhatsApp hack se bachna hai? 1 minute mein two-step verification ka 6 ank wala PIN lagao, bilkul free.
+WhatsApp two step verification kaise on kare, Hindi mein. Part 2.
+
+Kyun: scam call pe galti se 6 ankon ka code de diya, to bina PIN account unke phone mein khul sakta hai. Two-step ON ho to unhe tumhara PIN bhi chahiye.
+
+5 step:
+1. WhatsApp > Settings
+2. Account
+3. Two-step verification > Turn on
+4. 6 ank ka PIN likho, phir dobara
+5. Email daalo (PIN bhoole to reset link isi pe aata hai) > Save/Done
+
+Galti mat karna: birthday ya 123456 PIN mat rakho. PIN kisi ko mat batao, call pe bhi nahi. Email nahi daala aur PIN bhool gaye to account ke liye intezaar karna pad sakta hai.
+
+Hafte mein ek baar WhatsApp PIN poochega, ghabrao mat, ye yaad rakhwane ke liye hai.
+
+Sach: ye taala fraud se poori chhutti nahi. Code aur PIN dono kisi ko mat do. Thagi ho to 1930 ya cybercrime.gov.in.
+
+Mummy-papa ke phone pe bhi aaj laga do. Laga liya? Comment mein DONE likho, sabko reply karunga.
+
+#whatsapp #whatsapptips #cybersafety #techhindi #whatsappsecurity
