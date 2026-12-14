@@ -360,5 +360,12 @@
     "topic": "Series Part 2 (13 Dec morning SIM rule reel ka follow-up): WhatsApp two-step verification - Settings > Account > Two-step verification > Turn on/Enable, 6 ank ka PIN do baar, optional email (PIN bhoolne pe reset link), Save/Done; PIN SMS wale 6-digit registration code se alag; hafte mein ek baar PIN reminder; email nahi to PIN reset ke liye intezaar (din ka number reel mein nahi); galti: birthday/123456 PIN, PIN kisi ko batana; sach: fraud se poori chhutti nahi, code+PIN kisi ko nahi, 1930. Sources: WhatsApp Help Center (About two-step verification; About registration and two-step verification), Malwarebytes Sep 2025.",
     "hook": "Stop! WhatsApp pe 6 ank ka taala abhi lagao",
     "pillar": "tricks"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "noon",
+    "topic": "Series Part 2 (13 Dec noon project report reel ka follow-up): free Gemini se apni project report se viva ke 10 sambhavit sawaal + 2 line jawab - kal wali chat kholo ya + se report PDF upload (free users: PDF/DOCX upload web+Android+iOS, ~50 page, upload ki usage limit - 9to5Google 25 Feb 2025); prompt (10 sawaal, 2 line jawab report se hi, aasaan se mushkil), copy mein likho; asli trick (re-hook): Gemini Live (free Android+iOS - TechRadar 20 May 2025; app mein input box ke right Live icon) mein bolkar mock viva - 'tum mere teacher ho, ek-ek sawaal poocho, jawab ke baad batao kya chhoota'; roz 5 min x 3 din; sach: teacher doosre sawaal bhi poochenge, ratna nahi samjho, AI jawab galat ho sakta - kitaab se milao, free upload limit; koi pass/number guarantee nahi. Sources: 9to5Google 20/25 Feb 2025 (free doc upload), TechRadar 20 May 2025 (Gemini Live free).",
+    "hook": "Tumhara viva: 10 sawaal pehle hi, free AI se",
+    "pillar": "ai_banao"
   }
 ]

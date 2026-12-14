@@ -1,0 +1,328 @@
+{
+  "id": "2026-12-14-noon",
+  "topic": "Series Part 2 (13 Dec noon project report reel ka follow-up): free Gemini se apni project report se viva ke 10 sambhavit sawaal + 2 line jawab - kal wali chat kholo ya + se report PDF upload (free users: PDF/DOCX upload web+Android+iOS, ~50 page, upload ki usage limit - 9to5Google 25 Feb 2025); prompt (10 sawaal, 2 line jawab report se hi, aasaan se mushkil), copy mein likho; asli trick (re-hook): Gemini Live (free Android+iOS - TechRadar 20 May 2025; app mein input box ke right Live icon) mein bolkar mock viva - 'tum mere teacher ho, ek-ek sawaal poocho, jawab ke baad batao kya chhoota'; roz 5 min x 3 din; sach: teacher doosre sawaal bhi poochenge, ratna nahi samjho, AI jawab galat ho sakta - kitaab se milao, free upload limit; koi pass/number guarantee nahi",
+  "title": "Viva ke 10 sawaal free Gemini se",
+  "hook": "Tumhara viva: 10 sawaal pehle hi, free AI se",
+  "benefit": "Viewer free Gemini se apni hi project report se viva ke 10 sambhavit sawaal + chhote jawab 15 minute mein nikaal payega aur Gemini Live se bolkar mock viva practice kar payega - viva ke din blank hone ka darr kam, ghanton ki random padhai bachegi",
+  "handle": "Jayant Ke Guides",
+  "slot": "noon",
+  "pillar": "ai_banao",
+  "series": "2026-12-13-noon part 2",
+  "cover": "Viva ke [10] sawaal",
+  "cover_badge": "FREE GEMINI",
+  "cover_sub": "Report se → practice",
+  "seo_title": "Viva Ki Taiyari Kaise Kare Free AI Se - Gemini Se 10 Sawaal Aur Practice",
+  "seo_desc": "Project report se viva ke 10 sambhavit sawaal aur chhote jawab free Gemini se banao, phir Gemini Live mein bolkar mock viva do. Ready prompt aur galtiyan Hindi mein.",
+  "sources": [
+    "https://9to5google.com/2025/02/20/free-gemini-document-upload/",
+    "https://www.techradar.com/computing/artificial-intelligence/gemini-live-is-now-free-for-everyone-on-android-and-ios-and-you-can-finally-share-your-screen-and-camera-on-iphone",
+    "https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini"
+  ],
+  "lines": [
+    {
+      "hi": "वाइवा के दस सवाल, पहले ही जान लो।",
+      "cap": "Viva ke [10] sawaal pehle"
+    },
+    {
+      "hi": "फ़्री जेमिनी, तुम्हारी अपनी रिपोर्ट से ही पूछेगा।",
+      "cap": "Free Gemini, tumhari [Report] se"
+    },
+    {
+      "hi": "रटने की जगह, असली वाइवा जैसी प्रैक्टिस।",
+      "cap": "Ratna nahi, [Practice] karo"
+    },
+    {
+      "hi": "ये कल वाली प्रोजेक्ट रिपोर्ट रील का पार्ट टू है।",
+      "cap": "Kal wali reel ka [Part2]"
+    },
+    {
+      "hi": "पहले, बिना तैयारी: टीचर ने पूछा, और दिमाग़ खाली।",
+      "cap": "Pehle: dimaag [Khali]"
+    },
+    {
+      "hi": "अब बस पंद्रह मिनट की तैयारी, फ़ोन पर।",
+      "cap": "Ab bas [15] minute"
+    },
+    {
+      "hi": "स्टेप एक: जेमिनी ऐप में, कल वाली रिपोर्ट की चैट खोलो।",
+      "cap": "Step 1: Report wali [Chat] kholo"
+    },
+    {
+      "hi": "चैट न मिले, तो प्लस दबाकर रिपोर्ट की पीडीएफ़ डालो।",
+      "cap": "Ya plus se [PDF] daalo"
+    },
+    {
+      "hi": "स्टेप दो: ये प्रॉम्प्ट लिखो।",
+      "cap": "Step 2: Ye [Prompt] likho"
+    },
+    {
+      "hi": "इस रिपोर्ट से, वाइवा के दस संभावित सवाल बनाओ।",
+      "cap": "Viva ke 10 [Sawaal] banao"
+    },
+    {
+      "hi": "हर सवाल का दो लाइन का आसान जवाब, मेरी रिपोर्ट से ही।",
+      "cap": "2 line ka [Jawab] bhi"
+    },
+    {
+      "hi": "और सवाल आसान से मुश्किल, क्रम में लगाओ।",
+      "cap": "Aasaan se [Mushkil] tak"
+    },
+    {
+      "hi": "स्टेप तीन: सवाल और जवाब, अपनी कॉपी में लिख लो।",
+      "cap": "Step 3: [Copy] mein likho"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "उसी ऐप में नीचे लाइव बटन दबाओ, और बोलकर वाइवा दो।",
+      "cap": "[Live] button dabao"
+    },
+    {
+      "hi": "बोलो: तुम मेरे टीचर हो, मेरी रिपोर्ट से एक-एक सवाल पूछो।",
+      "cap": "Tum mere [Teacher] ho"
+    },
+    {
+      "hi": "मेरे जवाब के बाद बताओ क्या छूटा, फिर अगला सवाल।",
+      "cap": "Kya [Chhoota] batao"
+    },
+    {
+      "hi": "रोज़ पाँच मिनट, तीन दिन। बोलकर जवाब देने की आदत बनेगी।",
+      "cap": "Roz [5] minute, 3 din"
+    },
+    {
+      "hi": "सच भी सुनो: टीचर इनके अलावा दूसरे सवाल भी पूछ सकते हैं।",
+      "cap": "Sach: [Doosre] sawaal bhi"
+    },
+    {
+      "hi": "इसलिए हर चैप्टर अपने शब्दों में समझो, रटो मत।",
+      "cap": "Apne [Shabdon] mein samjho"
+    },
+    {
+      "hi": "एआई का जवाब ग़लत भी हो सकता है, किताब से मिलाओ।",
+      "cap": "AI [Galat] bhi ho sakta"
+    },
+    {
+      "hi": "और फ़्री में फ़ाइल अपलोड की रोज़ की लिमिट है।",
+      "cap": "Free mein [Limit] hai"
+    },
+    {
+      "hi": "तुम्हारा वाइवा कब है? कमेंट करो, सबको रिप्लाई करूँगा।",
+      "cap": "Viva kab hai? [Comment] karo"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        3
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Gemini · Viva practice",
+        "title": "Viva ke 10 Sawaal",
+        "subtitle": "Free Gemini se",
+        "badge": "Q&A",
+        "stat_label": "Sawaal",
+        "stat_from": 0,
+        "stat_to": 10,
+        "stat_style": "plain",
+        "stat_at": "l0+0.3",
+        "stat_chip": "FREE",
+        "checklist_title": "Tumhari report se",
+        "items": [
+          "01  Sawaal",
+          "02  Jawab",
+          "03  Practice"
+        ],
+        "check_at": "l2+0.3",
+        "phone": {
+          "title": "VIVA",
+          "subtitle": "PRACTICE",
+          "cta": "Part 2",
+          "line": "Sawaal · Jawab · Live"
+        }
+      }
+    },
+    {
+      "lines": [
+        4,
+        5
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Bina taiyari",
+          "lines": [
+            "Teacher ne poocha",
+            "Dimaag khali"
+          ]
+        },
+        "right": {
+          "title": "Gemini se",
+          "lines": [
+            "10 sawaal pehle",
+            "15 minute"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Apni report se hi"
+      }
+    },
+    {
+      "lines": [
+        6,
+        7
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Report kholo",
+        "items": [
+          {
+            "title": "Kal wali chat",
+            "sub": "Gemini app",
+            "at": "l0+0.4"
+          },
+          {
+            "title": "Ya + dabao",
+            "sub": "Report PDF daalo",
+            "at": "l1+0.4"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        8,
+        12
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Ye prompt likho",
+        "window": "Gemini app",
+        "prompts": [
+          {
+            "text": "> Is report se viva ke 10 sawaal",
+            "at": "l1+0.3"
+          },
+          {
+            "text": "> Har sawaal ka 2 line jawab",
+            "at": "l2+0.3"
+          },
+          {
+            "text": "> Aasaan se mushkil",
+            "at": "l3+0.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "10 sawaal + jawab ✓",
+            "at": "l3+1.6"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Free app",
+            "sub": "Gemini"
+          },
+          {
+            "chip": "✓",
+            "title": "Copy mein",
+            "sub": "Likh lo",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        13,
+        17
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Asli trick",
+        "contact": "Gemini Live",
+        "status": "bol rahe ho",
+        "phone": {
+          "title": "MOCK",
+          "subtitle": "VIVA",
+          "cta": "Live button",
+          "line": "Bolkar practice"
+        },
+        "messages": [
+          {
+            "text": "Tum mere teacher ho, ek-ek sawaal poocho",
+            "mine": true,
+            "at": "l2+0.2"
+          },
+          {
+            "text": "Sawaal 1: aapke project ka uddeshya?",
+            "mine": false,
+            "at": "l2+2.0"
+          },
+          {
+            "text": "Jawab ke baad batao kya chhoota",
+            "mine": true,
+            "at": "l3+0.2"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        18,
+        21
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Sirf ye 10",
+            "sub": "Doosre bhi aayenge"
+          },
+          {
+            "title": "Ratna",
+            "sub": "Samjho"
+          },
+          {
+            "title": "AI jawab",
+            "sub": "Kitaab se milao"
+          }
+        ],
+        "cross_at": [
+          "l0+0.8",
+          "l1+0.6",
+          "l2+0.6"
+        ],
+        "final": {
+          "title": "Free limit hai",
+          "sub": "File upload roz",
+          "bar_label": "Sach",
+          "at": "l3+0.4"
+        }
+      }
+    },
+    {
+      "lines": [
+        22,
+        23
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "VIVA",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Viva kab hai?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Viva ki taiyari free AI se: apni project report se viva ke 10 sambhavit sawaal aur jawab, free Gemini se 15 minute mein.\nViva questions pehle jaano, phir Gemini Live mein bolkar mock viva practice karo.\n\nStep 1: Gemini app mein kal wali report ki chat kholo. Na mile to + dabakar report ki PDF daalo.\n\nStep 2: Ye prompt likho:\n\"Is report se viva ke 10 sambhavit sawaal banao. Har sawaal ka 2 line ka aasaan jawab, meri report se hi. Sawaal aasaan se mushkil kram mein.\"\n\nStep 3: Sawaal aur jawab apni copy mein likh lo.\n\nAsli trick: neeche Live button dabao aur bolo \"Tum mere teacher ho, meri report se ek-ek sawaal poocho, mere jawab ke baad batao kya chhoota.\" Roz 5 minute, 3 din.\n\nSach: teacher inke alawa doosre sawaal bhi poochenge, isliye har chapter apne shabdon mein samjho, rato mat. AI ka jawab galat bhi ho sakta hai, kitaab se milao. Free mein file upload ki roz limit hai.\n\nTumhara viva kab hai? Comment karo, sabko reply karunga.\nRoz ek AI trick jo tumhara time bachaye, follow karo.\n\n#vivaquestions #geminiai #aitoolsforfree #aihindi #studenthacks",
+  "article": "Project report jama ho gayi, ab viva ka darr. Bahut se students ke saath yahi hota hai: report to ban jaati hai, par jab teacher saamne baith ke poochte hain \"aapke project ka uddeshya kya tha?\" ya \"ye aankde kahan se laaye?\", to dimaag khali ho jaata hai. Is guide mein dekhenge ki free Gemini app se apni hi report se viva ke sambhavit sawaal aur chhote jawab kaise nikaalein, aur phir Gemini Live mein bolkar mock viva practice kaise karein.\n\nYe kya hai aur kiske kaam ka hai\n\nGemini Google ka free AI app hai. Free users bhi isme PDF, Word (DOC/DOCX), TXT jaisi files upload karke unke baare mein sawaal pooch sakte hain (9to5Google, Feb 2025). Free app ek baar mein lagbhag 50 page tak ka text samajh sakta hai. Gemini Live is app ka bolne wala mode hai, jo Android aur iPhone dono pe free hai (TechRadar, May 2025). Isme tum AI se baat karte ho jaise phone call pe.\n\nYe guide college, diploma, ITI, B.Ed ya school project wale students ke kaam ki hai, aur office walon ke bhi jinhe apni report present karni hoti hai.\n\nShuru karne se pehle ye cheezein taiyaar rakho\n\n1. Apni project report, PDF ya Word file mein (phone mein ya Google Drive mein).\n2. Gemini app (Play Store ya App Store se), Google account se login.\n3. Ek copy aur pen, sawaal-jawab likhne ke liye.\n4. Shaant jagah, kyunki Live mode mein bolna hai.\n\nAgar tumne pichhli guide ki tarah report Gemini mein hi banayi thi, to wo chat side menu mein mil jaayegi.\n\nStep-by-step tarika\n\nStep 1: Gemini app kholo. Side menu mein report wali purani chat kholo. Chat na mile to neeche + button dabao aur apni report ki PDF ya Word file chuno.\n\nStep 2: Neeche wala prompt likho ya copy-paste karo aur bhejo.\n\nStep 3: Gemini 10 sawaal aur unke chhote jawab dega. Har jawab apni report se milao. Jo samajh na aaye, usi chat mein poochho: \"sawaal 4 ka jawab aur aasaan shabdon mein samjhao\".\n\nStep 4: Saare sawaal-jawab apni copy mein haath se likho. Haath se likhne se yaad bhi rehta hai, aur viva se pehle copy se dohra sakte ho.\n\nStep 5 (asli trick): Gemini app mein text box ke paas Live wala button dabao. Ab bolkar practice karo. Neeche wala Live prompt bolo. Gemini ek sawaal poochega, tum bolkar jawab doge, aur wo batayega ki kya chhoot gaya. Roz 5 minute, kam se kam 3 din karo.\n\nCopy karne layak prompts\n\nPrompt 1 (sawaal-jawab):\n\"Is report se viva ke 10 sambhavit sawaal banao. Har sawaal ka 2 line ka aasaan jawab, sirf meri report se. Sawaal aasaan se mushkil kram mein lagao.\"\n\nPrompt 2 (mushkil sawaal):\n\"Ab 5 aise sawaal batao jo examiner meri report ki kamzori pakadne ke liye pooch sakta hai, aur unka imaandaar jawab kaise doon.\"\n\nLive prompt (bolkar):\n\"Tum mere viva teacher ho. Meri project report se ek-ek sawaal poocho. Mere jawab ke baad batao kya chhoota aur sahi jawab chhota karke batao, phir agla sawaal.\"\n\n3 aam galtiyan\n\n1. Sirf in 10 sawaalon ko ratna. Teacher in ke alawa bhi sawaal poochenge. AI ke sawaal sirf practice ke liye hain, guarantee nahi ki yahi aayenge. Har chapter ka matlab apne shabdon mein samjho.\n\n2. AI ke jawab ko bina jaanche maan lena. AI kabhi-kabhi galat tathya ya galat paribhasha bata deta hai. Har jawab apni report, kitaab ya teacher ke notes se milao.\n\n3. Sirf padhna, bolna nahi. Viva bolne ki pariksha hai. Copy mein padhne se zyada fayda bolkar practice mein hai, isliye Live mode ya kisi dost ke saath zor se jawab do.\n\nFAQ\n\nKya Gemini mein PDF upload free hai?\nHaan, free users bhi PDF aur Word file upload kar sakte hain (9to5Google ke hisaab se Feb 2025 se). Par free plan mein upload ki roz ki seema hai, isliye ek hi chat mein saare sawaal poochho.\n\nKya viva mein yahi sawaal aayenge?\nKoi pakka nahi bata sakta. Ye sirf sambhavit sawaal hain jo tumhari report se bane hain. Inse taiyari ka dhaancha milta hai, par asli taiyari report samajhne se hogi.\n\nGemini Live Hindi mein baat karta hai?\nGemini Live kai bhashaon mein baat karta hai, Hindi bhi. Agar English mein jawab de, to bolo \"Hindi mein poocho\". Viva English mein hai to English mein hi practice karo.\n\nLimit aur sach\n\nGemini galti kar sakta hai, isliye har jawab khud jaancho. Apna roll number, Aadhaar, phone number ya koi personal jaankari chat mein mat daalo. Free plan mein file upload ki roz limit hai. Ye tarika taiyari aasaan karta hai, par number ya pass hone ki koi guarantee nahi deta. Asli mehnat, yaani report ko samajhna aur bolkar samjhana, tumhari hi hai."
+}
