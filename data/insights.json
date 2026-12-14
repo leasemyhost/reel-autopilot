@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 41,
-    "media_count": 61,
+    "media_count": 62,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -455,6 +455,15 @@
       "posted_at": "2026-12-13T04:55:43.216854Z",
       "permalink": "https://www.instagram.com/reel/Dg4EXDfhADR/",
       "error": "GET https://graph.facebook.com/v22.0/17995605980865068/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-14-morning",
+      "title": "WhatsApp ka doosra taala",
+      "hook": "Stop! WhatsApp pe 6 ank ka taala abhi lagao",
+      "topic": "Series Part 2 (13 Dec morning SIM rule reel ka follow-up): WhatsApp two-step verification - Settings > Account > Two-step verification > Turn on/Enable, 6 ank ka PIN do baar, optional email (PIN bhoolne pe reset link), Save/Done; PIN SMS wale 6-digit registration code se alag; hafte mein ek baar PIN reminder; email nahi to PIN reset ke liye intezaar (din ka number reel mein nahi); galti: birthday/123456 PIN, PIN kisi ko batana; sach: fraud se poori chhutti nahi, code+PIN kisi ko nahi, 1930. Sources: WhatsApp Help Center (About two-step verification; About registration and two-step verification), Malwarebytes Sep 2025.",
+      "posted_at": "2026-12-14T03:27:57.483306Z",
+      "permalink": "https://www.instagram.com/reel/Dg6fGBsg2_J/",
+      "error": "GET https://graph.facebook.com/v22.0/18588785785074017/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
