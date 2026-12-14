@@ -1,0 +1,18 @@
+Viva ki taiyari free AI se: apni project report se viva ke 10 sambhavit sawaal aur jawab, free Gemini se 15 minute mein.
+Viva questions pehle jaano, phir Gemini Live mein bolkar mock viva practice karo.
+
+Step 1: Gemini app mein kal wali report ki chat kholo. Na mile to + dabakar report ki PDF daalo.
+
+Step 2: Ye prompt likho:
+"Is report se viva ke 10 sambhavit sawaal banao. Har sawaal ka 2 line ka aasaan jawab, meri report se hi. Sawaal aasaan se mushkil kram mein."
+
+Step 3: Sawaal aur jawab apni copy mein likh lo.
+
+Asli trick: neeche Live button dabao aur bolo "Tum mere teacher ho, meri report se ek-ek sawaal poocho, mere jawab ke baad batao kya chhoota." Roz 5 minute, 3 din.
+
+Sach: teacher inke alawa doosre sawaal bhi poochenge, isliye har chapter apne shabdon mein samjho, rato mat. AI ka jawab galat bhi ho sakta hai, kitaab se milao. Free mein file upload ki roz limit hai.
+
+Tumhara viva kab hai? Comment karo, sabko reply karunga.
+Roz ek AI trick jo tumhara time bachaye, follow karo.
+
+#vivaquestions #geminiai #aitoolsforfree #aihindi #studenthacks

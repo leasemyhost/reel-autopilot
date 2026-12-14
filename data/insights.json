@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 41,
-    "media_count": 62,
+    "media_count": 63,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -464,6 +464,15 @@
       "posted_at": "2026-12-14T03:27:57.483306Z",
       "permalink": "https://www.instagram.com/reel/Dg6fGBsg2_J/",
       "error": "GET https://graph.facebook.com/v22.0/18588785785074017/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-14-noon",
+      "title": "Viva ke 10 sawaal free Gemini se",
+      "hook": "Tumhara viva: 10 sawaal pehle hi, free AI se",
+      "topic": "Series Part 2 (13 Dec noon project report reel ka follow-up): free Gemini se apni project report se viva ke 10 sambhavit sawaal + 2 line jawab - kal wali chat kholo ya + se report PDF upload (free users: PDF/DOCX upload web+Android+iOS, ~50 page, upload ki usage limit - 9to5Google 25 Feb 2025); prompt (10 sawaal, 2 line jawab report se hi, aasaan se mushkil), copy mein likho; asli trick (re-hook): Gemini Live (free Android+iOS - TechRadar 20 May 2025; app mein input box ke right Live icon) mein bolkar mock viva - 'tum mere teacher ho, ek-ek sawaal poocho, jawab ke baad batao kya chhoota'; roz 5 min x 3 din; sach: teacher doosre sawaal bhi poochenge, ratna nahi samjho, AI jawab galat ho sakta - kitaab se milao, free upload limit; koi pass/number guarantee nahi",
+      "posted_at": "2026-12-14T07:34:03.337120Z",
+      "permalink": "https://www.instagram.com/reel/Dg67R0-BWyN/",
+      "error": "GET https://graph.facebook.com/v22.0/18114354136930943/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
