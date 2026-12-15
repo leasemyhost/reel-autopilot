@@ -1,0 +1,22 @@
+UPI fail hua aur paise kat gaye? Bank ne der ki to RBI niyam se tumhe ₹100 roz milte hain.
+UPI payment failed refund kab aata hai, Hindi mein.
+
+Dost ko bheje, paise kate par usko nahi mile: bank ko agle din (T+1) tak paise lautane hain.
+Dukaan pe payment atka: 5 din (T+5) tak.
+Iske baad har din ki deri pe ₹100, bina shikayat, bank ko khud dena hai (RBI circular, 20 Sep 2019).
+
+Paise nahi laute to:
+1. UPI app mein wo payment kholo, Help / Raise dispute dabao.
+2. UTR (12 ank) ka screenshot rakho.
+3. Bank customer care pe yahi number dekar complaint.
+
+Asli hathiyaar: bank 30 din mein jawab na de ya jawab theek na lage to RBI Ombudsman pe free shikayat, cms.rbi.org.in
+
+23 Dec se: dukaan wale payment ki shikayat andar se dukaan ke bank tak jayegi (NPCI). Tumhara tarika aur time limit wahi.
+
+Sach: thagi ya galat number pe bheje paise failed payment nahi hain. Thagi ho to turant 1930. Refund ke naam pe PIN/OTP kisi ko mat do.
+
+Part 2 kal shaam 7 baje: galat number pe gaye paise kaise maange.
+Tumhara kabhi paisa atka? Comment mein HAAN likho, sabko reply karunga.
+
+#upi #upipayment #rbi #digitalpayment #techhindi

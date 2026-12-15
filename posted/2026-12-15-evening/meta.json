@@ -1,0 +1,19 @@
+{
+  "title": "UPI fail, paise kate - RBI ka ₹100 roz niyam",
+  "topic": "UPI failed transaction ka haq (RBI TAT circular RBI/2019-20/67, DPSS.CO.PD No.629, 20 Sep 2019): P2P debit hua par beneficiary ko credit nahi = auto-reversal T+1, P2M (dukaan) = T+5, deri pe ₹100/din compensation, suo moto bina shikayat; steps: UPI app > payment > Help/Raise dispute, UTR (12 ank) screenshot, bank customer care; re-hook: bank 30 din mein jawab na de ya jawab theek na lage to RBI Integrated Ombudsman (cms.rbi.org.in, free); trend: NPCI UPI OC No.241/2026-27 (4 Nov 2026) - 23 Dec 2026 se P2M disputes payee PSP (dukaan ke bank) ko route, customer process + TAT + compensation same (credonomics 20 Nov, oxonfintech 8 Dec, fastfee 13 Dec); sach: thagi/galat number pe bheja = failed txn nahi, 1930, PIN/OTP mat do; dispute refund guarantee nahi. Part 2 kal shaam: galat UPI ID/number pe gaye paise kaise maange.",
+  "hook": "UPI fail, paise kate? Late hua to ₹100 roz",
+  "slot": "evening",
+  "sources": [
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=11693",
+    "https://www.credonomics.in/research/watch/npci-upi-p2m-dispute-routing-december-2026",
+    "https://oxonfintech.com/news/upi-dispute-rules-december-2026",
+    "https://fastfee.in/financial-news/new-upi-dispute-rules-from-23-december-where-failed-payment-complaints-will-go-aa60a6"
+  ],
+  "id": "2026-12-15-evening",
+  "duration": 80.8,
+  "built_at": "2026-12-15T11:03:35.597620Z",
+  "status": "posted",
+  "media_id": "18657766357046743",
+  "permalink": "https://www.instagram.com/reel/Dg94Lr9TGo5/",
+  "posted_at": "2026-12-15T11:04:50.202455Z"
+}
