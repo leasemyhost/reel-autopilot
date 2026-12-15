@@ -1,0 +1,361 @@
+{
+  "id": "2026-12-15-noon",
+  "topic": "Google Photos 2026 Recap (Google blog 7 Dec 2026: Android+iOS, rollout globally 'over the next few days'; Memories carousel ya Collections tab): share se pehle check - Edit (Share/Save ke paas) se photo hatao/badlo, insaan chhupao, gaana badlo, Update; Share > WhatsApp status/Insta; re-hook: Recap nahi dikha - 3 wajah: backup band (phone-only photo nahi ginti), galat Google account, Face Groups off (TechRepublic, Google checklist) + rollout dheere; sach: Gemini captions/stories sirf select countries (India pakka nahi), doston ki photo public se pehle poochho. 'Free' claim nahi kiya. Stat: saal ke moments, selfie count, sabse zyada kiski photo (9to5Google).",
+  "title": "Google Photos 2026 Recap",
+  "hook": "Stop! 2026 Recap share karne se pehle ye dekho",
+  "benefit": "Viewer apna Google Photos 2026 Recap dhoond ke, galat/private photo hata ke, status/Insta pe share kar payega; aur Recap na dikhe to 3 settings (backup, account, Face Groups) theek kar payega - bina editing app ke saal ka video",
+  "trend": "Year-end seasonal: Google Photos Recap 2026 - Google blog 7 Dec, Gizbot 8 Dec (India rollout), TechRepublic ~13 Dec; aaj ke niche news (Gemini agent 14 Dec - 4 desh, India nahi; Skydive - Pro/Mac only) broad audience ke liye nahi",
+  "handle": "Jayant Ke Guides",
+  "slot": "noon",
+  "pillar": "ai_banao",
+  "cover": "2026 [RECAP] aaya?",
+  "cover_badge": "GOOGLE PHOTOS",
+  "cover_sub": "Share se pehle ye check",
+  "seo_title": "Google Photos Recap 2026 Kaise Dekhe aur Edit Kare - Hindi Mein",
+  "seo_desc": "Google Photos Recap 2026 kahan milega, share se pehle photo kaise hatayein, aur Recap nahi dikhe to backup, account, Face Groups kaise check karein. Hindi mein.",
+  "sources": [
+    "https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/",
+    "https://9to5google.com/2026/12/07/google-photos-recap-2026/",
+    "https://www.techrepublic.com/article/news-google-photos-2026-recap-find-edit-share/",
+    "https://www.gizbot.com/apps/google-photos-recap-2026-is-here-how-to-find-edit-and-share-your-year-in-photos-130167.html"
+  ],
+  "lines": [
+    {
+      "hi": "रुको! दो हज़ार छब्बीस का रिकैप, शेयर करने से पहले ये देखो।",
+      "cap": "Stop! Recap share se [Pehle]",
+      "v": {
+        "type": "icon",
+        "sym": "2026"
+      }
+    },
+    {
+      "hi": "गूगल फ़ोटोज़ ने तुम्हारे पूरे साल का वीडियो, खुद बना दिया है।",
+      "cap": "Google Photos ka [2026] video"
+    },
+    {
+      "hi": "पर उसमें कोई ऐसी फ़ोटो भी हो सकती है, जो तुम सबको नहीं दिखाना चाहते।",
+      "cap": "Galat photo [Share] na ho",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "तो पहले ढूँढो, फिर सुधारो, फिर शेयर करो।",
+      "cap": "Dhoondo, sudharo, [Share]",
+      "v": {
+        "type": "check",
+        "items": [
+          "Dhoondo",
+          "Sudharo",
+          "Share"
+        ],
+        "upto": 3,
+        "title": "3 kaam"
+      }
+    },
+    {
+      "hi": "स्टेप एक: प्ले स्टोर से गूगल फ़ोटोज़ ऐप अपडेट करो।",
+      "cap": "Step 1: App [Update] karo"
+    },
+    {
+      "hi": "स्टेप दो: ऐप खोलो, ऊपर मेमोरीज़ की कतार में रिकैप दबाओ।",
+      "cap": "Step 2: Upar [Recap] dabao"
+    },
+    {
+      "hi": "वहाँ न दिखे, तो कलेक्शंस टैब में देखो।",
+      "cap": "Ya [Collections] tab"
+    },
+    {
+      "hi": "स्टेप तीन: शेयर के पास वाला, एडिट दबाओ।",
+      "cap": "Step 3: [Edit] dabao"
+    },
+    {
+      "hi": "जो फ़ोटो नहीं चाहिए, उसे हटाओ, या दूसरी फ़ोटो से बदलो।",
+      "cap": "Photo hatao ya [Badlo]"
+    },
+    {
+      "hi": "किसी इंसान की फ़ोटो नहीं चाहिए, तो उसे भी छुपा सकते हो।",
+      "cap": "Kisi ko [Chhupao]"
+    },
+    {
+      "hi": "गाना भी बदल सकते हो, फिर वीडियो अपडेट करो।",
+      "cap": "Gaana badlo, [Update]"
+    },
+    {
+      "hi": "अब शेयर दबाओ, और व्हाट्सऐप स्टेटस या इंस्टाग्राम पर लगाओ।",
+      "cap": "Status pe [Share]"
+    },
+    {
+      "hi": "पर असली दिक्कत अब आती है।",
+      "cap": "Asli [Dikkat] ab"
+    },
+    {
+      "hi": "बहुत लोगों को रिकैप दिखता ही नहीं।",
+      "cap": "Recap [Dikha] nahi?",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "पहली वजह: फ़ोटो का बैकअप बंद है, सिर्फ़ फ़ोन में पड़ी फ़ोटो नहीं गिनी जातीं।",
+      "cap": "Wajah 1: [Backup] band"
+    },
+    {
+      "hi": "दूसरी वजह: गलत गूगल अकाउंट खुला है, ऊपर अपनी फ़ोटो दबाकर अकाउंट बदलो।",
+      "cap": "Wajah 2: Galat [Account]"
+    },
+    {
+      "hi": "तीसरी वजह: चेहरे पहचानने वाली सेटिंग, फ़ेस ग्रुप्स, बंद है।",
+      "cap": "Wajah 3: [Face Groups] off"
+    },
+    {
+      "hi": "फ़ोटोज़ की सेटिंग में इसे चालू करो, और अपना चेहरा चुनो।",
+      "cap": "ON karo, apna [Chehra] chuno"
+    },
+    {
+      "hi": "सब ठीक है, फिर भी नहीं दिखा? कुछ दिन रुको, ये धीरे-धीरे आ रहा है।",
+      "cap": "Kuch din [Ruko]",
+      "v": {
+        "type": "no",
+        "sym": "clock"
+      }
+    },
+    {
+      "hi": "सच भी जान लो।",
+      "cap": "Sach bhi [Jaan] lo"
+    },
+    {
+      "hi": "जेमिनी वाले मज़ेदार कैप्शन, कुछ ही देशों में हैं, भारत में पक्का नहीं।",
+      "cap": "Gemini caption: [Pakka] nahi"
+    },
+    {
+      "hi": "और दोस्तों की फ़ोटो पब्लिक करने से पहले, उनसे पूछ लो।",
+      "cap": "Doston se [Poochho]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "तुम्हारे रिकैप में सबसे ज़्यादा फ़ोटो किसकी निकलीं? कमेंट में लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Sabse zyada kiski? [Comment]"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        3
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Google Photos · Recap",
+        "title": "2026 Recap",
+        "subtitle": "Share se pehle check",
+        "badge": "2026",
+        "stat_label": "Kaam",
+        "stat_from": 0,
+        "stat_to": 3,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "STEP",
+        "checklist_title": "3 kaam",
+        "items": [
+          "01  Dhoondo",
+          "02  Sudharo",
+          "03  Share"
+        ],
+        "check_at": "l3",
+        "phone": {
+          "title": "2026",
+          "subtitle": "RECAP",
+          "cta": "Edit > Share",
+          "line": "Pehle check"
+        }
+      }
+    },
+    {
+      "lines": [
+        4,
+        6
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Recap kahan",
+        "window": "Google Photos",
+        "prompts": [
+          {
+            "text": "> Play Store > Update",
+            "at": "l0+0.4"
+          },
+          {
+            "text": "> Memories > Recap",
+            "at": "l1+0.4"
+          },
+          {
+            "text": "> Ya Collections tab",
+            "at": "l2+0.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "Recap mil gaya ✓",
+            "at": "l2+1.4"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Update",
+            "sub": "Pehle app"
+          },
+          {
+            "chip": "✓",
+            "title": "Recap",
+            "sub": "Upar dikhega",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        7,
+        11
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Edit karo",
+        "items": [
+          {
+            "title": "Photo hatao",
+            "sub": "Ya badlo",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "Insaan chhupao",
+            "sub": "Jo nahi chahiye",
+            "at": "l2+0.3"
+          },
+          {
+            "title": "Gaana badlo",
+            "sub": "Phir update",
+            "at": "l3+0.3"
+          },
+          {
+            "title": "Share",
+            "sub": "Status / Insta",
+            "at": "l4+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        12,
+        13
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Recap nahi dikha?",
+        "from": 0,
+        "to": 3,
+        "style": "plain",
+        "sub": "3 wajah, 3 ilaaj",
+        "chips": [
+          "Backup",
+          "Account",
+          "Face Groups"
+        ]
+      }
+    },
+    {
+      "lines": [
+        14,
+        18
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Recap check",
+        "heading": "Kya band hai?",
+        "counter_fmt": "{n}/3 theek",
+        "items": [
+          {
+            "name": "Backup",
+            "from": "OFF",
+            "to": "ON",
+            "flip_at": "l0+1.5"
+          },
+          {
+            "name": "Sahi account",
+            "from": "?",
+            "to": "OK",
+            "flip_at": "l1+1.5"
+          },
+          {
+            "name": "Face Groups",
+            "from": "OFF",
+            "to": "ON",
+            "flip_at": "l3+0.6"
+          }
+        ],
+        "search": {
+          "text": "Recap kahan hai?",
+          "at": "l0",
+          "tag": "Nahi dikha"
+        }
+      }
+    },
+    {
+      "lines": [
+        19,
+        21
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Gemini caption",
+            "sub": "India pakka nahi"
+          },
+          {
+            "title": "Rollout dheere",
+            "sub": "Kuch din lag sakte"
+          },
+          {
+            "title": "Doston ki photo",
+            "sub": "Pehle poochho"
+          }
+        ],
+        "cross_at": [
+          "l1+0.3",
+          "l1+2.2",
+          "l2+0.5"
+        ],
+        "final": {
+          "title": "Check karke share",
+          "sub": "Tumhara saal, tumhari marzi",
+          "bar_label": "SACH",
+          "at": "l2+2.0"
+        }
+      }
+    },
+    {
+      "lines": [
+        22,
+        22
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "RECAP",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Sabse zyada kiski?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Stop! Google Photos 2026 Recap share karne se pehle ye dekho. Tumhare saal ka video ban chuka hai.\nGoogle Photos Recap 2026 kahan milega, kaise edit karein, aur nahi dikhe to kya karein, Hindi mein.\n\n3 step:\n1. Play Store se Google Photos app update karo\n2. App kholo, upar Memories mein 2026 Recap dabao (na dikhe to Collections tab)\n3. Share ke paas Edit dabao: jo photo nahi chahiye hatao ya badlo, kisi insaan ko chhupao, gaana badlo, phir video update karo\n\nRecap nahi dikha? 3 cheezein check karo:\n- Photo backup ON ho (sirf phone mein padi photo nahi ginti)\n- Sahi Google account khula ho\n- Face Groups ON karke apna chehra chuno\nPhir bhi nahi? Kuch din ruko, rollout dheere-dheere ho raha hai.\n\nSach: Gemini wale captions kuch hi deshon mein hain, India mein pakka nahi. Doston ki photo public karne se pehle unse poochh lo.\n\nTumhare Recap mein sabse zyada photo kiski niklin? Comment mein likho, sabko reply karunga.\n\n#googlephotos #recap2026 #aitools #aihindi #techtipshindi",
+  "article": "Saal khatam hone wala hai aur Google Photos ne har saal ki tarah is baar bhi tumhare liye ek 2026 Recap bana diya hai. Ye ek chhota video jaisa story hai jisme saal ke khaas pal, gaana aur kuch mazedaar numbers hote hain, jaise saal mein kitne moments capture kiye, kitni selfie li, aur kiski photo sabse zyada kheenchi. Google ne 7 December 2026 ko bataya ki ye Recap Android aur iPhone dono par duniya bhar mein kuch dino mein aa raha hai. Ye guide un sabke liye hai jo Google Photos use karte hain aur apna Recap WhatsApp status ya Instagram pe lagana chahte hain, par bina koi galat ya private photo share kiye.\n\nZaroori cheezein\n\nTumhe bas teen cheezein chahiye. Pehli, Google Photos app ka naya version. Doosri, wahi Google account jisme is saal ki photos ka backup hua hai. Teesri, saal bhar ki thodi photos aur videos, kyunki Recap inhi se banta hai. Koi alag editing app ki zaroorat nahi.\n\nStep by step: Recap kaise dhoondo\n\n1. Play Store (iPhone par App Store) kholo aur Google Photos update karo.\n2. App kholo. Sabse upar Memories ki kataar mein 2026 Recap dikhna chahiye.\n3. Agar wahan nahi hai, to neeche Collections tab kholo aur wahan dekho. Agar tum pehle hi dekh chuke ho to wo Memories kataar ke aakhir mein bhi mil sakta hai.\n4. Recap desktop par nahi milta, isliye phone hi use karo.\n\nShare karne se pehle edit kaise karo\n\nRecap kholne ke baad Share aur Save ke paas Edit ka button hota hai. Edit dabane par tum ye kar sakte ho:\n\n- Koi photo hatao, ya uski jagah apni library se doosri photo lagao.\n- Kisi insaan ko chhupao, taaki uski photos Recap mein na aayein. Ye kaam ka hai jab kisi ki photo tum public nahi karna chahte.\n- Gaana badlo.\n- Badlav ke baad video update karo. Google video dobara banata hai, isme thoda samay lag sakta hai.\n\nJab sab theek lage tab Share dabao aur WhatsApp status, Instagram ya family group mein bhejo. Jahan CapCut available hai, wahan Edit with CapCut se social media ke templates bhi milte hain.\n\nRecap nahi dikh raha? Ye 3 cheezein check karo\n\nBahut logon ki sabse badi shikayat yahi hai. Google ki shartein dekho to aam taur par teen wajah hoti hain:\n\n1. Backup band hai. Recap sirf un photos se banta hai jo tumhare Google account mein backup hui hain. Sirf phone mein padi photos nahi ginti. App mein upar apni profile photo dabao aur dekho ki Backup ON hai.\n2. Galat account. Kai logon ke phone mein do Google account hote hain. Upar profile photo dabakar wahi account chuno jisme is saal ki photos hain.\n3. Face Groups band hai. Poore Recap ke liye chehre pehchanne wali setting, Face Groups, ON karke apna chehra chunna padta hai. Ye setting Google Photos ki settings mein milti hai, par Google ke mutabik ye har region ya account type mein available nahi hai.\n\nTeeno theek hain phir bhi Recap nahi aaya, to kuch din ruko. Google ne khud kaha hai ki rollout kuch dino mein hoga, isliye sabko ek saath nahi milta.\n\n3 aam galtiyan\n\n1. Bina dekhe seedha share kar dena. Recap mein koi purani, private ya kisi aur ki photo aa sakti hai. Pehle poora dekho, phir Edit se hatao.\n2. Doston ya rishtedaron ki photo bina pooche public karna. Family group alag baat hai, par public Instagram pe lagane se pehle unse poochh lo.\n3. Recap na dikhe to kisi anjaan app ya link se \"Recap banao\" ke chakkar mein padna. Recap sirf Google Photos app ke andar aata hai. Koi link password ya OTP maange to wo thagi hai.\n\nFAQ\n\nSawaal: Google Photos Recap 2026 kahan milega?\nJawab: App update karo, phir Photos tab mein upar Memories ki kataar mein dekho. Wahan na ho to Collections tab mein.\n\nSawaal: Recap mein se kisi ki photo kaise hataun?\nJawab: Recap kholo, Edit dabao, aur us insaan ko chhupao ya us photo ko hatao ya badlo. Phir video update karo.\n\nSawaal: Mere Recap mein Gemini wale mazedaar caption kyun nahi hain?\nJawab: Google ke mutabik Gemini wale captions aur stories sirf kuch deshon mein eligible users ke liye hain, aur Gemini features Photos mein ON hone chahiye. Google ne deshon ki list nahi batayi, isliye India mein milenge ya nahi, pakka nahi kaha ja sakta.\n\nLimit aur sach\n\nRecap har kisi ko ek saath nahi milta, rollout dheere hota hai. Kuch features jaise Gemini captions, CapCut editing ya YouTube Shorts mein seedha export, desh aur settings par nirbhar hain. Ye guide Google ke official blog (7 December 2026) aur tech websites ki report par based hai. App ka design aage badal sakta hai, isliye button ka naam thoda alag dikhe to ghabrao mat, wahi option dhoondo."
+}

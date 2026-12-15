@@ -381,5 +381,12 @@
     "topic": "Gemini app se YouTube video (English lecture/tutorial) ke aasaan Hindi notes minton mein: YouTube > Share > Copy link, Gemini app mein paste + 'is video ke aasaan Hindi mein notes banao'; asli trick: har point ke saath video ka minute maango (timestamps) taaki seedha wahi hissa dekho; pehle vs ab (1 ghanta video + 30 min notes vs minton mein). Sach: Gemini Apps Activity ON zaroori (support.google.com/gemini/answer/16622858), sirf supported public YouTube content, AI galti kar sakta hai - numbers/naam video mein check karo. 'Free' claim nahi kiya (official page plan nahi batata). Part 2 kal: notes se 10 sawaal ka mock test.",
     "hook": "1 ghante ka video, 2 minute mein notes",
     "pillar": "tricks"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "noon",
+    "topic": "Google Photos 2026 Recap (Google blog 7 Dec 2026: Android+iOS, rollout globally 'over the next few days'; Memories carousel ya Collections tab): share se pehle check - Edit (Share/Save ke paas) se photo hatao/badlo, insaan chhupao, gaana badlo, Update; Share > WhatsApp status/Insta; re-hook: Recap nahi dikha - 3 wajah: backup band (phone-only photo nahi ginti), galat Google account, Face Groups off (TechRepublic, Google checklist) + rollout dheere; sach: Gemini captions/stories sirf select countries (India pakka nahi), doston ki photo public se pehle poochho. 'Free' claim nahi kiya. Stat: saal ke moments, selfie count, sabse zyada kiski photo (9to5Google).",
+    "hook": "Stop! 2026 Recap share karne se pehle ye dekho",
+    "pillar": "ai_banao"
   }
 ]
