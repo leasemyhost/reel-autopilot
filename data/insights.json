@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 41,
-    "media_count": 64,
+    "media_count": 65,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -482,6 +482,15 @@
       "posted_at": "2026-12-14T07:34:03.337120Z",
       "permalink": "https://www.instagram.com/reel/Dg67R0-BWyN/",
       "error": "GET https://graph.facebook.com/v22.0/18114354136930943/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-15-morning",
+      "title": "Video ke Hindi notes",
+      "hook": "1 ghante ka video, 2 minute mein notes",
+      "topic": "Gemini app se YouTube video (English lecture/tutorial) ke aasaan Hindi notes minton mein: YouTube > Share > Copy link, Gemini app mein paste + 'is video ke aasaan Hindi mein notes banao'; asli trick: har point ke saath video ka minute maango (timestamps) taaki seedha wahi hissa dekho; pehle vs ab (1 ghanta video + 30 min notes vs minton mein). Sach: Gemini Apps Activity ON zaroori (support.google.com/gemini/answer/16622858), sirf supported public YouTube content, AI galti kar sakta hai - numbers/naam video mein check karo. 'Free' claim nahi kiya (official page plan nahi batata). Part 2 kal: notes se 10 sawaal ka mock test.",
+      "posted_at": "2026-12-15T03:27:55.775922Z",
+      "permalink": "https://www.instagram.com/reel/Dg9D4wQMTnp/",
+      "error": "GET https://graph.facebook.com/v22.0/18212428963375226/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
