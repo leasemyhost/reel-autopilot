@@ -1,0 +1,375 @@
+{
+  "id": "2026-12-15-evening",
+  "topic": "UPI failed transaction ka haq (RBI TAT circular RBI/2019-20/67, DPSS.CO.PD No.629, 20 Sep 2019): P2P debit hua par beneficiary ko credit nahi = auto-reversal T+1, P2M (dukaan) = T+5, deri pe ₹100/din compensation, suo moto bina shikayat; steps: UPI app > payment > Help/Raise dispute, UTR (12 ank) screenshot, bank customer care; re-hook: bank 30 din mein jawab na de ya jawab theek na lage to RBI Integrated Ombudsman (cms.rbi.org.in, free); trend: NPCI UPI OC No.241/2026-27 (4 Nov 2026) - 23 Dec 2026 se P2M disputes payee PSP (dukaan ke bank) ko route, customer process + TAT + compensation same (credonomics 20 Nov, oxonfintech 8 Dec, fastfee 13 Dec); sach: thagi/galat number pe bheja = failed txn nahi, 1930, PIN/OTP mat do; dispute refund guarantee nahi. Part 2 kal shaam: galat UPI ID/number pe gaye paise kaise maange.",
+  "title": "UPI fail, paise kate - RBI ka ₹100 roz niyam",
+  "hook": "UPI fail, paise kate? Late hua to ₹100 roz",
+  "benefit": "Viewer jaanega ki UPI fail hone pe kate paise kitne din mein wapas aane chahiye (dost ko agle din, dukaan pe 5 din), deri pe bank ko ₹100 roz dena hai, aur paise na laute to app dispute, bank aur RBI Ombudsman pe free shikayat kaise kare",
+  "trend": "NPCI UPI dispute routing badlav 23 Dec 2026 (UPI OC No.241/2026-27, 4 Nov) - fastfee.in 13 Dec 2026, oxonfintech 8 Dec 2026, credonomics 20 Nov 2026",
+  "handle": "Jayant Ke Guides",
+  "slot": "evening",
+  "pillar": "tech_news",
+  "cover": "Paisa atka? [₹100] roz",
+  "cover_badge": "RBI NIYAM",
+  "cover_sub": "UPI fail ka haq jaano",
+  "seo_title": "UPI Payment Fail Paise Kat Gaye To Kya Kare - RBI Niyam, ₹100 Roz",
+  "seo_desc": "UPI fail hua aur paise kat gaye? RBI niyam se kitne din mein paisa wapas aata hai, deri pe ₹100 roz, aur app, bank, RBI Ombudsman pe shikayat steps Hindi mein.",
+  "sources": [
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=11693",
+    "https://www.credonomics.in/research/watch/npci-upi-p2m-dispute-routing-december-2026",
+    "https://oxonfintech.com/news/upi-dispute-rules-december-2026",
+    "https://fastfee.in/financial-news/new-upi-dispute-rules-from-23-december-where-failed-payment-complaints-will-go-aa60a6"
+  ],
+  "lines": [
+    {
+      "hi": "यूपीआई फ़ेल हुआ, और पैसे कट गए?",
+      "cap": "UPI fail, paise [Kate]"
+    },
+    {
+      "hi": "बैंक देर करे, तो तुम्हें सौ रुपये रोज़ मिलेंगे।",
+      "cap": "Deri pe [100] rupaye roz"
+    },
+    {
+      "hi": "ये आरबीआई का नियम है।",
+      "cap": "Ye [RBI] ka niyam"
+    },
+    {
+      "hi": "दोस्त को भेजे, पैसे कटे, पर उसे मिले ही नहीं?",
+      "cap": "Dost ko bheje, [Nahi] mile"
+    },
+    {
+      "hi": "तो बैंक को अगले दिन तक पैसे लौटाने हैं।",
+      "cap": "Agle din tak [Wapas]"
+    },
+    {
+      "hi": "दुकान पर पेमेंट अटका, तो पाँच दिन तक।",
+      "cap": "Dukaan pe [5] din tak"
+    },
+    {
+      "hi": "इसके बाद हर दिन की देरी पर, सौ रुपये तुम्हारे खाते में।",
+      "cap": "Har din [100] rupaye extra",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 100,
+        "label": "Rupaye, har din ki deri"
+      }
+    },
+    {
+      "hi": "और इसके लिए शिकायत ज़रूरी नहीं, बैंक को ख़ुद देना है।",
+      "cap": "Shikayat bina [Khud] milega"
+    },
+    {
+      "hi": "ये बात ज़्यादातर लोग जानते ही नहीं।",
+      "cap": "Log jaante [Nahi]"
+    },
+    {
+      "hi": "पैसे नहीं लौटे? तो ये तीन काम करो।",
+      "cap": "Nahi lauta? [3] kaam"
+    },
+    {
+      "hi": "स्टेप एक: यूपीआई ऐप में वो पेमेंट खोलो, और हेल्प या रेज़ डिस्प्यूट दबाओ।",
+      "cap": "Step 1: App mein [Dispute]",
+      "v": {
+        "type": "chat",
+        "title": "UPI App",
+        "text": "Payment > Help > Raise dispute"
+      }
+    },
+    {
+      "hi": "स्टेप दो: यूटीआर नंबर का स्क्रीनशॉट रखो, ये बारह अंकों का होता है।",
+      "cap": "Step 2: [UTR] screenshot"
+    },
+    {
+      "hi": "स्टेप तीन: बैंक के कस्टमर केयर पर, यही नंबर देकर शिकायत करो।",
+      "cap": "Step 3: Bank [Complaint]"
+    },
+    {
+      "hi": "पर असली हथियार अब आता है।",
+      "cap": "Asli [Hathiyaar] ab"
+    },
+    {
+      "hi": "बैंक तीस दिन में जवाब न दे, या जवाब ठीक न लगे,",
+      "cap": "30 din, [Jawab] nahi?"
+    },
+    {
+      "hi": "तो आरबीआई ओम्बड्समैन पर, सीधी शिकायत करो।",
+      "cap": "RBI [Ombudsman] pe jao"
+    },
+    {
+      "hi": "वेबसाइट है सी एम एस डॉट आर बी आई डॉट ओ आर जी डॉट इन, और ये फ़्री है।",
+      "cap": "cms.rbi.org.in [Free]",
+      "v": {
+        "type": "terminal",
+        "rows": [
+          "> cms.rbi.org.in",
+          "> File a complaint",
+          "✓ Free"
+        ]
+      }
+    },
+    {
+      "hi": "अब तेईस दिसंबर वाली बात।",
+      "cap": "Ab [23] December wali baat"
+    },
+    {
+      "hi": "दुकान वाले पेमेंट की शिकायत, अब अंदर से दुकान के बैंक तक जाएगी।",
+      "cap": "Dukaan ke [Bank] tak"
+    },
+    {
+      "hi": "पर तुम्हारे लिए तरीका वही: अपने ऐप से शिकायत, और समय सीमा भी वही।",
+      "cap": "Tumhara tarika [Same]"
+    },
+    {
+      "hi": "सच भी जान लो: ठगी या ग़लत नंबर पर भेजे पैसे, फ़ेल पेमेंट नहीं हैं।",
+      "cap": "Thagi = fail [Nahi]"
+    },
+    {
+      "hi": "ठगी हो, तो तुरंत एक नौ तीन शून्य पर कॉल करो।",
+      "cap": "Thagi? [1930] call"
+    },
+    {
+      "hi": "और रिफ़ंड के नाम पर कोई पिन या ओटीपी माँगे, तो मत देना।",
+      "cap": "PIN, OTP [Mat] do"
+    },
+    {
+      "hi": "ग़लत नंबर पर गए पैसे कैसे माँगें, इसका पार्ट दो कल शाम सात बजे।",
+      "cap": "Part 2: [Kal] 7 baje"
+    },
+    {
+      "hi": "तुम्हारा कभी पैसा अटका? कमेंट में हाँ लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Paisa atka? [Comment]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "UPI · Payment failed",
+        "title": "Paise KATE?",
+        "subtitle": "RBI ka niyam",
+        "badge": "₹100/DIN",
+        "stat_label": "Deri ka haq",
+        "stat_from": 0,
+        "stat_to": 100,
+        "stat_style": "inr",
+        "stat_at": "l1",
+        "stat_chip": "HAR DIN",
+        "checklist_title": "Tumhara haq",
+        "items": [
+          "01  Paisa wapas",
+          "02  Time limit",
+          "03  ₹100 roz"
+        ],
+        "check_at": "l2+0.3",
+        "phone": {
+          "title": "UPI",
+          "subtitle": "FAILED",
+          "cta": "Paisa wapas",
+          "line": "RBI niyam"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        5
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Dost ko (P2P)",
+          "lines": [
+            "Paise kate",
+            "Mile nahi",
+            "Agle din tak"
+          ]
+        },
+        "right": {
+          "title": "Dukaan pe",
+          "lines": [
+            "Paise kate",
+            "Payment atka",
+            "5 din tak"
+          ]
+        },
+        "right_at": "l2+0.3",
+        "verdict": "Phir ₹100 roz"
+      }
+    },
+    {
+      "lines": [
+        6,
+        8
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Har din ki deri",
+        "from": 0,
+        "to": 100,
+        "style": "inr",
+        "sub": "Bina shikayat, khud khaate mein",
+        "chips": [
+          "RBI 2019",
+          "Suo moto",
+          "Har bank"
+        ]
+      }
+    },
+    {
+      "lines": [
+        9,
+        12
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Paisa nahi lauta?",
+        "items": [
+          {
+            "title": "App > Dispute",
+            "sub": "Help dabao",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "UTR screenshot",
+            "sub": "12 ank",
+            "at": "l2+0.3"
+          },
+          {
+            "title": "Bank complaint",
+            "sub": "Customer care",
+            "at": "l3+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        13,
+        16
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Asli hathiyaar",
+        "window": "RBI Ombudsman",
+        "prompts": [
+          {
+            "text": "> Bank 30 din chup?",
+            "at": "l1+0.3"
+          },
+          {
+            "text": "> cms.rbi.org.in",
+            "at": "l3+0.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "Shikayat free",
+            "at": "l3+1.2"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Pehle bank",
+            "sub": "Phir RBI"
+          },
+          {
+            "chip": "✓",
+            "title": "Fees",
+            "sub": "Zero",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        17,
+        19
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "23 Dec 2026",
+        "heading": "Kya badla, kya nahi",
+        "items": [
+          {
+            "name": "Shikayat dukaan ke bank tak",
+            "initial": "1",
+            "from": "PEHLE",
+            "to": "BADLA",
+            "flip_at": "l1+0.3"
+          },
+          {
+            "name": "Tumhara app se shikayat",
+            "initial": "2",
+            "to": "SAME",
+            "flip_at": "l2+0.3"
+          },
+          {
+            "name": "Time limit + ₹100",
+            "initial": "3",
+            "to": "SAME",
+            "flip_at": "l2+1.2"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        20,
+        22
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Thagi: alag case",
+            "sub": "Fail nahi"
+          },
+          {
+            "title": "Galat number: alag",
+            "sub": "Fail nahi"
+          },
+          {
+            "title": "PIN/OTP: kabhi nahi",
+            "sub": "Kabhi nahi"
+          }
+        ],
+        "cross_at": [
+          "l0+0.6",
+          "l0+1.4",
+          "l2+0.3"
+        ],
+        "final": {
+          "title": "Thagi? 1930",
+          "sub": "cybercrime.gov.in",
+          "bar_label": "Helpline",
+          "at": "l1+0.3"
+        }
+      }
+    },
+    {
+      "lines": [
+        23,
+        25
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "HAAN",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Paisa atka? Haan",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "UPI fail hua aur paise kat gaye? Bank ne der ki to RBI niyam se tumhe ₹100 roz milte hain.\nUPI payment failed refund kab aata hai, Hindi mein.\n\nDost ko bheje, paise kate par usko nahi mile: bank ko agle din (T+1) tak paise lautane hain.\nDukaan pe payment atka: 5 din (T+5) tak.\nIske baad har din ki deri pe ₹100, bina shikayat, bank ko khud dena hai (RBI circular, 20 Sep 2019).\n\nPaise nahi laute to:\n1. UPI app mein wo payment kholo, Help / Raise dispute dabao.\n2. UTR (12 ank) ka screenshot rakho.\n3. Bank customer care pe yahi number dekar complaint.\n\nAsli hathiyaar: bank 30 din mein jawab na de ya jawab theek na lage to RBI Ombudsman pe free shikayat, cms.rbi.org.in\n\n23 Dec se: dukaan wale payment ki shikayat andar se dukaan ke bank tak jayegi (NPCI). Tumhara tarika aur time limit wahi.\n\nSach: thagi ya galat number pe bheje paise failed payment nahi hain. Thagi ho to turant 1930. Refund ke naam pe PIN/OTP kisi ko mat do.\n\nPart 2 kal shaam 7 baje: galat number pe gaye paise kaise maange.\nTumhara kabhi paisa atka? Comment mein HAAN likho, sabko reply karunga.\n\n#upi #upipayment #rbi #digitalpayment #techhindi",
+  "article": "UPI se payment kiya, paise khaate se kat gaye, lekin saamne wale ko mile nahi ya dukaan pe \"payment failed\" dikh gaya. Ye har UPI user ke saath kabhi na kabhi hota hai. Achhi baat ye hai ki aise \"failed transaction\" ke liye RBI ka saaf niyam hai: paise kitne din mein wapas aane chahiye, aur deri hui to bank tumhe har din ka muavza (compensation) dega. Ye guide har us insaan ke kaam ki hai jo PhonePe, Google Pay, Paytm, BHIM ya bank app se UPI chalata hai.\n\n## RBI ka niyam kya kehta hai\n\nRBI ne 20 September 2019 ko ek circular nikala tha (RBI/2019-20/67, \"Harmonisation of Turn Around Time and customer compensation for failed transactions\"). Isme UPI ke liye do haalat likhi hain:\n\n1. **Dost ya kisi insaan ko bheje (P2P):** tumhara khaata debit hua, lekin saamne wale ke khaate mein credit nahi hua. Aise mein paise zyada se zyada T+1 din tak (T = jis din payment kiya) apne aap wapas aane chahiye. Deri hui to T+1 ke baad har din ke ₹100.\n2. **Dukaan pe payment (P2M):** tumhara khaata debit hua, lekin dukaan ko payment confirmation nahi mila. Yahan auto-reversal T+5 din tak hona chahiye. Uske baad har din ki deri pe ₹100.\n\nSabse zaroori baat: circular ke mutabik ye compensation bank ko **khud** (suo moto) tumhare khaate mein daalna hai, tumhari shikayat ka intezaar kiye bina. Ye time limit \"zyada se zyada\" hai, bank ko isse jaldi theek karna chahiye.\n\n## Paise wapas nahi aaye to kya karein (step-by-step)\n\n1. **UPI app mein dispute:** jis app se payment kiya, usme transaction history kholo, wo payment chuno, aur \"Help\", \"Report a problem\" ya \"Raise dispute\" jaisa option dabao. Har app mein naam thoda alag ho sakta hai. Sahi reason chuno, jaise \"amount debited but not credited\".\n2. **UTR number sambhalo:** har UPI payment ka ek 12 ank ka reference number (UTR / UPI Ref No.) hota hai. Iska screenshot le lo, saath mein date, amount aur kisko bheja.\n3. **Bank ko shikayat:** apne bank ke customer care ya grievance section mein yahi UTR dekar complaint karo aur complaint number likh lo.\n\n## Asli hathiyaar: RBI Ombudsman\n\nAgar bank 30 din mein jawab na de, ya jawab se tum santusht nahi ho, to Reserve Bank - Integrated Ombudsman Scheme ke tehat cms.rbi.org.in pe online shikayat kar sakte ho. Iski koi fees nahi hai. Shikayat ke saath bank wali complaint ka number aur UTR screenshot lagao. Yaad rakho, Ombudsman se pehle bank ko shikayat karna zaroori hai.\n\n## 23 December 2026 se kya badal raha hai\n\nNPCI ne 4 November 2026 ke circular (UPI OC No. 241/2026-27) mein bataya ki 23 December 2026 se dukaan wale (P2M) zyadatar disputes andar se dukaan ke bank (Payee PSP) ke paas jayenge. Ye system ke andar ka badlav hai. Tumhare liye tarika wahi hai: apne UPI app ya bank se shikayat karo. RBI ki time limit aur ₹100 roz ka muavza bhi wahi hai. 23 December se pehle kiye gaye dispute dobara file karne ki zaroorat nahi.\n\n## 3 aam galtiyan\n\n1. **Ghabra ke dobara payment kar dena:** pehle check karo ki paisa sach mein kata ya sirf \"pending\" hai. Pending wala aksar apne aap clear ho jaata hai.\n2. **Google pe \"customer care number\" dhundh ke call karna:** nakli number bahut hain. Sirf app ke andar ka Help ya bank ki official website ka number use karo.\n3. **Refund ke liye PIN ya OTP dena:** paise wapas lene ke liye kabhi UPI PIN ya OTP nahi lagta. Koi maange to wo thag hai.\n\n## FAQ\n\n**UPI fail hone pe paise kitne din mein wapas aate hain?**\nRBI niyam ke hisaab se P2P (insaan ko) payment mein T+1 din tak aur dukaan (P2M) payment mein T+5 din tak.\n\n**₹100 compensation ke liye apply karna padta hai?**\nCircular kehta hai bank ko ye khud dena hai, bina shikayat ke. Na mile to bank se poochho aur zaroorat ho to Ombudsman pe shikayat karo.\n\n**Galat number pe paise bhej diye, kya ye failed transaction hai?**\nNahi. Wo payment safal hua hai, bas galat jagah gaya. Iska tarika alag hai, jo hum part 2 mein batayenge. Thagi hui ho to turant 1930 pe call karo ya cybercrime.gov.in pe shikayat karo.\n\n## Limit aur sach\n\nYe niyam sirf \"failed\" transaction ke liye hain, jahan tumhara paisa kata par payment poora nahi hua. Thagi, galat UPI ID ya saamaan na milne wale jhagde iske andar nahi aate. Dispute karne se har baar refund pakka nahi hota, faisla bank aur jaanch pe nirbhar hai. Ye jaankari RBI ke official circular aur NPCI badlav ki report pe aadharit hai, koi shak ho to rbi.org.in ya apne bank se pushti karo."
+}

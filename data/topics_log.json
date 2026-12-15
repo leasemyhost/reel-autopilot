@@ -388,5 +388,12 @@
     "topic": "Google Photos 2026 Recap (Google blog 7 Dec 2026: Android+iOS, rollout globally 'over the next few days'; Memories carousel ya Collections tab): share se pehle check - Edit (Share/Save ke paas) se photo hatao/badlo, insaan chhupao, gaana badlo, Update; Share > WhatsApp status/Insta; re-hook: Recap nahi dikha - 3 wajah: backup band (phone-only photo nahi ginti), galat Google account, Face Groups off (TechRepublic, Google checklist) + rollout dheere; sach: Gemini captions/stories sirf select countries (India pakka nahi), doston ki photo public se pehle poochho. 'Free' claim nahi kiya. Stat: saal ke moments, selfie count, sabse zyada kiski photo (9to5Google).",
     "hook": "Stop! 2026 Recap share karne se pehle ye dekho",
     "pillar": "ai_banao"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "evening",
+    "topic": "UPI failed transaction ka haq (RBI TAT circular RBI/2019-20/67, DPSS.CO.PD No.629, 20 Sep 2019): P2P debit hua par beneficiary ko credit nahi = auto-reversal T+1, P2M (dukaan) = T+5, deri pe ₹100/din compensation, suo moto bina shikayat; steps: UPI app > payment > Help/Raise dispute, UTR (12 ank) screenshot, bank customer care; re-hook: bank 30 din mein jawab na de ya jawab theek na lage to RBI Integrated Ombudsman (cms.rbi.org.in, free); trend: NPCI UPI OC No.241/2026-27 (4 Nov 2026) - 23 Dec 2026 se P2M disputes payee PSP (dukaan ke bank) ko route, customer process + TAT + compensation same (credonomics 20 Nov, oxonfintech 8 Dec, fastfee 13 Dec); sach: thagi/galat number pe bheja = failed txn nahi, 1930, PIN/OTP mat do; dispute refund guarantee nahi. Part 2 kal shaam: galat UPI ID/number pe gaye paise kaise maange.",
+    "hook": "UPI fail, paise kate? Late hua to ₹100 roz",
+    "pillar": "tech_news"
   }
 ]
