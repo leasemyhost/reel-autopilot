@@ -1,0 +1,14 @@
+{
+  "title": "Video ke Hindi notes",
+  "topic": "Gemini app se YouTube video (English lecture/tutorial) ke aasaan Hindi notes minton mein: YouTube > Share > Copy link, Gemini app mein paste + 'is video ke aasaan Hindi mein notes banao'; asli trick: har point ke saath video ka minute maango (timestamps) taaki seedha wahi hissa dekho; pehle vs ab (1 ghanta video + 30 min notes vs minton mein). Sach: Gemini Apps Activity ON zaroori (support.google.com/gemini/answer/16622858), sirf supported public YouTube content, AI galti kar sakta hai - numbers/naam video mein check karo. 'Free' claim nahi kiya (official page plan nahi batata). Part 2 kal: notes se 10 sawaal ka mock test.",
+  "hook": "1 ghante ka video, 2 minute mein notes",
+  "slot": "morning",
+  "sources": [
+    "https://support.google.com/gemini/answer/16622858",
+    "https://www.tomsguide.com/how-to-use-google-gemini-to-summarize-a-youtube-video"
+  ],
+  "id": "2026-12-15-morning",
+  "duration": 71.4,
+  "built_at": "2026-12-15T00:05:16.433452Z",
+  "status": "ready"
+}
