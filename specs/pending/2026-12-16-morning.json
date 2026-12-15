@@ -1,0 +1,386 @@
+{
+ "id": "2026-12-16-morning",
+ "topic": "Series Part 2 (15 Dec morning YouTube notes reel ka follow-up): kal ke Gemini Hindi notes se 10 sawaal ka mock test/quiz - kal wali chat kholo ya notes paste karo, prompt 'in notes se 10 sawaal ka quiz banao, Hindi mein'; quiz mein jawab ke baad feedback + hint (Workspace Updates May 2025: hints, instant feedback, overall score, accuracy breakdown, areas to improve); asli trick: galat sawaalon pe 5 naye sawaal maango. Sach: login zaroori, Google Help (answer/16275879) ke steps computer (gemini.google.com) ke liye, phone pe alag dikh sakta; AI galti kar sakta - kitaab se milao. 'Free' claim nahi. Part 3 kal: flashcards.",
+ "title": "Notes se mock test",
+ "hook": "Stop! Notes dobara mat padho, 10 sawaal ka test lo",
+ "benefit": "Viewer apne hi notes (ya kal ke YouTube notes) se Gemini mein minton mein 10 sawaal ka quiz bana ke khud ko test kar payega aur sirf kamzor hisse ki practice karke exam/naukri prep ka time bachayega",
+ "trend": "Series due (data/series.json: 2026-12-15-morning part 2 - mock test). Evergreen padhai pillar; aaj ki searches mein AI/tech pe koi naya bada India trend nahi mila jo pehle cover na hua ho",
+ "handle": "Jayant Ke Guides",
+ "slot": "morning",
+ "pillar": "tricks",
+ "cover": "Notes se [TEST] banao",
+ "cover_badge": "GEMINI QUIZ",
+ "cover_sub": "10 sawaal, kamzori pakdo",
+ "seo_title": "Notes Se Mock Test Kaise Banaye Gemini Se - 10 Sawaal Hindi Mein",
+ "seo_desc": "Apne notes se Gemini mein 10 sawaal ka quiz banao, Hindi mein. Exact prompt, galat sawaalon pe naye sawaal ki trick, aam galtiyan aur FAQ aasaan Hindi mein.",
+ "sources": [
+  "https://support.google.com/gemini/answer/16275879",
+  "https://workspaceupdates.googleblog.com/2025/05/gemini-canvas-quizzes.html"
+ ],
+ "lines": [
+  {
+   "hi": "रुको! नोट्स दोबारा मत पढ़ो।",
+   "cap": "[Stop] notes dobara mat padho",
+   "v": {
+    "type": "icon",
+    "sym": "!"
+   }
+  },
+  {
+   "hi": "उन्हीं नोट्स से, दस सवाल का टेस्ट लो।",
+   "cap": "Apne notes ka [Test]"
+  },
+  {
+   "hi": "कल हमने यूट्यूब वीडियो से हिंदी नोट्स बनाए थे, आज उसका पार्ट दो।",
+   "cap": "Kal ke notes ka [Agla] part",
+   "v": {
+    "type": "icon",
+    "sym": "2"
+   }
+  },
+  {
+   "hi": "बार-बार पढ़ने से लगता है सब याद है, पर एग्ज़ाम में दिमाग़ खाली।",
+   "cap": "Padha, par exam mein [Khaali]",
+   "v": {
+    "type": "no",
+    "sym": "!"
+   }
+  },
+  {
+   "hi": "टेस्ट देने से तुरंत पता चलता है, क्या कच्चा है।",
+   "cap": "Test se pata: kya [Kaccha] hai"
+  },
+  {
+   "hi": "और ये टेस्ट जेमिनी बना देगा, तुम्हारे ही नोट्स से।",
+   "cap": "Gemini banayega [Test]"
+  },
+  {
+   "hi": "स्टेप एक: जेमिनी में कल वाली नोट्स की चैट खोलो।",
+   "cap": "Step 1: kal wali [Chat] kholo"
+  },
+  {
+   "hi": "चैट नहीं मिली? नोट्स कॉपी करके नई चैट में चिपका दो।",
+   "cap": "Nahi mili? Notes [Paste] karo"
+  },
+  {
+   "hi": "स्टेप दो: लिखो, इन नोट्स से दस सवाल का क्विज़ बनाओ, हिंदी में।",
+   "cap": "Step 2: likho [Quiz] banao",
+   "v": {
+    "type": "chat",
+    "title": "Gemini",
+    "text": "In notes se 10 sawaal ka quiz banao, Hindi mein"
+   }
+  },
+  {
+   "hi": "स्टेप तीन: हर सवाल का जवाब चुनो, गलत हुआ तो वहीं समझ भी मिलेगी।",
+   "cap": "Step 3: jawab [Chuno]",
+   "v": {
+    "type": "check",
+    "items": [
+     "Sawaal padho",
+     "Jawab chuno",
+     "Galti samjho"
+    ],
+    "upto": 3,
+    "title": "Quiz"
+   }
+  },
+  {
+   "hi": "अटक गए? तो हिंट माँग सकते हो।",
+   "cap": "Atak gaye? [Hint] lo"
+  },
+  {
+   "hi": "पर असली ट्रिक अब आती है।",
+   "cap": "Asli [Trick] ab"
+  },
+  {
+   "hi": "टेस्ट के बाद स्कोर मिलेगा, और कौन सा हिस्सा कमज़ोर है, ये भी।",
+   "cap": "Score + [Kamzor] hissa"
+  },
+  {
+   "hi": "अब लिखो: जो सवाल गलत हुए, सिर्फ़ उन्हीं पर पाँच नए सवाल बनाओ।",
+   "cap": "Galat walon pe [Naye] sawaal",
+   "v": {
+    "type": "chat",
+    "title": "Gemini",
+    "text": "Jo galat hue, sirf unpe 5 naye sawaal banao"
+   }
+  },
+  {
+   "hi": "यानी जो कच्चा है, उसी की प्रैक्टिस, बाकी पर टाइम बर्बाद नहीं।",
+   "cap": "Sirf [Kaccha] hissa practice"
+  },
+  {
+   "hi": "पहले: पूरे नोट्स तीसरी बार पढ़ो, और फिर भी डर लगे।",
+   "cap": "Pehle: baar baar [Padho]",
+   "v": {
+    "type": "no",
+    "sym": "clock"
+   }
+  },
+  {
+   "hi": "अब: दस सवाल, कुछ मिनट, और साफ़ पता कहाँ मेहनत करनी है।",
+   "cap": "Ab: 10 sawaal, [Saaf] pata",
+   "v": {
+    "type": "count",
+    "from": 0,
+    "to": 10,
+    "label": "sawaal"
+   }
+  },
+  {
+   "hi": "सच भी जान लो।",
+   "cap": "Sach bhi [Jaan] lo"
+  },
+  {
+   "hi": "गूगल अकाउंट से लॉगिन ज़रूरी है।",
+   "cap": "Google [Login] zaroori"
+  },
+  {
+   "hi": "गूगल ने क्विज़ के स्टेप कंप्यूटर वाले बताए हैं, फ़ोन पर स्क्रीन अलग दिख सकती है।",
+   "cap": "Phone pe [Alag] dikh sakta"
+  },
+  {
+   "hi": "और एआई गलती कर सकता है, कोई जवाब अजीब लगे तो किताब से मिला लो।",
+   "cap": "Ajeeb jawab? [Kitaab] dekho",
+   "v": {
+    "type": "no",
+    "sym": "!"
+   }
+  },
+  {
+   "hi": "कल सुबह नौ बजे पार्ट तीन: इन्हीं नोट्स से फ़्लैशकार्ड, रोज़ दो मिनट रिवीज़न।",
+   "cap": "Part 3 kal: [Flashcards]",
+   "v": {
+    "type": "icon",
+    "sym": "3"
+   }
+  },
+  {
+   "hi": "तुम किस विषय का टेस्ट दोगे? कमेंट में लिखो, सबको रिप्लाई करूँगा।",
+   "cap": "Kaunsa subject? [Comment] karo"
+  },
+  {
+   "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+   "cap": "Aise tricks ke liye [Follow] karo"
+  }
+ ],
+ "sections": [
+  {
+   "lines": [
+    0,
+    2
+   ],
+   "card": "hero",
+   "params": {
+    "window": "Gemini · Quiz",
+    "title": "Notes > Test",
+    "subtitle": "Tumhare notes, 10 sawaal",
+    "badge": "PART 2",
+    "stat_label": "Sawaal",
+    "stat_from": 0,
+    "stat_to": 10,
+    "stat_style": "plain",
+    "stat_at": "l1",
+    "stat_chip": "QUIZ",
+    "checklist_title": "3 step",
+    "items": [
+     "01  Chat kholo",
+     "02  Quiz banao",
+     "03  Jawab chuno"
+    ],
+    "check_at": "l1+0.3",
+    "phone": {
+     "title": "MOCK",
+     "subtitle": "TEST",
+     "cta": "Quiz banao",
+     "line": "Part 2"
+    }
+   }
+  },
+  {
+   "lines": [
+    3,
+    5
+   ],
+   "card": "crosses",
+   "params": {
+    "items": [
+     {
+      "title": "Notes padho",
+      "sub": "Pehla kaam"
+     },
+     {
+      "title": "Test do",
+      "sub": "Khud ko jaancho"
+     },
+     {
+      "title": "Kaccha pakdo",
+      "sub": "Wahi padho"
+     }
+    ],
+    "cross_at": [
+     "l0+0.4",
+     "l0+1.4",
+     "l1+0.4"
+    ],
+    "final": {
+     "title": "Khud ko test karo",
+     "sub": "Gemini banayega",
+     "bar_label": "10 sawaal",
+     "at": "l2"
+    }
+   }
+  },
+  {
+   "lines": [
+    6,
+    10
+   ],
+   "card": "terminal",
+   "params": {
+    "label": "3 step",
+    "window": "Gemini",
+    "prompts": [
+     {
+      "text": "> Kal wali chat kholo",
+      "at": "l0+0.4"
+     },
+     {
+      "text": "> Ya notes paste karo",
+      "at": "l1+0.3"
+     },
+     {
+      "text": "> 10 sawaal ka quiz banao",
+      "at": "l2+0.5"
+     }
+    ],
+    "results": [
+     {
+      "text": "Quiz ready ✓",
+      "at": "l3+0.4"
+     },
+     {
+      "text": "Hint bhi milega",
+      "at": "l4+0.3"
+     }
+    ],
+    "cards": [
+     {
+      "title": "Notes",
+      "sub": "Kal wale"
+     },
+     {
+      "chip": "✓",
+      "title": "Quiz",
+      "sub": "10 sawaal",
+      "green": true
+     }
+    ]
+   }
+  },
+  {
+   "lines": [
+    11,
+    14
+   ],
+   "card": "chat",
+   "params": {
+    "label": "Asli trick",
+    "contact": "Gemini",
+    "status": "online",
+    "phone": {
+     "title": "PROMPT",
+     "subtitle": "COPY KARO",
+     "cta": "Send",
+     "line": "Galat walon pe"
+    },
+    "messages": [
+     {
+      "text": "Score: kamzor hissa dikha",
+      "at": "l1+0.5"
+     },
+     {
+      "text": "Jo galat hue, sirf unpe 5 naye sawaal banao",
+      "mine": true,
+      "at": "l2"
+     },
+     {
+      "text": "Ye rahe 5 naye sawaal...",
+      "at": "l2+2.5"
+     }
+    ],
+    "stamp": "PRACTICE ✓",
+    "stamp_at": "l3+1"
+   }
+  },
+  {
+   "lines": [
+    15,
+    16
+   ],
+   "card": "compare",
+   "params": {
+    "left": {
+     "title": "Pehle",
+     "lines": [
+      "3 baar padho",
+      "Phir bhi darr"
+     ]
+    },
+    "right": {
+     "title": "Ab",
+     "lines": [
+      "10 sawaal",
+      "Kamzor hissa pata"
+     ]
+    },
+    "right_at": "l1",
+    "verdict": "Mehnat sahi jagah"
+   }
+  },
+  {
+   "lines": [
+    17,
+    20
+   ],
+   "card": "steps",
+   "params": {
+    "window": "Sach",
+    "items": [
+     {
+      "title": "Login zaroori",
+      "sub": "Google account",
+      "at": "l1+0.3"
+     },
+     {
+      "title": "Phone pe alag",
+      "sub": "Screen badal sakti",
+      "at": "l2+0.3"
+     },
+     {
+      "title": "Jawab check",
+      "sub": "Kitaab se milao",
+      "at": "l3+0.4"
+     }
+    ]
+   }
+  },
+  {
+   "lines": [
+    21,
+    23
+   ],
+   "card": "cta",
+   "params": {
+    "keyword": "TEST",
+    "name": "Jayant Ke Guides",
+    "initials": "JK",
+    "dm_text": "Kaunsa subject?",
+    "dm_sub": "Comment karo, reply milega"
+   }
+  }
+ ],
+ "caption": "Notes dobara mat padho. Apne notes se mock test banao, Gemini quiz se, 10 sawaal Hindi mein.\nExam ki taiyari ka aasaan tarika: Gemini se quiz kaise banaye, apne hi notes se.\n\n3 step:\n1. Gemini mein kal wali notes ki chat kholo (na mile to notes copy karke nayi chat mein paste karo)\n2. Likho: \"In notes se 10 sawaal ka quiz banao, Hindi mein\"\n3. Har sawaal ka jawab chuno. Atke to hint lo, galat hua to wahi samjho\n\nAsli trick: test ke baad likho \"jo sawaal galat hue, sirf unpe 5 naye sawaal banao\". Jo kaccha hai, sirf uski practice.\n\nPehle: notes teesri baar padho, phir bhi darr. Ab: 10 sawaal, kuch minute, aur pata ki mehnat kahan karni hai.\n\nSach: Google account se login zaroori. Google ke help page pe quiz ke steps computer (gemini.google.com) ke hain, phone pe screen alag dikh sakti hai. AI galti kar sakta hai, ajeeb jawab ho to kitaab se milao.\n\nPart 3 kal subah 9 baje: inhi notes se flashcards.\n\nTum kis subject ka test doge? Comment mein likho, sabko reply karunga.\n\n#aitools #geminihindi #studytips #mocktest #examtips",
+ "article": "Exam ya interview ki taiyari mein sabse aam galti ye hai ki hum notes baar-baar padhte rehte hain. Padhte waqt sab jaana-pehchana lagta hai, isliye lagta hai ki yaad ho gaya. Par jab koi sawaal poochta hai, tab pata chalta hai ki asal mein kya kaccha tha. Is guide mein dekhte hain ki Google ke Gemini se apne hi notes ka 10 sawaal wala mock test (quiz) kaise banaye, Hindi mein, aur test ke baad sirf kamzor hisse ki practice kaise karo.\n\nYe guide hamari pichhli guide ka agla hissa hai, jisme humne YouTube video ke aasaan Hindi notes Gemini se banaye the. Par tumhare paas apne haath se likhe notes, PDF ya kisi chapter ka text ho, to bhi yahi tarika chalega.\n\n## Ye kya hai aur kiske kaam ka hai\n\nGemini text prompt ya tumhari di hui file se quiz bana sakta hai. Google ke Gemini Help page \"Create quizzes, flashcards, practice tests & more in Gemini Apps\" par example prompt diya hai: \"Create a quiz about\" ke baad topic ya material. Google Workspace Updates blog (May 2025) ke mutabik ye quiz interactive hota hai: multiple choice ya true/false sawaal, atakne par hint, har jawab ke baad turant feedback, aur aakhir mein overall score ke saath ye bhi ki kis hisse mein sudhaar chahiye.\n\nYe un sab ke kaam ka hai jo kuch yaad karna chahte hain: school-college ke students, competitive exam ki taiyari wale, naukri ke interview se pehle apni skill revise karne wale, ya koi bhi jo nayi cheez seekh raha hai.\n\n## Zaroori cheezein\n\n- Gemini (browser mein gemini.google.com ya Gemini app)\n- Google account se login. Help page ke mutabik login zaroori hai.\n- Tumhare notes: kal wali Gemini chat, ya copy kiya hua text, ya notes ki file\n\n## Step-by-step\n\n**Step 1 - Notes wali chat kholo.** Agar notes Gemini mein hi bane the, to Gemini mein purani chats ki list mein wo chat kholo. Isse Gemini ke paas notes pehle se hain.\n\n**Step 2 - Chat na mile to notes paste karo.** Notes copy karo aur nayi chat mein chipka do. Apne likhe notes ki photo ya PDF ho to file add karke bhi de sakte ho.\n\n**Step 3 - Quiz maango.** Neeche wala prompt likho aur bhejo.\n\n**Step 4 - Test do.** Har sawaal padho, jawab chuno. Atak jao to hint maango. Galat jawab par wahi samjho ki sahi kya tha aur kyun.\n\n**Step 5 - Score dekho, phir asli trick.** Test ke baad dekho kaunse sawaal galat hue. Phir Gemini ko bolo ki sirf unhi topic par naye sawaal banaye.\n\nGoogle Help page par ye steps computer (gemini.google.com) ke liye diye gaye hain. Phone app mein screen alag dikh sakti hai, par prompt wahi rahega.\n\n## Copy karne layak prompts\n\nPehla prompt (quiz):\n\n\"In notes se 10 sawaal ka quiz banao, Hindi mein. Har sawaal mein 4 option ho. Sawaal sirf in notes ki baaton se ho.\"\n\nDoosra prompt (kamzor hisse ki practice):\n\n\"Jo sawaal maine galat kiye, sirf unhi topic par 5 naye sawaal banao, thode aasaan se shuru karke.\"\n\nTeesra prompt (exam se ek din pehle):\n\n\"In notes ke sabse zaroori 10 point ek list mein do, aur har point par ek chhota sawaal poochho.\"\n\n## 3 aam galtiyan\n\n**1. Sirf padhte rehna, test na dena.** Notes ko teesri baar padhne se zyada fayda tab hota hai jab tum khud se sawaal poochte ho. Test se turant pata chalta hai ki kya kaccha hai.\n\n**2. Prompt mein \"sirf in notes se\" na likhna.** Ye na likho to Gemini bahar ki baatein bhi pooch sakta hai jo tumhare syllabus mein nahi hain.\n\n**3. AI ke har jawab ko pakka sach maan lena.** AI galti kar sakta hai. Koi sawaal ya jawab ajeeb lage, to apni kitaab ya teacher ke notes se milao.\n\n## FAQ\n\n**Kya Gemini se Hindi mein quiz ban sakta hai?**\nHaan, prompt mein \"Hindi mein\" likh do. Kuch technical shabd English mein aa sakte hain, unhe waise hi rehne do.\n\n**Kya phone se quiz bana sakte hain?**\nPrompt Gemini app mein bhi likh sakte ho. Google ke help page par quiz ke steps computer ke liye hain, isliye phone par screen thodi alag dikh sakti hai.\n\n**Kya ye real exam jaisa hoga?**\nNahi, ye tumhare notes par bana practice test hai. Ye batata hai ki kaunsa hissa kaccha hai. Exam pattern ke liye official previous papers zaroor dekho.\n\n## Limit aur sach\n\nGemini ke liye Google account se login zaroori hai. Is guide mein hum ye nahi keh rahe ki har feature har plan mein free hai, kyunki help page plan ke baare mein kuch nahi batata. AI se bane sawaal aur jawab galat bhi ho sakte hain, isliye kitaab se milate raho. Aur koi bhi tool number ki guarantee nahi deta: test sirf ye dikhata hai ki mehnat kahan karni hai, mehnat tumhe hi karni hai.\n\nAgle hissa mein dekhenge ki inhi notes se flashcards kaise banaye, taaki roz do minute mein revision ho jaye."
+}

@@ -395,5 +395,12 @@
     "topic": "UPI failed transaction ka haq (RBI TAT circular RBI/2019-20/67, DPSS.CO.PD No.629, 20 Sep 2019): P2P debit hua par beneficiary ko credit nahi = auto-reversal T+1, P2M (dukaan) = T+5, deri pe ₹100/din compensation, suo moto bina shikayat; steps: UPI app > payment > Help/Raise dispute, UTR (12 ank) screenshot, bank customer care; re-hook: bank 30 din mein jawab na de ya jawab theek na lage to RBI Integrated Ombudsman (cms.rbi.org.in, free); trend: NPCI UPI OC No.241/2026-27 (4 Nov 2026) - 23 Dec 2026 se P2M disputes payee PSP (dukaan ke bank) ko route, customer process + TAT + compensation same (credonomics 20 Nov, oxonfintech 8 Dec, fastfee 13 Dec); sach: thagi/galat number pe bheja = failed txn nahi, 1930, PIN/OTP mat do; dispute refund guarantee nahi. Part 2 kal shaam: galat UPI ID/number pe gaye paise kaise maange.",
     "hook": "UPI fail, paise kate? Late hua to ₹100 roz",
     "pillar": "tech_news"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "morning",
+    "topic": "Series Part 2 (15 Dec morning YouTube notes reel ka follow-up): kal ke Gemini Hindi notes se 10 sawaal ka mock test/quiz - kal wali chat kholo ya notes paste karo, prompt 'in notes se 10 sawaal ka quiz banao, Hindi mein'; quiz mein jawab ke baad feedback + hint (Workspace Updates May 2025: hints, instant feedback, overall score, accuracy breakdown, areas to improve); asli trick: galat sawaalon pe 5 naye sawaal maango. Sach: login zaroori, Google Help (answer/16275879) ke steps computer (gemini.google.com) ke liye, phone pe alag dikh sakta; AI galti kar sakta - kitaab se milao. 'Free' claim nahi. Part 3 kal: flashcards.",
+    "hook": "Stop! Notes dobara mat padho, 10 sawaal ka test lo",
+    "pillar": "tricks"
   }
 ]
