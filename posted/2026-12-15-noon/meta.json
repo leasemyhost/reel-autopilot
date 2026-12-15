@@ -1,0 +1,16 @@
+{
+  "title": "Google Photos 2026 Recap",
+  "topic": "Google Photos 2026 Recap (Google blog 7 Dec 2026: Android+iOS, rollout globally 'over the next few days'; Memories carousel ya Collections tab): share se pehle check - Edit (Share/Save ke paas) se photo hatao/badlo, insaan chhupao, gaana badlo, Update; Share > WhatsApp status/Insta; re-hook: Recap nahi dikha - 3 wajah: backup band (phone-only photo nahi ginti), galat Google account, Face Groups off (TechRepublic, Google checklist) + rollout dheere; sach: Gemini captions/stories sirf select countries (India pakka nahi), doston ki photo public se pehle poochho. 'Free' claim nahi kiya. Stat: saal ke moments, selfie count, sabse zyada kiski photo (9to5Google).",
+  "hook": "Stop! 2026 Recap share karne se pehle ye dekho",
+  "slot": "noon",
+  "sources": [
+    "https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/",
+    "https://9to5google.com/2026/12/07/google-photos-recap-2026/",
+    "https://www.techrepublic.com/article/news-google-photos-2026-recap-find-edit-share/",
+    "https://www.gizbot.com/apps/google-photos-recap-2026-is-here-how-to-find-edit-and-share-your-year-in-photos-130167.html"
+  ],
+  "id": "2026-12-15-noon",
+  "duration": 76.4,
+  "built_at": "2026-12-15T04:05:06.471639Z",
+  "status": "ready"
+}
