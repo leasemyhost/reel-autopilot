@@ -416,5 +416,12 @@
     "topic": "Series Part 2 (15 Dec evening UPI failed txn reel ka follow-up): galat UPI ID/number pe gaye paise kaise maange - Google Pay Help 15277081: PIN ke baad cancel nahi, pehle receiver se maango, phir bank (UPI ref ID), phir NPCI dispute redressal 3 din ke andar ya 1800-120-1740; PhonePe blog: bank reverse nahi kar sakta, receiver ki consent zaroori, 30 din baad Banking Ombudsman; NPCI DRM: TPAP app > PSP bank > bank > NPCI > Ombudsman; re-hook: jumped deposit / 'galti se bheje' scam (PhonePe trust & safety) - lene ke liye PIN nahi lagta, request decline, usse bank jaane bolo; sach: wapsi guarantee nahi, thagi 1930",
     "pillar": "tech_news",
     "hook": "Galat UPI pe ₹5000 gaye? Aise wapas maango"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "morning",
+    "topic": "Series Part 3 (15 Dec YouTube notes -> 16 Dec mock test -> aaj flashcards): Gemini mein kal wali notes chat kholo ya notes paste karo, prompt 'in notes se 20 flashcards banao, Hindi mein' (Google Help answer/16275879: example prompt 'Create flashcards about', computer pe gemini.google.com, Canvas panel right side; Next se flip/agla card, Hint, Shuffle mode, Text to speech, Restart; share by link, work/school accounts share nahi kar sakte; signed-in zaroori). Asli trick: kal ke quiz mein jo galat hue sirf unke flashcards (Workspace Updates 17 Oct 2025: flashcards from quiz results to focus on weak areas). Roz shuffle + 2 minute revision. Sach: login zaroori, steps computer ke, phone pe alag; AI galti kar sakta. 'Free' claim nahi.",
+    "hook": "Padha hua bhool jaate ho? No ratta, 2 minute flashcards",
+    "pillar": "tricks"
   }
 ]

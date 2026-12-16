@@ -1,0 +1,433 @@
+{
+  "id": "2026-12-17-morning",
+  "topic": "Series Part 3 (15 Dec YouTube notes -> 16 Dec mock test -> aaj flashcards): Gemini mein kal wali notes chat kholo ya notes paste karo, prompt 'in notes se 20 flashcards banao, Hindi mein' (Google Help answer/16275879: example prompt 'Create flashcards about', computer pe gemini.google.com, Canvas panel right side; Next se flip/agla card, Hint, Shuffle mode, Text to speech, Restart; share by link, work/school accounts share nahi kar sakte; signed-in zaroori). Asli trick: kal ke quiz mein jo galat hue sirf unke flashcards (Workspace Updates 17 Oct 2025: flashcards from quiz results to focus on weak areas). Roz shuffle + 2 minute revision. Sach: login zaroori, steps computer ke, phone pe alag; AI galti kar sakta. 'Free' claim nahi.",
+  "title": "Notes se flashcards",
+  "hook": "Padha hua bhool jaate ho? No ratta, 2 minute flashcards",
+  "benefit": "Viewer apne notes (ya kal ke quiz ke galat sawaalon) se Gemini mein flashcards bana ke roz 2 minute mein revision kar payega, exam se pehle raat bhar ratta maarne ka time aur tension bachayega",
+  "trend": "Series due (data/series.json: 2026-12-16-morning part 3 - flashcards, kal subah 9 baje ka vaada). Aaj ki searches mein AI/tech pe naya bada India trend nahi mila; evergreen padhai pillar",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "tricks",
+  "cover": "Bhoolna [BAND]",
+  "cover_badge": "GEMINI FLASHCARDS",
+  "cover_sub": "Roz 2 minute revision",
+  "seo_title": "Notes Se Flashcards Kaise Banaye Gemini Se - Hindi Mein Revision",
+  "seo_desc": "Apne notes se Gemini mein flashcards banao, Hindi mein. Exact prompt, galat sawaalon ke cards ki trick, Next/Hint/Shuffle button aur roz 2 minute revision.",
+  "sources": [
+    "https://support.google.com/gemini/answer/16275879",
+    "https://workspaceupdates.googleblog.com/2025/10/flashcards-in-gemini-are-now-available.html"
+  ],
+  "lines": [
+    {
+      "hi": "पढ़ा हुआ भूल जाते हो? रट्टा मत मारो।",
+      "cap": "Padha hua [Bhool] jaate ho?",
+      "v": {
+        "type": "icon",
+        "sym": "?"
+      }
+    },
+    {
+      "hi": "तुम्हारे ही नोट्स से, दो मिनट वाले फ़्लैशकार्ड।",
+      "cap": "Notes se [Flashcards]"
+    },
+    {
+      "hi": "ये सीरीज़ का पार्ट तीन है: पहले नोट्स, फिर टेस्ट, अब रिवीज़न।",
+      "cap": "Part 3: ab [Revision]",
+      "v": {
+        "type": "icon",
+        "sym": "3"
+      }
+    },
+    {
+      "hi": "एक बार पढ़ा, हफ़्ते बाद कोई पूछे, तो दिमाग़ खाली।",
+      "cap": "Hafte baad dimaag [Khaali]",
+      "v": {
+        "type": "no",
+        "sym": "clock"
+      }
+    },
+    {
+      "hi": "फ़्लैशकार्ड में आगे सवाल होता है, पीछे जवाब।",
+      "cap": "Aage sawaal, peeche [Jawab]",
+      "v": {
+        "type": "check",
+        "items": [
+          "Aage sawaal",
+          "Peeche jawab",
+          "Socho, palto"
+        ],
+        "upto": 2,
+        "title": "Flashcard"
+      }
+    },
+    {
+      "hi": "खुद सोचो, फिर पलटो, ऐसे याद पक्का होता है।",
+      "cap": "Socho, phir [Palto]",
+      "v": {
+        "type": "check",
+        "items": [
+          "Aage sawaal",
+          "Peeche jawab",
+          "Socho, palto"
+        ],
+        "upto": 3,
+        "title": "Flashcard"
+      }
+    },
+    {
+      "hi": "स्टेप एक: जेमिनी में कल वाली नोट्स की चैट खोलो।",
+      "cap": "Step 1: notes ki [Chat] kholo"
+    },
+    {
+      "hi": "चैट नहीं मिली? नोट्स कॉपी करके नई चैट में चिपका दो।",
+      "cap": "Nahi mili? Notes [Paste] karo"
+    },
+    {
+      "hi": "स्टेप दो: लिखो, इन नोट्स से बीस फ़्लैशकार्ड बनाओ, हिंदी में।",
+      "cap": "Step 2: likho [Flashcards] banao",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "In notes se 20 flashcards banao, Hindi mein"
+      }
+    },
+    {
+      "hi": "कंप्यूटर पर कार्ड दाईं तरफ़ कैनवस में खुलते हैं।",
+      "cap": "Canvas mein [Cards] khulte"
+    },
+    {
+      "hi": "स्टेप तीन: सवाल पढ़ो, जवाब सोचो, फिर नेक्स्ट दबाकर पलटो।",
+      "cap": "Step 3: socho, phir [Next]",
+      "v": {
+        "type": "check",
+        "items": [
+          "Sawaal padho",
+          "Jawab socho",
+          "Next se palto"
+        ],
+        "upto": 3,
+        "title": "Flashcard"
+      }
+    },
+    {
+      "hi": "अटके तो हिंट दबाओ, और सुनना हो तो टेक्स्ट टू स्पीच।",
+      "cap": "Atke to [Hint] dabao"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "कल वाले टेस्ट में जो सवाल गलत हुए थे, याद है?",
+      "cap": "Kal ke [Galat] sawaal"
+    },
+    {
+      "hi": "उसी चैट में लिखो: जो सवाल मैंने गलत किए, सिर्फ़ उनके फ़्लैशकार्ड बनाओ।",
+      "cap": "Sirf galat walon ke [Cards]",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Jo sawaal maine galat kiye, sirf unke flashcards banao"
+      }
+    },
+    {
+      "hi": "फिर रोज़ शफ़ल दबाओ, और बस दो मिनट दोहराओ।",
+      "cap": "Roz [Shuffle] 2 minute"
+    },
+    {
+      "hi": "पहले: एग्ज़ाम से एक रात पहले, पूरी किताब का रट्टा।",
+      "cap": "Pehle: raat bhar [Ratta]",
+      "v": {
+        "type": "no",
+        "sym": "clock"
+      }
+    },
+    {
+      "hi": "अब: रोज़ दो मिनट, सिर्फ़ कमज़ोर हिस्सा।",
+      "cap": "Ab: roz [2 minute]",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 2,
+        "label": "minute roz"
+      }
+    },
+    {
+      "hi": "दोस्त के साथ पढ़ते हो? कार्ड का लिंक भेज सकते हो।",
+      "cap": "Dost ko [Link] bhejo"
+    },
+    {
+      "hi": "सच भी जान लो।",
+      "cap": "Sach bhi [Jaan] lo"
+    },
+    {
+      "hi": "गूगल अकाउंट से लॉगिन ज़रूरी है, और स्कूल या ऑफ़िस वाले अकाउंट से लिंक शेयर नहीं होता।",
+      "cap": "Login [Zaroori] hai"
+    },
+    {
+      "hi": "गूगल ने स्टेप कंप्यूटर वाले बताए हैं, फ़ोन पर स्क्रीन अलग दिख सकती है।",
+      "cap": "Phone pe [Alag] dikh sakta"
+    },
+    {
+      "hi": "और एआई गलती कर सकता है, कोई जवाब अजीब लगे तो किताब से मिलाओ।",
+      "cap": "Ajeeb jawab? [Kitaab] dekho",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "पार्ट एक और दो, यानी नोट्स और टेस्ट, प्रोफ़ाइल पर हैं।",
+      "cap": "Part 1 aur 2 [Profile] pe"
+    },
+    {
+      "hi": "तुम किस विषय के फ़्लैशकार्ड बनाओगे? कमेंट में लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Kaunsa subject? [Comment] karo"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Gemini · Flashcards",
+        "title": "Notes > Cards",
+        "subtitle": "Roz 2 minute revision",
+        "badge": "PART 3",
+        "stat_label": "Cards",
+        "stat_from": 0,
+        "stat_to": 20,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "FLASHCARD",
+        "checklist_title": "Series",
+        "items": [
+          "01  Notes",
+          "02  Test",
+          "03  Flashcards"
+        ],
+        "check_at": "l2",
+        "phone": {
+          "title": "FLASH",
+          "subtitle": "CARDS",
+          "cta": "Next",
+          "line": "Part 3"
+        },
+        "coin_symbol": "+"
+      }
+    },
+    {
+      "lines": [
+        3,
+        5
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Bas padha",
+          "lines": [
+            "Hafte baad",
+            "Dimaag khaali"
+          ]
+        },
+        "right": {
+          "title": "Flashcard",
+          "lines": [
+            "Aage sawaal",
+            "Peeche jawab"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Socho, phir palto"
+      }
+    },
+    {
+      "lines": [
+        6,
+        8
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "2 step",
+        "window": "Gemini",
+        "prompts": [
+          {
+            "text": "> Kal wali chat kholo",
+            "at": "l0+0.4"
+          },
+          {
+            "text": "> Ya notes paste karo",
+            "at": "l1+0.3"
+          },
+          {
+            "text": "> 20 flashcards banao",
+            "at": "l2+0.6"
+          }
+        ],
+        "results": [
+          {
+            "text": "Cards ready ✓",
+            "at": "l2+2.4"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Notes",
+            "sub": "Kal wale"
+          },
+          {
+            "chip": "✓",
+            "title": "Cards",
+            "sub": "20 sawaal",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        9,
+        11
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Canvas",
+        "heading": "Card ke button",
+        "counter_fmt": "{n}/4 try kiye",
+        "items": [
+          {
+            "name": "Next - palto",
+            "initial": "N",
+            "from": "Naya",
+            "to": "Done",
+            "flip_at": "l1+0.8"
+          },
+          {
+            "name": "Hint - ishara",
+            "initial": "H",
+            "from": "Naya",
+            "to": "Done",
+            "flip_at": "l2+0.3"
+          },
+          {
+            "name": "Text to speech",
+            "initial": "T",
+            "from": "Naya",
+            "to": "Done",
+            "flip_at": "l2+1.8"
+          },
+          {
+            "name": "Shuffle - mix",
+            "initial": "S",
+            "from": "Naya"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        12,
+        15
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Asli trick",
+        "contact": "Gemini",
+        "status": "online",
+        "phone": {
+          "title": "PROMPT",
+          "subtitle": "COPY KARO",
+          "cta": "Send",
+          "line": "Sirf galat wale"
+        },
+        "messages": [
+          {
+            "text": "Kal ka score: 6/10",
+            "at": "l1+0.4"
+          },
+          {
+            "text": "Jo sawaal maine galat kiye, sirf unke flashcards banao",
+            "mine": true,
+            "at": "l2"
+          },
+          {
+            "text": "Ye rahe 4 flashcards...",
+            "at": "l2+3"
+          }
+        ],
+        "stamp": "SHUFFLE ✓",
+        "stamp_at": "l3+0.8"
+      }
+    },
+    {
+      "lines": [
+        16,
+        18
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Roz revision",
+        "from": 0,
+        "to": 2,
+        "style": "plain",
+        "sub": "minute, sirf kamzor hissa",
+        "chips": [
+          "Shuffle",
+          "Hint",
+          "Share"
+        ],
+        "coin_symbol": "+"
+      }
+    },
+    {
+      "lines": [
+        19,
+        22
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Sach",
+        "items": [
+          {
+            "title": "Login zaroori",
+            "sub": "Google account",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "Phone pe alag",
+            "sub": "Screen badal sakti",
+            "at": "l2+0.3"
+          },
+          {
+            "title": "Jawab check",
+            "sub": "Kitaab se milao",
+            "at": "l3+0.4"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        23,
+        25
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "CARDS",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Kaunsa subject?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Padha hua bhool jaate ho? Apne notes se flashcards banao, Gemini se, Hindi mein, roz 2 minute revision.\nExam revision ka aasaan tarika: Gemini flashcards kaise banaye, apne hi notes se.\n\n3 step:\n1. Gemini mein kal wali notes ki chat kholo (na mile to notes copy karke nayi chat mein paste karo)\n2. Likho: \"In notes se 20 flashcards banao, Hindi mein\"\n3. Sawaal padho, jawab socho, phir Next dabake palto. Atke to Hint, sunna ho to Text to speech\n\nAsli trick: kal ke test ke baad likho \"jo sawaal maine galat kiye, sirf unke flashcards banao\". Phir roz Shuffle dabao aur 2 minute dohrao.\n\nPehle: exam se ek raat pehle poori kitaab ka ratta. Ab: roz 2 minute, sirf kamzor hissa.\n\nSach: Google account se login zaroori. Google ke help page pe steps computer (gemini.google.com) ke hain, phone pe screen alag dikh sakti hai. School/office account se card ka link share nahi hota. AI galti kar sakta hai, ajeeb jawab ho to kitaab se milao.\n\nPart 1 (YouTube se notes) aur Part 2 (mock test) profile pe hain.\n\nTum kis subject ke flashcards banaoge? Comment mein likho, sabko reply karunga.\n\n#aitools #geminihindi #studytips #flashcards #examtips",
+  "article": "Kuch padha, samajh bhi aaya, aur ek hafte baad koi poochhe to dimaag khaali. Ye lagbhag har student aur har naukri ki taiyari karne wale ke saath hota hai. Wajah ye hai ki hum sirf padhte hain, khud se poochte nahi. Flashcards isi ka seedha ilaaj hain: card ke aage sawaal, peeche jawab. Pehle khud sochna padta hai, phir card palat ke check karte ho. Is guide mein dekhenge ki Google ke Gemini se apne hi notes ke flashcards kaise banaye, Hindi mein, aur roz sirf 2 minute mein revision kaise karo.\n\nYe hamari series ka teesra hissa hai. Pehle hissa mein humne YouTube video se aasaan Hindi notes banaye the, doosre mein unhi notes se 10 sawaal ka mock test. Par tumhare paas apne likhe notes, PDF ya kisi chapter ka text ho, to bhi yahi tarika chalega.\n\n## Ye kya hai aur kiske kaam ka hai\n\nGemini tumhare diye material ya topic se flashcards bana sakta hai. Google ke Gemini Help page \"Create quizzes, flashcards, practice tests & more in Gemini Apps\" par example prompt diya hai: \"Create flashcards about\" ke baad topic ya material. Computer par ye cards screen ke right side Canvas panel mein khulte hain. Har card par Next dabane se card palat ke jawab dikhta hai, aur phir agla card aata hai. Hint button ishara deta hai, Shuffle mode saare cards mila deta hai, Text to speech se card padh ke sunaya jaata hai, aur deck khatam hone par Restart flashcards se dobara shuru kar sakte ho.\n\nGoogle Workspace Updates blog (October 2025) mein bhi bataya gaya hai ki students quiz ke results se flashcards bana sakte hain, taaki kamzor hisse par focus ho. Yahi is guide ki asli trick hai.\n\nYe un sab ke kaam ka hai jo kuch yaad rakhna chahte hain: school-college ke students, competitive exam ki taiyari wale, interview se pehle apne topic revise karne wale, ya koi nayi bhasha ke shabd seekhne wala.\n\n## Zaroori cheezein\n\n- Gemini (browser mein gemini.google.com ya Gemini app)\n- Google account se login. Help page ke mutabik sign in zaroori hai.\n- Tumhare notes: kal wali Gemini chat, copy kiya text, ya notes ki file\n\n## Step-by-step\n\n**Step 1 - Notes wali chat kholo.** Agar notes Gemini mein bane the, to purani chats mein wo chat kholo. Gemini ke paas notes pehle se honge.\n\n**Step 2 - Chat na mile to notes paste karo.** Notes copy karke nayi chat mein chipka do. Computer par \"Add files\" se notes ki file bhi de sakte ho.\n\n**Step 3 - Flashcards maango.** Neeche wala prompt likho aur bhejo. Cards Canvas mein khul jayenge.\n\n**Step 4 - Revision karo.** Sawaal padho, pehle khud jawab socho, phir Next dabake palto. Atak jao to Hint lo. Chalte-phirte sunna ho to Text to speech.\n\n**Step 5 - Roz 2 minute.** Roz Shuffle dabao taaki cards ka order yaad na ho jaye, aur kuch cards dohra lo.\n\nGoogle Help page par ye steps computer (gemini.google.com) ke liye diye gaye hain. Phone app mein screen alag dikh sakti hai, par prompt wahi rahega.\n\n## Copy karne layak prompts\n\nPehla prompt (saare notes):\n\n\"In notes se 20 flashcards banao, Hindi mein. Aage chhota sawaal, peeche 1-2 line ka jawab. Sirf in notes ki baaton se.\"\n\nDoosra prompt (asli trick, kal ke test ke baad usi chat mein):\n\n\"Jo sawaal maine quiz mein galat kiye, sirf unke flashcards banao.\"\n\nTeesra prompt (exam se pehle):\n\n\"In notes ke sabse zaroori 10 point ke flashcards banao, jinme definition aur formula ho.\"\n\n## 3 aam galtiyan\n\n**1. Card palatne ki jaldi.** Flashcard ka fayda tabhi hai jab pehle khud jawab socho. Seedha palat diya to ye bhi bas padhna hi hua.\n\n**2. Bahut saare cards ek saath.** 100 cards dekh ke mann hi nahi karega. 20 se shuru karo, aur galat walon ke alag cards banao.\n\n**3. AI ke har jawab ko pakka sach maan lena.** AI galti kar sakta hai. Koi card ajeeb lage to kitaab ya teacher ke notes se milao, aur Gemini se wo card theek karwa lo.\n\n## FAQ\n\n**Kya Gemini Hindi mein flashcards bana sakta hai?**\nHaan, prompt mein \"Hindi mein\" likh do. Kuch technical shabd English mein aa sakte hain, unhe waise hi rehne do.\n\n**Kya flashcards dost ke saath share kar sakte hain?**\nHelp page ke mutabik flashcard set link se share ho sakta hai. School ya office (work/school) wale Google account se share nahi hota.\n\n**Kya phone par flashcards ban sakte hain?**\nPrompt Gemini app mein bhi likh sakte ho. Google ke help page par steps computer ke liye hain, isliye phone par buttons ya screen alag dikh sakti hai.\n\n## Limit aur sach\n\nGemini ke liye Google account se login zaroori hai. Is guide mein hum ye nahi keh rahe ki ye har plan mein free hai, kyunki help page plan ke baare mein kuch nahi batata. AI se bane cards galat bhi ho sakte hain, isliye kitaab se milate raho. Aur koi tool marks ki guarantee nahi deta: flashcards sirf revision aasaan karte hain, roz dohrana tumhe hi hai."
+}
