@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 42,
-    "media_count": 67,
+    "media_count": 68,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -509,6 +509,15 @@
       "posted_at": "2026-12-15T07:28:05.669197Z",
       "permalink": "https://www.instagram.com/reel/Dg9fXkXzdhV/",
       "error": "GET https://graph.facebook.com/v22.0/18660409573046163/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-16-morning",
+      "title": "Notes se mock test",
+      "hook": "Stop! Notes dobara mat padho, 10 sawaal ka test lo",
+      "topic": "Series Part 2 (15 Dec morning YouTube notes reel ka follow-up): kal ke Gemini Hindi notes se 10 sawaal ka mock test/quiz - kal wali chat kholo ya notes paste karo, prompt 'in notes se 10 sawaal ka quiz banao, Hindi mein'; quiz mein jawab ke baad feedback + hint (Workspace Updates May 2025: hints, instant feedback, overall score, accuracy breakdown, areas to improve); asli trick: galat sawaalon pe 5 naye sawaal maango. Sach: login zaroori, Google Help (answer/16275879) ke steps computer (gemini.google.com) ke liye, phone pe alag dikh sakta; AI galti kar sakta - kitaab se milao. 'Free' claim nahi. Part 3 kal: flashcards.",
+      "posted_at": "2026-12-16T00:09:05.608556Z",
+      "permalink": "https://www.instagram.com/reel/Dg_R74uARge/",
+      "error": "GET https://graph.facebook.com/v22.0/18005931846043315/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "title": "Notes se mock test",
+  "topic": "Series Part 2 (15 Dec morning YouTube notes reel ka follow-up): kal ke Gemini Hindi notes se 10 sawaal ka mock test/quiz - kal wali chat kholo ya notes paste karo, prompt 'in notes se 10 sawaal ka quiz banao, Hindi mein'; quiz mein jawab ke baad feedback + hint (Workspace Updates May 2025: hints, instant feedback, overall score, accuracy breakdown, areas to improve); asli trick: galat sawaalon pe 5 naye sawaal maango. Sach: login zaroori, Google Help (answer/16275879) ke steps computer (gemini.google.com) ke liye, phone pe alag dikh sakta; AI galti kar sakta - kitaab se milao. 'Free' claim nahi. Part 3 kal: flashcards.",
+  "hook": "Stop! Notes dobara mat padho, 10 sawaal ka test lo",
+  "slot": "morning",
+  "sources": [
+    "https://support.google.com/gemini/answer/16275879",
+    "https://workspaceupdates.googleblog.com/2025/05/gemini-canvas-quizzes.html"
+  ],
+  "id": "2026-12-16-morning",
+  "duration": 80.5,
+  "built_at": "2026-12-16T00:07:52.499513Z",
+  "status": "posted",
+  "media_id": "18005931846043315",
+  "permalink": "https://www.instagram.com/reel/Dg_R74uARge/",
+  "posted_at": "2026-12-16T00:09:05.608556Z"
+}

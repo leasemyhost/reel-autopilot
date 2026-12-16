@@ -1,0 +1,19 @@
+Notes dobara mat padho. Apne notes se mock test banao, Gemini quiz se, 10 sawaal Hindi mein.
+Exam ki taiyari ka aasaan tarika: Gemini se quiz kaise banaye, apne hi notes se.
+
+3 step:
+1. Gemini mein kal wali notes ki chat kholo (na mile to notes copy karke nayi chat mein paste karo)
+2. Likho: "In notes se 10 sawaal ka quiz banao, Hindi mein"
+3. Har sawaal ka jawab chuno. Atke to hint lo, galat hua to wahi samjho
+
+Asli trick: test ke baad likho "jo sawaal galat hue, sirf unpe 5 naye sawaal banao". Jo kaccha hai, sirf uski practice.
+
+Pehle: notes teesri baar padho, phir bhi darr. Ab: 10 sawaal, kuch minute, aur pata ki mehnat kahan karni hai.
+
+Sach: Google account se login zaroori. Google ke help page pe quiz ke steps computer (gemini.google.com) ke hain, phone pe screen alag dikh sakti hai. AI galti kar sakta hai, ajeeb jawab ho to kitaab se milao.
+
+Part 3 kal subah 9 baje: inhi notes se flashcards.
+
+Tum kis subject ka test doge? Comment mein likho, sabko reply karunga.
+
+#aitools #geminihindi #studytips #mocktest #examtips
