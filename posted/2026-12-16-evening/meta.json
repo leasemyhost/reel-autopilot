@@ -1,0 +1,17 @@
+{
+  "title": "Galat UPI pe paise gaye - wapas kaise maange",
+  "topic": "Series Part 2 (15 Dec evening UPI failed txn reel ka follow-up): galat UPI ID/number pe gaye paise kaise maange - Google Pay Help 15277081: PIN ke baad cancel nahi, pehle receiver se maango, phir bank (UPI ref ID), phir NPCI dispute redressal 3 din ke andar ya 1800-120-1740; PhonePe blog: bank reverse nahi kar sakta, receiver ki consent zaroori, 30 din baad Banking Ombudsman; NPCI DRM: TPAP app > PSP bank > bank > NPCI > Ombudsman; re-hook: jumped deposit / 'galti se bheje' scam (PhonePe trust & safety) - lene ke liye PIN nahi lagta, request decline, usse bank jaane bolo; sach: wapsi guarantee nahi, thagi 1930",
+  "hook": "Galat UPI pe ₹5000 gaye? Aise wapas maango",
+  "slot": "evening",
+  "sources": [
+    "https://support.google.com/pay/india/answer/15277081?hl=en",
+    "https://www.phonepe.com/blog/trust-and-safety/how-to-reverse-upi-payments-when-money-is-wrongly-transferred-or-is-in-pending-status/",
+    "https://npci.org.in/what-we-do/upi/dispute-redressal-mechanism",
+    "https://www.phonepe.com/blog/trust-and-safety/jumped-deposit-scams-know-when-to-enter-your-upi-pin/",
+    "https://ujjivansfb.bank.in/banking-blogs/personal-finance/money-transfer-to-wrong-account-recovery"
+  ],
+  "id": "2026-12-16-evening",
+  "duration": 85.4,
+  "built_at": "2026-12-16T12:41:22.947734Z",
+  "status": "ready"
+}
