@@ -1,0 +1,399 @@
+{
+  "id": "2026-12-16-noon",
+  "topic": "Free Gemini (Nano Banana 3 - Google blog 8 Dec 2026: sabhi 18+ Gemini users, limit plan ke hisaab se; templates/styles gallery, invites ke liye text control; SynthID) se apni/parivar ki photo + naam wala Happy New Year 2027 WhatsApp wish card 2 minute mein: Menu > Images (web gemini.google.com left Images), + photo, prompt (upar Happy New Year 2027, neeche Sharma Parivar, chehre mat badlo, status jaisa lamba card); asli trick: usi chat mein 'sirf neeche ka naam badlo, design same' - har rishtedaar/dost ka alag card; Download > WhatsApp/status; sach: free limit, photo edit 18+, sirf apni/poochkar photo, AI spelling galti - naam 2 baar padho. Learnings 13 Dec idea #1 (shaadi card 807 ka follow-up).",
+  "title": "New Year wish card",
+  "hook": "Tumhara New Year wish card, 2 minute mein, free",
+  "benefit": "Viewer apni ya parivar ki photo se free Gemini mein 2 minute mein Happy New Year 2027 ka personal WhatsApp card bana payega aur har rishtedaar/dost ke liye uska naam badal ke alag card bhej payega - designer/paid app ke paise aur ghanton ka time bachega",
+  "trend": "Seasonal: New Year 2027 wish (31 Dec se 2 hafte pehle) + Nano Banana 3 launch (Google blog 8 Dec 2026). Aaj ki searches mein AI/tech pe koi naya bada India trend nahi mila jo pehle cover na hua ho",
+  "handle": "Jayant Ke Guides",
+  "slot": "noon",
+  "pillar": "ai_banao",
+  "cover": "Apna [2027] card",
+  "cover_badge": "FREE GEMINI",
+  "cover_sub": "Photo daalo, card ready",
+  "seo_title": "New Year Card Kaise Banaye Free Gemini Se - Apni Photo Ke Saath",
+  "seo_desc": "Apni ya parivar ki photo se free Gemini mein Happy New Year 2027 ka WhatsApp card banao. Ready prompt, har kisi ka naam badalne ki trick aur checks Hindi mein.",
+  "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+    "https://9to5google.com/2026/12/08/nano-banana-3-launch/"
+  ],
+  "lines": [
+    {
+      "hi": "तुम्हारा न्यू ईयर विश कार्ड, दो मिनट में, फ़्री।",
+      "cap": "Tumhara New Year [Card]"
+    },
+    {
+      "hi": "इकतीस दिसंबर की रात, सब एक ही फ़ॉरवर्ड भेजेंगे।",
+      "cap": "31 Dec: sab ek [Forward]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "तुम भेजो अपना कार्ड, अपनी फ़ोटो और अपने नाम के साथ।",
+      "cap": "Tum bhejo [Apna] card"
+    },
+    {
+      "hi": "न डिज़ाइनर, न पैसे वाला ऐप, बस फ़्री जेमिनी।",
+      "cap": "Bas free [Gemini]"
+    },
+    {
+      "hi": "स्टेप एक: जेमिनी ऐप खोलो, मेन्यू में इमेजेस पर जाओ।",
+      "cap": "Step 1: [Images] kholo"
+    },
+    {
+      "hi": "कंप्यूटर पर हो, तो जेमिनी डॉट गूगल डॉट कॉम खोलो, और बाईं तरफ़ इमेजेस।",
+      "cap": "Computer pe bhi [Images]"
+    },
+    {
+      "hi": "स्टेप दो: प्लस दबाओ, और अपनी या परिवार की फ़ोटो जोड़ो।",
+      "cap": "Step 2: [Photo] jodo",
+      "v": {
+        "type": "check",
+        "items": [
+          "Plus dabao",
+          "Photo chuno",
+          "Ready"
+        ],
+        "upto": 3,
+        "title": "Gemini"
+      }
+    },
+    {
+      "hi": "स्टेप तीन: लिखो, इस फ़ोटो से न्यू ईयर कार्ड बनाओ।",
+      "cap": "Step 3: likho [Prompt]",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Is photo se New Year card banao"
+      }
+    },
+    {
+      "hi": "ऊपर लिखो, हैप्पी न्यू ईयर दो हज़ार सत्ताईस, नीचे, शर्मा परिवार।",
+      "cap": "Upar 2027, neeche [Naam]"
+    },
+    {
+      "hi": "और जोड़ो: चेहरे मत बदलो, फ़ोन स्टेटस जैसा लंबा कार्ड।",
+      "cap": "Chehra same, [Lamba] card",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Chehre mat badlo, status jaisa lamba card"
+      }
+    },
+    {
+      "hi": "बस, कुछ सेकंड में कार्ड तैयार।",
+      "cap": "Card [Ready]"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "हर किसी को एक ही कार्ड मत भेजो।",
+      "cap": "Sabko ek [Card] nahi",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "उसी चैट में लिखो: सिर्फ़ नीचे का नाम बदलो, बाकी डिज़ाइन वैसा ही रखो।",
+      "cap": "Sirf [Naam] badlo",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Sirf neeche ka naam badlo, baaki design same"
+      }
+    },
+    {
+      "hi": "नानी के लिए, दोस्त के लिए, ऑफ़िस ग्रुप के लिए, सबका अलग नाम।",
+      "cap": "Har kisi ka [Alag] card",
+      "v": {
+        "type": "check",
+        "items": [
+          "Nani",
+          "Dost",
+          "Office group"
+        ],
+        "upto": 3,
+        "title": "Naam"
+      }
+    },
+    {
+      "hi": "पसंद आए तो डाउनलोड करो, और व्हाट्सऐप पर भेजो या स्टेटस लगाओ।",
+      "cap": "Download, [WhatsApp] bhejo"
+    },
+    {
+      "hi": "पहले: डिज़ाइनर को पैसे दो, या घंटों ऐप में उलझो।",
+      "cap": "Pehle: [Ghanton] ka kaam",
+      "v": {
+        "type": "no",
+        "sym": "clock"
+      }
+    },
+    {
+      "hi": "अब: दो मिनट, और हर किसी के लिए उसका अपना कार्ड।",
+      "cap": "Ab: [2] minute",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 2,
+        "label": "minute"
+      }
+    },
+    {
+      "hi": "सच भी जान लो।",
+      "cap": "Sach bhi [Jaan] lo"
+    },
+    {
+      "hi": "फ़्री प्लान में लिमिट है, इसलिए पहली बार में ही पूरी बात साफ़ लिखो।",
+      "cap": "Free mein [Limit] hai",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "फ़ोटो एडिट अठारह साल से ऊपर वालों के लिए है, और फ़ोटो सिर्फ़ अपनी या पूछकर।",
+      "cap": "18+ aur [Apni] photo"
+    },
+    {
+      "hi": "एआई स्पेलिंग में गलती कर सकता है, भेजने से पहले नाम दो बार पढ़ो।",
+      "cap": "Bhejne se pehle [Spelling] check",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "तुम पहला कार्ड किसे भेजोगे? कमेंट में लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Pehla card kise? [Comment] karo"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        3
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Gemini · Images",
+        "title": "New Year Card",
+        "subtitle": "Tumhari photo, tumhara naam",
+        "badge": "2027",
+        "stat_label": "Minute",
+        "stat_from": 0,
+        "stat_to": 2,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "FREE",
+        "checklist_title": "3 step",
+        "items": [
+          "01  Images kholo",
+          "02  Photo jodo",
+          "03  Prompt likho"
+        ],
+        "check_at": "l2+0.3",
+        "phone": {
+          "title": "HAPPY",
+          "subtitle": "2027",
+          "cta": "WhatsApp pe bhejo",
+          "line": "Sharma Parivar"
+        }
+      }
+    },
+    {
+      "lines": [
+        4,
+        6
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Shuru karo",
+        "window": "Gemini",
+        "prompts": [
+          {
+            "text": "> Menu > Images",
+            "at": "l0+0.4"
+          },
+          {
+            "text": "> Web: left mein Images",
+            "at": "l1+0.4"
+          },
+          {
+            "text": "> + dabao, photo jodo",
+            "at": "l2+0.4"
+          }
+        ],
+        "results": [
+          {
+            "text": "Photo add ✓",
+            "at": "l2+2"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Images",
+            "sub": "Gemini app"
+          },
+          {
+            "chip": "✓",
+            "title": "Photo",
+            "sub": "Apni ya parivar",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        7,
+        10
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt",
+        "contact": "Gemini",
+        "status": "online",
+        "phone": {
+          "title": "PROMPT",
+          "subtitle": "COPY KARO",
+          "cta": "Send",
+          "line": "New Year card"
+        },
+        "messages": [
+          {
+            "text": "Is photo se New Year card banao",
+            "mine": true,
+            "at": "l0+0.8"
+          },
+          {
+            "text": "Upar: Happy New Year 2027, neeche: Sharma Parivar",
+            "mine": true,
+            "at": "l1+0.5"
+          },
+          {
+            "text": "Chehre mat badlo, status jaisa lamba card",
+            "mine": true,
+            "at": "l2+0.5"
+          },
+          {
+            "text": "Ye raha tumhara card",
+            "at": "l3"
+          }
+        ],
+        "stamp": "CARD READY",
+        "stamp_at": "l3+0.5"
+      }
+    },
+    {
+      "lines": [
+        11,
+        15
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Naam badlo",
+            "sub": "Usi chat mein"
+          },
+          {
+            "title": "Design same",
+            "sub": "Wahi card"
+          },
+          {
+            "title": "Sabko alag",
+            "sub": "Har kisi ka"
+          }
+        ],
+        "cross_at": [
+          "l1+0.3",
+          "l1+1.3",
+          "l2+0.5"
+        ],
+        "final": {
+          "title": "Sirf naam badlo",
+          "sub": "Design wahi",
+          "bar_label": "Har kisi ka card",
+          "at": "l3"
+        }
+      }
+    },
+    {
+      "lines": [
+        16,
+        17
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Designer ke paise",
+            "Ghanton app"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "2 minute",
+            "Sabka apna card"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Free Gemini se"
+      }
+    },
+    {
+      "lines": [
+        18,
+        21
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Sach",
+        "items": [
+          {
+            "title": "Free limit",
+            "sub": "Saaf prompt likho",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "18+ photo edit",
+            "sub": "Apni ya poochkar",
+            "at": "l2+0.3"
+          },
+          {
+            "title": "Spelling check",
+            "sub": "Naam 2 baar padho",
+            "at": "l3+0.4"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        22,
+        23
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "CARD",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Pehla card kise?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Tumhara New Year wish card, apni photo aur naam ke saath, free Gemini AI se 2 minute mein.\nHappy New Year 2027 ki WhatsApp wish ya status, sabse alag: Nano Banana se New Year card kaise banaye.\n\n3 step:\n1. Gemini app kholo, Menu mein Images (computer pe gemini.google.com, left mein Images)\n2. + dabao, apni ya parivar ki photo jodo\n3. Likho: \"Is photo se New Year card banao. Upar Happy New Year 2027, neeche Sharma Parivar. Chehre mat badlo, phone status jaisa lamba card.\"\n\nAsli trick: sabko ek hi card mat bhejo. Usi chat mein likho \"sirf neeche ka naam badlo, baaki design waisa hi rakho\". Nani, dost, office group, sabka apna card. Download karo aur WhatsApp pe bhejo ya status lagao.\n\nSach: free plan mein limit hai, isliye pehli baar mein hi poori baat saaf likho. Photo edit 18+ ke liye hai, photo sirf apni ya poochkar. AI spelling mein galti kar sakta hai, bhejne se pehle naam 2 baar padho.\n\nTum pehla card kise bhejoge? Comment mein likho, sabko reply karunga.\n\n#aitools #geminihindi #newyear2027 #happynewyear #nanobanana",
+  "article": "31 December ki raat har phone par ek jaise \"Happy New Year\" forward ghoomte hain. Wahi photo, wahi shayari, jo kisi ne kahin se copy kiya. Is baar tum apna card bhejo: tumhari ya parivar ki photo, upar \"Happy New Year 2027\" aur neeche tumhara naam. Is guide mein dekhte hain ki Google ke free Gemini se ye card 2 minute mein kaise banaye, aur har rishtedaar ya dost ke liye uska naam badal kar alag card kaise bhejo.\n\n## Ye kya hai aur kiske kaam ka hai\n\nGemini app mein Images ka hissa hai, jahan tum likh kar ya apni photo de kar nayi image bana sakte ho. Google ne 8 December 2026 ko apne blog par Nano Banana 3 naam ka naya image model Gemini app mein laane ki ghoshna ki. Google ke mutabik ye 18 saal se upar ke sabhi Gemini users ke liye hai, aur kitni images bana sakte ho ye tumhare plan par depend karta hai. Blog mein ye bhi likha hai ki naya model text par zyada control deta hai, jaise flyer aur invite ke liye, aur templates aur styles ki ek gallery bhi hai.\n\nYe har us insaan ke kaam ka hai jo naye saal par family WhatsApp group, doston, office group ya rishtedaaron ko wish bhejta hai, ya apna WhatsApp status lagana chahta hai. Kisi designer ya paid app ki zaroorat nahi.\n\n## Zaroori cheezein\n\n- Gemini app (Android ya iPhone) ya computer par gemini.google.com\n- Google account se login\n- Ek saaf photo: tumhari, ya parivar ki. Doosron ki photo ho to pehle unse pooch lo.\n- Card par kya likhna hai: jaise \"Happy New Year 2027\" aur \"Sharma Parivar\"\n\n## Step-by-step\n\n**Step 1 - Images kholo.** Gemini app mein Menu kholo aur Images par jao. Computer par ho to gemini.google.com kholo aur left side mein Images chuno. Agar tumhari screen par naya editor ya templates abhi nahi dikh rahe, to bhi normal chat mein photo aur prompt de kar card ban jaata hai.\n\n**Step 2 - Photo jodo.** Plus (+) ka button dabao aur apni ya parivar ki photo chuno.\n\n**Step 3 - Prompt likho.** Neeche wala prompt copy karke apne naam ke saath likho aur bhejo. Kuch hi der mein card ban jaayega.\n\n**Step 4 - Har kisi ka alag card.** Card pasand aaye to usi chat mein bolo ki sirf neeche ka naam badlo. Nani, dost, office group, sabke liye ek-ek card.\n\n**Step 5 - Download aur bhejo.** Card kholo, download karo, aur WhatsApp par bhejo ya status lagao.\n\n## Copy karne layak prompts\n\nPehla prompt (card):\n\n\"Is photo se New Year card banao. Upar bade aksharon mein 'Happy New Year 2027' likho, neeche 'Sharma Parivar'. Chehre aur kapde mat badlo. Sunehra aur gehra neela rang, phone status jaisa lamba card.\"\n\nDoosra prompt (naam badalna):\n\n\"Sirf neeche ka naam badal kar 'Pyaari Nani ko' likho, baaki design bilkul waisa hi rakho.\"\n\nTeesra prompt (bina photo):\n\n\"Happy New Year 2027 ka phone status jaisa lamba card banao, diye aur rangoli ke saath, neeche 'Rahul ki taraf se' likho.\"\n\n## 3 aam galtiyan\n\n**1. Adhoora prompt likhna.** Sirf \"New Year card banao\" likhoge to AI apni marzi ka text aur rang daalega. Upar kya likhna hai, neeche kya, rang aur card ka size, sab ek baar mein saaf likho. Free plan mein limit hoti hai, isliye baar-baar naya card banane se achha hai pehli baar mein poori baat bolo.\n\n**2. \"Chehre mat badlo\" na likhna.** Ye na likho to AI chehra ya kapde badal sakta hai aur photo tumhare jaisi nahi lagegi.\n\n**3. Bina padhe bhej dena.** AI kabhi-kabhi spelling ya saal galat likh deta hai. Bhejne se pehle naam aur \"2027\" dono do baar padho. Galti ho to usi chat mein sirf wahi theek karne ko bolo.\n\n## FAQ\n\n**Kya Gemini se New Year card free mein ban sakta hai?**\nGoogle ke blog ke mutabik Nano Banana 3 18 saal se upar ke sabhi Gemini users ke liye hai, aur kitni images banengi ye plan par depend karta hai. Free plan mein bhi bana sakte ho, bas limit kam hoti hai.\n\n**Kya card Hindi mein ban sakta hai?**\nPrompt mein Hindi text de sakte ho, jaise \"नव वर्ष की शुभकामनाएं\". Par AI Hindi aksharon mein galti kar sakta hai, isliye dhyan se padho. Galti ho to English ya Hinglish text zyada bharose ka hai.\n\n**Card par chhupa watermark hota hai kya?**\nHaan, Google ke mutabik Nano Banana 3 ki images mein SynthID naam ka na dikhne wala watermark aur C2PA Content Credentials hote hain, jisse pata chalta hai ki image AI se bani hai. Card par aankh se koi logo nahi dikhta.\n\n## Limit aur sach\n\nYe trick free hai par bina limit ke nahi: free plan mein images ki ginti seemit hai aur Google ye number plan ke hisaab se rakhta hai. Photo edit ka feature 18 saal se upar walon ke liye hai. Sirf apni photo ya jinse poochh liya ho unki photo use karo, kisi aur ki photo se card bana kar bhejna theek nahi. Naya editor sabke phone par ek saath nahi aata, isliye screen thodi alag dikh sakti hai. Aur AI galti kar sakta hai, isliye bhejne se pehle har card ek baar khud dekh lo."
+}
