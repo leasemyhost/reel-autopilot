@@ -1,8 +1,8 @@
 {
   "account": {
     "id": "17841451212571971",
-    "followers_count": 42,
-    "media_count": 68,
+    "followers_count": 41,
+    "media_count": 69,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -518,6 +518,15 @@
       "posted_at": "2026-12-16T00:09:05.608556Z",
       "permalink": "https://www.instagram.com/reel/Dg_R74uARge/",
       "error": "GET https://graph.facebook.com/v22.0/18005931846043315/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-16-noon",
+      "title": "New Year wish card",
+      "hook": "Tumhara New Year wish card, 2 minute mein, free",
+      "topic": "Free Gemini (Nano Banana 3 - Google blog 8 Dec 2026: sabhi 18+ Gemini users, limit plan ke hisaab se; templates/styles gallery, invites ke liye text control; SynthID) se apni/parivar ki photo + naam wala Happy New Year 2027 WhatsApp wish card 2 minute mein: Menu > Images (web gemini.google.com left Images), + photo, prompt (upar Happy New Year 2027, neeche Sharma Parivar, chehre mat badlo, status jaisa lamba card); asli trick: usi chat mein 'sirf neeche ka naam badlo, design same' - har rishtedaar/dost ka alag card; Download > WhatsApp/status; sach: free limit, photo edit 18+, sirf apni/poochkar photo, AI spelling galti - naam 2 baar padho. Learnings 13 Dec idea #1 (shaadi card 807 ka follow-up).",
+      "posted_at": "2026-12-16T06:43:25.181638Z",
+      "permalink": "https://www.instagram.com/reel/Dg__DgahDvw/",
+      "error": "GET https://graph.facebook.com/v22.0/18121231108817261/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
