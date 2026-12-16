@@ -1,0 +1,398 @@
+{
+  "id": "2026-12-16-evening",
+  "topic": "Series Part 2 (15 Dec evening UPI failed txn reel ka follow-up): galat UPI ID/number pe gaye paise kaise maange - Google Pay Help 15277081: PIN ke baad cancel nahi, pehle receiver se maango, phir bank (UPI ref ID), phir NPCI dispute redressal 3 din ke andar ya 1800-120-1740; PhonePe blog: bank reverse nahi kar sakta, receiver ki consent zaroori, 30 din baad Banking Ombudsman; NPCI DRM: TPAP app > PSP bank > bank > NPCI > Ombudsman; re-hook: jumped deposit / 'galti se bheje' scam (PhonePe trust & safety) - lene ke liye PIN nahi lagta, request decline, usse bank jaane bolo; sach: wapsi guarantee nahi, thagi 1930",
+  "title": "Galat UPI pe paise gaye - wapas kaise maange",
+  "hook": "Galat UPI pe ₹5000 gaye? Aise wapas maango",
+  "benefit": "Viewer jaanega ki galat UPI ID/number pe gaye paise wapas maangne ke 4 kadam sahi kram mein (receiver, app Help, bank, NPCI 1800-120-1740, phir RBI Ombudsman) aur 'galti se bheje, wapas karo' wale PIN scam se apne paise bachayega",
+  "trend": "UPI disputes trend - NPCI UPI dispute routing badlav 23 Dec 2026 (UPI OC No.241/2026-27; fastfee.in 13 Dec 2026, oxonfintech 8 Dec 2026) + series part 2 promised in 15 Dec evening reel",
+  "handle": "Jayant Ke Guides",
+  "slot": "evening",
+  "pillar": "tech_news",
+  "cover": "Galat UPI? [WAPAS] lo",
+  "cover_badge": "PART 2",
+  "cover_sub": "4 kaam, sahi kram mein",
+  "seo_title": "Galat UPI ID Par Paise Chale Gaye To Wapas Kaise Le - 4 Steps",
+  "seo_desc": "Galat UPI ID ya number pe paise bhej diye? Receiver, UPI app, bank, NPCI 1800-120-1740 aur RBI Ombudsman ke 4 steps, plus 'galti se bheja' scam se bachao Hindi mein.",
+  "sources": [
+    "https://support.google.com/pay/india/answer/15277081?hl=en",
+    "https://www.phonepe.com/blog/trust-and-safety/how-to-reverse-upi-payments-when-money-is-wrongly-transferred-or-is-in-pending-status/",
+    "https://npci.org.in/what-we-do/upi/dispute-redressal-mechanism",
+    "https://www.phonepe.com/blog/trust-and-safety/jumped-deposit-scams-know-when-to-enter-your-upi-pin/",
+    "https://ujjivansfb.bank.in/banking-blogs/personal-finance/money-transfer-to-wrong-account-recovery"
+  ],
+  "lines": [
+    {
+      "hi": "ग़लत यूपीआई पर पाँच हज़ार गए? ऐसे वापस माँगो।",
+      "cap": "Galat UPI pe [5000] rupaye gaye?"
+    },
+    {
+      "hi": "पिन डालने के बाद, पेमेंट कैंसल नहीं होता।",
+      "cap": "PIN ke baad cancel [Nahi]",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "और बैंक ख़ुद पैसे नहीं काट सकता, लेने वाले की हाँ ज़रूरी है।",
+      "cap": "Lene wale ki [Haan] zaroori"
+    },
+    {
+      "hi": "इसलिए ये चार काम, इसी क्रम में करो।",
+      "cap": "Ye [4] kaam, isi kram mein"
+    },
+    {
+      "hi": "स्टेप एक: लेने वाले को फ़ोन या मैसेज करो।",
+      "cap": "Step 1: Usse [Baat] karo"
+    },
+    {
+      "hi": "रकम, तारीख़ और यूटीआर नंबर बताओ, और प्यार से वापस माँगो।",
+      "cap": "Amount, date, [UTR] batao"
+    },
+    {
+      "hi": "स्टेप दो: अपने यूपीआई ऐप में वो पेमेंट खोलो, और हेल्प दबाओ।",
+      "cap": "Step 2: App mein [Help]",
+      "v": {
+        "type": "chat",
+        "title": "UPI App",
+        "text": "History > Payment > Help"
+      }
+    },
+    {
+      "hi": "स्टेप तीन: अपने बैंक को, यूटीआर के साथ ग़लत ट्रांसफ़र की शिकायत करो।",
+      "cap": "Step 3: Bank ko [Complaint]"
+    },
+    {
+      "hi": "तुम्हारा बैंक, लेने वाले के बैंक से बात करता है।",
+      "cap": "Bank se bank [Baat]"
+    },
+    {
+      "hi": "स्टेप चार: फिर भी न हो, तो एनपीसीआई पर शिकायत करो।",
+      "cap": "Step 4: [NPCI] pe shikayat"
+    },
+    {
+      "hi": "टोल फ़्री नंबर है, एक आठ शून्य शून्य, एक दो शून्य, एक सात चार शून्य।",
+      "cap": "1800-120-1740 [Free]",
+      "v": {
+        "type": "terminal",
+        "rows": [
+          "> NPCI helpline",
+          "> 1800-120-1740",
+          "✓ Toll free"
+        ]
+      }
+    },
+    {
+      "hi": "गूगल पे के मुताबिक, ये तीन दिन के अंदर करो, इसलिए देर मत करना।",
+      "cap": "3 din ke [Andar] karo"
+    },
+    {
+      "hi": "तीस दिन में भी हल न हो, तो आरबीआई ओम्बड्समैन पर जाओ।",
+      "cap": "30 din? RBI [Ombudsman]"
+    },
+    {
+      "hi": "पर असली ख़तरा अब आता है, उल्टा वाला।",
+      "cap": "Asli [Khatra] ab"
+    },
+    {
+      "hi": "कोई फ़ोन करे: ग़लती से तुम्हें पैसे भेजे, वापस करो।",
+      "cap": "\"Galti se bheje\" [Call]"
+    },
+    {
+      "hi": "और साथ में, पैसे की एक रिक्वेस्ट भेज दे।",
+      "cap": "Saath mein [Request]"
+    },
+    {
+      "hi": "उस पर पिन डाला, तो तुम्हारे पैसे जाएँगे।",
+      "cap": "PIN dala, paise [Gaye]"
+    },
+    {
+      "hi": "याद रखो: पैसे लेने के लिए, पिन कभी नहीं लगता।",
+      "cap": "Lene mein PIN [Kabhi] nahi",
+      "v": {
+        "type": "check",
+        "items": [
+          "Bhejna = PIN",
+          "Lena = PIN nahi"
+        ],
+        "upto": 2
+      }
+    },
+    {
+      "hi": "उसे बोलो, अपने बैंक से शिकायत करे।",
+      "cap": "Usse bolo: [Bank] jao"
+    },
+    {
+      "hi": "अगली बार बचने के लिए: भेजने से पहले, स्क्रीन पर नाम पढ़ो।",
+      "cap": "Bhejne se pehle [Naam] padho"
+    },
+    {
+      "hi": "सच भी जान लो: वापसी की गारंटी नहीं, लेने वाला मना कर सकता है।",
+      "cap": "Wapsi ki [Guarantee] nahi"
+    },
+    {
+      "hi": "ठगी हो, तो तुरंत एक नौ तीन शून्य पर कॉल करो।",
+      "cap": "Thagi? [1930] call"
+    },
+    {
+      "hi": "ये रील उस दोस्त को भेजो, जो रोज़ यूपीआई चलाता है।",
+      "cap": "Dost ko [Share] karo"
+    },
+    {
+      "hi": "कभी पैसे ग़लत गए? कमेंट में हाँ लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Galat gaye? [Comment]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        3
+      ],
+      "card": "hero",
+      "params": {
+        "window": "UPI · Galat number",
+        "title": "Paise GAYE?",
+        "subtitle": "Aise wapas maango",
+        "badge": "4 KAAM",
+        "stat_label": "Galat transfer",
+        "stat_from": 0,
+        "stat_to": 5000,
+        "stat_style": "inr",
+        "stat_at": "l0+0.3",
+        "stat_chip": "WAPAS?",
+        "checklist_title": "Pehle jaano",
+        "items": [
+          "01  Cancel nahi",
+          "02  Haan zaroori",
+          "03  4 kaam"
+        ],
+        "check_at": "l1+0.3",
+        "phone": {
+          "title": "UPI",
+          "subtitle": "GALAT ID",
+          "cta": "Wapas maango",
+          "line": "UTR sambhalo"
+        }
+      }
+    },
+    {
+      "lines": [
+        4,
+        5
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Step 1 · Seedhi baat",
+        "contact": "Anjaan number",
+        "status": "online",
+        "phone": {
+          "title": "UPI",
+          "subtitle": "₹5,000",
+          "cta": "UTR copy karo",
+          "line": "Galat number"
+        },
+        "messages": [
+          {
+            "text": "Namaste, galti se aapko",
+            "mine": true,
+            "at": "l0+0.4"
+          },
+          {
+            "text": "₹5,000 chale gaye",
+            "mine": true,
+            "at": "l0+1.4"
+          },
+          {
+            "text": "UTR, date bhej raha hoon",
+            "mine": true,
+            "at": "l1+0.3"
+          },
+          {
+            "text": "Please wapas kar dijiye",
+            "mine": true,
+            "at": "l1+1.6"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        6,
+        8
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Jawab nahi aaya?",
+        "items": [
+          {
+            "title": "App > Help",
+            "sub": "Wo payment kholo",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Bank complaint",
+            "sub": "UTR ke saath",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "Bank se bank",
+            "sub": "Receiver ka bank",
+            "at": "l2+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        9,
+        12
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Step 4 · NPCI",
+        "window": "NPCI shikayat",
+        "prompts": [
+          {
+            "text": "> Bank se hal nahi?",
+            "at": "l0+0.3"
+          },
+          {
+            "text": "> 1800-120-1740",
+            "at": "l1+0.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "3 din ke andar",
+            "at": "l2+0.3"
+          }
+        ],
+        "cards": [
+          {
+            "title": "30 din?",
+            "sub": "RBI Ombudsman"
+          },
+          {
+            "chip": "✓",
+            "title": "Fees",
+            "sub": "Zero",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        13,
+        15
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Wo bolta hai",
+          "lines": [
+            "Galti se bheja",
+            "Wapas karo",
+            "Request bheji"
+          ]
+        },
+        "right": {
+          "title": "Asal mein",
+          "lines": [
+            "Request = bhejna",
+            "PIN = paise gaye",
+            "Ye jaal hai"
+          ]
+        },
+        "right_at": "l2+0.3",
+        "verdict": "Ulta khatra"
+      }
+    },
+    {
+      "lines": [
+        16,
+        18
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Uski request",
+            "sub": "Approve nahi"
+          },
+          {
+            "title": "PIN daalna",
+            "sub": "Kabhi nahi"
+          },
+          {
+            "title": "Jaldbaazi",
+            "sub": "Ruko, socho"
+          }
+        ],
+        "cross_at": [
+          "l0+0.4",
+          "l1+0.4",
+          "l1+1.6"
+        ],
+        "final": {
+          "title": "Bolo: bank jao",
+          "sub": "Wrong credit reversal",
+          "bar_label": "Sahi raasta",
+          "at": "l2+0.3"
+        }
+      }
+    },
+    {
+      "lines": [
+        19,
+        21
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Yaad rakho",
+        "heading": "Bachao + sach",
+        "items": [
+          {
+            "name": "Bhejne se pehle naam",
+            "initial": "1",
+            "to": "CHECK",
+            "flip_at": "l0+0.4"
+          },
+          {
+            "name": "Wapsi ki guarantee",
+            "initial": "2",
+            "to": "NAHI",
+            "flip_at": "l1+0.4"
+          },
+          {
+            "name": "Thagi? 1930 call",
+            "initial": "3",
+            "to": "TURANT",
+            "flip_at": "l2+0.4"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        22,
+        24
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "HAAN",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Paise galat gaye? Haan",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Galat UPI ID ya galat number pe paise chale gaye? Ghabrao mat, ye 4 kaam isi kram mein karo.\nWrong UPI transaction money back aur UPI complaint kaise kare, Hindi mein.\n\nPehle sach: UPI PIN daalne ke baad payment cancel nahi hota, aur bank lene wale ki haan ke bina paise nahi kaat sakta.\n\n1. Lene wale ko call ya message karo: amount, date aur UTR batao, pyaar se wapas maango.\n2. UPI app mein wo payment kholo, Help dabao.\n3. Apne bank ko UTR ke saath wrong transfer complaint. Bank, lene wale ke bank se baat karta hai.\n4. Phir bhi na ho to NPCI: 1800-120-1740 (toll free) ya npci.org.in dispute redressal. Google Pay help ke mutabik 3 din ke andar karo.\n30 din mein hal na ho to RBI Ombudsman: cms.rbi.org.in\n\nUlta khatra: koi call kare \"galti se paise bhej diye, wapas karo\" aur saath mein request bheje, to PIN mat daalo. Paise lene ke liye PIN kabhi nahi lagta. Usse bolo apne bank se shikayat kare.\n\nSach: wapsi ki guarantee nahi, lene wala mana kar sakta hai. Thagi ho to turant 1930.\n\nYe reel us dost ko bhejo jo roz UPI chalata hai.\nKabhi paise galat gaye? Comment mein HAAN likho, sabko reply karunga.\n\n#upi #upipayment #upifraud #digitalpayment #techhindi",
+  "article": "UPI se paise bhejte waqt ek ank galat ho gaya, ya contact list mein galat naam chun liya, aur paise kisi anjaan ke khaate mein chale gaye. Ye galti kisi se bhi ho sakti hai. Ye guide har us insaan ke kaam ki hai jo Google Pay, PhonePe, Paytm, BHIM ya bank app se UPI chalata hai. Isme hum batayenge ki paise wapas maangne ka sahi kram kya hai, kahan shikayat karni hai, aur ek ulte scam se kaise bachna hai.\n\nYe kal ki reel (UPI fail, paise kate) ka part 2 hai. Dhyan rahe: failed payment aur galat transfer alag cheezein hain. Failed payment mein paisa kata par pahuncha nahi, wahan RBI ki time limit aur ₹100 roz ka muavza lagta hai. Galat transfer mein payment safal hua hai, bas galat insaan ke paas gaya. Yahan wo niyam nahi lagte.\n\n## Pehle do sach baatein\n\n1. **PIN ke baad cancel nahi:** Google Pay ki help page saaf kehti hai ki UPI PIN daalne ke baad transaction cancel nahi ho sakta.\n2. **Bank khud nahi kaat sakta:** PhonePe ke official blog ke mutabik bank UPI payment ko apne aap reverse nahi karta. Paise wapas tabhi aate hain jab lene wala apne bank ko haan (consent) de.\n\nIsliye sabse zaroori hai jaldi karna, taaki lene wala paise kharch ya aage na bhej de.\n\n## Zaroori cheezein\n\n- Payment ka UTR / UPI reference number (12 ank, app ki transaction history mein milta hai)\n- Payment ka screenshot, date, time aur amount\n- Lene wale ka UPI ID ya number jo screen pe dikha\n\n## Step-by-step: paise wapas maangne ke 4 kaam\n\n1. **Lene wale se seedhi baat:** agar number dikh raha hai to call ya message karo. Amount, date aur UTR batao aur shaanti se wapas maango. Google Pay bhi pehla kadam yahi batata hai. Bahut log khud hi lauta dete hain.\n2. **UPI app mein Help:** jis app se bheja, uski transaction history kholo, wo payment chuno aur Help ya Report a problem dabao. NPCI ke dispute redressal mechanism mein bhi shikayat ka pehla level yahi app hai.\n3. **Apne bank ko shikayat:** bank ke customer care ya branch mein UTR ke saath \"wrong transfer\" ki shikayat do aur complaint number likh lo. PhonePe ke mutabik tumhara bank, lene wale ke bank se sampark karta hai. Lene wala maan gaya to paise lagbhag 7 din mein wapas aa sakte hain.\n4. **NPCI pe shikayat:** bank se hal na ho to NPCI ke toll free number 1800-120-1740 pe call karo ya npci.org.in pe UPI ke Dispute Redressal Mechanism page se shikayat karo. Google Pay ki help page ke mutabik ye transaction ke 3 din ke andar karna chahiye, isliye der mat karo.\n\n**Aakhri raasta:** 30 din mein bhi hal na mile to RBI ke Integrated Ombudsman pe cms.rbi.org.in par free shikayat kar sakte ho. Saath mein bank ka complaint number aur UTR screenshot lagao.\n\n## Copy karne layak message (lene wale ke liye)\n\n\"Namaste, maine [date] ko galti se aapke UPI pe ₹[amount] bhej diye. UTR number [12 ank] hai. Kripya ye raashi wapas bhej dijiye. Aap chahein to apne bank se bhi confirm kar sakte hain. Dhanyavaad.\"\n\n## Ulta khatra: \"galti se bhej diye, wapas karo\"\n\nEk aam scam ulta chalta hai. Koi tumhe chhoti raqam bhejta hai, phir call karke kehta hai ki galti se bhej di, aur saath mein ek payment request bhej deta hai. Tum us request pe PIN daalte ho to tumhare paise chale jaate hain, aksar badi raqam. PhonePe ka trust and safety blog yaad dilata hai: **paise lene ke liye UPI PIN kabhi nahi lagta**, sirf bhejne ke liye lagta hai. Aisa call aaye to uski request approve mat karo. Usse kaho ki apne bank se \"wrongful credit\" reversal ki shikayat kare, wahi official raasta hai.\n\n## 3 aam galtiyan\n\n1. **Der karna:** jitni der, utna mushkil. Usi din shikayat shuru karo.\n2. **Google pe customer care number dhundhna:** nakli number bahut hain. Sirf app ke andar ka Help ya bank ki official website ka number use karo.\n3. **Lene wale se jhagda ya dhamki:** shaanti se baat karo. Zabardasti se baat bigadti hai, aur paise uski haan se hi lautte hain.\n\n## FAQ\n\n**Galat UPI ID pe bheje paise kya bank wapas la sakta hai?**\nBank koshish karta hai aur lene wale ke bank se sampark karta hai, lekin bina lene wale ki haan ke paise nahi kaat sakta.\n\n**NPCI ka UPI complaint number kya hai?**\nNPCI ka toll free number 1800-120-1740 hai. Online shikayat npci.org.in ke UPI Dispute Redressal Mechanism page pe hoti hai.\n\n**Kitne din mein shikayat karni chahiye?**\nJitna jaldi ho sake. Google Pay ke mutabik NPCI shikayat 3 din ke andar karo. Bank ya NPCI se 30 din mein hal na mile to RBI Ombudsman.\n\n## Limit aur sach\n\nPaise wapas aane ki koi guarantee nahi hai. Lene wala mana kar de to bank use majboor nahi kar sakta. Agar mamla thagi ka hai, yaani kisi ne dhokhe se paise bhejwaye, to turant 1930 pe call karo ya cybercrime.gov.in pe shikayat karo. Agli baar se bachne ka sabse aasaan tareeka: PIN daalne se pehle screen pe lene wale ka naam zaroor padho. Ye jaankari Google Pay help, PhonePe ke official blog aur NPCI ke page pe aadharit hai. Shak ho to apne bank se pushti karo."
+}

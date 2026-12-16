@@ -409,5 +409,12 @@
     "topic": "Free Gemini (Nano Banana 3 - Google blog 8 Dec 2026: sabhi 18+ Gemini users, limit plan ke hisaab se; templates/styles gallery, invites ke liye text control; SynthID) se apni/parivar ki photo + naam wala Happy New Year 2027 WhatsApp wish card 2 minute mein: Menu > Images (web gemini.google.com left Images), + photo, prompt (upar Happy New Year 2027, neeche Sharma Parivar, chehre mat badlo, status jaisa lamba card); asli trick: usi chat mein 'sirf neeche ka naam badlo, design same' - har rishtedaar/dost ka alag card; Download > WhatsApp/status; sach: free limit, photo edit 18+, sirf apni/poochkar photo, AI spelling galti - naam 2 baar padho. Learnings 13 Dec idea #1 (shaadi card 807 ka follow-up).",
     "hook": "Tumhara New Year wish card, 2 minute mein, free",
     "pillar": "ai_banao"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "evening",
+    "topic": "Series Part 2 (15 Dec evening UPI failed txn reel ka follow-up): galat UPI ID/number pe gaye paise kaise maange - Google Pay Help 15277081: PIN ke baad cancel nahi, pehle receiver se maango, phir bank (UPI ref ID), phir NPCI dispute redressal 3 din ke andar ya 1800-120-1740; PhonePe blog: bank reverse nahi kar sakta, receiver ki consent zaroori, 30 din baad Banking Ombudsman; NPCI DRM: TPAP app > PSP bank > bank > NPCI > Ombudsman; re-hook: jumped deposit / 'galti se bheje' scam (PhonePe trust & safety) - lene ke liye PIN nahi lagta, request decline, usse bank jaane bolo; sach: wapsi guarantee nahi, thagi 1930",
+    "pillar": "tech_news",
+    "hook": "Galat UPI pe ₹5000 gaye? Aise wapas maango"
   }
 ]

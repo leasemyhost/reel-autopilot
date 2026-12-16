@@ -2,13 +2,6 @@
   "note": "open series - agla part kab aur kya. Script run pehle yahan dekhe; jo due hai wahi banaye.",
   "open": [
     {
-      "from": "2026-12-15-evening",
-      "part": 2,
-      "due": "2026-12-16-evening",
-      "promise": "Galat UPI number/ID pe gaye paise kaise maange (kal shaam 7 baje)",
-      "note": "Reel mein bola: 'galat number par gaye paise kaise maangein, iska part do kal shaam saat baje'. Facts sirf NPCI/RBI/bank official se verify karna; refund guarantee nahi."
-    },
-    {
       "from": "2026-12-16-morning",
       "part": 3,
       "due": "2026-12-17-morning",
