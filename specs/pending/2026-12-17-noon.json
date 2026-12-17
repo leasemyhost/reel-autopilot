@@ -1,0 +1,418 @@
+{
+  "id": "2026-12-17-noon",
+  "topic": "Free Gemini file generation (Google blog 29 Apr 2026: sabhi Gemini app users globally, PDF/Docs/.docx/.xlsx; Workspace Updates 29 Oct 2026: PDF preview+edit web + mobile, personal accounts bhi) se 2027 New Year resolution ka 1 page printable habit tracker PDF 2 minute mein: Gemini app/gemini.google.com, sirf 3 aadat (20 min walk, 10 English shabd, 10 baje phone band), prompt (January 2027 ka 1 page habit tracker PDF, upar naam, left 3 aadat, 31 din ke khane, saada black-white A4), download; asli trick (re-hook): usi chat mein 'har aadat ko roz ke 10 minute ke kaam mein todo' (bada goal nahi, 'roz 10 shabd'), har Ravivar review line, fridge/table pe chipkao; pehle paid planner/printable vs ab 2 minute; sach: AI dates galti - print se pehle milao, free limit, tracker jaadu nahi.",
+  "title": "2027 habit tracker",
+  "hook": "2027 tracker mat khareedo, free mein banao",
+  "benefit": "Viewer free Gemini se 2 minute mein apni 3 aadaton wala January 2027 ka printable habit tracker PDF bana payega aur bade resolution ko roz ke 10 minute ke kaam mein tod payega - paid planner/printable ke paise bachenge aur resolution chalne ka mauka badhega",
+  "trend": "Seasonal: New Year 2027 resolution (2 hafte pehle; 2027 habit tracker printables bik rahe hain - designbundles/creativemarket listings). Aaj ki searches mein AI/tech pe naya bada India trend nahi mila jo pehle cover na hua ho",
+  "handle": "Jayant Ke Guides",
+  "slot": "noon",
+  "pillar": "ai_banao",
+  "cover": "2027 [TRACKER] free",
+  "cover_badge": "FREE GEMINI",
+  "cover_sub": "3 aadat, roz ek tick",
+  "seo_title": "Habit Tracker Kaise Banaye Free Gemini Se - 2027 Resolution PDF",
+  "seo_desc": "Free Gemini AI se 2 minute mein apna 2027 habit tracker PDF banao aur print karo. Ready prompt, resolution ko roz ke 10 minute mein todne ki trick Hindi mein.",
+  "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini",
+    "https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html"
+  ],
+  "lines": [
+    {
+      "hi": "दो हज़ार सत्ताईस का ट्रैकर मत खरीदो, तुम फ़्री में बनाओ।",
+      "cap": "2027 [Tracker] mat khareedo"
+    },
+    {
+      "hi": "हर साल रेज़ोल्यूशन लिखते हो, और दो हफ़्ते में भूल जाते हो?",
+      "cap": "2 hafte mein [Bhool] gaye?",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "इस बार दीवार पर एक ट्रैकर लगाओ, रोज़ बस एक टिक।",
+      "cap": "Roz bas ek [Tick]"
+    },
+    {
+      "hi": "फ़्री जेमिनी, दो मिनट, और प्रिंट वाली पीडीएफ़ तैयार।",
+      "cap": "Free [Gemini] se PDF"
+    },
+    {
+      "hi": "स्टेप एक: जेमिनी ऐप खोलो, या जेमिनी डॉट गूगल डॉट कॉम।",
+      "cap": "Step 1: [Gemini] kholo"
+    },
+    {
+      "hi": "स्टेप दो: अपनी आदतें चुनो, सिर्फ़ तीन।",
+      "cap": "Step 2: sirf [Teen] aadat"
+    },
+    {
+      "hi": "जैसे रोज़ बीस मिनट वॉक, दस अंग्रेज़ी शब्द, और रात दस बजे फ़ोन बंद।",
+      "cap": "Walk, English, [Phone] band",
+      "v": {
+        "type": "check",
+        "items": [
+          "20 min walk",
+          "10 English shabd",
+          "10 baje phone band"
+        ],
+        "upto": 3,
+        "title": "Meri 3 aadat"
+      }
+    },
+    {
+      "hi": "स्टेप तीन: लिखो, जनवरी दो हज़ार सत्ताईस का एक पेज हैबिट ट्रैकर पीडीएफ़ बनाओ।",
+      "cap": "Step 3: likho [Prompt]",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "January 2027 ka 1 page habit tracker PDF banao"
+      }
+    },
+    {
+      "hi": "ऊपर मेरा नाम, बाईं तरफ़ ये तीन आदतें, और इकतीस दिन के खाने।",
+      "cap": "3 aadat, [31] din",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Upar mera naam, left mein 3 aadat, 31 din ke khane"
+      }
+    },
+    {
+      "hi": "प्रिंट के लिए सादा, काला-सफ़ेद, ए फ़ोर साइज़।",
+      "cap": "Print ke liye [A4]"
+    },
+    {
+      "hi": "कुछ सेकंड में पीडीएफ़ तैयार, डाउनलोड करो।",
+      "cap": "PDF [Ready]"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "बड़ा गोल लिखोगे, तो टूटेगा।",
+      "cap": "Bada goal [Tootega]",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "उसी चैट में लिखो: हर आदत को रोज़ के दस मिनट के काम में तोड़ो।",
+      "cap": "Roz [10] minute ka kaam",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Har aadat ko roz ke 10 minute ke kaam mein todo"
+      }
+    },
+    {
+      "hi": "इंग्लिश सीखनी है, ऐसा नहीं। रोज़ दस नए शब्द, ऐसा।",
+      "cap": "[Chhota] kaam, roz",
+      "v": {
+        "type": "check",
+        "items": [
+          "Roz 10 naye shabd",
+          "Roz 20 min walk",
+          "Roz 2 page padho"
+        ],
+        "upto": 3,
+        "title": "Chhota kaam"
+      }
+    },
+    {
+      "hi": "और लिखो: हर रविवार के आगे एक लाइन, इस हफ़्ते क्या अच्छा गया।",
+      "cap": "Har Ravivar [Review]",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Har Ravivar ke aage 1 line: kya achha gaya"
+      }
+    },
+    {
+      "hi": "पेज फ़्रिज या पढ़ाई की टेबल पर चिपकाओ, और रोज़ रात एक टिक।",
+      "cap": "Fridge pe [Chipkao]",
+      "v": {
+        "type": "check",
+        "items": [
+          "Print karo",
+          "Fridge pe chipkao",
+          "Roz raat tick"
+        ],
+        "upto": 3,
+        "title": "Bas itna"
+      }
+    },
+    {
+      "hi": "पहले: बाज़ार से प्लानर, या ऑनलाइन पैसे वाला प्रिंटेबल।",
+      "cap": "Pehle: [Paid] planner",
+      "v": {
+        "type": "no",
+        "sym": "₹"
+      }
+    },
+    {
+      "hi": "अब: दो मिनट, और तुम्हारी अपनी आदतों वाला ट्रैकर।",
+      "cap": "Ab: [2] minute",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 2,
+        "label": "minute"
+      }
+    },
+    {
+      "hi": "सच भी जान लो।",
+      "cap": "Sach bhi [Jaan] lo"
+    },
+    {
+      "hi": "एआई गलती कर सकता है, प्रिंट से पहले तारीख़ें और दिन मिला लो।",
+      "cap": "Print se pehle [Dates] check",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "फ़्री प्लान में लिमिट है, इसलिए पहली बार में पूरी बात साफ़ लिखो।",
+      "cap": "Free mein [Limit] hai",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "और ट्रैकर जादू नहीं है, टिक तुम्हें ही लगाना है।",
+      "cap": "Tick [Tum] lagao"
+    },
+    {
+      "hi": "तुम्हारी पहली आदत क्या होगी? कमेंट में लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Pehli aadat? [Comment] karo"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        3
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Gemini · PDF",
+        "title": "Habit Tracker",
+        "subtitle": "Tumhari 3 aadat, 31 din",
+        "badge": "2027",
+        "stat_label": "Minute",
+        "stat_from": 0,
+        "stat_to": 2,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "FREE",
+        "checklist_title": "3 step",
+        "items": [
+          "01  Gemini kholo",
+          "02  3 aadat chuno",
+          "03  Prompt likho"
+        ],
+        "check_at": "l2+0.3",
+        "phone": {
+          "title": "JANUARY",
+          "subtitle": "2027",
+          "cta": "Print karo",
+          "line": "Roz ek tick"
+        }
+      }
+    },
+    {
+      "lines": [
+        4,
+        6
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Shuru karo",
+        "window": "Gemini",
+        "prompts": [
+          {
+            "text": "> Gemini app kholo",
+            "at": "l0+0.4"
+          },
+          {
+            "text": "> Sirf 3 aadat chuno",
+            "at": "l1+0.3"
+          },
+          {
+            "text": "> Walk · English · Phone",
+            "at": "l2+0.4"
+          }
+        ],
+        "results": [
+          {
+            "text": "3 aadat ready ✓",
+            "at": "l2+2"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Gemini",
+            "sub": "App ya web"
+          },
+          {
+            "chip": "✓",
+            "title": "3 aadat",
+            "sub": "Zyada nahi",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        7,
+        10
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt",
+        "contact": "Gemini",
+        "status": "online",
+        "phone": {
+          "title": "PROMPT",
+          "subtitle": "COPY KARO",
+          "cta": "Send",
+          "line": "Habit tracker"
+        },
+        "messages": [
+          {
+            "text": "January 2027 ka 1 page habit tracker PDF banao",
+            "mine": true,
+            "at": "l0+0.8"
+          },
+          {
+            "text": "Upar mera naam, left mein 3 aadat, 31 din ke khane",
+            "mine": true,
+            "at": "l1+0.5"
+          },
+          {
+            "text": "Saada, black-white, A4 size",
+            "mine": true,
+            "at": "l2+0.4"
+          },
+          {
+            "text": "Ye raha tumhara PDF",
+            "at": "l3"
+          }
+        ],
+        "stamp": "PDF READY",
+        "stamp_at": "l3+0.5"
+      }
+    },
+    {
+      "lines": [
+        11,
+        16
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "English seekhna",
+            "sub": "Bahut bada"
+          },
+          {
+            "title": "Fit ho jaana",
+            "sub": "Saaf nahi"
+          },
+          {
+            "title": "Roz padhna",
+            "sub": "Kitna?"
+          }
+        ],
+        "cross_at": [
+          "l1+0.3",
+          "l1+1.0",
+          "l2+0.5"
+        ],
+        "final": {
+          "title": "Roz 10 minute",
+          "sub": "Chhota kaam",
+          "bar_label": "Roz ek tick",
+          "at": "l3"
+        }
+      }
+    },
+    {
+      "lines": [
+        17,
+        18
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Paid planner",
+            "Sabke liye same"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "2 minute",
+            "Tumhari aadat"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Free Gemini se"
+      }
+    },
+    {
+      "lines": [
+        19,
+        22
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Sach",
+        "items": [
+          {
+            "title": "Dates check",
+            "sub": "Print se pehle",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "Free limit",
+            "sub": "Saaf prompt likho",
+            "at": "l2+0.3"
+          },
+          {
+            "title": "Tick tumhara",
+            "sub": "Jaadu nahi",
+            "at": "l3+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        23,
+        24
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "AADAT",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Pehli aadat kya?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Tumhara 2027 habit tracker, free Gemini AI se 2 minute mein, print karne layak PDF.\nNew Year resolution 2027 is baar 2 hafte mein na toote: apni 3 aadat, 31 din, roz ek tick.\n\n3 step:\n1. Gemini app kholo (computer pe gemini.google.com)\n2. Sirf 3 aadat chuno, jaise roz 20 minute walk, 10 English shabd, raat 10 baje phone band\n3. Likho: \"January 2027 ka 1 page habit tracker PDF banao. Upar mera naam, left mein ye 3 aadat, 31 din ke khane. Print ke liye saada, black-white, A4 size.\"\n\nAsli trick: bada goal mat likho. Usi chat mein likho \"har aadat ko roz ke 10 minute ke kaam mein todo\". \"English seekhni hai\" nahi, \"roz 10 naye shabd\" haan. Har Ravivar ke aage ek line: is hafte kya achha gaya. Page fridge ya padhai ki table pe chipkao.\n\nSach: AI galti kar sakta hai, print se pehle dates aur din mila lo. Free plan mein limit hai, isliye pehli baar mein poori baat saaf likho. Tracker jaadu nahi, tick tumhe hi lagana hai.\n\nTumhari pehli aadat kya hogi? Comment mein likho, sabko reply karunga.\n\n#aitools #geminihindi #newyear2027 #habittracker #newyearresolution",
+  "article": "Har saal 31 December ki raat hum resolution likhte hain: subah jaldi uthna, English seekhna, phone kam chalana. Aur aksar do-teen hafte mein wo diary kahin kho jaati hai. Is guide mein dekhte hain ki Google ke free Gemini se apna 1 page ka habit tracker PDF kaise banaye, jo tum print karke diwar par laga sako, aur bade resolution ko roz ke chhote kaam mein kaise todo taaki tick lagana aasaan rahe.\n\n## Ye kya hai aur kiske kaam ka hai\n\nHabit tracker ek simple page hota hai jisme left mein tumhari aadatein likhi hoti hain aur saamne mahine ke har din ka ek khana. Jis din wo kaam kiya, us khane mein tick. Bas itna. Iska fayda ye hai ki tumhe roz dikhta hai ki chain kitni lambi chal rahi hai.\n\nGemini app mein file banane ka feature hai. Google ne 29 April 2026 ko apne blog par bataya ki Gemini app chat se seedha PDF, Google Docs, Word (.docx), Excel (.xlsx) jaisi files bana sakta hai aur ye sabhi Gemini app users ke liye globally available hai. 29 October 2026 ke Google Workspace Updates post ke mutabik PDF ka preview aur edit web aur mobile dono par chalta hai. Matlab bazaar se planner ya online paid printable lene ki zaroorat nahi, apni aadaton wala tracker khud bana lo.\n\nYe student, office jaane wale, ghar sambhalne wale, kisi ke bhi kaam ka hai jo 2027 mein koi ek aadat pakki karna chahta hai.\n\n## Zaroori cheezein\n\n- Gemini app (Android ya iPhone) ya computer/phone browser mein gemini.google.com\n- Google account se login\n- Tumhari 3 aadatein, likhi hui (3 se zyada mat rakho)\n- Print karna ho to printer ya paas ki photocopy dukaan, warna phone mein PDF bhi chalega\n\n## Step-by-step\n\n**Step 1 - Gemini kholo.** Phone mein Gemini app kholo, ya browser mein gemini.google.com. Naya chat shuru karo.\n\n**Step 2 - Sirf 3 aadat chuno.** Jaise: roz 20 minute walk, roz 10 naye English shabd, raat 10 baje phone band. Zyada aadatein ek saath rakhoge to page bhara lagega aur jaldi chhod doge.\n\n**Step 3 - Prompt likho.** Neeche wala prompt copy karo, apna naam aur aadatein badlo, aur bhejo.\n\n**Step 4 - PDF dekho aur download karo.** Gemini chat mein file dikhayega. Preview kholo, theek lage to download karo ya Drive mein save karo.\n\n**Step 5 - Print aur chipkao.** A4 par print karo aur fridge, almari ya padhai ki table par lagao, jahan roz nazar pade. Raat sone se pehle aaj ka tick lagao.\n\n## Copy karne layak prompt\n\nPehla prompt:\n\n\"January 2027 ka 1 page habit tracker PDF banao. Upar mera naam: Ravi. Left mein ye 3 aadat: roz 20 minute walk, roz 10 naye English shabd, raat 10 baje phone band. Saamne 1 se 31 tak din ke khane, har din ke upar uska din (Mon, Tue...). Print ke liye saada, black-white, A4 size.\"\n\nAsli trick wala doosra prompt (usi chat mein):\n\n\"Har aadat ko roz ke 10 minute ke chhote kaam mein todo aur wahi tracker mein likho. Har Ravivar ke aage ek chhoti line ki jagah do: is hafte kya achha gaya.\"\n\nAgle mahine ke liye usi chat mein likho: \"Yahi design, February 2027 ke liye.\" Isse har mahine ka page ek jaisa rahega.\n\n## 3 aam galtiyan\n\n1. **Bade goal likhna.** \"English seekhni hai\" ya \"fit hona hai\" ka tick kab lagaoge? Ye saaf nahi. \"Roz 10 naye shabd\" ya \"roz 20 minute walk\" ka jawab haan ya na mein hota hai, isliye tick lagana aasaan hai.\n\n2. **Ek saath 7-8 aadatein.** Pehle mahine mein 3 kaafi hain. Jo pakki ho jaaye, agle mahine nayi jodo.\n\n3. **Print se pehle check na karna.** AI kabhi galat tareekh ya din likh sakta hai. January 2027 mein 31 din hain aur 1 January 2027 Friday ko hai, ye calendar se mila lo.\n\n## FAQ\n\n**Kya Gemini se habit tracker banana free hai?**\nGemini app ka free plan hai aur Google ke mutabik file banane ka feature sabhi Gemini app users ke liye hai. Free plan mein use ki limit hoti hai, isliye pehli baar mein hi poori baat saaf likho.\n\n**Kya ye mobile par ban jaayega?**\nHaan, Gemini app mein PDF bana aur dekh sakte ho. Google ke Workspace Updates ke mutabik PDF preview aur edit web aur mobile dono par hai; baaki kuch formats sirf web par.\n\n**Print nahi karna to?**\nPDF phone mein rakh sakte ho, ya Gemini se tracker ko Google Sheets mein bhi banwa sakte ho jahan tick ki jagah 1 likh do. Par diwar par laga page roz yaad dilata hai, isliye print zyada kaam karta hai.\n\n## Limit aur sach\n\nAI galti kar sakta hai, isliye dates, din aur spelling print se pehle khud padho. Free plan ki limit hai. Aur sabse zaroori baat: tracker koi jaadu nahi hai. Page sirf yaad dilata hai, tick tumhe hi lagana hai. Koi din chhoot jaaye to page mat phenko, agle din se phir shuru karo.\n\nTumhari pehli aadat kya hogi? Reel par comment karo, sabko reply milega."
+}

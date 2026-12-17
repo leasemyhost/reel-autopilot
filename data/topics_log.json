@@ -423,5 +423,12 @@
     "topic": "Series Part 3 (15 Dec YouTube notes -> 16 Dec mock test -> aaj flashcards): Gemini mein kal wali notes chat kholo ya notes paste karo, prompt 'in notes se 20 flashcards banao, Hindi mein' (Google Help answer/16275879: example prompt 'Create flashcards about', computer pe gemini.google.com, Canvas panel right side; Next se flip/agla card, Hint, Shuffle mode, Text to speech, Restart; share by link, work/school accounts share nahi kar sakte; signed-in zaroori). Asli trick: kal ke quiz mein jo galat hue sirf unke flashcards (Workspace Updates 17 Oct 2025: flashcards from quiz results to focus on weak areas). Roz shuffle + 2 minute revision. Sach: login zaroori, steps computer ke, phone pe alag; AI galti kar sakta. 'Free' claim nahi.",
     "hook": "Padha hua bhool jaate ho? No ratta, 2 minute flashcards",
     "pillar": "tricks"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "noon",
+    "pillar": "ai_banao",
+    "topic": "Free Gemini file generation (Google blog 29 Apr 2026: sabhi Gemini app users globally, PDF/Docs/.docx/.xlsx; Workspace Updates 29 Oct 2026: PDF preview+edit web + mobile, personal accounts bhi) se 2027 New Year resolution ka 1 page printable habit tracker PDF 2 minute mein: Gemini app/gemini.google.com, sirf 3 aadat (20 min walk, 10 English shabd, 10 baje phone band), prompt (January 2027 ka 1 page habit tracker PDF, upar naam, left 3 aadat, 31 din ke khane, saada black-white A4), download; asli trick (re-hook): usi chat mein 'har aadat ko roz ke 10 minute ke kaam mein todo' (bada goal nahi, 'roz 10 shabd'), har Ravivar review line, fridge/table pe chipkao; pehle paid planner/printable vs ab 2 minute; sach: AI dates galti - print se pehle milao, free limit, tracker jaadu nahi.",
+    "hook": "2027 tracker mat khareedo, free mein banao"
   }
 ]
