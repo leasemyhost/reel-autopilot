@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 42,
-    "media_count": 72,
+    "media_count": 73,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -536,6 +536,15 @@
       "posted_at": "2026-12-16T06:43:25.181638Z",
       "permalink": "https://www.instagram.com/reel/Dg__DgahDvw/",
       "error": "GET https://graph.facebook.com/v22.0/18121231108817261/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-17-evening",
+      "title": "WhatsApp ka naya AI Muse - 3 mistakes mat karo",
+      "hook": "WhatsApp ka naya AI Muse: 3 mistakes mat karo",
+      "topic": "Meta Muse India launch (Meta newsroom 15/16 Dec 2026 'Muse Is Now Available in India'; TechCrunch 15 Dec, TechRepublic, ANI 16 Dec): personal AI agent iOS app + WhatsApp ke andar (alag app nahi), Android app 'coming soon' - Android users abhi WhatsApp se; 18+; 'free for most of what people need', paid plans zyada use ke liye; ~20 Indian partners (Zomato, Blinkit, Swiggy, Instamart, BookMyShow, MakeMyTrip, Uber Parcel, BigBasket, Practo, cult.fit). Setup (Digit how-to): WhatsApp Chats > Muse icon / Try Muse > Continue (Meta account) > profiles/actions review > Get started. 3 mistakes: (1) bina padhe haan - Muse purchase/email se pehle go-ahead maangta (Meta), saman/pata/rakam padho; (2) har app jodna - apps choose/disconnect (Meta); (3) AI training setting - Settings mein off (Meta), memory control. Sach: sirf Muse chat dekhta, baaki WhatsApp chats nahi (TechRepublic/Digit); Meta claim: password/card nahi dekhta - phir bhi OTP/PIN mat likho; AI galti kar sakta; Hindi support confirm nahi isliye mention nahi. Part 2 kal shaam: Muse se roz ke 3 kaam.",
+      "posted_at": "2026-12-17T10:55:38.484546Z",
+      "permalink": "https://www.instagram.com/reel/DhDAuYGhOvh/",
+      "error": "GET https://graph.facebook.com/v22.0/18107130908531569/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     },
     {
       "id": "2026-12-17-morning",

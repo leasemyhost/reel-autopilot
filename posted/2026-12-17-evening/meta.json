@@ -1,0 +1,20 @@
+{
+  "title": "WhatsApp ka naya AI Muse - 3 mistakes mat karo",
+  "topic": "Meta Muse India launch (Meta newsroom 15/16 Dec 2026 'Muse Is Now Available in India'; TechCrunch 15 Dec, TechRepublic, ANI 16 Dec): personal AI agent iOS app + WhatsApp ke andar (alag app nahi), Android app 'coming soon' - Android users abhi WhatsApp se; 18+; 'free for most of what people need', paid plans zyada use ke liye; ~20 Indian partners (Zomato, Blinkit, Swiggy, Instamart, BookMyShow, MakeMyTrip, Uber Parcel, BigBasket, Practo, cult.fit). Setup (Digit how-to): WhatsApp Chats > Muse icon / Try Muse > Continue (Meta account) > profiles/actions review > Get started. 3 mistakes: (1) bina padhe haan - Muse purchase/email se pehle go-ahead maangta (Meta), saman/pata/rakam padho; (2) har app jodna - apps choose/disconnect (Meta); (3) AI training setting - Settings mein off (Meta), memory control. Sach: sirf Muse chat dekhta, baaki WhatsApp chats nahi (TechRepublic/Digit); Meta claim: password/card nahi dekhta - phir bhi OTP/PIN mat likho; AI galti kar sakta; Hindi support confirm nahi isliye mention nahi. Part 2 kal shaam: Muse se roz ke 3 kaam.",
+  "hook": "WhatsApp ka naya AI Muse: 3 mistakes mat karo",
+  "slot": "evening",
+  "sources": [
+    "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+    "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "https://www.techrepublic.com/article/news-meta-muse-ai-india-iphone-whatsapp-android-apac/",
+    "https://www.digit.in/how-to/general/how-to-use-meta-muse-ai-agent-on-whatsapp.html",
+    "https://www.aninews.in/news/business/meta-launches-muse-ai-agent-in-india-days-after-blocking-rival-chatbots-on-whatsapp20261216150225/"
+  ],
+  "id": "2026-12-17-evening",
+  "duration": 92.8,
+  "built_at": "2026-12-17T10:54:32.651611Z",
+  "status": "posted",
+  "media_id": "18107130908531569",
+  "permalink": "https://www.instagram.com/reel/DhDAuYGhOvh/",
+  "posted_at": "2026-12-17T10:55:38.484546Z"
+}
