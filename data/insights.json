@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 42,
-    "media_count": 70,
+    "media_count": 71,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -536,6 +536,15 @@
       "posted_at": "2026-12-16T06:43:25.181638Z",
       "permalink": "https://www.instagram.com/reel/Dg__DgahDvw/",
       "error": "GET https://graph.facebook.com/v22.0/18121231108817261/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-17-morning",
+      "title": "Notes se flashcards",
+      "hook": "Padha hua bhool jaate ho? No ratta, 2 minute flashcards",
+      "topic": "Series Part 3 (15 Dec YouTube notes -> 16 Dec mock test -> aaj flashcards): Gemini mein kal wali notes chat kholo ya notes paste karo, prompt 'in notes se 20 flashcards banao, Hindi mein' (Google Help answer/16275879: example prompt 'Create flashcards about', computer pe gemini.google.com, Canvas panel right side; Next se flip/agla card, Hint, Shuffle mode, Text to speech, Restart; share by link, work/school accounts share nahi kar sakte; signed-in zaroori). Asli trick: kal ke quiz mein jo galat hue sirf unke flashcards (Workspace Updates 17 Oct 2025: flashcards from quiz results to focus on weak areas). Roz shuffle + 2 minute revision. Sach: login zaroori, steps computer ke, phone pe alag; AI galti kar sakta. 'Free' claim nahi.",
+      "posted_at": "2026-12-17T03:28:39.583004Z",
+      "permalink": "https://www.instagram.com/reel/DhCNh2RCtAN/",
+      "error": "GET https://graph.facebook.com/v22.0/18355623148271537/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
