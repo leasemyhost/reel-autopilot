@@ -430,5 +430,12 @@
     "pillar": "ai_banao",
     "topic": "Free Gemini file generation (Google blog 29 Apr 2026: sabhi Gemini app users globally, PDF/Docs/.docx/.xlsx; Workspace Updates 29 Oct 2026: PDF preview+edit web + mobile, personal accounts bhi) se 2027 New Year resolution ka 1 page printable habit tracker PDF 2 minute mein: Gemini app/gemini.google.com, sirf 3 aadat (20 min walk, 10 English shabd, 10 baje phone band), prompt (January 2027 ka 1 page habit tracker PDF, upar naam, left 3 aadat, 31 din ke khane, saada black-white A4), download; asli trick (re-hook): usi chat mein 'har aadat ko roz ke 10 minute ke kaam mein todo' (bada goal nahi, 'roz 10 shabd'), har Ravivar review line, fridge/table pe chipkao; pehle paid planner/printable vs ab 2 minute; sach: AI dates galti - print se pehle milao, free limit, tracker jaadu nahi.",
     "hook": "2027 tracker mat khareedo, free mein banao"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "evening",
+    "topic": "Meta Muse India launch (Meta newsroom 15/16 Dec 2026 'Muse Is Now Available in India'; TechCrunch 15 Dec, TechRepublic, ANI 16 Dec): personal AI agent iOS app + WhatsApp ke andar (alag app nahi), Android app 'coming soon' - Android users abhi WhatsApp se; 18+; 'free for most of what people need', paid plans zyada use ke liye; ~20 Indian partners (Zomato, Blinkit, Swiggy, Instamart, BookMyShow, MakeMyTrip, Uber Parcel, BigBasket, Practo, cult.fit). Setup (Digit how-to): WhatsApp Chats > Muse icon / Try Muse > Continue (Meta account) > profiles/actions review > Get started. 3 mistakes: (1) bina padhe haan - Muse purchase/email se pehle go-ahead maangta (Meta), saman/pata/rakam padho; (2) har app jodna - apps choose/disconnect (Meta); (3) AI training setting - Settings mein off (Meta), memory control. Sach: sirf Muse chat dekhta, baaki WhatsApp chats nahi (TechRepublic/Digit); Meta claim: password/card nahi dekhta - phir bhi OTP/PIN mat likho; AI galti kar sakta; Hindi support confirm nahi isliye mention nahi. Part 2 kal shaam: Muse se roz ke 3 kaam.",
+    "hook": "WhatsApp ka naya AI Muse: 3 mistakes mat karo",
+    "pillar": "tech_news"
   }
 ]

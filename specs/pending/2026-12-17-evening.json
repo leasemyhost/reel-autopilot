@@ -1,0 +1,420 @@
+{
+  "id": "2026-12-17-evening",
+  "topic": "Meta Muse India launch (Meta newsroom 15/16 Dec 2026 'Muse Is Now Available in India'; TechCrunch 15 Dec, TechRepublic, ANI 16 Dec): personal AI agent iOS app + WhatsApp ke andar (alag app nahi), Android app 'coming soon' - Android users abhi WhatsApp se; 18+; 'free for most of what people need', paid plans zyada use ke liye; ~20 Indian partners (Zomato, Blinkit, Swiggy, Instamart, BookMyShow, MakeMyTrip, Uber Parcel, BigBasket, Practo, cult.fit). Setup (Digit how-to): WhatsApp Chats > Muse icon / Try Muse > Continue (Meta account) > profiles/actions review > Get started. 3 mistakes: (1) bina padhe haan - Muse purchase/email se pehle go-ahead maangta (Meta), saman/pata/rakam padho; (2) har app jodna - apps choose/disconnect (Meta); (3) AI training setting - Settings mein off (Meta), memory control. Sach: sirf Muse chat dekhta, baaki WhatsApp chats nahi (TechRepublic/Digit); Meta claim: password/card nahi dekhta - phir bhi OTP/PIN mat likho; AI galti kar sakta; Hindi support confirm nahi isliye mention nahi. Part 2 kal shaam: Muse se roz ke 3 kaam.",
+  "title": "WhatsApp ka naya AI Muse - 3 mistakes mat karo",
+  "hook": "WhatsApp ka naya AI Muse: 3 mistakes mat karo",
+  "benefit": "Viewer jaanega ki WhatsApp mein aaya Meta Muse kya kar sakta hai, use kaise shuru kare (Chats > Try Muse > Continue > Get started), aur 3 galtiyon se bachega: bina padhe order approve, har app connect karna, AI training setting on chhodna - taaki galat order/paise aur privacy dono bache",
+  "trend": "Meta Muse India launch - Meta newsroom 15-16 Dec 2026, TechCrunch 15 Dec, ANI 16 Dec, TechRepublic, Business/tech news 16-17 Dec (WhatsApp rival AI agents block ke baad)",
+  "handle": "Jayant Ke Guides",
+  "slot": "evening",
+  "pillar": "tech_news",
+  "cover": "WhatsApp ka [MUSE] AI",
+  "cover_badge": "NEW IN INDIA",
+  "cover_sub": "3 galtiyan mat karna",
+  "seo_title": "Meta Muse WhatsApp Par Kaise Use Kare - 3 Galtiyan Jo Mat Karna",
+  "seo_desc": "Meta Muse AI agent India mein WhatsApp par aa gaya. Muse kaise shuru kare, kya kar sakta hai, aur order, connected apps, privacy ki 3 galtiyon se kaise bache, Hindi mein.",
+  "sources": [
+    "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+    "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "https://www.techrepublic.com/article/news-meta-muse-ai-india-iphone-whatsapp-android-apac/",
+    "https://www.digit.in/how-to/general/how-to-use-meta-muse-ai-agent-on-whatsapp.html",
+    "https://www.aninews.in/news/business/meta-launches-muse-ai-agent-in-india-days-after-blocking-rival-chatbots-on-whatsapp20261216150225/"
+  ],
+  "lines": [
+    {
+      "hi": "व्हाट्सऐप का नया एआई म्यूज़: ये तीन मिस्टेक मत करना।",
+      "cap": "WhatsApp ka naya AI [Muse]"
+    },
+    {
+      "hi": "मेटा ने पंद्रह दिसंबर को, म्यूज़ भारत में लॉन्च किया।",
+      "cap": "15 Dec ko [India] mein"
+    },
+    {
+      "hi": "ये बात के साथ, तुम्हारे लिए काम भी करता है।",
+      "cap": "Tumhare liye [Kaam] karta"
+    },
+    {
+      "hi": "ज़ोमैटो, ब्लिंकिट, स्विगी से ऑर्डर, बुकमायशो से टिकट।",
+      "cap": "Order, ticket, [Booking]"
+    },
+    {
+      "hi": "क़रीब बीस भारतीय ऐप्स इससे जुड़े हैं।",
+      "cap": "Kareeb [20] Indian apps"
+    },
+    {
+      "hi": "और ये व्हाट्सऐप के अंदर चलता है, अलग ऐप नहीं चाहिए।",
+      "cap": "WhatsApp ke [Andar] hi"
+    },
+    {
+      "hi": "आईफ़ोन पर इसका ऐप है, एंड्रॉइड वाले अभी व्हाट्सऐप से चलाओ।",
+      "cap": "Android? Abhi [WhatsApp] se"
+    },
+    {
+      "hi": "स्टेप एक: व्हाट्सऐप में चैट्स खोलो, म्यूज़ का आइकन या ट्राई म्यूज़ देखो।",
+      "cap": "Step 1: [Try Muse] dhoondo",
+      "v": {
+        "type": "chat",
+        "title": "WhatsApp",
+        "text": "Chats > Muse / Try Muse"
+      }
+    },
+    {
+      "hi": "स्टेप दो: कंटिन्यू दबाओ, और अपना मेटा अकाउंट जोड़ो।",
+      "cap": "Step 2: [Continue] dabao"
+    },
+    {
+      "hi": "स्टेप तीन: वो क्या-क्या करेगा, पढ़ो, फिर गेट स्टार्टेड।",
+      "cap": "Step 3: [Get started]"
+    },
+    {
+      "hi": "अठारह से ऊपर वालों के लिए, ज़्यादातर काम फ़्री, ज़्यादा इस्तेमाल पर पेड प्लान।",
+      "cap": "18+, zyada use [Paid]"
+    },
+    {
+      "hi": "पर असली बात अब आती है: तीन मिस्टेक।",
+      "cap": "Asli baat: 3 [Mistakes]"
+    },
+    {
+      "hi": "मिस्टेक एक: बिना पढ़े हाँ दबा देना।",
+      "cap": "Mistake 1: Bina padhe [Haan]",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "ऑर्डर या ईमेल से पहले, म्यूज़ तुमसे हाँ माँगता है।",
+      "cap": "Order se pehle [Haan] maangta"
+    },
+    {
+      "hi": "हाँ से पहले, सामान, पता और रकम, तीनों पढ़ो।",
+      "cap": "Saman, pata, [Rakam] padho",
+      "v": {
+        "type": "check",
+        "items": [
+          "Saman",
+          "Pata",
+          "Rakam"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "मिस्टेक दो: हर ऐप जोड़ देना।",
+      "cap": "Mistake 2: Har app [Jodna]"
+    },
+    {
+      "hi": "सिर्फ़ ज़रूरत वाले ऐप जोड़ो, बाकी डिसकनेक्ट कर दो।",
+      "cap": "Baaki apps [Disconnect]"
+    },
+    {
+      "hi": "मिस्टेक तीन: ट्रेनिंग वाली सेटिंग ऑन छोड़ देना।",
+      "cap": "Mistake 3: [Training] on"
+    },
+    {
+      "hi": "मेटा के मुताबिक, सेटिंग्स में इसे बंद करो, ताकि तुम्हारी चैट से एआई न सीखे।",
+      "cap": "Settings mein [Off] karo",
+      "v": {
+        "type": "terminal",
+        "rows": [
+          "> Muse > Settings",
+          "> AI training",
+          "✓ OFF"
+        ]
+      }
+    },
+    {
+      "hi": "और ये क्या याद रखे, ये भी तुम तय करो।",
+      "cap": "Memory bhi [Tum] tay karo"
+    },
+    {
+      "hi": "सच भी जान लो: म्यूज़ सिर्फ़ अपनी चैट देखता है, तुम्हारी बाकी चैट्स नहीं।",
+      "cap": "Sirf apni [Chat] dekhta"
+    },
+    {
+      "hi": "फिर भी, ओटीपी या पिन इसमें कभी मत लिखना।",
+      "cap": "OTP, PIN [Kabhi] nahi"
+    },
+    {
+      "hi": "एआई ग़लती कर सकता है, इसलिए हर ऑर्डर ख़ुद जाँचो।",
+      "cap": "AI ki [Galti] mumkin"
+    },
+    {
+      "hi": "कल शाम सात बजे पार्ट दो: म्यूज़ से रोज़ के तीन काम।",
+      "cap": "Part 2: Kal shaam [7] baje"
+    },
+    {
+      "hi": "ये रील उस दोस्त को भेजो, जो सब कुछ व्हाट्सऐप पर करता है।",
+      "cap": "Dost ko [Share] karo"
+    },
+    {
+      "hi": "तुम म्यूज़ से पहला काम क्या करवाओगे? कमेंट करो, सबको जवाब दूँगा।",
+      "cap": "Pehla kaam? [Comment] karo"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "WhatsApp · Meta Muse",
+        "title": "Naya AI MUSE",
+        "subtitle": "3 mistakes mat karo",
+        "badge": "15 DEC",
+        "stat_label": "Indian apps jude",
+        "stat_from": 0,
+        "stat_to": 20,
+        "stat_style": "plain",
+        "stat_at": "l1+0.3",
+        "stat_chip": "APPS",
+        "checklist_title": "Muse kya hai",
+        "items": [
+          "01  Meta ka AI agent",
+          "02  WhatsApp ke andar",
+          "03  Kaam karta hai"
+        ],
+        "check_at": "l1+0.3",
+        "phone": {
+          "title": "MUSE",
+          "subtitle": "AI AGENT",
+          "cta": "Try Muse",
+          "line": "WhatsApp chat"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Muse se jude Indian apps",
+        "from": 0,
+        "to": 20,
+        "style": "plain",
+        "sub": "Kareeb 20 partners",
+        "chips": [
+          "Zomato",
+          "Blinkit",
+          "Swiggy",
+          "BookMyShow"
+        ]
+      }
+    },
+    {
+      "lines": [
+        5,
+        6
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "iPhone",
+          "lines": [
+            "Muse app",
+            "WhatsApp bhi"
+          ]
+        },
+        "right": {
+          "title": "Android",
+          "lines": [
+            "App jaldi",
+            "Abhi WhatsApp se"
+          ]
+        },
+        "right_at": "l1+0.3",
+        "verdict": "Alag app zaroori nahi"
+      }
+    },
+    {
+      "lines": [
+        7,
+        10
+      ],
+      "card": "steps",
+      "params": {
+        "window": "WhatsApp mein shuru",
+        "items": [
+          {
+            "title": "Chats > Try Muse",
+            "sub": "Muse icon dekho",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Continue",
+            "sub": "Meta account jodo",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "Get started",
+            "sub": "Permissions padho",
+            "at": "l2+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        11,
+        14
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Mistake 1 · Bina padhe haan",
+        "contact": "Muse",
+        "status": "online",
+        "phone": {
+          "title": "MUSE",
+          "subtitle": "ORDER",
+          "cta": "Haan / Nahi",
+          "line": "Pehle padho"
+        },
+        "messages": [
+          {
+            "text": "Doodh aur bread mangwa do",
+            "mine": true,
+            "at": "l1+0.3"
+          },
+          {
+            "text": "Order ready. Confirm karun?",
+            "mine": false,
+            "at": "l2+0.3"
+          },
+          {
+            "text": "Saman, pata, rakam check",
+            "mine": true,
+            "at": "l3+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        15,
+        16
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Har app jodna",
+            "sub": "Zaroorat nahi"
+          },
+          {
+            "title": "Purane connection",
+            "sub": "Disconnect"
+          },
+          {
+            "title": "Bina soche haan",
+            "sub": "Ruko"
+          }
+        ],
+        "cross_at": [
+          "l0+0.4",
+          "l1+0.4",
+          "l1+1.4"
+        ],
+        "final": {
+          "title": "Sirf zaroori apps",
+          "sub": "Baaki hatao",
+          "bar_label": "Safe",
+          "at": "l1+2.0"
+        }
+      }
+    },
+    {
+      "lines": [
+        17,
+        19
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Mistake 3 · Training",
+        "window": "Muse Settings",
+        "prompts": [
+          {
+            "text": "> Settings kholo",
+            "at": "l0+0.3"
+          },
+          {
+            "text": "> AI training: OFF",
+            "at": "l1+0.4"
+          }
+        ],
+        "results": [
+          {
+            "text": "Memory bhi tum chuno",
+            "at": "l2+0.3"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Activity",
+            "sub": "Sab dikhta hai"
+          },
+          {
+            "chip": "✓",
+            "title": "Control",
+            "sub": "Tumhare haath",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        20,
+        22
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Sach bhi jaano",
+        "heading": "Yaad rakho",
+        "items": [
+          {
+            "name": "Baaki chats",
+            "initial": "1",
+            "to": "NAHI DEKHTA",
+            "flip_at": "l0+0.4"
+          },
+          {
+            "name": "OTP / PIN likhna",
+            "initial": "2",
+            "to": "KABHI NAHI",
+            "flip_at": "l1+0.4"
+          },
+          {
+            "name": "Har order",
+            "initial": "3",
+            "to": "KHUD JAANCHO",
+            "flip_at": "l2+0.4"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        23,
+        26
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "MUSE",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Pehla kaam kya karwaoge?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "WhatsApp Muse aa gaya: Meta AI ka naya agent. Haan dabane se pehle 3 mistakes mat karna.\nMeta Muse kya hai aur WhatsApp mein Muse kaise use kare, Hindi mein.\n\nMeta ne 15 Dec ko Muse India mein launch kiya. Ye AI agent tumhare liye kaam karta hai: Zomato, Blinkit, Swiggy se order, BookMyShow se ticket. Kareeb 20 Indian apps jude hain.\n\nShuru kaise karein: WhatsApp > Chats > Muse icon ya Try Muse > Continue (Meta account) > Get started. iPhone pe app bhi hai, Android pe abhi WhatsApp se. 18+ ke liye. Zyadatar kaam free, zyada use pe paid plan.\n\n3 mistakes:\n1. Bina padhe haan. Order se pehle Muse confirm maangta hai, saman, pata aur rakam padho.\n2. Har app jod dena. Sirf zaroori jodo, baaki disconnect.\n3. AI training setting on chhodna. Meta ke mutabik Settings mein off kar sakte ho, aur memory bhi tum tay karo.\n\nSach: Muse sirf apni chat dekhta hai, baaki chats nahi. Phir bhi OTP ya PIN kabhi mat likho. AI galti kar sakta hai, har order khud jaancho. Sabko abhi shayad na dikhe.\n\nPart 2 kal shaam 7 baje: Muse se roz ke 3 kaam.\nTum Muse se pehla kaam kya karwaoge? Comment karo, sabko reply karunga.\n\n#whatsapp #metaai #muse #aitools #techhindi",
+  "article": "Meta Muse kya hai aur kiske kaam ka hai\n\nMeta ne 15 December 2026 ko apna personal AI agent Muse India mein launch kiya. Muse aam chatbot jaisa sirf jawab nahi deta, balki tumhare kehne par kaam bhi karta hai: khana ya grocery order karna, movie ticket dhoondhna, travel booking, email bhejna, form bharna, ya koi tracker aur itinerary banana. Meta ke mutabik launch ke saath kareeb 20 Indian partners jude hain, jaise Zomato, Blinkit, Swiggy, Instamart, BigBasket, BookMyShow, MakeMyTrip, Uber Parcel, Practo aur cult.fit. Gmail, Google Calendar aur Instagram jaise global connections bhi hain.\n\nSabse badi baat: Muse WhatsApp ke andar chalta hai. Matlab alag app download kiye bina, WhatsApp mein ek alag chat ki tarah isse baat kar sakte ho. iPhone par iska alag Muse app bhi hai. Android ka alag app Meta ne \"coming soon\" bataya hai, isliye Android users abhi WhatsApp se hi use kar sakte hain. Ye 18 saal se upar walon ke liye hai.\n\nKya chahiye\n\n1. WhatsApp wala phone aur number.\n2. Ek Meta account (setup ke waqt WhatsApp ko Meta account se jodna padta hai).\n3. Umar 18 saal ya usse zyada.\n\nMeta ke mutabik Muse \"zyadatar kaam ke liye free\" hai, aur zyada use karne walon ke liye subscription plan hain. Free mein kitna use milega, iski exact limit Meta ne nahi batayi, isliye zaroori kaam pehle karo.\n\nStep-by-step: WhatsApp mein Muse kaise shuru karein\n\nStep 1: WhatsApp kholo aur Chats tab mein jao. Wahan Muse ka icon ya \"Try Muse\" ka invitation dikhega. Agar abhi nahi dikh raha, to ho sakta hai tumhare account tak abhi na pahuncha ho, thoda intezaar karo.\n\nStep 2: Agar tumhara WhatsApp pehle se Meta account se juda hai, to use check karke Continue dabao. Nahi juda hai, to screen par jo steps aayein unse jodo.\n\nStep 3: Muse kaunse profiles use karega aur kya-kya kaam kar sakta hai, ye list dhyan se padho.\n\nStep 4: Get started dabao. Ab Muse tumhari baaki chats ke saath ek alag chat mein dikhega. Isme text, voice message, photo ya document bhej sakte ho.\n\nPehle kaam ke liye copy karne layak prompts\n\n\"Is hafte ke kharche ka ek simple tracker banao: date, kaam, rakam.\"\n\n\"Kal shaam 7 baje ke aas-paas mere shehar mein kaunsi movie lagi hai, 3 option batao. Abhi book mat karna.\"\n\n\"Doodh aur bread ka order taiyaar karo, par confirm karne se pehle mujhe poori list, pata aur rakam dikhao.\"\n\nTeesre prompt mein dekho, humne khud bola ki confirm se pehle sab dikhao. Yahi aadat sabse kaam ki hai.\n\n3 aam galtiyan jo mat karna\n\nGalti 1: Bina padhe \"haan\" dabana. Meta kehta hai ki Muse email bhejne ya kuch khareedne jaise zaroori kaam se pehle tumse go-ahead maangta hai. Lekin agar tum bina padhe haan daba doge, to galat saman, galat pata ya galat rakam wala order bhi chala jayega. Har baar teen cheezein padho: saman, pata aur rakam.\n\nGalti 2: Har app jod dena. Muse ko Gmail, Calendar, khane aur shopping apps se jod sakte ho, aur har ek ko kitna access dena hai ye tum chunte ho. Jo app roz kaam ka nahi, use mat jodo. Jo pehle jod diya aur ab zaroorat nahi, use disconnect kar do. Kam connection matlab kam risk.\n\nGalti 3: AI training wali setting bina dekhe chhod dena. Meta ke mutabik Settings mein tum ye band kar sakte ho ki tumhari Muse wali baatcheet Meta ke AI ko train karne mein use ho. Saath hi Muse kya yaad rakhe, ye bhi tum tay kar sakte ho, aur Muse ne kya kiya aur kya karne wala hai, wo sab dekh sakte ho. Setup ke baad ek baar Settings zaroor kholo.\n\nFAQ\n\nKya Muse meri baaki WhatsApp chats padh sakta hai? Digit aur TechRepublic ki report ke mutabik Muse sirf wahi dekhta hai jo tum uski chat mein bhejte ho, ya jo access tum khud dete ho. Tumhari baaki chats aur contacts nahi.\n\nKya Muse free hai? Meta ke mutabik zyadatar roz ke kaam free hain. Zyada use karne ke liye paid subscription plan hain. Free limit kitni hai, ye Meta ne nahi bataya.\n\nAndroid pe Muse kaise chalayein? Android ka alag app abhi nahi aaya, Meta ne \"coming soon\" kaha hai. Tab tak Android users WhatsApp ke andar Muse use kar sakte hain.\n\nLimit aur sach\n\nMuse ek AI hai, aur AI galti kar sakta hai. Har order, booking aur email bhejne se pehle khud padho. Meta kehta hai ki Muse tumhare password ya card details nahi dekh sakta, lekin ye company ka daava hai, isliye OTP, UPI PIN ya card number kabhi bhi kisi chat mein mat likho, Muse mein bhi nahi. Rollout sabke paas ek saath na pahunche, ye bhi ho sakta hai. Aur koi bhi agent tumhare paise bachane ki guarantee nahi deta: faisla aur aakhri \"haan\" hamesha tumhara.\n\nAgar koi tumhe kisi aur number se \"Muse support\" bankar call ya message kare aur OTP maange, to wo thagi hai. Aise mein turant 1930 par call karo ya cybercrime.gov.in par shikayat karo."
+}
