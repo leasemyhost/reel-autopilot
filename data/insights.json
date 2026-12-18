@@ -1,8 +1,8 @@
 {
   "account": {
     "id": "17841451212571971",
-    "followers_count": 43,
-    "media_count": 74,
+    "followers_count": 44,
+    "media_count": 75,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -572,6 +572,15 @@
       "posted_at": "2026-12-18T03:36:34.253153Z",
       "permalink": "https://www.instagram.com/reel/DhEzQjMP3Bh/",
       "error": "GET https://graph.facebook.com/v22.0/18481540867136620/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-18-noon",
+      "title": "Poster free Claude Design se",
+      "hook": "Poster ke paise mat do. Claude free mein bana dega",
+      "topic": "Free Claude Design se kisi bhi function/party/coaching batch ka poster PDF 2 minute mein - claude.com changelog 14 Dec 2026 'Claude Design built into Claude' (standalone claude.ai/design band, ab har chat mein; plans: Free, Pro, Max, Ultra, Team, Enterprise) + Help Center 'Get started with Claude Design' (chat mein Output > Design; canvas pe click karke inline comment se targeted badlav, drag/resize; upar daayen Export: PDF, PPTX, Google Slides, HTML, zip, Canva ko bhejo; usage Claude ki shared limit se). Example: society New Year function, 31 Dec 7 baje community hall, Hindi, chamkile rang. Re-hook: poora dobara nahi - hisse pe click + comment 'tareekh badi karo'. Sach: free limit, Hindi spelling/date khud check, bina ijazat logo/photo nahi. Broad audience (ghar/society/coaching), dukaandaar-only nahi.",
+      "posted_at": "2026-12-18T07:28:07.263291Z",
+      "permalink": "https://www.instagram.com/reel/DhFNxuRsQ4x/",
+      "error": "GET https://graph.facebook.com/v22.0/18134545633866343/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
