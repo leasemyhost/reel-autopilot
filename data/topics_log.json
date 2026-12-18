@@ -451,5 +451,12 @@
     "topic": "Free Claude Design se kisi bhi function/party/coaching batch ka poster PDF 2 minute mein - claude.com changelog 14 Dec 2026 'Claude Design built into Claude' (standalone claude.ai/design band, ab har chat mein; plans: Free, Pro, Max, Ultra, Team, Enterprise) + Help Center 'Get started with Claude Design' (chat mein Output > Design; canvas pe click karke inline comment se targeted badlav, drag/resize; upar daayen Export: PDF, PPTX, Google Slides, HTML, zip, Canva ko bhejo; usage Claude ki shared limit se). Example: society New Year function, 31 Dec 7 baje community hall, Hindi, chamkile rang. Re-hook: poora dobara nahi - hisse pe click + comment 'tareekh badi karo'. Sach: free limit, Hindi spelling/date khud check, bina ijazat logo/photo nahi. Broad audience (ghar/society/coaching), dukaandaar-only nahi.",
     "pillar": "tricks",
     "hook": "Poster ke paise mat do. Claude free mein bana dega"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "evening",
+    "topic": "Series Part 2 (17 Dec evening Meta Muse reel ka follow-up): Meta Muse (India launch 15-16 Dec 2026, WhatsApp + iOS) se roz ke 3 kaam. (1) Grocery order: Instamart/Swiggy/Zomato connect, saved address + order history se cart, UPI payment request approval ke liye, COD nahi (TelecomTalk 16 Dec); saman/pata/rakam padho. (2) Plan: Meta newsroom 'Muse can build a tracker, an itinerary, a study guide' - example 7 din ki maths study guide. (3) Email: Gmail connector (Meta), Muse email bhejne se pehle poochta ('will ask before taking actions like sending an email or making a purchase' - Meta). Sach: Hindi support Meta ne confirm nahi (Digit: 'regular English'), free for most + paid plans (Meta), OTP/PIN mat likho, sabko abhi nahi dikha. Profile visit trigger: Part 1 mistakes reel.",
+    "hook": "Stop! WhatsApp Muse se ye 3 kaam karwao",
+    "pillar": "tech_news"
   }
 ]
