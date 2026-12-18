@@ -1,0 +1,376 @@
+{
+  "id": "2026-12-18-evening",
+  "topic": "Series Part 2 (17 Dec evening Meta Muse reel ka follow-up): Meta Muse (India launch 15-16 Dec 2026, WhatsApp + iOS) se roz ke 3 kaam. (1) Grocery order: Instamart/Swiggy/Zomato connect, saved address + order history se cart, UPI payment request approval ke liye, COD nahi (TelecomTalk 16 Dec); saman/pata/rakam padho. (2) Plan: Meta newsroom 'Muse can build a tracker, an itinerary, a study guide' - example 7 din ki maths study guide. (3) Email: Gmail connector (Meta), Muse email bhejne se pehle poochta ('will ask before taking actions like sending an email or making a purchase' - Meta). Sach: Hindi support Meta ne confirm nahi (Digit: 'regular English'), free for most + paid plans (Meta), OTP/PIN mat likho, sabko abhi nahi dikha. Profile visit trigger: Part 1 mistakes reel.",
+  "title": "WhatsApp Muse se roz ke 3 kaam - saman, plan, email",
+  "hook": "Stop! WhatsApp Muse se ye 3 kaam karwao",
+  "benefit": "Viewer WhatsApp ke Meta Muse se aaj hi 3 roz ke kaam karwa payega - ghar ka saman order (UPI approve karke), bachche ki study guide/trip plan ek message mein, aur chhutti ka email draft - aur har kaam se pehle saman/rakam/draft padhkar galat order ya galat email se bachega",
+  "trend": "Meta Muse India launch - Meta newsroom 15-16 Dec 2026, TechCrunch 15 Dec, TelecomTalk + ANI 16 Dec, Digit how-to 17 Dec (series part 2, kal ki reel mein vaada)",
+  "handle": "Jayant Ke Guides",
+  "slot": "evening",
+  "pillar": "tech_news",
+  "cover": "Muse se 3 [KAAM]",
+  "cover_badge": "PART 2",
+  "cover_sub": "Saman, plan, email",
+  "seo_title": "Meta Muse Se Kya Kya Kar Sakte Hain - WhatsApp Par Roz Ke 3 Kaam",
+  "seo_desc": "WhatsApp ke Meta Muse se grocery order, study guide ya trip plan aur chhutti ka email kaise karwaye. Exact message, UPI approval, limit aur safety tips Hindi mein.",
+  "sources": [
+    "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+    "https://telecomtalk.info/meta-muse-ai-5-features-to-try/1015154/",
+    "https://www.digit.in/how-to/general/how-to-use-meta-muse-ai-agent-on-whatsapp.html",
+    "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+  ],
+  "lines": [
+    {
+      "hi": "रुको! व्हाट्सऐप के म्यूज़ से, ये तीन काम करवाओ।",
+      "cap": "Stop! Muse se [3 Kaam]"
+    },
+    {
+      "hi": "कल तीन मिस्टेक बताई थीं, वो रील प्रोफ़ाइल पे है।",
+      "cap": "Mistakes wali reel [Profile] pe"
+    },
+    {
+      "hi": "आज पार्ट दो: म्यूज़ सिर्फ़ जवाब नहीं देता, तुम्हारा काम करता है।",
+      "cap": "Jawab nahi, [Kaam] karta"
+    },
+    {
+      "hi": "और हर बड़े काम से पहले, तुमसे हाँ माँगता है।",
+      "cap": "Pehle tumse [Haan] maangta"
+    },
+    {
+      "hi": "काम एक: घर का सामान मँगवाना।",
+      "cap": "Kaam 1: [Saman] mangwao"
+    },
+    {
+      "hi": "लिखो: दो दूध और एक ब्रेड, इंस्टामार्ट से मँगवा दो।",
+      "cap": "Likho: doodh, [Bread] mangwa do",
+      "v": {
+        "type": "chat",
+        "title": "Muse",
+        "text": "2 doodh aur 1 bread Instamart se mangwa do"
+      }
+    },
+    {
+      "hi": "म्यूज़ तुम्हारा सेव पता और पुराने ऑर्डर देखकर, कार्ट बना देता है।",
+      "cap": "Saved pata se [Cart] ready"
+    },
+    {
+      "hi": "फिर यूपीआई पेमेंट की रिक्वेस्ट आती है, कैश ऑन डिलीवरी नहीं।",
+      "cap": "Payment [UPI] se, COD nahi"
+    },
+    {
+      "hi": "पैसे देने से पहले, सामान, पता और रकम ज़रूर पढ़ो।",
+      "cap": "Pehle [Rakam] padho",
+      "v": {
+        "type": "check",
+        "items": [
+          "Saman",
+          "Pata",
+          "Rakam"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "काम दो: पढ़ाई या घूमने का प्लान।",
+      "cap": "Kaam 2: [Plan] banao"
+    },
+    {
+      "hi": "मेटा के मुताबिक, म्यूज़ ट्रैकर, स्टडी गाइड और यात्रा का प्लान बना सकता है।",
+      "cap": "Plan aur [Tracker] bhi"
+    },
+    {
+      "hi": "लिखो: मेरे बेटे के लिए, सात दिन की मैथ्स स्टडी गाइड बनाओ।",
+      "cap": "Likho: 7 din ki [Guide]",
+      "v": {
+        "type": "terminal",
+        "rows": [
+          "> 7 din ki maths study guide banao",
+          "+ Din 1 se Din 7",
+          "+ Roz ka topic"
+        ]
+      }
+    },
+    {
+      "hi": "ख़ुद बनाने में आधा घंटा जाता, यहाँ बस एक मैसेज।",
+      "cap": "Bas ek [Message]"
+    },
+    {
+      "hi": "पर सबसे काम का तीसरा है।",
+      "cap": "Sabse kaam ka [Teesra]"
+    },
+    {
+      "hi": "काम तीन: वो ईमेल, जो तुम टालते रहते हो।",
+      "cap": "Kaam 3: [Email] bhejo"
+    },
+    {
+      "hi": "पहले म्यूज़ में अपना जीमेल जोड़ो।",
+      "cap": "Pehle [Gmail] jodo"
+    },
+    {
+      "hi": "लिखो: मेरे बॉस को, कल की छुट्टी का छोटा ईमेल बनाओ।",
+      "cap": "Likho: [Chhutti] ka email",
+      "v": {
+        "type": "chat",
+        "title": "Muse",
+        "text": "Boss ko kal ki chhutti ka chhota email banao"
+      }
+    },
+    {
+      "hi": "म्यूज़ ड्राफ़्ट दिखाकर पूछेगा, भेजूँ? तुम पढ़ो, फिर हाँ।",
+      "cap": "Bhejun? Padho, phir [Haan]"
+    },
+    {
+      "hi": "सच भी जान लो: हिंदी सपोर्ट, मेटा ने अभी कन्फ़र्म नहीं किया।",
+      "cap": "Hindi? Abhi [Confirm] nahi"
+    },
+    {
+      "hi": "इसलिए आसान इंग्लिश में, छोटा मैसेज लिखो।",
+      "cap": "Aasaan [English] likho"
+    },
+    {
+      "hi": "ज़्यादातर काम फ़्री हैं, ज़्यादा इस्तेमाल पर पेड प्लान।",
+      "cap": "Zyadatar [Free], phir paid"
+    },
+    {
+      "hi": "और ओटीपी या पिन, इसमें कभी मत लिखना।",
+      "cap": "OTP, PIN [Kabhi] nahi",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "म्यूज़ अभी नहीं दिखा? ये सबके पास एक साथ नहीं आया।",
+      "cap": "Nahi dikha? [Sabko] abhi nahi"
+    },
+    {
+      "hi": "ये रील घर के उस इंसान को भेजो, जो रोज़ सामान मँगवाता है।",
+      "cap": "Ghar mein [Share] karo"
+    },
+    {
+      "hi": "तुम पहले कौन सा काम करवाओगे? कमेंट करो, सबको जवाब दूँगा।",
+      "cap": "Kaunsa kaam? [Comment] karo"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        3
+      ],
+      "card": "hero",
+      "params": {
+        "window": "WhatsApp · Meta Muse",
+        "title": "MUSE se 3 KAAM",
+        "subtitle": "Part 2",
+        "badge": "PART 2",
+        "stat_label": "Roz ke kaam",
+        "stat_from": 0,
+        "stat_to": 3,
+        "stat_style": "plain",
+        "stat_at": "l2+0.3",
+        "stat_chip": "KAAM",
+        "checklist_title": "Aaj ke 3 kaam",
+        "items": [
+          "01  Saman mangwao",
+          "02  Plan banao",
+          "03  Email bhejo"
+        ],
+        "check_at": "l2+0.3",
+        "phone": {
+          "title": "MUSE",
+          "subtitle": "AI AGENT",
+          "cta": "Haan / Nahi",
+          "line": "Pehle poochta"
+        }
+      }
+    },
+    {
+      "lines": [
+        4,
+        6
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Kaam 1 · Saman",
+        "contact": "Muse",
+        "status": "online",
+        "phone": {
+          "title": "MUSE",
+          "subtitle": "ORDER",
+          "cta": "Cart ready",
+          "line": "Instamart"
+        },
+        "messages": [
+          {
+            "text": "2 doodh, 1 bread mangwa do",
+            "mine": true,
+            "at": "l1+0.3"
+          },
+          {
+            "text": "Saved pata pe cart ready",
+            "mine": false,
+            "at": "l2+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        7,
+        8
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Muse karega",
+          "lines": [
+            "Cart banana",
+            "UPI request"
+          ]
+        },
+        "right": {
+          "title": "Tum karoge",
+          "lines": [
+            "Saman, pata padho",
+            "Phir pay"
+          ]
+        },
+        "right_at": "l1+0.3",
+        "verdict": "COD nahi, sirf UPI"
+      }
+    },
+    {
+      "lines": [
+        9,
+        11
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Kaam 2 · Plan",
+        "window": "Muse chat",
+        "prompts": [
+          {
+            "text": "> 7 din ki maths study guide",
+            "at": "l2+0.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "Din 1 se Din 7 ready",
+            "at": "l2+1.5"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Tracker",
+            "sub": "Roz ka hisaab"
+          },
+          {
+            "chip": "✓",
+            "title": "Study guide",
+            "sub": "7 din",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        12,
+        13
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Ab sirf",
+        "from": 0,
+        "to": 1,
+        "style": "plain",
+        "sub": "Ek message",
+        "chips": [
+          "Tracker",
+          "Study guide",
+          "Trip plan"
+        ]
+      }
+    },
+    {
+      "lines": [
+        14,
+        17
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Kaam 3 · Email",
+        "items": [
+          {
+            "title": "Gmail jodo",
+            "sub": "Muse connections",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "Chhutti ka email",
+            "sub": "Ek line likho",
+            "at": "l2+0.3"
+          },
+          {
+            "title": "Draft padho",
+            "sub": "Phir haan",
+            "at": "l3+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        18,
+        21
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Sach bhi jaano",
+        "heading": "Yaad rakho",
+        "items": [
+          {
+            "name": "Hindi support",
+            "initial": "1",
+            "to": "CONFIRM NAHI",
+            "flip_at": "l0+0.4"
+          },
+          {
+            "name": "Zyadatar kaam",
+            "initial": "2",
+            "to": "FREE",
+            "flip_at": "l2+0.4"
+          },
+          {
+            "name": "OTP / PIN",
+            "initial": "3",
+            "to": "KABHI NAHI",
+            "flip_at": "l3+0.4"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        22,
+        25
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "MUSE",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Pehla kaam kaunsa?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "WhatsApp Muse se roz ke 3 kaam karwao: saman, plan aur email. Tum sirf padh ke haan bolo.\nMeta Muse kya kya kar sakta hai, WhatsApp AI agent Hindi mein. Part 2.\n\nKaam 1: Ghar ka saman. Likho \"2 doodh aur 1 bread Instamart se mangwa do\". Muse saved pata aur purane order dekh ke cart banata hai, phir UPI request aati hai (COD nahi). Pay se pehle saman, pata, rakam padho.\n\nKaam 2: Plan. Meta ke mutabik Muse tracker, study guide aur trip plan bana sakta hai. Likho \"mere bete ke liye 7 din ki maths study guide banao\".\n\nKaam 3: Email. Pehle Gmail jodo, phir likho \"boss ko kal ki chhutti ka chhota email banao\". Muse bhejne se pehle poochta hai.\n\nSach: Hindi support Meta ne abhi confirm nahi kiya, aasaan English mein likho. Zyadatar kaam free, zyada use pe paid plan. OTP ya PIN kabhi mat likho. Sabko abhi nahi dikha.\n\nPart 1 (3 mistakes) profile pe hai.\nTum pehle kaunsa kaam karwaoge? Comment karo, sabko reply karunga.\n\n#metamuse #whatsapp #aitools #metaai #techhindi",
+  "article": "Meta Muse se roz ke kaam: ye guide kiske liye hai\n\nMeta ne 15 December 2026 ko apna personal AI agent Muse India mein launch kiya. Ye WhatsApp ke andar ek alag chat ki tarah chalta hai, aur iPhone par iska alag app bhi hai. Pichhli guide mein humne Muse shuru karne ka tareeka aur 3 aam galtiyan dekhi thi. Is guide mein dekhenge ki Muse se roz ke 3 kaam kaise karwaye: ghar ka saman mangwana, padhai ya trip ka plan banwana, aur email ka draft banwa ke bhejna.\n\nYe guide un sabke kaam ki hai jo din mein kai chhote kaam phone par karte hain: ghar sambhalne wale, office jaane wale, aur bachchon ki padhai dekhne wale parents. Muse 18 saal se upar walon ke liye hai.\n\nShuru karne se pehle kya chahiye\n\n1. WhatsApp mein Muse chalu ho (WhatsApp > Chats > Muse icon ya \"Try Muse\" > Continue > Get started). Agar abhi nahi dikh raha, to ho sakta hai tumhare account par abhi nahi aaya.\n\n2. Jis app se kaam karwana hai, wo Muse se juda ho. Meta ke mutabik launch par kareeb 20 Indian partners hain, jaise Zomato, Blinkit, Swiggy, Instamart, BigBasket, BookMyShow aur MakeMyTrip. Gmail, Google Calendar aur Instagram jaise connections bhi hain.\n\n3. UPI wala phone, kyunki order ka payment UPI request se hota hai.\n\nKaam 1: Ghar ka saman mangwana\n\nMuse ki chat mein seedha likho:\n\n\"2 doodh aur 1 bread Instamart se mangwa do\"\n\nTelecomTalk ki report ke mutabik Muse tumhara saved address, purane order aur app ka menu dekh kar cart taiyaar karta hai, aur phir UPI payment ki request bhejta hai jise tum approve karte ho. Is tareeke mein cash on delivery nahi milta.\n\nSabse zaroori kadam: pay karne se pehle teen cheezein padho. Saman sahi hai ya nahi (brand, quantity), pata sahi hai ya nahi (ghar ka hai ya office ka), aur kul rakam kitni hai. AI galti kar sakta hai, aur ek baar paise chale gaye to wapas lena jhanjhat hai.\n\nKaam 2: Padhai ya trip ka plan\n\nMeta ke apne shabdon mein Muse \"tracker, itinerary, study guide, dashboard\" bana sakta hai. Matlab tum ek message mein plan banwa sakte ho. Jaise:\n\n\"Mere bete ke liye 7 din ki maths study guide banao. Class 6, roz 30 minute, fractions aur decimals.\"\n\nYa trip ke liye:\n\n\"Jaipur ke 2 din ka trip plan banao, budget kam, train se jaayenge.\"\n\nJitni detail doge (class, topic, roz ka time, budget), plan utna kaam ka banega. Plan milne ke baad khud ek baar padho. Padhai wale plan mein topics school ki kitaab se milao, aur trip plan mein timing aur daam official site se check karo.\n\nKaam 3: Email jo tum taalte rehte ho\n\nPehle Muse mein apna Gmail connect karo. Phir likho:\n\n\"Mere boss ko kal ki chhutti ka chhota email banao. Wajah: ghar par kaam.\"\n\nMeta ke mutabik Muse email bhejne ya kuch khareedne se pehle tumse poochta hai. Isliye Muse pehle draft dikhayega. Use padho, naam aur tareekh check karo, zaroorat ho to \"thoda formal karo\" likh ke badlo, aur sab sahi ho tabhi haan bolo.\n\nCopy karne layak messages\n\n1. \"2 doodh aur 1 bread Instamart se mangwa do\"\n2. \"Mere bete ke liye 7 din ki maths study guide banao, roz 30 minute\"\n3. \"Mere boss ko kal ki chhutti ka chhota email banao\"\n\nHindi support ke baare mein: Meta ne abhi saaf nahi bataya ki Muse Hindi mein kitna achha kaam karta hai. Digit ki guide mein normal English mein chat karne ki baat hai. Isliye shuru mein aasaan English mein chhote message likhna safe hai.\n\n3 aam galtiyan\n\n1. Bina padhe haan bolna. Order, payment ya email se pehle Muse jo dikhata hai, wo poora padho.\n\n2. Ek message mein bahut saare kaam dena. Ek baar mein ek kaam do, taaki galti pakadna aasaan ho.\n\n3. OTP, UPI PIN ya password chat mein likhna. Meta ke mutabik Muse tumhara password aur card details nahi dekhta, phir bhi ye cheezein kisi bhi chat mein kabhi mat likho.\n\nFAQ\n\nKya Meta Muse free hai?\nMeta ke mutabik Muse zyadatar kaam ke liye free hai, aur zyada use karne walon ke liye subscription plan hain. Free mein exact kitna use milega, ye Meta ne nahi bataya.\n\nKya Muse meri baaki WhatsApp chats padhta hai?\nMeta ke mutabik Muse sirf wahi dekhta hai jo tum uski chat mein share karte ho. Tumhari baaki chats aur contacts nahi.\n\nAndroid par Muse kaise use karein?\nAlag Muse app abhi iPhone par hai, Android app Meta ne \"coming soon\" bataya hai. WhatsApp mein Muse ka option tumhare account par aaya ho to wahin se use karo.\n\nLimit aur sach\n\nMuse naya hai aur abhi sabke paas ek saath nahi aaya. AI galti kar sakta hai, isliye har order, plan aur email khud check karo. Ye guide koi kamai ya bachat ki guarantee nahi deti, sirf roz ke chhote kaam aasaan karne ka tareeka batati hai. Muse ke features aur free limit Meta badal sakta hai, isliye naya update Meta ki official site par dekhte raho."
+}
