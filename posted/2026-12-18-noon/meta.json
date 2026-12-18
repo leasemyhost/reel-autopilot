@@ -1,0 +1,15 @@
+{
+  "title": "Poster free Claude Design se",
+  "topic": "Free Claude Design se kisi bhi function/party/coaching batch ka poster PDF 2 minute mein - claude.com changelog 14 Dec 2026 'Claude Design built into Claude' (standalone claude.ai/design band, ab har chat mein; plans: Free, Pro, Max, Ultra, Team, Enterprise) + Help Center 'Get started with Claude Design' (chat mein Output > Design; canvas pe click karke inline comment se targeted badlav, drag/resize; upar daayen Export: PDF, PPTX, Google Slides, HTML, zip, Canva ko bhejo; usage Claude ki shared limit se). Example: society New Year function, 31 Dec 7 baje community hall, Hindi, chamkile rang. Re-hook: poora dobara nahi - hisse pe click + comment 'tareekh badi karo'. Sach: free limit, Hindi spelling/date khud check, bina ijazat logo/photo nahi. Broad audience (ghar/society/coaching), dukaandaar-only nahi.",
+  "hook": "Poster ke paise mat do. Claude free mein bana dega",
+  "slot": "noon",
+  "sources": [
+    "https://claude.com/changelog/claude-design-built-into-claude",
+    "https://support.claude.com/en/articles/14604416-get-started-with-claude-design",
+    "https://claude.com/product/design"
+  ],
+  "id": "2026-12-18-noon",
+  "duration": 87.8,
+  "built_at": "2026-12-18T04:05:55.436239Z",
+  "status": "ready"
+}
