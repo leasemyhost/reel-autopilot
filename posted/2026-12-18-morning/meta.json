@@ -1,0 +1,17 @@
+{
+  "title": "PPT seedha Gemini chat se",
+  "topic": "Gemini app/web (gemini.google.com) chat mein seedha slide deck banao aur PPTX download - Google blog 29 Apr 2026 'Generate files in Gemini' (sabhi Gemini app users globally; Docs/Sheets/Slides, PDF, docx, xlsx) + Workspace Updates 29 Oct 2026 'Create, preview and edit files directly in the Gemini app' (slide decks: preview in chat, edit/changes, open in Google Slides ya download PPTX/PDF; personal Google accounts bhi; PDF ke alawa baaki formats sirf web). PPT (1 Dec, Canvas route, 1.1K) ka naya angle: Canvas nahi, seedha chat. Steps: computer pe gemini.google.com + login, prompt (Plastic pradushan par 8 slide, Class 10, har slide 3 point), 'Slide 4 mein aasaan example jodo' se edit, PPTX download / Google Slides; asli trick (re-hook): usi chat mein har slide ke bolne ki 2 line (speaker notes chat mein); pehle 3 ghante vs ab 2 minute dhancha; sach: slides abhi web pe (phone app mein nahi), AI galat facts - kitaab se milao, free limit, teacher ko apne shabdon mein. Open loop: Part 2 kal subah - isi PPT ki bolne ki practice phone pe (Gemini Live).",
+  "hook": "PPT pe 3 ghante mat do. 8 slide, 2 minute, free",
+  "slot": "morning",
+  "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini",
+    "https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html"
+  ],
+  "id": "2026-12-18-morning",
+  "duration": 96.9,
+  "built_at": "2026-12-18T03:35:20.257544Z",
+  "status": "posted",
+  "media_id": "18481540867136620",
+  "permalink": "https://www.instagram.com/reel/DhEzQjMP3Bh/",
+  "posted_at": "2026-12-18T03:36:34.253153Z"
+}
