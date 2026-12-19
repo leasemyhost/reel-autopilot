@@ -472,5 +472,12 @@
     "topic": "TRAI outage muaavza (TRAI Press Release 167/2026, 1 Dec 2026: Standards of QoS of Access and Broadband (Wireline and Wireless) (Amendment) Regulations 2026 - Significant Network Outage ab circle ke 10%+ cells 4 ghante se zyada band bhi (pehle sirf poora district), zyaadatar provisions 1 Jan 2027 se, kuch 1 Apr 2027; PolicyEdge 1 Dec + TelecomTalk 2 Dec: 24 ghante se lamba qualifying outage = prepaid validity utne din badhegi, postpaid proportional rental rebate agle bill mein, ek din mein 12+ ghante outage = poora din; Gizbot 14/16 Dec). Steps: No Service screenshot time ke saath, network lautne pe validity/bill check, na badhe to company app/customer care pe shikayat. Re-hook: 12 ghante = 1 din. Sach: sirf apne ghar ka kamzor signal pe nahi lagta, bada area 24+ ghante band hona chahiye, mila ya nahi khud check (automatic hai ya nahi, sources mein saaf nahi). Sabke phone/paise wali news with deadline (pillar c).",
     "hook": "Network 24 ghante gaya to tumhe free validity, 1 January se",
     "pillar": "news"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "evening",
+    "topic": "RBI digital fraud muaavza (Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Third Amendment Directions, 2026 - RBI/2026-27/167, DOR.MCS.REC.No.130/01-01-032/2026-27, 24 June 2026; 7 directions sab bank categories; lagu 1 Jan 2027 ke baad ke electronic banking transactions pe): customer negligence (OTP/PIN share bhi) wali fraud mein gross loss ₹50,000 tak = net loss ka 85% ya ₹25,000 jo kam, zindagi mein ek baar, 1 Jan 2027 se 1 saal ki transactions; shart: 5 calendar din mein bank + NCRP/1930 dono ko report; bank form (Annex II) milne ke 5 din mein pay; bank negligence = zero liability (kabhi bhi report), third-party breach = zero liability agar 5 din mein report; burden of proof bank pe; complaint 45 din (cross-border 60). Steps: bank fraud line call + card/UPI block + complaint no., 1930/cybercrime.gov.in, bank se form. Sach: ₹50k+ loss pe ye scheme nahi, 5 din baad nahi, purani thagi nahi, OTP mat do; bank check karega - guarantee nahi. Part 2 kal shaam: 1930/cybercrime.gov.in shikayat step by step. Pillar c (sabke paise wali news + deadline).",
+    "hook": "Scam mein paise gaye? ₹25,000 tak wapas",
+    "pillar": "tech_news"
   }
 ]
