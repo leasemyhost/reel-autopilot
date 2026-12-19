@@ -1,0 +1,20 @@
+{
+  "title": "PPT ki practice, Gemini Live se",
+  "topic": "Series Part 2 (18 Dec morning Gemini chat PPT reel ka follow-up): usi PPT ki bolne ki practice phone pe Gemini Live se. Facts: Gemini Live Android + iOS par free (Google I/O 20 May 2025 - TechRadar; Google blog 14 Dec 2026 'The biggest upgrade to Gemini Live yet': free, 70+ languages, Android/iOS, 18+, kuch features setup/subscription); Hindi (Google for India, 3 Oct 2024 - Business Standard/Beebom); steps (Google Help answer/15274899): Gemini app > neeche Live > bolo, End se band, transcript (14 Dec blog: History on ho to); presentation rehearse + pace/tone/word choice feedback (Google UK blog 20 Nov 2024 '5 ways Gemini Live'). Re-hook: teacher ban ke 3 mushkil sawaal poochhe (Q&A practice). Sach: 18+, AI feedback perfect nahi - ghar walon ke saamne bhi bolo, kuch features paid. Profile trigger: Part 1 (PPT banana) profile pe.",
+  "hook": "Presentation mein atakte ho? Tumhara free coach phone mein",
+  "slot": "morning",
+  "sources": [
+    "https://support.google.com/gemini/answer/15274899",
+    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+    "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/5-ways-gemini-live-can-make-your-workday-easier/",
+    "https://www.techradar.com/computing/artificial-intelligence/gemini-live-is-now-free-for-everyone-on-android-and-ios-and-you-can-finally-share-your-screen-and-camera-on-iphone",
+    "https://business-standard.com/technology/tech-news/google-for-india-gemini-live-available-in-hindi-more-languages-to-follow-124100300478_1.html"
+  ],
+  "id": "2026-12-19-morning",
+  "duration": 97.9,
+  "built_at": "2026-12-19T03:35:40.629330Z",
+  "status": "posted",
+  "media_id": "18144126685752240",
+  "permalink": "https://www.instagram.com/reel/DhHYFyuuI_P/",
+  "posted_at": "2026-12-19T03:36:58.855657Z"
+}
