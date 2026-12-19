@@ -1,0 +1,18 @@
+{
+  "title": "Network gaya to validity wapas",
+  "topic": "TRAI outage muaavza (TRAI Press Release 167/2026, 1 Dec 2026: Standards of QoS of Access and Broadband (Wireline and Wireless) (Amendment) Regulations 2026 - Significant Network Outage ab circle ke 10%+ cells 4 ghante se zyada band bhi (pehle sirf poora district), zyaadatar provisions 1 Jan 2027 se, kuch 1 Apr 2027; PolicyEdge 1 Dec + TelecomTalk 2 Dec: 24 ghante se lamba qualifying outage = prepaid validity utne din badhegi, postpaid proportional rental rebate agle bill mein, ek din mein 12+ ghante outage = poora din; Gizbot 14/16 Dec). Steps: No Service screenshot time ke saath, network lautne pe validity/bill check, na badhe to company app/customer care pe shikayat. Re-hook: 12 ghante = 1 din. Sach: sirf apne ghar ka kamzor signal pe nahi lagta, bada area 24+ ghante band hona chahiye, mila ya nahi khud check (automatic hai ya nahi, sources mein saaf nahi). Sabke phone/paise wali news with deadline (pillar c).",
+  "hook": "Network 24 ghante gaya to tumhe free validity, 1 January se",
+  "slot": "noon",
+  "sources": [
+    "https://www.trai.gov.in/sites/default/files/2026-12/PR_No167of2026.pdf",
+    "https://www.trai.gov.in/sites/default/files/2026-12/Regulation_01122026.pdf",
+    "https://www.policyedge.in/p/trai-sets-tighter-rules-for-mobile-coverage-call-quality-and-broadband-outages",
+    "https://telecomtalk.info/trai-expands-rules-when-mobile-outages-compensation/1014605/",
+    "https://www.gizbot.com/news/trai-network-outage-compensation-rules-january-2027-130311.html",
+    "https://www.gizbot.com/news/new-rules-january-1-2027-bank-sms-alerts-whatsapp-sim-binding-trai-outage-compensation-130389.html"
+  ],
+  "id": "2026-12-19-noon",
+  "duration": 101.0,
+  "built_at": "2026-12-19T06:38:20.709578Z",
+  "status": "ready"
+}
