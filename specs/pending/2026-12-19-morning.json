@@ -1,0 +1,433 @@
+{
+  "id": "2026-12-19-morning",
+  "topic": "Series Part 2 (18 Dec morning Gemini chat PPT reel ka follow-up): usi PPT ki bolne ki practice phone pe Gemini Live se. Facts: Gemini Live Android + iOS par free (Google I/O 20 May 2025 - TechRadar; Google blog 14 Dec 2026 'The biggest upgrade to Gemini Live yet': free, 70+ languages, Android/iOS, 18+, kuch features setup/subscription); Hindi (Google for India, 3 Oct 2024 - Business Standard/Beebom); steps (Google Help answer/15274899): Gemini app > neeche Live > bolo, End se band, transcript (14 Dec blog: History on ho to); presentation rehearse + pace/tone/word choice feedback (Google UK blog 20 Nov 2024 '5 ways Gemini Live'). Re-hook: teacher ban ke 3 mushkil sawaal poochhe (Q&A practice). Sach: 18+, AI feedback perfect nahi - ghar walon ke saamne bhi bolo, kuch features paid. Profile trigger: Part 1 (PPT banana) profile pe.",
+  "title": "PPT ki practice, Gemini Live se",
+  "hook": "Presentation mein atakte ho? Tumhara free coach phone mein",
+  "benefit": "Viewer free Gemini Live (Android/iPhone, Hindi) se phone pe apni presentation bol ke practice kar payega, speed/awaaz/shabdon pe feedback le payega aur teacher ke mushkil sawaalon ki taiyaari kar payega - bina coach ke, bina sharmaaye, jitni baar chahe",
+  "trend": "Series Part 2 due (data/series.json, 18 Dec morning). Context: Google blog 14 Dec 2026 'The biggest upgrade to Gemini Live yet' (5 din purana, isliye trending claim nahi). Aaj ka koi naya bada India AI/tech trend search mein nahi mila.",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "tricks",
+  "cover": "PPT ka [COACH] free",
+  "cover_badge": "GEMINI LIVE",
+  "cover_sub": "Bolo, feedback lo",
+  "seo_title": "Gemini Live Se Presentation Practice Kaise Kare - Free, Hindi",
+  "seo_desc": "Presentation mein atakte ho? Free Gemini Live se phone par Hindi mein bol ke practice karo, speed aur awaaz pe feedback lo. Prompt aur steps Hindi mein.",
+  "sources": [
+    "https://support.google.com/gemini/answer/15274899",
+    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+    "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/5-ways-gemini-live-can-make-your-workday-easier/",
+    "https://www.techradar.com/computing/artificial-intelligence/gemini-live-is-now-free-for-everyone-on-android-and-ios-and-you-can-finally-share-your-screen-and-camera-on-iphone",
+    "https://business-standard.com/technology/tech-news/google-for-india-gemini-live-available-in-hindi-more-languages-to-follow-124100300478_1.html"
+  ],
+  "lines": [
+    {
+      "hi": "प्रेज़ेंटेशन में अटकते हो? तुम्हारा फ़्री कोच फ़ोन में।",
+      "cap": "Presentation mein [Atakte] ho?"
+    },
+    {
+      "hi": "स्लाइड बन गई, पर सबके सामने बोलते ही आवाज़ काँपती है?",
+      "cap": "Awaaz [Kaanpti] hai?",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "आज पार्ट दो: उसी पीपीटी की प्रैक्टिस, जेमिनी लाइव के साथ।",
+      "cap": "Part 2: [Gemini Live]"
+    },
+    {
+      "hi": "गूगल के हिसाब से लाइव, एंड्रॉयड और आईफ़ोन दोनों पे फ़्री है।",
+      "cap": "Android, iPhone pe [Free]"
+    },
+    {
+      "hi": "और ये हिंदी में भी सुनता और बोलता है।",
+      "cap": "[Hindi] mein bhi"
+    },
+    {
+      "hi": "स्टेप एक: जेमिनी ऐप खोलो, नीचे लाइव बटन दबाओ।",
+      "cap": "Step 1: [Live] dabao"
+    },
+    {
+      "hi": "स्टेप दो: बोलो, मेरी प्रेज़ेंटेशन की प्रैक्टिस करवाओ, हिंदी में।",
+      "cap": "Step 2: [Bolo]",
+      "v": {
+        "type": "chat",
+        "title": "Gemini Live",
+        "text": "Meri presentation ki practice karwao, Hindi mein"
+      }
+    },
+    {
+      "hi": "सुनके मेरी स्पीड, आवाज़ और शब्दों पे फ़ीडबैक देना।",
+      "cap": "[Feedback] maango",
+      "v": {
+        "type": "chat",
+        "title": "Gemini Live",
+        "text": "Meri speed, awaaz aur shabdon pe feedback dena"
+      }
+    },
+    {
+      "hi": "स्टेप तीन: अपनी पहली स्लाइड की दो लाइनें बोलो।",
+      "cap": "Step 3: [Slide 1] bolo"
+    },
+    {
+      "hi": "जेमिनी बताएगा, कहाँ तेज़ बोले, कहाँ अटके।",
+      "cap": "Kahan [Atke] the",
+      "v": {
+        "type": "check",
+        "title": "Feedback",
+        "items": [
+          "Speed: thoda dheere",
+          "Awaaz: saaf",
+          "Shabd: aasaan karo"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "स्टेप चार: वही स्लाइड दोबारा बोलो, जब तक आराम से न निकले।",
+      "cap": "Step 4: [Dobara] bolo"
+    },
+    {
+      "hi": "ऐसे ही हर स्लाइड, जितनी बार चाहो।",
+      "cap": "Jitni baar [Chaho]"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "असली डर तो बाद के सवालों का होता है।",
+      "cap": "Sawaalon ka [Darr]"
+    },
+    {
+      "hi": "बोलो: टीचर बनके मुझसे तीन मुश्किल सवाल पूछो।",
+      "cap": "[Teacher] ban ke poochho",
+      "v": {
+        "type": "chat",
+        "title": "Gemini Live",
+        "text": "Teacher ban ke mujhse 3 mushkil sawaal poochho"
+      }
+    },
+    {
+      "hi": "जवाब दो, फिर पूछो कि इसे और अच्छा कैसे बोलूँ।",
+      "cap": "Jawab [Better] karo"
+    },
+    {
+      "hi": "खत्म करके एंड दबाओ, हिस्ट्री ऑन हो तो पूरी बातचीत लिखी मिलती है।",
+      "cap": "End = [Transcript]"
+    },
+    {
+      "hi": "पहले: शीशे के सामने अकेले, कोई बताने वाला नहीं।",
+      "cap": "Pehle: [Akele]",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "अब: हर बार फ़ीडबैक, रात को भी, बिना शर्माए।",
+      "cap": "Ab: har baar [Feedback]"
+    },
+    {
+      "hi": "सच भी जान लो।",
+      "cap": "Sach bhi [Jaan] lo"
+    },
+    {
+      "hi": "गूगल के नियम से लाइव अठारह साल से ऊपर वालों के लिए है।",
+      "cap": "Sirf [18+] ke liye",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "एआई का फ़ीडबैक पक्का नहीं, एक बार घर वालों के सामने भी बोलो।",
+      "cap": "Ghar walon ke [Saamne] bhi",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "लाइव फ़्री है, पर कुछ नए फ़ीचर के लिए सब्सक्रिप्शन लग सकता है।",
+      "cap": "Kuch feature [Paid]"
+    },
+    {
+      "hi": "पार्ट एक, चैट से पीपीटी बनाना, प्रोफ़ाइल पे है।",
+      "cap": "Part 1 [Profile] pe"
+    },
+    {
+      "hi": "तुम्हारी प्रेज़ेंटेशन कब है? कमेंट करो, सबको रिप्लाई करूँगा।",
+      "cap": "Kab hai? [Comment] karo"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Gemini Live",
+        "title": "Tumhara Coach",
+        "subtitle": "Phone mein, free",
+        "badge": "LIVE",
+        "stat_label": "Minute",
+        "stat_from": 0,
+        "stat_to": 10,
+        "stat_style": "plain",
+        "stat_at": "l0+1",
+        "stat_chip": "FREE",
+        "checklist_title": "Part 2",
+        "items": [
+          "01  Live kholo",
+          "02  Slide bolo",
+          "03  Feedback lo"
+        ],
+        "check_at": "l2+0.3",
+        "phone": {
+          "title": "GEMINI",
+          "subtitle": "LIVE",
+          "cta": "Bolna shuru karo",
+          "line": "Hindi mein bhi"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Bhashayein (Hindi bhi)",
+        "from": 0,
+        "to": 70,
+        "style": "plain",
+        "sub": "70+ bhashayein, free",
+        "chips": [
+          "Android",
+          "iPhone",
+          "Hindi"
+        ]
+      }
+    },
+    {
+      "lines": [
+        5,
+        7
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Bolo",
+        "contact": "Gemini Live",
+        "status": "sun raha hai",
+        "phone": {
+          "title": "LIVE",
+          "subtitle": "BOLO",
+          "cta": "Live",
+          "line": "Practice mode"
+        },
+        "messages": [
+          {
+            "text": "Live dabaya",
+            "mine": true,
+            "at": "l0+0.8"
+          },
+          {
+            "text": "Meri presentation ki practice karwao, Hindi mein",
+            "mine": true,
+            "at": "l1+0.3"
+          },
+          {
+            "text": "Speed, awaaz aur shabdon pe feedback dena",
+            "mine": true,
+            "at": "l2+0.2"
+          }
+        ],
+        "stamp": "READY",
+        "stamp_at": "l2+1.4"
+      }
+    },
+    {
+      "lines": [
+        8,
+        11
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Practice",
+        "heading": "Meri PPT",
+        "counter_fmt": "{n}/3 saaf",
+        "items": [
+          {
+            "name": "Slide 1",
+            "from": "Atke",
+            "to": "Saaf",
+            "flip_at": "l2+1.0"
+          },
+          {
+            "name": "Slide 2",
+            "from": "Tez",
+            "to": "Saaf",
+            "flip_at": "l3+0.4"
+          },
+          {
+            "name": "Slide 3",
+            "from": "Baaki",
+            "to": "Saaf",
+            "flip_at": "l3+1.2"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        12,
+        14
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Ratta maaro",
+            "sub": "Bhool jaoge"
+          },
+          {
+            "title": "Chup ho jao",
+            "sub": "Sawaal pe"
+          },
+          {
+            "title": "Ghabrao",
+            "sub": "Awaaz kaanpe"
+          }
+        ],
+        "cross_at": [
+          "l1+0.3",
+          "l1+1.0",
+          "l2+0.3"
+        ],
+        "final": {
+          "title": "Teacher mode",
+          "sub": "3 mushkil sawaal",
+          "bar_label": "Taiyaar",
+          "at": "l2+1.2"
+        }
+      }
+    },
+    {
+      "lines": [
+        15,
+        16
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Jawab do",
+        "window": "Gemini Live",
+        "prompts": [
+          {
+            "text": "> Ise aur achha kaise bolun?",
+            "at": "l0+0.4"
+          },
+          {
+            "text": "> End",
+            "at": "l1+0.4"
+          }
+        ],
+        "results": [
+          {
+            "text": "Transcript ready ✓",
+            "at": "l1+1.4"
+          }
+        ],
+        "cards": [
+          {
+            "title": "History on",
+            "sub": "Tabhi transcript"
+          },
+          {
+            "chip": "✓",
+            "title": "Poori baat",
+            "sub": "Likhi hui",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        17,
+        18
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Sheeshe ke saamne",
+            "Koi feedback nahi"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "Har baar feedback",
+            "Bina sharmaaye"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Free Gemini Live se"
+      }
+    },
+    {
+      "lines": [
+        19,
+        22
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Sach",
+        "items": [
+          {
+            "title": "Sirf 18+",
+            "sub": "Google ka niyam",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "AI perfect nahi",
+            "sub": "Ghar pe bhi bolo",
+            "at": "l2+0.3"
+          },
+          {
+            "title": "Kuch feature paid",
+            "sub": "Live free hai",
+            "at": "l3+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        23,
+        25
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "PPT",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Presentation kab hai?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Presentation mein atakte ho? Free Gemini Live se phone pe Hindi mein bol ke practice karo, har baar feedback lo.\nKal PPT bani (Part 1 profile pe), aaj usi ko bolne ki taiyaari.\n\n4 step:\n1. Gemini app kholo, neeche Live dabao\n2. Bolo: \"Meri presentation ki practice karwao, Hindi mein. Meri speed, awaaz aur shabdon pe feedback dena.\"\n3. Pehli slide ki 2 line bolo, feedback suno\n4. Wahi slide dobara bolo jab tak aaram se na nikle\n\nAsli trick: bolo \"Teacher ban ke mujhse 3 mushkil sawaal poochho\". Jawab do, phir poochho ise aur achha kaise bolun. Khatam karke End dabao, History on ho to poori baat likhi milti hai.\n\nSach: Google ke niyam se Live sirf 18+ ke liye. AI ka feedback perfect nahi, ek baar ghar walon ke saamne bhi bolo. Live free hai, par kuch naye features ke liye subscription lag sakta hai.\n\nTumhari presentation kab hai? Comment karo, sabko reply karunga.\n\n#aitools #geminihindi #geminilive #aitoolsforfree #presentation",
+  "article": "Slide to ban gayi, par jaise hi class ya office mein sabke saamne khade hote ho, awaaz kaanpne lagti hai aur dimaag khaali ho jaata hai? Ye bahut logon ke saath hota hai. Iska ilaaj ek hi hai: pehle se bol ke practice. Dikkat ye hai ki practice karte waqt koi batane wala nahi hota ki tum kahan tez bole, kahan atke. Is guide mein dekhte hain ki Google ke Gemini Live se phone par, Hindi mein, apni presentation ki practice kaise karo aur har baar feedback kaise lo.\n\n## Ye kya hai aur kiske kaam ka hai\n\nGemini Live, Gemini app ka bol ke baat karne wala mode hai. Tum bolte ho, Gemini sunta hai aur bol ke jawab deta hai, bilkul phone call ki tarah. Beech mein tum use rok bhi sakte ho.\n\nMay 2025 mein Google I/O par Google ne Gemini Live ko Android aur iPhone dono par sabke liye free kar diya tha. 14 December 2026 ko Google ne apne blog par Gemini Live ka ab tak ka sabse bada upgrade bataya, jismein likha hai ki Live free hai, 70 se zyada bhashaon mein chalta hai, aur Android aur iOS dono par hai. Hindi support October 2024 ke Google for India event mein aaya tha.\n\nGoogle UK ke blog ne Gemini Live ke kaam ke tareekon mein ek ye bhi bataya hai: presentation ko jitni baar chaho rehearse karo aur bolne ki speed, tone aur shabdon ke chunaav par feedback lo.\n\nYe kaam ka hai: school aur college ke students (18+), office mein review ya meeting mein bolne wale, interview ki taiyaari karne wale, aur koi bhi jo sabke saamne bolne se ghabrata hai.\n\n## Zaroori cheezein\n\n- Android ya iPhone, jismein Gemini app ho\n- Google account se login\n- Internet connection\n- Tumhari presentation ki slides ya bolne ke notes (Part 1 mein humne chat se PPT aur har slide ki 2 line banayi thi)\n- Shaant jagah aur 10-15 minute\n\n## Step-by-step\n\n**Step 1 - Live kholo.** Gemini app kholo. Neeche Live ka button dabao. Pehli baar screen par jo instructions aaye, unhe follow karo.\n\n**Step 2 - Practice mode batao.** Seedha bolo ki tumhe presentation ki practice karni hai, Hindi mein, aur har baar speed, awaaz aur shabdon par feedback chahiye.\n\n**Step 3 - Pehli slide bolo.** Apni pehli slide ki 2 line waise hi bolo jaise class mein bologe. Phir ruk ke feedback suno.\n\n**Step 4 - Dobara bolo.** Jo feedback mila, use dhyaan mein rakh ke wahi slide dobara bolo. Jab tak aaram se na nikle, repeat karo. Phir agli slide.\n\n**Step 5 - Sawaal-jawab ki practice.** Ye asli trick hai, neeche prompt dekho.\n\n**Step 6 - Band karo.** End dabao. Google ke mutabik agar tumhari History setting on hai to poori baatcheet ka transcript milta hai, jise baad mein padh sakte ho.\n\n## Copy karne layak prompt\n\nShuru mein bolo:\n\n\"Meri presentation ki practice karwao, Hindi mein. Main ek-ek slide bolunga. Har baar meri speed, awaaz aur shabdon pe chhota sa feedback dena.\"\n\nSawaal-jawab ke liye:\n\n\"Ab teacher ban ke meri presentation par mujhse 3 mushkil sawaal poochho, ek-ek karke.\"\n\nJawab dene ke baad:\n\n\"Mera ye jawab aur achha aur chhota kaise bolun?\"\n\n## 3 aam galtiyan\n\n1. **Slide padh ke bolna.** Practice mein bhi slide se padhoge to asli din bhi wahi hoga. Notes samjho, phir apne shabdon mein bolo.\n\n2. **Sirf ek baar practice.** Ek baar bolna kaafi nahi. Har slide 2-3 baar bolo, tabhi aaram aata hai.\n\n3. **AI ki har baat maan lena.** AI ka feedback madad hai, faisla nahi. Kabhi wo galat samajh sakta hai. Ek baar ghar walon ya dost ke saamne bhi bolo, asli insaan ka feedback alag hota hai.\n\n## FAQ\n\n**Kya Gemini Live free hai?**\nGoogle ke 14 December 2026 ke blog ke mutabik Gemini Live free hai. Saath mein Google ne likha hai ki kuch features ke liye setup ya subscription lag sakta hai. Bol ke practice aur feedback ke liye Live ka normal use kaafi hai.\n\n**Kya Gemini Live Hindi samajhta hai?**\nHaan, Hindi support October 2024 mein aaya tha. Google ke mutabik ab Live 70 se zyada bhashaon mein hai. Bolne se pehle seedha keh do ki Hindi mein baat karo.\n\n**Kya bachche ise use kar sakte hain?**\nGoogle ke mutabik Gemini Live 18 saal ya usse upar walon ke liye hai. Chhote students ghar ke kisi bade ke saamne practice kar sakte hain.\n\n## Limit aur sach\n\nAI ka feedback pakka nahi hota, aur ye kisi teacher ya coach ki jagah nahi le sakta. Internet chahiye, aur naye features sabko ek saath nahi milte. Practice tumhe karni hai, Gemini sirf sunne aur batane wala saathi hai.\n\nPart 1 (chat se PPT banana) profile par hai. Tumhari presentation kab hai? Reel par comment karo, sabko reply milega."
+}

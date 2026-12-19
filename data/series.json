@@ -1,12 +1,4 @@
 {
   "note": "open series - agla part kab aur kya. Script run pehle yahan dekhe; jo due hai wahi banaye.",
-  "open": [
-    {
-      "from": "2026-12-18-morning",
-      "part": 2,
-      "due": "2026-12-19-morning",
-      "promise": "Isi PPT ko bolne ki practice, phone pe (kal subah)",
-      "note": "Reel mein bola: 'kal subah part do: isi PPT ko bolne ki practice, phone pe'. Gemini Live (Gemini app > Live, free, Hindi) se presentation practice: slide ki 2 line bolo, feedback maango. Free/Hindi support Google source se verify karke hi bolna; AI feedback perfect nahi."
-    }
-  ]
+  "open": []
 }
