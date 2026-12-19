@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 45,
-    "media_count": 78,
+    "media_count": 79,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -590,6 +590,15 @@
       "posted_at": "2026-12-18T07:28:07.263291Z",
       "permalink": "https://www.instagram.com/reel/DhFNxuRsQ4x/",
       "error": "GET https://graph.facebook.com/v22.0/18134545633866343/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-19-evening",
+      "title": "Scam ke paise wapas, RBI niyam",
+      "hook": "Scam mein paise gaye? ₹25,000 tak wapas",
+      "topic": "RBI digital fraud muaavza (Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Third Amendment Directions, 2026 - RBI/2026-27/167, DOR.MCS.REC.No.130/01-01-032/2026-27, 24 June 2026; 7 directions sab bank categories; lagu 1 Jan 2027 ke baad ke electronic banking transactions pe): customer negligence (OTP/PIN share bhi) wali fraud mein gross loss ₹50,000 tak = net loss ka 85% ya ₹25,000 jo kam, zindagi mein ek baar, 1 Jan 2027 se 1 saal ki transactions; shart: 5 calendar din mein bank + NCRP/1930 dono ko report; bank form (Annex II) milne ke 5 din mein pay; bank negligence = zero liability (kabhi bhi report), third-party breach = zero liability agar 5 din mein report; burden of proof bank pe; complaint 45 din (cross-border 60). Steps: bank fraud line call + card/UPI block + complaint no., 1930/cybercrime.gov.in, bank se form. Sach: ₹50k+ loss pe ye scheme nahi, 5 din baad nahi, purani thagi nahi, OTP mat do; bank check karega - guarantee nahi. Part 2 kal shaam: 1930/cybercrime.gov.in shikayat step by step. Pillar c (sabke paise wali news + deadline).",
+      "posted_at": "2026-12-19T13:28:41.587231Z",
+      "permalink": "https://www.instagram.com/reel/DhIbyO8hvWT/",
+      "error": "GET https://graph.facebook.com/v22.0/18659794531034456/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     },
     {
       "id": "2026-12-19-morning",
