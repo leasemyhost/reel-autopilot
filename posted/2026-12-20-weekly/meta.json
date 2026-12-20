@@ -1,0 +1,16 @@
+{
+  "title": "Bachche ki kahani kitaab free Gemini se",
+  "topic": "Free Gemini app ka Storybook Gem (Google blog 5 Aug 2025 'Storybook': globally desktop + mobile, 45+ languages, 10 page book custom art + audio read-aloud, apni photo/files ya bachche ki drawing se; gemini.google/overview/storybook: 'available to all Gemini users over the age of 18', 'narration is currently limited to certain languages'; Gemini Apps Help answer/16434396 Android steps: Menu > Gems > Storybook ya Explore Gems, prompt, Submit > Open, Listen, Share > Copy link, usually 10-12 pages, 1-2 min) se bachche ke naam wali 10 page chitron wali kahani kitaab 2 minute mein - sardi ki chhuttiyan/New Year gift; prompt (Aarav 5 saal, Hindi, baadal pe chaand tak, seekh hari sabzi, cartoon); asli trick (re-hook): aadat chhudani ho to wahi seekh (phone chhod ke bahar khelna), bachche ki drawing ki photo se kahani, link Dadi Nani ko WhatsApp; sach: sirf 18+ account (mummy papa ka phone), Hindi awaaz har baar nahi - khud padho, AI galti - pehle padho, bachche ki photo ki jagah drawing. Weekly @jayantkeguides.",
+  "hook": "Bachche ki 10 page kitaab, 2 minute mein",
+  "slot": "weekly",
+  "sources": [
+    "https://blog.google/products/gemini/storybooks/",
+    "https://gemini.google/ca/overview/storybook/",
+    "https://support.google.com/gemini/answer/16434396?hl=en&co=GENIE.Platform%3DAndroid",
+    "https://9to5google.com/2025/08/05/gemini-storybooks/"
+  ],
+  "id": "2026-12-20-weekly",
+  "duration": 89.8,
+  "built_at": "2026-12-20T05:01:47.072927Z",
+  "status": "ready"
+}
