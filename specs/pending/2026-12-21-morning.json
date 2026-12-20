@@ -1,0 +1,443 @@
+{
+  "id": "2026-12-21-morning",
+  "topic": "Series Part 2 (20 Dec morning holiday project reel ka follow-up): poori sardi ki chhutti ke holiday homework ka roz ka time table free Gemini app se 2 minute mein. Steps: copy se har vishay ka kaam likho (example Hindi 10 page, Maths 2 chapter, 1 project); prompt 'Class 5, 12 din ki chhutti. Ye homework roz ke time table mein baanto' + list paste; shartein: roz padhai 1 ghante se zyada nahi, chhote hisse, khel/aaram, table: Din/Vishay/Kaam/Tick; re-hook: project ke din alag + aakhri 2 din khaali (backup), shaadi/trip din batao to table dobara; screenshot/print, computer pe 'Export to Sheets' (Gemini Apps Help 14184041: table response ke neeche Export to Sheets, sign-in zaroori, sirf computer tab verified); deewar pe roz tick. Sach: Gemini galti kar sakta (Google disclaimer), copy se milao; homework bachcha khud kare. Koi state vacation date nahi bola (official order nahi). Series closed.",
+  "title": "Holiday homework time table, free Gemini se",
+  "hook": "Aakhri 2 din ka rona band. Free time table, 2 minute",
+  "benefit": "Viewer (mummy-papa ya bada bhai-behen) free Gemini app se 2 minute mein bachche ki poori chhutti ke holiday homework ka roz ka time table (roz max 1 ghanta, khel ka time, project ke din, 2 backup din) bana ke deewar pe laga payega - aakhri raat ka homework tension aur daant bachegi",
+  "trend": "Seasonal + series due: sardi ki chhuttiyan / holiday homework (Careers360 11 Dec 2026 state-wise winter vacation; official order link nahi, isliye reel mein koi date nahi). Series Part 2 promise 20 Dec morning reel se. Aaj (21 Dec) koi bada naya India AI/tech trend searches mein nahi mila.",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "ai_banao",
+  "cover": "Homework ka [PLAN] free",
+  "cover_badge": "PART 2",
+  "cover_sub": "Roz sirf 1 ghanta",
+  "seo_title": "Holiday Homework Time Table Kaise Banaye - Free Gemini AI Se",
+  "seo_desc": "Sardi ki chhutti ka holiday homework? Free Gemini app se 2 minute mein roz ka time table banao - roz 1 ghanta, khel ka time, backup din. Prompt Hindi mein.",
+  "sources": [
+    "https://support.google.com/gemini/answer/14184041?hl=en",
+    "https://gemini.google.com/",
+    "https://news.careers360.com/school-winter-vacation-2026-27-dates-out-check-state-wise-holidays-delhi-up-15-days-bihar-punjab/amp"
+  ],
+  "lines": [
+    {
+      "hi": "छुट्टी के आख़िरी दो दिन का रोना बंद।",
+      "cap": "Aakhri 2 din ka [Rona] band"
+    },
+    {
+      "hi": "कल प्रोजेक्ट का प्लान बनाया था, आज पूरी छुट्टी का टाइम टेबल।",
+      "cap": "Aaj Part 2: [Time Table]"
+    },
+    {
+      "hi": "वरना होता क्या है? दस दिन मस्ती, फिर आख़िरी रात सारा होमवर्क।",
+      "cap": "Aakhri [Raat] ka homework",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "आज फ़्री जेमिनी से, दो मिनट में ये टेंशन ख़त्म।",
+      "cap": "Free [Gemini] se 2 minute"
+    },
+    {
+      "hi": "स्टेप एक: होमवर्क की कॉपी देखो, हर विषय का काम लिख लो।",
+      "cap": "Step 1: [Homework] likho"
+    },
+    {
+      "hi": "जैसे हिंदी दस पेज, मैथ्स दो चैप्टर, और एक प्रोजेक्ट।",
+      "cap": "Har [Vishay] ka kaam",
+      "v": {
+        "type": "check",
+        "items": [
+          "Hindi 10 page",
+          "Maths 2 chapter",
+          "1 Project"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "स्टेप दो: जेमिनी ऐप खोलो, और ये लिखो।",
+      "cap": "Step 2: [Gemini] kholo"
+    },
+    {
+      "hi": "क्लास पाँच, बारह दिन की छुट्टी। ये होमवर्क रोज़ के टाइम टेबल में बाँटो।",
+      "cap": "Ye [Prompt] likho",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Class 5, 12 din ki chhutti. Ye homework roz ke time table mein baanto"
+      }
+    },
+    {
+      "hi": "फिर होमवर्क की लिस्ट, नीचे पेस्ट कर दो।",
+      "cap": "[List] paste karo"
+    },
+    {
+      "hi": "स्टेप तीन: साथ में ये शर्तें भी लिखो।",
+      "cap": "Step 3: [Sharten] likho"
+    },
+    {
+      "hi": "रोज़ पढ़ाई एक घंटे से ज़्यादा नहीं, छोटे-छोटे हिस्से।",
+      "cap": "Roz [Ek Ghanta] max",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Roz padhai 1 ghante se zyada nahi, chhote hisse"
+      }
+    },
+    {
+      "hi": "हर दिन खेल और आराम का समय भी हो।",
+      "cap": "[Khel] bhi zaroori"
+    },
+    {
+      "hi": "टेबल में चार खाने: दिन, विषय, काम, और टिक।",
+      "cap": "4 khane ki [Table]",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Table mein: Din, Vishay, Kaam, Tick"
+      }
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "लिखो: प्रोजेक्ट के दिन अलग रखो, और आख़िरी दो दिन ख़ाली छोड़ो।",
+      "cap": "Last 2 din [Khaali]",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Project ke din alag rakho, aakhri 2 din khaali chhodo"
+      }
+    },
+    {
+      "hi": "ख़ाली दिन, जो काम छूट गया, उसे पूरा करने के लिए।",
+      "cap": "[Backup] ke din"
+    },
+    {
+      "hi": "शादी या घूमने जाना है? वो दिन बताओ, टेबल फिर से बन जाएगी।",
+      "cap": "Plan [Badlo] aasaan"
+    },
+    {
+      "hi": "स्टेप चार: टेबल का स्क्रीनशॉट लो, या प्रिंट निकालो।",
+      "cap": "Step 4: [Print] lo"
+    },
+    {
+      "hi": "कंप्यूटर पे हो, तो एक्सपोर्ट टू शीट्स दबाकर गूगल शीट में बचा लो।",
+      "cap": "[Sheets] mein save"
+    },
+    {
+      "hi": "दीवार पे चिपकाओ, बच्चा रोज़ ख़ुद टिक लगाए।",
+      "cap": "Roz [Tick] lagao",
+      "v": {
+        "type": "check",
+        "items": [
+          "Din 1",
+          "Din 2",
+          "Din 3"
+        ],
+        "upto": 2
+      }
+    },
+    {
+      "hi": "पहले: आख़िरी रात तक होमवर्क, और डाँट अलग।",
+      "cap": "Pehle: [Aakhri] raat",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "अब: रोज़ एक घंटा, और छुट्टी भी पूरी।",
+      "cap": "Ab: roz [Ek Ghanta]"
+    },
+    {
+      "hi": "सच भी जान लो।",
+      "cap": "Sach bhi [Jaan] lo"
+    },
+    {
+      "hi": "जेमिनी गलती कर सकता है, टेबल को होमवर्क कॉपी से मिला लो।",
+      "cap": "Copy se [Milao]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "होमवर्क बच्चा ख़ुद करे, एआई सिर्फ़ प्लान बनाएगा।",
+      "cap": "Kaam [Khud] kare",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "छुट्टी कितने दिन की है? कमेंट करो, सबको रिप्लाई करूँगा।",
+      "cap": "Kitne din? [Comment] karo"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        3
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Holiday Homework",
+        "title": "Time Table",
+        "subtitle": "Poori chhutti ka",
+        "badge": "PART 2",
+        "stat_label": "Minute",
+        "stat_from": 0,
+        "stat_to": 2,
+        "stat_style": "plain",
+        "stat_at": "l0+1",
+        "stat_chip": "FREE",
+        "checklist_title": "Plan",
+        "items": [
+          "01  Kaam likho",
+          "02  Prompt do",
+          "03  Print lo"
+        ],
+        "check_at": "l3+0.3",
+        "phone": {
+          "title": "GEMINI",
+          "subtitle": "TIME TABLE",
+          "cta": "Prompt likho",
+          "line": "Hindi mein bhi"
+        }
+      }
+    },
+    {
+      "lines": [
+        4,
+        5
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Homework list",
+        "from": 0,
+        "to": 3,
+        "style": "plain",
+        "sub": "Har vishay ka kaam likho",
+        "chips": [
+          "Hindi",
+          "Maths",
+          "Project"
+        ]
+      }
+    },
+    {
+      "lines": [
+        6,
+        8
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt",
+        "contact": "Gemini",
+        "status": "online",
+        "phone": {
+          "title": "GEMINI",
+          "subtitle": "CHAT",
+          "cta": "Bhejo",
+          "line": "Free app"
+        },
+        "messages": [
+          {
+            "text": "Class 5, 12 din ki chhutti. Ye homework roz ke time table mein baanto",
+            "mine": true,
+            "at": "l1+0.3"
+          },
+          {
+            "text": "Hindi 10 page, Maths 2 chapter, 1 project",
+            "mine": true,
+            "at": "l2+0.2"
+          }
+        ],
+        "stamp": "LIST PASTE",
+        "stamp_at": "l2+1.2"
+      }
+    },
+    {
+      "lines": [
+        9,
+        12
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Shartein",
+        "items": [
+          {
+            "title": "Roz 1 ghanta max",
+            "sub": "Chhote hisse",
+            "at": "l1+0.5"
+          },
+          {
+            "title": "Khel + aaram",
+            "sub": "Har din",
+            "at": "l2+0.3"
+          },
+          {
+            "title": "Din, Vishay, Kaam, Tick",
+            "sub": "4 khane",
+            "at": "l3+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        13,
+        16
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Asli trick",
+        "window": "Gemini",
+        "prompts": [
+          {
+            "text": "> Project ke din alag,",
+            "at": "l1+0.3"
+          },
+          {
+            "text": "> aakhri 2 din khaali",
+            "at": "l1+1.4"
+          }
+        ],
+        "results": [
+          {
+            "text": "Backup din ready ✓",
+            "at": "l2+0.3"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Chhoota kaam",
+            "sub": "Backup mein"
+          },
+          {
+            "chip": "✓",
+            "title": "Shaadi/trip",
+            "sub": "Plan badlo",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        17,
+        19
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Time Table",
+        "heading": "Deewar pe",
+        "counter_fmt": "{n}/3 ready",
+        "items": [
+          {
+            "name": "Screenshot",
+            "from": "Lo",
+            "to": "Ho gaya",
+            "flip_at": "l0+1.2"
+          },
+          {
+            "name": "Google Sheets",
+            "from": "Computer",
+            "to": "Saved",
+            "flip_at": "l1+1.0"
+          },
+          {
+            "name": "Roz tick",
+            "from": "Aaj",
+            "to": "✓",
+            "flip_at": "l2+0.8"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        20,
+        21
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Aakhri raat",
+            "Homework + daant"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "Roz 1 ghanta",
+            "Chhutti bhi poori"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Free Gemini se"
+      }
+    },
+    {
+      "lines": [
+        22,
+        24
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Bina milaye",
+            "sub": "AI galti karta"
+          },
+          {
+            "title": "AI se homework",
+            "sub": "Seekhega nahi"
+          },
+          {
+            "title": "Aakhri raat",
+            "sub": "Ab nahi"
+          }
+        ],
+        "cross_at": [
+          "l1+0.4",
+          "l2+0.4",
+          "l2+1.4"
+        ],
+        "final": {
+          "title": "Bachcha khud kare",
+          "sub": "Tum bas plan do",
+          "bar_label": "Taiyaar",
+          "at": "l2+2.0"
+        }
+      }
+    },
+    {
+      "lines": [
+        25,
+        26
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "DIN",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Chhutti kitne din ki?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Holiday homework time table free Gemini AI se, 2 minute mein. Chhutti ke aakhri 2 din ka rona band.\nPart 2: poori sardi ki chhutti ka roz ka plan, roz sirf 1 ghanta.\n\n4 step:\n1. Homework ki copy dekho, har vishay ka kaam likh lo (jaise Hindi 10 page, Maths 2 chapter, 1 project).\n2. Gemini app kholo aur likho: \"Class 5, 12 din ki chhutti. Ye homework roz ke time table mein baanto.\" Neeche list paste karo.\n3. Saath mein likho: \"Roz padhai 1 ghante se zyada nahi, chhote hisse. Har din khel aur aaram ka time. Table mein: Din, Vishay, Kaam, Tick.\"\n4. Screenshot ya print lo, deewar pe chipkao. Computer pe ho to table ke neeche Export to Sheets.\n\nAsli trick: \"Project ke din alag rakho, aakhri 2 din khaali chhodo.\" Jo kaam chhoot gaya, wo backup din mein. Shaadi ya trip hai? Wo din batao, table dobara ban jayegi.\n\nSach: Gemini galti kar sakta hai, table ko homework copy se mila lo. Homework bachcha khud kare, AI sirf plan banata hai.\n\nChhutti kitne din ki hai? Comment karo, sabko reply karunga.\n\n#aitools #geminihindi #aitoolsforfree #holidayhomework #studytimetable",
+  "article": "Sardi ki chhuttiyan shuru hote hi bachche ke bag mein holiday homework ki lambi list aa jaati hai. Pehle das din masti hoti hai, aur phir chhutti ki aakhri raat ko poora ghar homework mein lag jaata hai. Is guide mein hum free Gemini app se 2 minute mein poori chhutti ka roz ka time table banayenge: roz thoda kaam, khel ka time, project ke alag din, aur aakhir mein 2 backup din. Kal ki guide mein humne project ka idea aur plan nikala tha, ye uska Part 2 hai.\n\n## Ye kiske kaam ka hai\n\nYe guide un mummy-papa, bade bhai-behen ya tuition teacher ke liye hai jinke ghar mein school jaane wala bachcha hai aur holiday homework ka bojh hai. Class 1 se class 10 tak, kisi bhi board ke homework ke liye yahi tarika chalega. Bas prompt mein class, chhutti ke din aur homework ki list badal do. Bade bachche (class 8 ke upar) ye khud bhi kar sakte hain, mummy-papa ke saath baith ke.\n\n## Zaroori cheezein\n\n1. Phone ya computer jisme Gemini app ho, ya browser mein gemini.google.com khulta ho.\n2. Google account se login.\n3. Bachche ki homework copy ya school ki di hui list.\n4. Chhutti kitne din ki hai, aur beech mein koi shaadi, trip ya mehmaan wale din - ye pata ho.\n\n## Step by step tarika\n\n**Step 1 - Homework ki list banao.** Copy dekh ke har vishay ka kaam ek jagah likh lo. Jaise: Hindi 10 page sulekh, Maths 2 chapter ke sawaal, EVS 1 project, English 5 page reading. Jitni saaf list, utna achha time table.\n\n**Step 2 - Gemini ko kaam baantne do.** Gemini app kholo aur ye likho (class aur din apne hisaab se badlo):\n\n\"Class 5, 12 din ki chhutti. Ye homework roz ke time table mein baanto.\"\n\nIske neeche apni homework list paste kar do.\n\n**Step 3 - Shartein jodo.** Bina shart ke AI ek din mein bahut kaam bhar sakta hai. Isliye saath mein likho:\n\n\"Roz padhai 1 ghante se zyada nahi, chhote-chhote hisse. Har din khel aur aaram ka time bhi ho. Table mein 4 khane: Din, Vishay, Kaam, Tick.\"\n\nTick wala khana sabse zaroori hai - bachcha roz kaam karke khud tick lagayega.\n\n**Asli trick - backup din.** Ab likho:\n\n\"Project ke din alag rakho, aur aakhri 2 din khaali chhodo.\"\n\nProject mein zyada samay lagta hai, isliye uske din alag hone chahiye. Aakhri 2 khaali din isliye ki beech mein kuch chhoot gaya (bimaari, mehmaan, trip) to wo yahan poora ho jaaye - aakhri raat ki bhaag-daud nahi.\n\nBeech mein shaadi ya ghoomne jaana hai? Likho: \"24 aur 25 ko shaadi hai, us din kuch mat rakho.\" Gemini table dobara bana dega.\n\n**Step 4 - Print ya save karo.** Table ka screenshot lo ya print nikaal ke deewar pe chipka do. Computer pe Gemini use kar rahe ho to table ke neeche \"Export to Sheets\" ka option aata hai - isse table Google Drive mein ek Google Sheet ban ke save ho jaati hai (Google ki Gemini help ke hisaab se, ye option sirf table wale jawab mein aur sign-in ke baad dikhta hai).\n\n## Copy karne layak prompts\n\n- \"Class [__], [__] din ki chhutti. Ye homework roz ke time table mein baanto: [list]\"\n- \"Roz padhai 1 ghante se zyada nahi, chhote-chhote hisse. Har din khel aur aaram ka time bhi ho.\"\n- \"Table mein 4 khane: Din, Vishay, Kaam, Tick.\"\n- \"Project ke din alag rakho, aur aakhri 2 din khaali chhodo.\"\n- \"[Date] ko hum bahar hain, us din kuch mat rakho, table dobara banao.\"\n\n## 3 aam galtiyan\n\n1. **Poori list na dena.** Agar koi vishay chhoot gaya to time table bhi adhoora banega. Copy se mila ke list do.\n2. **Roz zyada kaam bhar dena.** 3-4 ghante ka plan kaagaz pe achha lagta hai, par chhutti mein chalta nahi. Chhote hisse aur roz ek fix time zyada kaam karta hai.\n3. **Backup din na rakhna.** Ek din bhi chhoota to poora plan aage khisak jaata hai. Aakhri 2 khaali din isi ke liye hain.\n\n## FAQ\n\n**Kya Gemini free hai?**\nHaan, Gemini app aur gemini.google.com Google account se free mein chalte hain. Kuch advanced features ke liye paid plan hota hai, par is guide ke saare steps normal chat se ho jaate hain.\n\n**Kya ChatGPT se bhi ye ho sakta hai?**\nHaan, yahi prompt ChatGPT ya kisi bhi AI chat mein chala sakte ho. Export to Sheets wala button Gemini ka hai; baaki tarika same hai.\n\n**Kya AI homework bhi kar dega?**\nKar sakta hai, par karwana nahi chahiye. Homework ka maqsad bachche ka abhyas hai. AI se sirf plan lo, kaam bachcha khud kare.\n\n## Limit aur sach\n\n- Gemini galti kar sakta hai - ye Google khud app mein bataata hai. Bani hui table ko ek baar homework copy se mila lo ki koi kaam chhoota to nahi.\n- Time table sirf plan hai. Roz baith ke kaam karna bachche aur ghar walon ki aadat pe depend karta hai - achhe number ki koi guarantee nahi.\n- Chhutti kab se kab tak hai, ye apne school ki official notice se hi dekho, social media ki list se nahi.\n\nKal ki guide (Part 1) mein project ka idea, saaman list aur chart layout free Gemini se nikalna bataya tha - dono milake poori chhutti ka plan ready."
+}
