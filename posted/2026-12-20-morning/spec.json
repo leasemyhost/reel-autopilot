@@ -1,0 +1,426 @@
+{
+  "id": "2026-12-20-morning",
+  "topic": "Sardi ki chhuttiyon ka school project (holiday homework) free Gemini app se 5 minute mein plan: prompt 'Class 5, Science. Ghar ke saaman se project ke 3 idea do' + har idea ka kharcha/samay/mushkil, phir chuna hua idea - saaman list + step by step tarika, ghar mein na ho to uski jagah kya; re-hook: teacher ke 5 sambhavit sawaal + aasaan jawab; chart paper layout (heading/drawing/points) - bachcha haath se banaye. Facts: Gemini app free (Google), Gemini galti kar sakta hai (Google ka apna disclaimer). Sach: hoobahu copy nahi, AI galti, kainchi/gond/bijli bado ke saath. Open loop: Part 2 kal subah - poori chhutti ke homework ka time table. Koi date/price claim nahi.",
+  "title": "Chhutti ka project, free Gemini se",
+  "hook": "Chhutti ka project? Ghar ke saaman se, 3 idea, free",
+  "benefit": "Viewer (mummy-papa ya bada bhai-behen) free Gemini app se bachche ke holiday homework project ke ghar ke saaman wale 3 idea, saaman list, step by step tarika, chart layout aur teacher ke sambhavit sawaal 5 minute mein nikaal payega - ready-made model khareedne aur 2 din sochne ki zarurat nahi, aur bachcha khud bana ke seekhega",
+  "trend": "Seasonal (evergreen pillar): sardi ki chhuttiyan / holiday homework - Careers360 11 Dec 2026 'School Winter Vacation 2026-27' (Punjab 22 Dec se, Bihar/MP 25 Dec se, Delhi/Haryana 1 Jan se; official order link nahi, isliye reel mein koi date nahi). Aaj ka koi naya bada India AI/tech trend nahi mila (Gemini Agent 14 Dec sirf US/Canada/Australia/Korea).",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "ai_banao",
+  "cover": "Project ka [IDEA] free",
+  "cover_badge": "HOLIDAY HOMEWORK",
+  "cover_sub": "Ghar ke saaman se",
+  "seo_title": "Holiday Homework Project Idea Kaise Nikale - Free Gemini AI Se",
+  "seo_desc": "Sardi ki chhutti ka school project? Free Gemini app se ghar ke saaman wale 3 idea, saaman list, steps aur chart layout 5 minute mein. Prompt Hindi mein.",
+  "sources": [
+    "https://gemini.google.com/",
+    "https://news.careers360.com/school-winter-vacation-2026-27-dates-out-check-state-wise-holidays-delhi-up-15-days-bihar-punjab"
+  ],
+  "lines": [
+    {
+      "hi": "छुट्टी का प्रोजेक्ट? घर के सामान से, तीन आइडिया, फ़्री।",
+      "cap": "Chhutti ka [Project] tension"
+    },
+    {
+      "hi": "सर्दी की छुट्टी आई, और साथ में प्रोजेक्ट का टेंशन भी।",
+      "cap": "Saath mein [Tension] bhi"
+    },
+    {
+      "hi": "रेडीमेड मॉडल मत खरीदो, उसमें बच्चा कुछ नहीं सीखता।",
+      "cap": "Ready-made [Mat] lo",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "आज फ़्री जेमिनी से, पाँच मिनट में पूरा प्लान बनाओ।",
+      "cap": "Free [Gemini] se plan"
+    },
+    {
+      "hi": "स्टेप एक: जेमिनी ऐप खोलो, और ये लिखो।",
+      "cap": "Step 1: [Gemini] kholo"
+    },
+    {
+      "hi": "क्लास पाँच, साइंस। घर के सामान से प्रोजेक्ट के तीन आइडिया दो।",
+      "cap": "Step 2: [Prompt] likho",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Class 5, Science. Ghar ke saaman se project ke 3 idea do"
+      }
+    },
+    {
+      "hi": "साथ में लिखो: हर आइडिया का खर्च, समय, और कितना मुश्किल।",
+      "cap": "[Kharcha] bhi poochho",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Har idea ka kharcha, samay aur kitna mushkil"
+      }
+    },
+    {
+      "hi": "जवाब में तीन आइडिया आएँगे, जैसे बोतल का पानी फ़िल्टर।",
+      "cap": "3 [Idea] ready",
+      "v": {
+        "type": "check",
+        "items": [
+          "Paani filter",
+          "Solar system",
+          "Barish ka model"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "स्टेप तीन: जो पसंद आए, वो चुनो और लिखो।",
+      "cap": "Step 3: [Ek] chuno"
+    },
+    {
+      "hi": "दूसरे आइडिया के लिए सामान की लिस्ट और स्टेप बाय स्टेप तरीका दो।",
+      "cap": "[Saaman] ki list",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Doosre idea ke liye saaman ki list aur step by step tarika do"
+      }
+    },
+    {
+      "hi": "घर में कोई चीज़ नहीं है? पूछो, उसकी जगह क्या लगाऊँ।",
+      "cap": "Uski jagah [Kya] lagayein"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "प्रोजेक्ट जमा करते वक़्त, टीचर अक्सर सवाल भी पूछते हैं।",
+      "cap": "Teacher ke [Sawaal]"
+    },
+    {
+      "hi": "लिखो: इस प्रोजेक्ट पे पाँच सवाल, आसान जवाब के साथ दो।",
+      "cap": "5 [Sawaal] + jawab",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Is project pe 5 sawaal, aasaan jawab ke saath do"
+      }
+    },
+    {
+      "hi": "बच्चा बनाते-बनाते, ये जवाब भी समझ लेगा।",
+      "cap": "Banao aur [Samjho]"
+    },
+    {
+      "hi": "स्टेप चार: चार्ट पेपर का लेआउट माँगो, हेडिंग कहाँ, ड्रॉइंग कहाँ।",
+      "cap": "Step 4: [Chart] layout",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Chart paper ka layout batao: heading kahan, drawing kahan"
+      }
+    },
+    {
+      "hi": "फिर बच्चा उसे देखकर, अपने हाथ से बनाए।",
+      "cap": "Apne [Haath] se"
+    },
+    {
+      "hi": "पहले: दो दिन सोचने में, फिर बाज़ार के चक्कर।",
+      "cap": "Pehle: [Bazaar] ke chakkar",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "अब: पाँच मिनट में प्लान, घर के सामान से।",
+      "cap": "Ab: [Turant] plan"
+    },
+    {
+      "hi": "सच भी जान लो।",
+      "cap": "Sach bhi [Jaan] lo"
+    },
+    {
+      "hi": "एआई का जवाब हूबहू मत उतारो, बच्चा खुद बनाए तभी सीखेगा।",
+      "cap": "Bachcha [Khud] banaye",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "जेमिनी गलती कर सकता है, सामान और तरीका एक बार खुद जाँचो।",
+      "cap": "Ek baar [Jaancho]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "कैंची, गोंद या बिजली वाला काम, बड़ों के साथ ही।",
+      "cap": "[Bade] saath rahein"
+    },
+    {
+      "hi": "कल सुबह पार्ट दो: पूरी छुट्टी के होमवर्क का टाइम टेबल।",
+      "cap": "Kal Part 2: [Timetable]"
+    },
+    {
+      "hi": "बच्चा किस क्लास में है? कमेंट करो, सबको रिप्लाई करूँगा।",
+      "cap": "Class [Comment] karo"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        3
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Holiday Project",
+        "title": "3 Idea, Free",
+        "subtitle": "Ghar ke saaman se",
+        "badge": "CHHUTTI",
+        "stat_label": "Minute",
+        "stat_from": 0,
+        "stat_to": 5,
+        "stat_style": "plain",
+        "stat_at": "l0+1",
+        "stat_chip": "FREE",
+        "checklist_title": "Plan",
+        "items": [
+          "01  Idea lo",
+          "02  Saaman list",
+          "03  Chart layout"
+        ],
+        "check_at": "l3+0.3",
+        "phone": {
+          "title": "GEMINI",
+          "subtitle": "PROJECT",
+          "cta": "Prompt likho",
+          "line": "Hindi mein bhi"
+        }
+      }
+    },
+    {
+      "lines": [
+        4,
+        7
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt",
+        "contact": "Gemini",
+        "status": "online",
+        "phone": {
+          "title": "GEMINI",
+          "subtitle": "CHAT",
+          "cta": "Bhejo",
+          "line": "Free app"
+        },
+        "messages": [
+          {
+            "text": "Class 5, Science. Ghar ke saaman se project ke 3 idea do",
+            "mine": true,
+            "at": "l1+0.3"
+          },
+          {
+            "text": "Har idea ka kharcha, samay, kitna mushkil",
+            "mine": true,
+            "at": "l2+0.2"
+          },
+          {
+            "text": "1. Paani filter  2. Solar system  3. Barish ka model",
+            "mine": false,
+            "at": "l3+0.3"
+          }
+        ],
+        "stamp": "3 IDEA",
+        "stamp_at": "l3+1.4"
+      }
+    },
+    {
+      "lines": [
+        8,
+        10
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Saaman",
+        "heading": "Paani filter",
+        "counter_fmt": "{n}/4 ghar mein",
+        "items": [
+          {
+            "name": "Plastic bottle",
+            "from": "Dhundo",
+            "to": "Hai",
+            "flip_at": "l1+0.6"
+          },
+          {
+            "name": "Ret",
+            "from": "Dhundo",
+            "to": "Hai",
+            "flip_at": "l1+1.4"
+          },
+          {
+            "name": "Kankad",
+            "from": "Dhundo",
+            "to": "Hai",
+            "flip_at": "l1+2.2"
+          },
+          {
+            "name": "Rui",
+            "from": "Nahi",
+            "to": "Kapda",
+            "flip_at": "l2+1.0"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        11,
+        14
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Asli trick",
+        "window": "Gemini",
+        "prompts": [
+          {
+            "text": "> Is project pe 5 sawaal,",
+            "at": "l2+0.3"
+          },
+          {
+            "text": "> aasaan jawab ke saath do",
+            "at": "l2+1.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "5 sawaal + jawab ready ✓",
+            "at": "l3+0.3"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Teacher poochhe",
+            "sub": "Bachcha taiyaar"
+          },
+          {
+            "chip": "✓",
+            "title": "Samajh",
+            "sub": "Ratta nahi",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        15,
+        16
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Chart layout",
+        "items": [
+          {
+            "title": "Heading upar",
+            "sub": "Bade akshar",
+            "at": "l0+1.0"
+          },
+          {
+            "title": "Drawing beech mein",
+            "sub": "Rang se",
+            "at": "l0+2.0"
+          },
+          {
+            "title": "3 point neeche",
+            "sub": "Haath se likho",
+            "at": "l1+0.5"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        17,
+        18
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Do din sochna",
+            "Bazaar ke chakkar"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "Paanch minute plan",
+            "Ghar ka saaman"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Free Gemini se"
+      }
+    },
+    {
+      "lines": [
+        19,
+        22
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Hoobahu copy",
+            "sub": "Seekhega nahi"
+          },
+          {
+            "title": "Bina jaanche",
+            "sub": "AI galti karta"
+          },
+          {
+            "title": "Akele kainchi",
+            "sub": "Bade saath rahein"
+          }
+        ],
+        "cross_at": [
+          "l1+0.4",
+          "l2+0.4",
+          "l3+0.4"
+        ],
+        "final": {
+          "title": "Bachcha khud banaye",
+          "sub": "Tum bas plan do",
+          "bar_label": "Taiyaar",
+          "at": "l3+1.6"
+        }
+      }
+    },
+    {
+      "lines": [
+        23,
+        25
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "CLASS",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Bachcha kis class mein?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Chhutti ka school project? Free Gemini AI se ghar ke saaman wale 3 project idea, saaman list aur chart layout 5 minute mein.\nHoliday homework ka tension kam, aur bachcha khud banayega.\n\n4 step:\n1. Gemini app kholo\n2. Likho: \"Class 5, Science. Ghar ke saaman se project ke 3 idea do. Har idea ka kharcha, samay aur kitna mushkil, ye bhi batao.\"\n3. Jo idea pasand aaye: \"Doosre idea ke liye saaman ki list aur step by step tarika do.\" Ghar mein koi cheez nahi? Poochho uski jagah kya lagayein.\n4. \"Chart paper ka layout batao: heading kahan, drawing kahan.\"\n\nAsli trick: \"Is project pe 5 sawaal, aasaan jawab ke saath do.\" Teacher poochhe to bachcha taiyaar.\n\nSach: AI ka jawab hoobahu mat utaro, bachcha khud banaye tabhi seekhega. Gemini galti kar sakta hai, saaman aur tarika ek baar khud jaancho. Kainchi, gond ya bijli wala kaam bade logon ke saath hi.\n\nKal subah Part 2: poori chhutti ke homework ka time table.\n\nBachcha kis class mein hai? Comment karo, sabko reply karunga.\n\n#aitools #geminihindi #aitoolsforfree #schoolproject #holidayhomework",
+  "article": "Sardi ki chhuttiyan aate hi school se holiday homework aata hai, aur usme sabse bada kaam hota hai project. Bachcha poochhta hai \"kya banaun?\", mummy-papa sochte rehte hain, aur aakhir mein bazaar se ready-made model aa jaata hai. Is guide mein hum free Gemini app se 5 minute mein poora plan banayenge: ghar ke saaman wale 3 idea, saaman ki list, step by step tarika, chart paper ka layout, aur teacher ke sambhavit sawaal. Banana bachche ko khud hai - AI sirf plan dega.\n\n## Ye kiske kaam ka hai\n\nYe guide un mummy-papa, bade bhai-behen ya tuition teacher ke liye hai jinke ghar mein school jaane wala bachcha hai aur project ka idea nahi mil raha. Class 3 se class 10 tak, kisi bhi vishay (Science, EVS, Social Science, Maths, Hindi) ke project ke liye yahi tarika chalega. Bas prompt mein class aur vishay badal do.\n\n## Zaroori cheezein\n\n1. Phone ya computer jisme Gemini app ho, ya browser mein gemini.google.com khulta ho.\n2. Google account se login.\n3. Teacher ne project ke baare mein jo likh ke diya hai (topic, size, chart ya model), wo saamne rakho.\n4. Ghar mein kya-kya saaman hai, uska andaaza (khaali bottle, gatta, rang, purane akhbaar).\n\n## Step by step tarika\n\n**Step 1 - Gemini kholo.** Gemini app kholo ya gemini.google.com pe jao. Neeche likhne ka box hota hai, wahin prompt likhna hai.\n\n**Step 2 - 3 idea maango.** Ye prompt likho aur bhejo (class aur vishay apne hisaab se badlo):\n\n\"Class 5, Science. Ghar ke saaman se project ke 3 idea do. Har idea ka kharcha, samay aur kitna mushkil hai, ye bhi batao.\"\n\nKharcha, samay aur mushkil poochhne se tumhe teeno idea ki tulna ek saath mil jaati hai. Agar teacher ne topic pehle se diya hai (jaise \"paani ka sanrakshan\"), to wo bhi prompt mein likh do.\n\n**Step 3 - Ek idea chuno, saaman list lo.** Jo idea pasand aaye, uske liye likho:\n\n\"Doosre idea ke liye saaman ki list aur step by step tarika do.\"\n\nAgar list mein koi cheez ghar mein nahi hai, to poochho: \"Rui nahi hai, uski jagah kya laga sakte hain?\" Isse bazaar ka chakkar bachta hai.\n\n**Step 4 - Chart paper ka layout.** Bahut se project ke saath chart bhi banana hota hai. Likho:\n\n\"Is project ke liye chart paper ka layout batao: heading kahan, drawing kahan, points kahan.\"\n\nGemini batayega ki upar heading, beech mein drawing aur neeche 3-4 point kaise rakhein. Bachcha usi ko dekh ke apne haath se chart banaye.\n\n**Asli trick - teacher ke sawaal.** Project jama karte waqt teacher aksar poochhte hain \"ye kaise kaam karta hai?\" Iske liye likho:\n\n\"Is project pe 5 sawaal, aasaan jawab ke saath do. Jawab class 5 ke bachche ki bhasha mein ho.\"\n\nBachcha model banate-banate ye jawab samajh le, to sawaal pe atakta nahi.\n\n## Copy karne layak prompts\n\n- \"Class [__], [vishay]. Ghar ke saaman se project ke 3 idea do. Har idea ka kharcha, samay aur kitna mushkil, ye bhi batao.\"\n- \"[Idea ka naam] ke liye saaman ki list aur step by step tarika do. Har step chhota aur aasaan ho.\"\n- \"[Cheez] ghar mein nahi hai, uski jagah kya laga sakte hain?\"\n- \"Is project ke liye chart paper ka layout batao: heading kahan, drawing kahan, points kahan.\"\n- \"Is project pe 5 sawaal, aasaan jawab ke saath do, bachche ki bhasha mein.\"\n\n## 3 aam galtiyan\n\n1. **AI ka jawab hoobahu utaar dena.** Project ka maqsad bachche ka seekhna hai. Gemini se plan lo, par likhna, kaatna, chipkana aur samjhana bachcha khud kare.\n2. **Bina jaanche saaman ya tarika maan lena.** Gemini galti kar sakta hai - ye Google khud app mein bataata hai. Har step ek baar padh ke dekho ki ghar pe safe aur sahi hai ya nahi.\n3. **Class bataye bina prompt likhna.** Class aur vishay nahi likhoge to idea bahut mushkil ya bahut aasaan aa sakte hain.\n\n## FAQ\n\n**Kya Gemini free hai?**\nHaan, Gemini app aur gemini.google.com Google account se free mein chalta hai. Kuch advanced features ke liye paid plan hota hai, par is guide ke saare steps normal chat se ho jaate hain.\n\n**Kya bachcha khud Gemini chala sakta hai?**\nGoogle ke apne umar ke niyam hain jo desh aur account ke hisaab se alag ho sakte hain. Behtar hai ki mummy-papa apne phone se prompt likhein aur bachche ke saath baith ke idea chunein.\n\n**Kya teacher ko pata chalega ki AI use hua?**\nAgar bachcha khud model aur chart banata hai aur samajh ke jawab deta hai, to project uska apna hai. AI ne sirf idea aur plan diya. Hoobahu copy kiya hua likha kaam hi problem banta hai.\n\n## Limit aur sach\n\n- Gemini ke idea kabhi-kabhi galat ya adhoore ho sakte hain - har step khud padh ke check karo.\n- Kainchi, gond, garam cheez ya bijli (battery, bulb) wala koi bhi kaam bade logon ke saath hi karo.\n- Achhe number ki koi guarantee nahi - number bachche ki mehnat aur teacher ke niyam pe depend karte hain.\n\nKal subah Part 2 aayega: poori chhutti ke holiday homework ka ek simple time table, free AI se, taaki aakhri 2 din ka tension na ho."
+}

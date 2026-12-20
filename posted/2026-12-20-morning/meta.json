@@ -1,0 +1,14 @@
+{
+  "title": "Chhutti ka project, free Gemini se",
+  "topic": "Sardi ki chhuttiyon ka school project (holiday homework) free Gemini app se 5 minute mein plan: prompt 'Class 5, Science. Ghar ke saaman se project ke 3 idea do' + har idea ka kharcha/samay/mushkil, phir chuna hua idea - saaman list + step by step tarika, ghar mein na ho to uski jagah kya; re-hook: teacher ke 5 sambhavit sawaal + aasaan jawab; chart paper layout (heading/drawing/points) - bachcha haath se banaye. Facts: Gemini app free (Google), Gemini galti kar sakta hai (Google ka apna disclaimer). Sach: hoobahu copy nahi, AI galti, kainchi/gond/bijli bado ke saath. Open loop: Part 2 kal subah - poori chhutti ke homework ka time table. Koi date/price claim nahi.",
+  "hook": "Chhutti ka project? Ghar ke saaman se, 3 idea, free",
+  "slot": "morning",
+  "sources": [
+    "https://gemini.google.com/",
+    "https://news.careers360.com/school-winter-vacation-2026-27-dates-out-check-state-wise-holidays-delhi-up-15-days-bihar-punjab"
+  ],
+  "id": "2026-12-20-morning",
+  "duration": 111.2,
+  "built_at": "2026-12-20T00:13:23.149496Z",
+  "status": "ready"
+}
