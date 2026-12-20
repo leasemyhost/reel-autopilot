@@ -479,5 +479,12 @@
     "topic": "RBI digital fraud muaavza (Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Third Amendment Directions, 2026 - RBI/2026-27/167, DOR.MCS.REC.No.130/01-01-032/2026-27, 24 June 2026; 7 directions sab bank categories; lagu 1 Jan 2027 ke baad ke electronic banking transactions pe): customer negligence (OTP/PIN share bhi) wali fraud mein gross loss ₹50,000 tak = net loss ka 85% ya ₹25,000 jo kam, zindagi mein ek baar, 1 Jan 2027 se 1 saal ki transactions; shart: 5 calendar din mein bank + NCRP/1930 dono ko report; bank form (Annex II) milne ke 5 din mein pay; bank negligence = zero liability (kabhi bhi report), third-party breach = zero liability agar 5 din mein report; burden of proof bank pe; complaint 45 din (cross-border 60). Steps: bank fraud line call + card/UPI block + complaint no., 1930/cybercrime.gov.in, bank se form. Sach: ₹50k+ loss pe ye scheme nahi, 5 din baad nahi, purani thagi nahi, OTP mat do; bank check karega - guarantee nahi. Part 2 kal shaam: 1930/cybercrime.gov.in shikayat step by step. Pillar c (sabke paise wali news + deadline).",
     "hook": "Scam mein paise gaye? ₹25,000 tak wapas",
     "pillar": "tech_news"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "morning",
+    "topic": "Sardi ki chhuttiyon ka school project (holiday homework) free Gemini app se 5 minute mein plan: prompt 'Class 5, Science. Ghar ke saaman se project ke 3 idea do' + har idea ka kharcha/samay/mushkil, phir chuna hua idea - saaman list + step by step tarika, ghar mein na ho to uski jagah kya; re-hook: teacher ke 5 sambhavit sawaal + aasaan jawab; chart paper layout (heading/drawing/points) - bachcha haath se banaye. Facts: Gemini app free (Google), Gemini galti kar sakta hai (Google ka apna disclaimer). Sach: hoobahu copy nahi, AI galti, kainchi/gond/bijli bado ke saath. Open loop: Part 2 kal subah - poori chhutti ke homework ka time table. Koi date/price claim nahi.",
+    "hook": "Chhutti ka project? Ghar ke saaman se, 3 idea, free",
+    "pillar": "ai_banao"
   }
 ]
