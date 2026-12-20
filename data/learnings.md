@@ -226,3 +226,70 @@ Autopilot total (main): ~3,650 views / 10 reels (22-mor, 22-noon purane page pe,
 3. ai_kamai: **Website client part 2** - demo ke baad rate kaise bolo + client ko live link kaise do (6 Dec se pending; realistic math, guarantee nahi).
 4. ai_banao: **Bachchon ka school project chart/model idea + printable PDF, free Gemini se** - parents + students dono broad audience (project report ka school version).
 5. tricks: **Naye saal ka 30 din ka plan (naukri prep / padhai / fitness nahi) ek prompt se, Gemini/ChatGPT free** - resolution trend, deliverable = printable plan.
+
+## Weekly review - 20 Dec 2026 (week 5: 14 - 20 Dec)
+
+**Data status: lagaatar doosra hafta bina views ke.**
+- Graph API per-reel insights abhi bhi blocked (`(#10) Application does not have permission`, 72/72 reels) - 5 hafte se.
+- vidIQ fallback: balance **0 credits** (plan 150/mahina, reset 24 Dec). Isliye views/reach/watch time/shares/saves kuch nahi mila, top 3 / bottom 3 by performance possible nahi. Koi pillar flop declare nahi kiya - **PLAYBOOK pillars unchanged**.
+
+**Followers:** 41 (13 Dec) -> **45** (20 Dec, Graph API account field) = **+4** (pichhle hafte +2, usse pehle +8, +13). Media count 82.
+**Posts:** **21/21 slot + 1 extra weekly = 22 reels**, koi miss nahi, errors.log khaali. 11-12 Dec wala gap is hafte repeat nahi hua.
+
+| Reel | Pillar | Hook | Len | Inline `v` |
+|---|---|---|---|---|
+| 14 mor WhatsApp 6 ank taala | tricks | "Stop! WhatsApp pe 6 ank ka taala abhi lagao" | 89s | 7 |
+| 14 noon Viva 10 sawaal (Part 2) | ai_banao | "Tumhara viva: 10 sawaal pehle hi, free AI se" | 70s | 0 |
+| 14 eve Aadhaar angootha clone | tech_news | "Stop! Tumhara Aadhaar angootha clone ho sakta hai" | 88s | 0 |
+| 15 mor Video se notes | tricks | "1 ghante ka video, 2 minute mein notes" | 71s | 8 |
+| 15 noon 2026 Recap share se pehle | ai_banao | "Stop! 2026 Recap share karne se pehle ye dekho" | 76s | 6 |
+| 15 eve UPI fail ₹100 roz | tech_news | "UPI fail, paise kate? Late hua to ₹100 roz" | 81s | 3 |
+| 16 mor Notes se test | tricks | "Stop! Notes dobara mat padho, 10 sawaal ka test lo" | 81s | 10 |
+| 16 noon New Year wish card | ai_banao | "Tumhara New Year wish card, 2 minute mein, free" | 90s | 11 |
+| 16 eve Galat UPI ₹5000 | tech_news | "Galat UPI pe ₹5000 gaye? Aise wapas maango" | 85s | 4 |
+| 17 mor Flashcards | tricks | "Padha hua bhool jaate ho? No ratta, 2 minute flashcards" | 93s | 11 |
+| 17 noon 2027 tracker | ai_banao | "2027 tracker mat khareedo, free mein banao" | 84s | 13 |
+| 17 eve WhatsApp AI Muse mistakes | tech_news | "WhatsApp ka naya AI Muse: 3 mistakes mat karo" | 93s | 4 |
+| 18 mor PPT 8 slide | ai_banao | "PPT pe 3 ghante mat do. 8 slide, 2 minute, free" | 97s | 11 |
+| 18 noon Poster Claude se | tricks | "Poster ke paise mat do. Claude free mein bana dega" | 88s | 12 |
+| 18 eve WhatsApp Muse 3 kaam | tech_news | "Stop! WhatsApp Muse se ye 3 kaam karwao" | 87s | 5 |
+| 19 mor Presentation coach | tricks | "Presentation mein atakte ho? Tumhara free coach phone mein" | 98s | 8 |
+| 19 noon Network gaya, free validity | news | "Network 24 ghante gaya to tumhe free validity, 1 January se" | 101s | 6 |
+| 19 eve Scam ₹25,000 wapas | news | "Scam mein paise gaye? ₹25,000 tak wapas" | 110s | 9 |
+| 20 mor Chhutti ka project | ai_banao | "Chhutti ka project? Ghar ke saaman se, 3 idea, free" | 111s | 10 |
+| 20 weekly Bachche ki kitaab | ai_banao | "Bachche ki 10 page kitaab, 2 minute mein" | 90s | 2 |
+| 20 noon 30 din plan | tricks | "Stop: 2027 resolution nahi, 30 din plan banao" | 98s | 11 |
+| 20 eve 1930 pe 5 cheez (Part 2) | tech_news | "Scam hua? 1930 pe pehle ye 5 cheez bolo" | 90s | 8 |
+
+### Jo bina views ke dikh raha hai (structure check)
+- **Inline visuals fix hua:** pichhle hafte sirf 2/17 reels mein `v` tha, is hafte 20/22 mein (avg ~8 line/reel). Sirf viva (0) aur Aadhaar (0) mein nahi. Achha - jaari rakho.
+- **News abhi bhi zyada:** tech_news/news **8/22 (36%)**, target 20% aur 13 Dec ka niyam "max 3-4/hafta" - follow nahi hua. Har shaam = news ho gaya, plus 19 noon bhi news. ai_banao 7 (32%, target 40%), tricks 7 (32%, target 25%).
+- **ai_kamai 0, free_tools 0** is hafte. Website-se-kamai part 2 (6 Dec se pending) teesre hafte bhi nahi bana.
+- **Paisa/scam cluster phir 4:** UPI fail (15), galat UPI (16), scam ₹25K (19), 1930 (20). Niyam max 2 tha. Sab official RBI/NPCI/I4C based the, lekin ek hi mood (paise gaye) baar-baar.
+- **Hook repetition:** "Stop!" opening **6 baar** (14 mor, 14 eve, 15 noon, 16 mor, 18 eve, 20 noon) - "Warning:" hata to "Stop!" ne jagah le li. "___ mat do/mat khareedo" 3 baar. Ek opening max 2/hafta.
+- **Same topic lagaatar:** WhatsApp Muse 17 eve + 18 eve (2 din back-to-back shaam). Ek trend pe ek reel, follow-up 3+ din baad.
+- **Padhai cluster strong mila:** viva, video notes, notes test, flashcards, PPT, presentation coach, project - broad (har student/parent) + final cheez. 6 Dec ke hit pattern (PPT 1.1K) se match. Data aate hi isko verify karna.
+- **Length creep:** 70-111s, avg ~89s; 3 reels 100s+ (19 noon, 19 eve, 20 mor). 60-120s rule mein hai, lekin 90s ke aaspaas rakho jab tak watch time na mile.
+- Dukaandaar-only: 0. "Feature X free" announcement: 0 (Muse reels mein "kya kaam karwao" angle tha). Ye niyam follow ho rahe hain.
+
+### Double down
+1. **AI se banao - padhai/naukri/ghar** ki final cheez (PPT, notes, test, project, card). Hafte mein 8-9 (ai_banao + tricks mila ke), 40/25 split pe wapas.
+2. Inline `v` har reel mein 6-12 line pe - is hafte ka standard.
+3. Series (viva Part 2, 1930 Part 2) - continue, har part apne aap mein poora.
+4. Naye saal window (25 Dec - 1 Jan): broad ghar/greeting + "1 January se kya badla" ek consolidated reel.
+
+### Band / kam karo
+- **News max 4/hafta** - shaam wali trending reel tabhi news jab sach mein sabke phone/paise ki deadline ho; warna trending AI/photo trend ka "free mein banao" angle lo (PLAYBOOK yahi kehta hai).
+- **Paisa/scam/UPI max 2/hafta.** **"Stop!" opening max 2/hafta** (aur koi bhi ek opening max 2).
+- Ek trend pe back-to-back do din reel nahi.
+- Hafte mein kam se kam 1 ai_kamai (website client part 2 pehle) aur 1-2 free_tools (concrete output ke saath).
+
+### Fix (Jayant ke liye) - IMPORTANT (5 hafte se pending)
+- **Review abhi bhi andha hai.** (a) Meta token mein `instagram_manage_insights` + Page `read_insights` add karke regenerate karo (best), ya (b) vidIQ 24 Dec reset ke baad credits bache rahenge - lekin public views ke liye ~10-15 credit/hafta chahiye; review ke liye bachaa ke rakho.
+
+### Agle hafte ke 5 topic ideas (post se pehle facts official source se verify)
+1. ai_kamai: **Website client part 2** - demo ke baad rate kaise bolo + client ko live link kaise do (realistic math, guarantee nahi). 3 hafte se pending - is hafte pakka.
+2. tech_news: **1 January 2027 se kya-kya badla - ek checklist** (SIM binding, network validity, ₹500 SMS etc. - sirf official notification wale, 29-31 Dec ko). Hafte ki main news reel.
+3. ai_banao: **Interview ka "apne baare mein batao" jawab, free AI se, 60 second** - naukri broad audience, resume (1.1K) family; prompt + bolne ki practice. Sach: ratta nahi, apni baat.
+4. ai_banao: **Shaadi/function ka WhatsApp video invite, free** - shaadi card (807) ka follow-up, sardi shaadi season; tool + free limit verify.
+5. free_tools: **Google Lens se English form/notice ka Hindi matlab, bina typing** - har phone user; bank/sarkari form example (medical parcha nahi), concrete output = samjha hua form.
