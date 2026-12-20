@@ -493,5 +493,12 @@
     "pillar": "tricks",
     "topic": "Naye saal 2027 ka resolution ek line ka vaada nahi - free ChatGPT se 30 din ka roz ka chhota plan (example: phone screen time roz 2 ghante kam). Steps: Android Settings > Digital Wellbeing chart se screen time + sabse zyada wala app dekho (support.google.com/android/answer/9346420; iPhone: Settings > Screen Time); ChatGPT free (help.openai.com 9275245: free users unlimited everyday text messages, abuse safeguards ke saath) mein prompt 'Mera screen time roz 5 ghante hai, 30 din mein 2 ghante kam karna hai. Roz ka ek chhota kaam do, 10 minute se kam, table mein: Din, Kaam, Kiya ya nahi. Pehla hafta aasaan'; re-hook: trigger (bore/bistar) ke badle kaam - Google Keyword blog 19 Dec 2025 'habit replacement' idea; Digital Wellbeing > App timers > Set timer, time khatam = app band + icon dim, midnight reset (Google Help); table screenshot + roz raat tick. Sach: karna khud hai, ChatGPT galti kar sakta, settings naam phone ke hisaab se alag. Koi stat/guarantee claim nahi.",
     "hook": "Stop: 2027 resolution nahi, 30 din plan banao"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "weekly",
+    "topic": "Free Gemini app ka Storybook Gem (Google blog 5 Aug 2025 'Storybook': globally desktop + mobile, 45+ languages, 10 page book custom art + audio read-aloud, apni photo/files ya bachche ki drawing se; gemini.google/overview/storybook: 'available to all Gemini users over the age of 18', 'narration is currently limited to certain languages'; Gemini Apps Help answer/16434396 Android steps: Menu > Gems > Storybook ya Explore Gems, prompt, Submit > Open, Listen, Share > Copy link, usually 10-12 pages, 1-2 min) se bachche ke naam wali 10 page chitron wali kahani kitaab 2 minute mein - sardi ki chhuttiyan/New Year gift; prompt (Aarav 5 saal, Hindi, baadal pe chaand tak, seekh hari sabzi, cartoon); asli trick (re-hook): aadat chhudani ho to wahi seekh (phone chhod ke bahar khelna), bachche ki drawing ki photo se kahani, link Dadi Nani ko WhatsApp; sach: sirf 18+ account (mummy papa ka phone), Hindi awaaz har baar nahi - khud padho, AI galti - pehle padho, bachche ki photo ki jagah drawing. Weekly @jayantkeguides.",
+    "hook": "Bachche ki 10 page kitaab, 2 minute mein",
+    "pillar": "ai_banao"
   }
 ]

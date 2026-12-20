@@ -1,0 +1,352 @@
+{
+  "id": "2026-12-20-weekly",
+  "topic": "Free Gemini app ka Storybook Gem (Google blog 5 Aug 2025 'Storybook': globally desktop + mobile, 45+ languages, 10 page book custom art + audio read-aloud, apni photo/files ya bachche ki drawing se; gemini.google/overview/storybook: 'available to all Gemini users over the age of 18', 'narration is currently limited to certain languages'; Gemini Apps Help answer/16434396 Android steps: Menu > Gems > Storybook ya Explore Gems, prompt, Submit > Open, Listen, Share > Copy link, usually 10-12 pages, 1-2 min) se bachche ke naam wali 10 page chitron wali kahani kitaab 2 minute mein - sardi ki chhuttiyan/New Year gift; prompt (Aarav 5 saal, Hindi, baadal pe chaand tak, seekh hari sabzi, cartoon); asli trick (re-hook): aadat chhudani ho to wahi seekh (phone chhod ke bahar khelna), bachche ki drawing ki photo se kahani, link Dadi Nani ko WhatsApp; sach: sirf 18+ account (mummy papa ka phone), Hindi awaaz har baar nahi - khud padho, AI galti - pehle padho, bachche ki photo ki jagah drawing. Weekly @jayantkeguides.",
+  "title": "Bachche ki kahani kitaab free Gemini se",
+  "hook": "Bachche ki 10 page kitaab, 2 minute mein",
+  "benefit": "Viewer free Gemini app ke Storybook se apne bachche (ya bhatije/bhanji) ke naam wali 10 page ki rangeen chitron wali kahani kitaab 2 minute mein bana payega, jo padh ke bhi sunati hai - kitaab khareedne ka paisa bachega aur kahani ki seekh se bachche ki koi aadat (sabzi na khana, phone) pyaar se badalne mein madad milegi",
+  "trend": "Sardi ki chhuttiyan + New Year 2027 gift season (bachche ghar pe); Gemini Storybook - Google blog 5 Aug 2025, gemini.google overview (18+, sabhi Gemini users)",
+  "handle": "Jayant Ke Guides",
+  "ig": "@jayantkeguides",
+  "slot": "weekly",
+  "pillar": "ai_banao",
+  "cover": "Bachche ki [KITAAB]",
+  "cover_badge": "GEMINI FREE TRICK",
+  "cover_sub": "Uske naam ki kahani",
+  "seo_title": "Bachche Ke Naam Ki Kahani Kitaab Kaise Banaye - Free Gemini Se",
+  "seo_desc": "Free Gemini Storybook se bachche ke naam wali 10 page ki rangeen kahani kitaab 2 minute mein banao. Ready prompt, steps aur zaroori sach Hindi mein.",
+  "sources": [
+    "https://blog.google/products/gemini/storybooks/",
+    "https://gemini.google/ca/overview/storybook/",
+    "https://support.google.com/gemini/answer/16434396?hl=en&co=GENIE.Platform%3DAndroid",
+    "https://9to5google.com/2025/08/05/gemini-storybooks/"
+  ],
+  "lines": [
+    {
+      "hi": "बच्चे की दस पेज की किताब, दो मिनट में।",
+      "cap": "Bachche ki 10 page [Kitaab]"
+    },
+    {
+      "hi": "उसका नाम, उसकी कहानी, हर पन्ने पर रंगीन चित्र।",
+      "cap": "Uska naam, uski [Kahani]"
+    },
+    {
+      "hi": "और ये कहानी पढ़कर सुनाती भी है, फ़्री जेमिनी ऐप में।",
+      "cap": "Padh ke [Sunati] bhi hai"
+    },
+    {
+      "hi": "दुकान वाली किताब में तुम्हारे बच्चे का नाम नहीं होता।",
+      "cap": "Dukaan wali kitaab [Generic]"
+    },
+    {
+      "hi": "अपनी किताब में वो ख़ुद हीरो होता है, इसलिए मज़े से सुनता है।",
+      "cap": "Khud [Hero] hai, mazze se sunega"
+    },
+    {
+      "hi": "ये गूगल जेमिनी का स्टोरीबुक फ़ीचर है।",
+      "cap": "Gemini ka [Storybook]"
+    },
+    {
+      "hi": "स्टेप एक: जेमिनी ऐप खोलो, ऊपर मेन्यू दबाओ।",
+      "cap": "Step 1: Gemini [Menu] kholo"
+    },
+    {
+      "hi": "स्टेप दो: जेम्स में स्टोरीबुक चुनो, न दिखे तो एक्सप्लोर जेम्स।",
+      "cap": "Step 2: Gems mein [Storybook]"
+    },
+    {
+      "hi": "स्टेप तीन: ये प्रॉम्प्ट लिखो।",
+      "cap": "Step 3: Ye [Prompt] likho"
+    },
+    {
+      "hi": "मेरे पाँच साल के बेटे आरव के लिए, हिंदी में कहानी।",
+      "cap": "Aarav, 5 saal, [Hindi] mein"
+    },
+    {
+      "hi": "वो बादल पर बैठकर चाँद तक जाता है।",
+      "cap": "Baadal pe [Chaand] tak"
+    },
+    {
+      "hi": "सीख: रोज़ हरी सब्ज़ी खाना। कार्टून स्टाइल।",
+      "cap": "Seekh: Hari [Sabzi] khao"
+    },
+    {
+      "hi": "एक दो मिनट में किताब तैयार, लगभग दस पन्ने।",
+      "cap": "1-2 minute mein [Ready]"
+    },
+    {
+      "hi": "लिसन दबाओ, तो कहानी पढ़कर सुनाएगी।",
+      "cap": "Listen dabao, [Kahani] suno"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "बच्चे की कोई आदत छुड़ानी है? उसे कहानी की सीख बना दो।",
+      "cap": "Aadat chhudani? [Seekh] banao",
+      "v": {
+        "type": "chat",
+        "title": "Gemini Storybook",
+        "text": "Aarav phone chhod ke bahar khelta hai - kahani banao"
+      }
+    },
+    {
+      "hi": "जैसे, फ़ोन छोड़कर बाहर खेलने वाला हीरो।",
+      "cap": "Phone chhodo, bahar [Khelo]"
+    },
+    {
+      "hi": "या बच्चे की ड्राइंग की फ़ोटो डालो, उसी से कहानी बनेगी।",
+      "cap": "Uski [Drawing] se kahani"
+    },
+    {
+      "hi": "फिर शेयर दबाओ, लिंक दादी नानी को व्हाट्सऐप पर भेज दो।",
+      "cap": "Link [Dadi] Nani ko bhejo"
+    },
+    {
+      "hi": "सच भी सुनो: ये सिर्फ़ अठारह साल से बड़े लोगों के अकाउंट पर चलता है।",
+      "cap": "Sach: Sirf [18+] account",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "इसलिए मम्मी पापा अपने फ़ोन से बनाएँ।",
+      "cap": "Mummy papa ka [Phone]"
+    },
+    {
+      "hi": "हिंदी में आवाज़ न मिले, तो ख़ुद पढ़कर सुनाओ।",
+      "cap": "Hindi awaaz nahi? Khud [Padho]"
+    },
+    {
+      "hi": "एआई चित्र या शब्दों में ग़लती कर सकता है, पहले ख़ुद पढ़ लो।",
+      "cap": "AI [Galti] kar sakta"
+    },
+    {
+      "hi": "बच्चे की फ़ोटो की जगह उसकी ड्राइंग दो, ज़्यादा सुरक्षित है।",
+      "cap": "Photo nahi, [Drawing] do"
+    },
+    {
+      "hi": "तुम्हारे बच्चे की कहानी का हीरो कौन है? कमेंट करो, सबको रिप्लाई करूँगा।",
+      "cap": "Hero kaun? [Comment] karo"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Gemini · Storybook",
+        "title": "Aarav ki Kitaab",
+        "subtitle": "Free Gemini se",
+        "badge": "10 PAGE",
+        "stat_label": "Minute",
+        "stat_from": 60,
+        "stat_to": 2,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "FREE",
+        "checklist_title": "Tumhari apni",
+        "items": [
+          "01  Bachche ka naam",
+          "02  Rangeen chitra",
+          "03  Padh ke sunaye"
+        ],
+        "check_at": "l1+0.3",
+        "phone": {
+          "title": "AARAV",
+          "subtitle": "CHAAND TAK",
+          "cta": "Listen",
+          "line": "10 page · Hindi"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        5
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Dukaan wali",
+          "lines": [
+            "Naam nahi",
+            "Sabki same"
+          ]
+        },
+        "right": {
+          "title": "Gemini se",
+          "lines": [
+            "Bachcha hero",
+            "2 minute"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Naam · Chitra · Awaaz"
+      }
+    },
+    {
+      "lines": [
+        6,
+        8
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Shuru karo",
+        "items": [
+          {
+            "title": "Gemini app",
+            "sub": "Upar Menu",
+            "at": "l0+0.4"
+          },
+          {
+            "title": "Gems",
+            "sub": "Storybook chuno",
+            "at": "l1+0.4"
+          },
+          {
+            "title": "Na dikhe?",
+            "sub": "Explore Gems",
+            "at": "l1+1.8"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        9,
+        13
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Ye prompt likho",
+        "window": "Storybook",
+        "prompts": [
+          {
+            "text": "> Aarav, 5 saal, Hindi",
+            "at": "l0+0.3"
+          },
+          {
+            "text": "> Baadal pe chaand tak",
+            "at": "l1+0.3"
+          },
+          {
+            "text": "> Seekh: hari sabzi",
+            "at": "l2+0.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "Kitaab ready ✓",
+            "at": "l3+0.5"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Free app",
+            "sub": "Gemini"
+          },
+          {
+            "chip": "✓",
+            "title": "Listen",
+            "sub": "Padh ke sunaye",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        14,
+        18
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Asli trick",
+        "contact": "Gemini",
+        "status": "online",
+        "phone": {
+          "title": "SEEKH",
+          "subtitle": "WALI KAHANI",
+          "cta": "Share",
+          "line": "Dadi Nani ko link"
+        },
+        "messages": [
+          {
+            "text": "Aarav phone chhod ke bahar khele",
+            "mine": true,
+            "at": "l1+0.2"
+          },
+          {
+            "text": "Nayi kahani ready ✓",
+            "mine": false,
+            "at": "l2+0.4"
+          },
+          {
+            "text": "Link family group mein bheja",
+            "mine": true,
+            "at": "l4+0.4"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        19,
+        23
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Sirf 18+",
+            "sub": "Mummy papa ka phone"
+          },
+          {
+            "title": "Hindi awaaz",
+            "sub": "Har baar nahi"
+          },
+          {
+            "title": "Bachche ki photo",
+            "sub": "Drawing do"
+          }
+        ],
+        "cross_at": [
+          "l0+0.8",
+          "l2+0.4",
+          "l4+0.4"
+        ],
+        "final": {
+          "title": "Pehle khud padho",
+          "sub": "AI galti kar sakta",
+          "bar_label": "Sach",
+          "at": "l3+0.6"
+        }
+      }
+    },
+    {
+      "lines": [
+        24,
+        25
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "COMMENT",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Kahani ka hero kaun?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Bachche ke naam wali kahani ki kitaab, free Gemini Storybook se 2 minute mein.\nBachon ki kahani ab free AI se: 10 page, rangeen chitra, aur padh ke bhi sunati hai.\nDukaan wali kitaab mein tumhare bachche ka naam nahi hota, isme wahi hero hai.\n\nStep 1: Gemini app kholo, upar Menu dabao.\nStep 2: Gems mein Storybook chuno (na dikhe to Explore Gems).\nStep 3: Ye prompt likho:\n\"Mere 5 saal ke bete Aarav ke liye Hindi mein kahani. Wo baadal pe baith ke chaand tak jaata hai. Seekh: roz hari sabzi khana. Cartoon style.\"\nStep 4: 1-2 minute mein kitaab ready. Listen dabao, kahani suno.\n\nAsli trick: bachche ki koi aadat chhudani hai? Use kahani ki seekh bana do, jaise phone chhod ke bahar khelne wala hero. Ya bachche ki drawing ki photo daalo, usi se kahani banegi. Share > Copy link karke Dadi Nani ko WhatsApp pe bhejo.\n\nSach: Storybook sirf 18+ account pe chalta hai, isliye mummy papa apne phone se banayein. Hindi awaaz na mile to khud padh ke sunao. AI chitra ya shabdon mein galti kar sakta hai, bachche ko dikhane se pehle khud padh lo. Bachche ki photo ki jagah uski drawing do.\n\nTumhare bachche ki kahani ka hero kaun hai? Comment karo, sabko reply karunga.\n\n#geministorybook #aitoolsforfree #aihindi #bachonkikahani #gemini",
+  "article": "## Ye kya hai aur kiske kaam ka hai\n\nGemini app mein ek Gem hai jiska naam Storybook hai. Tum isse ek-do line mein bata do ki kahani kis bare mein chahiye, aur ye lagbhag 10 page ki chhoti kitaab bana deta hai. Har page pe rangeen chitra hota hai, aur Listen button dabane par kahani padh ke bhi sunata hai. Google ke mutabik Storybook duniya bhar mein mobile aur computer dono pe hai, aur 45 se zyada bhashaon mein kahani bana sakta hai.\n\nYe un sab ke kaam ka hai jinke ghar mein chhote bachche hain: mummy papa, chacha, mama, dadi nani, ya teacher. Sardi ki chhuttiyon mein bachche ghar pe hote hain, aur naye saal pe ek aisi kitaab jisme bachcha khud hero ho, ek pyaara gift ban jaata hai. Dukaan ki kitaab sabke liye ek jaisi hoti hai, isme tumhare bachche ka naam, uski pasand aur uski seekh hoti hai.\n\n## Shuru karne se pehle kya chahiye\n\n- Phone mein Gemini app (ya computer pe gemini.google.com).\n- Google account jisme umar 18 saal ya usse zyada ho. Google ke Storybook page ke hisaab se ye feature sirf 18+ users ke liye hai, isliye bachche ke account se nahi chalega. Mummy papa apne phone se banayein.\n- Kahani ka idea: bachche ka naam (chaaho to nickname), umar, use kya pasand hai (chaand, dinosaur, cricket), aur koi ek seekh.\n\n## Step by step tarika\n\n1. Gemini app kholo aur upar Menu dabao.\n2. Gems wale hisse mein Storybook chuno. Agar nahi dikhe to Explore Gems dabao, wahan mil jaayega.\n3. Text box mein apna prompt likho (neeche ready prompt hai). Chaaho to Add files se koi photo ya drawing bhi daal sakte ho.\n4. Submit dabao. Kahani banne mein 1-2 minute lagte hain. Jab chat mein kahani ka title aaye, Open dabao.\n5. Page palat ke padho. Listen dabao to kahani awaaz mein sunai degi. Awaaz badalni ho to Listen ke paas doosri awaaz chuno.\n6. Share dabao aur Copy link karo. Ye link family WhatsApp group ya Dadi Nani ko bhej do.\n\nEk aur raasta: nayi chat mein seedha likho \"Create a storybook about...\" aur aage apni baat. Google ki help page kehti hai ki is tarike mein \"storybook\" shabd English mein hi likhna hai.\n\n## Copy karne layak prompt\n\nPrompt 1 (pehli kitaab):\n\"Mere 5 saal ke bete Aarav ke liye Hindi mein kahani. Wo baadal pe baith ke chaand tak jaata hai. Seekh: roz hari sabzi khana. Cartoon style, aasaan shabd.\"\n\nPrompt 2 (aadat badalne ke liye):\n\"Meri 6 saal ki beti Pihu ke liye Hindi mein kahani. Wo phone chhod ke park mein doston ke saath khelti hai aur use bahut maza aata hai. Seekh: khelna phone se zyada mazedaar hai. Rangeen chitra.\"\n\nPrompt 3 (drawing se kahani):\nBachche ki banayi drawing ki saaf photo Add files se daalo aur likho: \"Is drawing se Hindi mein ek kahani banao, drawing wala kirdaar hero ho.\"\n\nPehli kitaab pasand na aaye to usi box mein likho kya badalna hai, jaise \"kahani chhoti karo\" ya \"chitra crochet style mein\". Gemini naya version bana deta hai.\n\n## Asli trick: kahani se seekh\n\nBachche lecture se kam, kahani se zyada seekhte hain. Jo baat roz kehne pe bhi nahi maanta, jaise daant saaf karna, sabzi khana ya phone kam chalana, use kahani ki seekh bana do. Hero tumhara bachcha hi ho, aur kahani ke end mein wo khud wahi achchi aadat apnata hai. Raat ko sone se pehle saath baith ke padho.\n\n## 3 aam galtiyan\n\n1. Bachche ki asli photo daal dena. Bachche ki photo internet pe jitni kam jaaye utna achha. Uski jagah uski drawing ya koi cartoon idea do.\n2. Bina padhe bachche ko dikha dena. AI kabhi chitra mein ajeeb haath-pair ya galat shabd bana deta hai. Pehle khud poori kitaab padh lo.\n3. Bahut lamba ya ulajha prompt. Ek kahani mein ek hi seekh rakho. Naam, umar, jagah aur seekh: itna kaafi hai.\n\n## FAQ\n\n**Kya Gemini Storybook free hai?**\nStorybook Gemini app ke andar hai, aur Google ka Storybook page kehta hai ki ye 18 saal se upar ke sabhi Gemini users ke liye hai. Free account se bhi Gemini app chalta hai. Bahut zyada use karne par kabhi-kabhi limit aa sakti hai.\n\n**Kya kahani Hindi mein ban sakti hai?**\nHaan, Google ke mutabik 45 se zyada bhashaon mein. Lekin padh ke sunane wali awaaz abhi kuch hi bhashaon mein hai, isliye Hindi awaaz na mile to kahani khud padh ke sunao. Bachche ko tumhari awaaz waise bhi zyada pasand aayegi.\n\n**Kya kitaab print kar sakte hain?**\nShare se link milta hai jo kisi ko bhi bheja ja sakta hai. Print karna ho to computer pe gemini.google.com se kahani kholo aur wahan ke options dekho, ya har page ka screenshot le ke print karwa lo.\n\n## Limit aur sach\n\nYe ek AI tool hai, koi jaadu nahi. Chitra har baar perfect nahi honge, aur kabhi kahani mein chhoti galti ho sakti hai, isliye pehle khud padho. Feature sirf 18+ accounts pe chalta hai. Hindi narration har baar milega, iski guarantee nahi. Bachche ki personal jaankari, jaise school ka naam, pata ya photo, prompt mein mat daalo. Aur sabse zaroori: kitaab banana 2 minute ka kaam hai, lekin bachche ke saath baith ke padhna hi asli gift hai."
+}
