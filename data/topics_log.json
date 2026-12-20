@@ -486,5 +486,12 @@
     "topic": "Sardi ki chhuttiyon ka school project (holiday homework) free Gemini app se 5 minute mein plan: prompt 'Class 5, Science. Ghar ke saaman se project ke 3 idea do' + har idea ka kharcha/samay/mushkil, phir chuna hua idea - saaman list + step by step tarika, ghar mein na ho to uski jagah kya; re-hook: teacher ke 5 sambhavit sawaal + aasaan jawab; chart paper layout (heading/drawing/points) - bachcha haath se banaye. Facts: Gemini app free (Google), Gemini galti kar sakta hai (Google ka apna disclaimer). Sach: hoobahu copy nahi, AI galti, kainchi/gond/bijli bado ke saath. Open loop: Part 2 kal subah - poori chhutti ke homework ka time table. Koi date/price claim nahi.",
     "hook": "Chhutti ka project? Ghar ke saaman se, 3 idea, free",
     "pillar": "ai_banao"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "noon",
+    "pillar": "tricks",
+    "topic": "Naye saal 2027 ka resolution ek line ka vaada nahi - free ChatGPT se 30 din ka roz ka chhota plan (example: phone screen time roz 2 ghante kam). Steps: Android Settings > Digital Wellbeing chart se screen time + sabse zyada wala app dekho (support.google.com/android/answer/9346420; iPhone: Settings > Screen Time); ChatGPT free (help.openai.com 9275245: free users unlimited everyday text messages, abuse safeguards ke saath) mein prompt 'Mera screen time roz 5 ghante hai, 30 din mein 2 ghante kam karna hai. Roz ka ek chhota kaam do, 10 minute se kam, table mein: Din, Kaam, Kiya ya nahi. Pehla hafta aasaan'; re-hook: trigger (bore/bistar) ke badle kaam - Google Keyword blog 19 Dec 2025 'habit replacement' idea; Digital Wellbeing > App timers > Set timer, time khatam = app band + icon dim, midnight reset (Google Help); table screenshot + roz raat tick. Sach: karna khud hai, ChatGPT galti kar sakta, settings naam phone ke hisaab se alag. Koi stat/guarantee claim nahi.",
+    "hook": "Stop: 2027 resolution nahi, 30 din plan banao"
   }
 ]

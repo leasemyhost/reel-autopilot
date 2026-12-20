@@ -1,0 +1,421 @@
+{
+  "id": "2026-12-20-noon",
+  "topic": "Naye saal 2027 ka resolution ek line ka vaada nahi - free ChatGPT se 30 din ka roz ka chhota plan (example: phone screen time roz 2 ghante kam). Steps: Android Settings > Digital Wellbeing chart se screen time + sabse zyada wala app dekho (support.google.com/android/answer/9346420; iPhone: Settings > Screen Time); ChatGPT free (help.openai.com 9275245: free users unlimited everyday text messages, abuse safeguards ke saath) mein prompt 'Mera screen time roz 5 ghante hai, 30 din mein 2 ghante kam karna hai. Roz ka ek chhota kaam do, 10 minute se kam, table mein: Din, Kaam, Kiya ya nahi. Pehla hafta aasaan'; re-hook: trigger (bore/bistar) ke badle kaam - Google Keyword blog 19 Dec 2025 'habit replacement' idea; Digital Wellbeing > App timers > Set timer, time khatam = app band + icon dim, midnight reset (Google Help); table screenshot + roz raat tick. Sach: karna khud hai, ChatGPT galti kar sakta, settings naam phone ke hisaab se alag. Koi stat/guarantee claim nahi.",
+  "title": "2027 ka 30 din plan, free ChatGPT se",
+  "hook": "Stop: 2027 resolution nahi, 30 din plan banao",
+  "benefit": "Viewer free ChatGPT se apne naye saal ke goal (jaise phone ka screen time roz 2 ghante kam) ka 30 din ka roz ka chhota-chhota plan table mein 5 minute mein bana payega, bore/bistar wale mauke ka badla kaam nikal payega, aur phone ke App timer se usko pakka kar payega - har din ka ek ghanta-do ghanta wapas",
+  "trend": "Seasonal: Naya saal 2027 / New Year resolution (JND/Daily Jagran 18 Dec 2026 'New Year 2027 Instagram transition reels going viral'; findskill.ai 2027 resolutions AI guide). Aaj koi bada naya India AI/tech news nahi mila (Gemini Agent 14 Dec sirf US/Canada/Australia/Korea; Gemini Live 19 Dec ko cover ho chuka).",
+  "handle": "Jayant Ke Guides",
+  "slot": "noon",
+  "pillar": "tricks",
+  "cover": "Resolution nahi, [PLAN]",
+  "cover_badge": "2027 CHATGPT TRICK",
+  "cover_sub": "Phone time 2 ghante kam",
+  "seo_title": "New Year Resolution Plan Kaise Banaye ChatGPT Se - 30 Din Free",
+  "seo_desc": "Naye saal 2027 ka resolution toot jaata hai? Free ChatGPT se 30 din ka roz ka chhota plan banao, screen time kam karne ka example, ready prompt aur steps Hindi mein.",
+  "sources": [
+    "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+    "https://support.google.com/android/answer/9346420?hl=en",
+    "https://blog.google/products/gemini/google-gemini-prompts-new-years-resolutions/",
+    "https://www.thedailyjagran.com/technology/news/new-year-2027-instagram-transition-reels-going-viral-heres-how-you-can-create-yours-10340428"
+  ],
+  "lines": [
+    {
+      "hi": "रुको! दो हज़ार सत्ताईस का वादा नहीं, प्लान बनाओ।",
+      "cap": "Stop: 2027 [Resolution] nahi"
+    },
+    {
+      "hi": "अक्सर रेज़ोल्यूशन कुछ दिन में टूट जाता है, क्योंकि प्लान ही नहीं होता।",
+      "cap": "Plan [Nahi] hota",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "आज फ़्री चैटजीपीटी से, पाँच मिनट में तीस दिन का प्लान बनाओ।",
+      "cap": "Free [ChatGPT] se plan"
+    },
+    {
+      "hi": "मिसाल के लिए: फ़ोन का टाइम, रोज़ दो घंटे कम करना।",
+      "cap": "Example: [Phone] time kam"
+    },
+    {
+      "hi": "स्टेप एक: सेटिंग्स में डिजिटल वेलबीइंग खोलो, अपना स्क्रीन टाइम देखो।",
+      "cap": "Step 1: [Settings] kholo"
+    },
+    {
+      "hi": "किस ऐप में सबसे ज़्यादा टाइम गया, वो भी लिख लो।",
+      "cap": "Sabse zyada [App] likho"
+    },
+    {
+      "hi": "स्टेप दो: चैटजीपीटी खोलो, और ये लिखो।",
+      "cap": "Step 2: [ChatGPT] kholo"
+    },
+    {
+      "hi": "मेरा स्क्रीन टाइम रोज़ पाँच घंटे है, तीस दिन में दो घंटे कम करना है।",
+      "cap": "[Prompt] likho",
+      "v": {
+        "type": "chat",
+        "title": "ChatGPT",
+        "text": "Mera screen time roz 5 ghante hai. 30 din mein 2 ghante kam karna hai"
+      }
+    },
+    {
+      "hi": "रोज़ का एक छोटा काम दो, दस मिनट से कम, टेबल में।",
+      "cap": "Roz ek [Chhota] kaam",
+      "v": {
+        "type": "chat",
+        "title": "ChatGPT",
+        "text": "Roz ka ek chhota kaam do, 10 minute se kam, table mein"
+      }
+    },
+    {
+      "hi": "टेबल में तीन कॉलम: दिन, काम, और किया या नहीं।",
+      "cap": "3 [Column] ki table",
+      "v": {
+        "type": "check",
+        "items": [
+          "Din",
+          "Kaam",
+          "Kiya ya nahi"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "ये भी लिखो: पहला हफ़्ता आसान, फिर धीरे धीरे बढ़ाओ।",
+      "cap": "Pehla hafta [Aasaan]"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "प्लान टूटता है बोरियत में, या बिस्तर पे फ़ोन उठाते ही।",
+      "cap": "Plan [Kahan] tootta",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "लिखो: जब मैं बोर हूँ या बिस्तर पे हूँ, तब फ़ोन की जगह क्या करूँ?",
+      "cap": "[Badle] mein kya karun",
+      "v": {
+        "type": "chat",
+        "title": "ChatGPT",
+        "text": "Jab main bore hoon ya bistar pe hoon, tab phone ki jagah kya karun?"
+      }
+    },
+    {
+      "hi": "चैटजीपीटी हर मौके का बदला काम देगा, जैसे दस मिनट टहलना।",
+      "cap": "Har mauke ka [Jawab]",
+      "v": {
+        "type": "check",
+        "items": [
+          "Bore: 10 min tehlo",
+          "Bistar: kitaab",
+          "Subah: paani + stretch"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "स्टेप तीन: डिजिटल वेलबीइंग में ऐप टाइमर लगाओ।",
+      "cap": "Step 3: App [Timer] lagao"
+    },
+    {
+      "hi": "टाइम पूरा होते ही ऐप बंद, और उसका आइकॉन फीका हो जाता है।",
+      "cap": "App [Band] ho jaata"
+    },
+    {
+      "hi": "स्टेप चार: टेबल का स्क्रीनशॉट लो, और रोज़ रात टिक लगाओ।",
+      "cap": "Step 4: [Screenshot] lo"
+    },
+    {
+      "hi": "पहले: बस एक लाइन का वादा।",
+      "cap": "Pehle: sirf [Vaada]",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "अब: तीस दिन, रोज़ एक छोटा काम।",
+      "cap": "Ab: [Roz] chhota kaam"
+    },
+    {
+      "hi": "यही तरीका पढ़ाई, बचत या इंग्लिश के लिए भी चलेगा।",
+      "cap": "Kisi bhi [Goal] ke liye"
+    },
+    {
+      "hi": "सच भी जान लो।",
+      "cap": "Sach bhi [Jaan] lo"
+    },
+    {
+      "hi": "प्लान से काम नहीं होता, रोज़ करना तुम्हें ही है।",
+      "cap": "Karna [Tumhe] hai",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "चैटजीपीटी गलती कर सकता है, प्लान अपने हिसाब से बदलो।",
+      "cap": "[Apne] hisaab se badlo",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "हर फ़ोन में सेटिंग का नाम थोड़ा अलग हो सकता है।",
+      "cap": "Naam [Alag] ho sakta",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "दो हज़ार सत्ताईस में तुम क्या बदलना चाहते हो? कमेंट करो, सबको रिप्लाई करूँगा।",
+      "cap": "2027 ka [Goal] comment"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        3
+      ],
+      "card": "hero",
+      "params": {
+        "window": "2027 Plan",
+        "title": "30 Din Plan",
+        "subtitle": "Resolution nahi",
+        "badge": "NAYA SAAL",
+        "stat_label": "Minute",
+        "stat_from": 0,
+        "stat_to": 5,
+        "stat_style": "plain",
+        "stat_at": "l0+1",
+        "stat_chip": "FREE",
+        "checklist_title": "Plan",
+        "items": [
+          "01  Screen time",
+          "02  Prompt",
+          "03  App timer"
+        ],
+        "check_at": "l3+0.3",
+        "phone": {
+          "title": "CHATGPT",
+          "subtitle": "30 DIN",
+          "cta": "Prompt likho",
+          "line": "Hindi mein bhi"
+        }
+      }
+    },
+    {
+      "lines": [
+        4,
+        5
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Example: screen time",
+        "from": 0,
+        "to": 5,
+        "style": "plain",
+        "sub": "ghante roz - ise kam karna hai",
+        "chips": [
+          "Settings",
+          "Digital Wellbeing",
+          "App list"
+        ],
+        "coin_symbol": "⏱"
+      }
+    },
+    {
+      "lines": [
+        6,
+        10
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt",
+        "contact": "ChatGPT",
+        "status": "online",
+        "phone": {
+          "title": "CHATGPT",
+          "subtitle": "CHAT",
+          "cta": "Bhejo",
+          "line": "Free app"
+        },
+        "messages": [
+          {
+            "text": "Screen time roz 5 ghante. 30 din mein 2 ghante kam karna hai",
+            "mine": true,
+            "at": "l1+0.3"
+          },
+          {
+            "text": "Roz ek chhota kaam, 10 min se kam, table mein",
+            "mine": true,
+            "at": "l2+0.2"
+          },
+          {
+            "text": "Din | Kaam | Kiya?  - 30 din ki table ready",
+            "mine": false,
+            "at": "l3+0.3"
+          }
+        ],
+        "stamp": "30 DIN",
+        "stamp_at": "l4+0.5"
+      }
+    },
+    {
+      "lines": [
+        11,
+        14
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Asli trick",
+        "window": "ChatGPT",
+        "prompts": [
+          {
+            "text": "> Bore ya bistar pe hoon,",
+            "at": "l2+0.3"
+          },
+          {
+            "text": "> phone ki jagah kya karun?",
+            "at": "l2+1.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "Har mauke ka badla kaam ✓",
+            "at": "l3+0.3"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Bore",
+            "sub": "10 min tehlo"
+          },
+          {
+            "chip": "✓",
+            "title": "Bistar",
+            "sub": "Kitaab padho",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        15,
+        17
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Plan pakka",
+        "items": [
+          {
+            "title": "App timer",
+            "sub": "Digital Wellbeing",
+            "at": "l0+1.0"
+          },
+          {
+            "title": "Time khatam",
+            "sub": "App band",
+            "at": "l1+0.5"
+          },
+          {
+            "title": "Screenshot",
+            "sub": "Roz raat tick",
+            "at": "l2+0.5"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        18,
+        20
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Ek line vaada",
+            "Jaldi khatam"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "Mahine ka plan",
+            "Roz chhota kaam"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Free ChatGPT se"
+      }
+    },
+    {
+      "lines": [
+        21,
+        24
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Sirf plan",
+            "sub": "Karna tumhe hai"
+          },
+          {
+            "title": "Bina badle",
+            "sub": "AI galti karta"
+          },
+          {
+            "title": "Same menu",
+            "sub": "Phone pe alag"
+          }
+        ],
+        "cross_at": [
+          "l1+0.4",
+          "l2+0.4",
+          "l3+0.4"
+        ],
+        "final": {
+          "title": "Roz ek tick",
+          "sub": "Chhota par pakka",
+          "bar_label": "30 din",
+          "at": "l3+1.6"
+        }
+      }
+    },
+    {
+      "lines": [
+        25,
+        26
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "2027",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "2027 mein kya badloge?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "2027 resolution ek hafte mein toot jaata hai? Free ChatGPT se 30 din ka plan banao, roz ek chhota kaam.\nExample: phone ka screen time roz 2 ghante kam. New Year 2027 ka goal, ab pakka.\n\n4 step:\n1. Settings > Digital Wellbeing mein screen time dekho (iPhone: Settings > Screen Time). Sabse zyada wala app likh lo.\n2. ChatGPT mein likho: \"Mera screen time roz 5 ghante hai, 30 din mein 2 ghante kam karna hai. Roz ka ek chhota kaam do, 10 minute se kam, table mein: Din, Kaam, Kiya ya nahi. Pehla hafta aasaan rakho.\"\n3. Digital Wellbeing > App timers mein timer lagao. Time khatam, app band.\n4. Table ka screenshot lo, roz raat tick lagao.\n\nAsli trick: \"Jab main bore hoon ya bistar pe hoon, tab phone ki jagah kya karun?\" Har mauke ka badla kaam mil jaayega.\n\nSach: plan se kaam nahi hota, roz karna tumhe hi hai. ChatGPT galti kar sakta hai, plan apne hisaab se badlo. Settings ka naam har phone mein thoda alag ho sakta hai.\n\n2027 mein tum kya badalna chahte ho? Comment karo, sabko reply karunga.\n\n#aitools #chatgpthindi #aitoolsforfree #newyear2027 #screentime",
+  "article": "Har saal 31 December ki raat hum ek line ka vaada karte hain: \"is saal phone kam chalaunga\", \"is saal English seekhunga\", \"is saal bachat karunga\". Aur aksar kuch din baad wahi purani aadat wapas aa jaati hai. Wajah seedhi hai - vaada hota hai, plan nahi hota. Is guide mein hum free ChatGPT se kisi bhi goal ka 30 din ka plan banayenge, jisme roz sirf ek chhota kaam ho. Example ke liye hum sabse aam goal lenge: phone ka screen time roz 2 ghante kam karna.\n\n## Ye kiske kaam ka hai\n\nYe guide har us insaan ke liye hai jo naye saal 2027 mein koi ek aadat badalna chahta hai - student, naukri wale, ghar sambhalne wale, sab. Phone wala example isliye liya kyunki ye lagbhag har kisi ki problem hai, lekin yahi tarika padhai, bachat, English practice ya kisi bhi skill ke liye chalega. Bas prompt mein apna goal badal do.\n\n## Zaroori cheezein\n\n- Ek smartphone (Android ya iPhone)\n- ChatGPT app ya chatgpt.com (free account kaafi hai)\n- 5 minute aur ek saaf goal\n\nOpenAI ke Help Center ke hisaab se free plan mein roz ke aam text messages ki koi fixed ginti nahi hai (galat istemaal rokne ke niyam lagte hain). File upload, image banana jaise features ki alag limit hoti hai, par is kaam ke liye sirf text chahiye.\n\n## Step by step tarika\n\n**Step 1: Pehle apna asli number dekho.** Android phone mein Settings kholo aur Digital Wellbeing par tap karo. Wahan chart mein aaj ka screen time dikhta hai. Chart par tap karoge to har app ka time bhi dikhega. iPhone mein ye Settings > Screen Time mein milta hai. Jis app mein sabse zyada time gaya, uska naam likh lo. Bina number ke plan andaze par banta hai.\n\n**Step 2: ChatGPT ko apna goal do.** ChatGPT kholo aur apne number ke saath likho. Neeche wala prompt copy karke apne hisaab se badlo.\n\n**Step 3: Re-hook - asli trick.** Plan aksar do jagah tootta hai: jab hum bore hote hain, aur jab bistar par lete-lete phone utha lete hain. Isliye ChatGPT se poochho ki un mauko par phone ki jagah kya karein. Isse tumhare paas har mauke ka ek taiyaar jawab hoga - jaise 10 minute tehelna, kitaab ke 5 panne, ya paani peekar thoda stretch.\n\n**Step 4: Phone ko bhi kaam pe lagao.** Settings > Digital Wellbeing > App timers mein jao, sabse zyada time lene wale app ke aage Set timer dabao, time chuno aur OK karo. Google ke Help page ke mutabik time khatam hote hi wo app band ho jaata hai aur uska icon feeka ho jaata hai; timer raat 12 baje reset hota hai. Kuch phones mein menu ke naam thode alag ho sakte hain.\n\n**Step 5: Roz tick lagao.** ChatGPT ki table ka screenshot lo. Roz raat sone se pehle dekho aur us din ka kaam hua ya nahi, tick lagao. Chaho to isse print karke fridge par chipka do.\n\n## Copy karne layak prompts\n\nPrompt 1 (plan):\n\"Mera screen time roz 5 ghante hai, zyada time Instagram aur YouTube par jaata hai. 30 din mein isse 2 ghante kam karna hai. Roz ka ek chhota kaam do, 10 minute se kam, table mein: Din, Kaam, Kiya ya nahi. Pehla hafta aasaan rakho, phir dheere dheere badhao. Hindi mein likho.\"\n\nPrompt 2 (badla kaam):\n\"Jab main bore hoon ya raat ko bistar par hoon, tab phone ki jagah kya karun? Har mauke ke liye 3 aasaan kaam do jo ghar par ho sakein.\"\n\nPrompt 3 (kisi aur goal ke liye):\n\"Mujhe 30 din mein [apna goal] karna hai. Mere paas roz [kitna time] hai. Roz ka ek chhota kaam table mein do: Din, Kaam, Kiya ya nahi.\"\n\n## 3 aam galtiyan\n\n1. **Bada goal, chhota time.** \"Ek mahine mein phone bilkul band\" jaisa goal pehle hafte mein hi toot jaata hai. Chhota aur naapne layak goal rakho.\n2. **Plan banaya, dekha hi nahi.** Screenshot ko gallery mein mat chhodo. Roz ek fixed time par dekho.\n3. **Ek din chhoota to sab chhod diya.** Ek din miss hua to agle din se phir shuru karo. Plan ko apne hisaab se badalna bhi theek hai.\n\n## FAQ\n\n**Kya ChatGPT free mein ye kar sakta hai?**\nHaan. Ye sirf text ka kaam hai, aur free plan mein roz ke aam text messages chalte hain. Bas ek account chahiye.\n\n**Digital Wellbeing mere phone mein nahi dikh raha, kya karun?**\nSettings ke search mein \"screen time\" ya \"Digital Wellbeing\" likho. Kuch brands mein iska naam alag hota hai. iPhone mein Settings > Screen Time dekho.\n\n**Kya Gemini ya Claude se bhi ye ho jaayega?**\nHaan, yahi prompt kisi bhi AI chatbot mein chalega. Jawab thoda alag ho sakta hai, isliye jo plan tumhe aasaan lage wahi lo.\n\n## Limit aur sach\n\nChatGPT sirf plan banata hai - kaam roz tumhe hi karna hai. AI galti kar sakta hai, isliye jo kaam tumhare liye sahi na lage use badal do. Agar koi health se juda goal hai (jaise khana ya exercise), to doctor ki salah pehle lo. Is tarike se koi pakka nateeja ya guarantee nahi hai; ye bas tumhe roz ka ek saaf agla kadam deta hai, taaki naye saal ka vaada sirf ek line na rahe."
+}
