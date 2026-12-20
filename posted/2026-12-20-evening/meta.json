@@ -1,0 +1,18 @@
+{
+  "title": "Scam hua? 1930 pe shikayat step by step",
+  "topic": "Series Part 2 (19 Dec evening RBI fraud muaavza reel ka follow-up): online fraud ke baad 1930 + cybercrime.gov.in pe shikayat step by step. Facts: 1930 toll-free helpline, CFCFRMS 2021 se, 30.06.2026 tak 32.80 lakh complaints mein ₹11,158 crore bachaye (PIB/MHA 28 Jul 2026, PRID 2290377); golden hour - jitna jaldi report utna mauka (Hyderabad police, Telangana Today Jun 2026); call pe details: paise/date/time, transaction ID, bank/wallet, thag ka UPI ID/account/number, screenshot (I4C citizen instructions via nicdc.in; Bajaj Finserv guide: evidence delete mat karo); portal steps (MHA NCRP citizen manual v10): File a complaint > I Accept > category > mobile + Get OTP login > incident details (category, date/time, evidence upload max 5MB) > suspect > complainant > Preview & Submit > Confirm & Submit, Complaint ID screen + SMS/email, Complaint ID FIR nahi. Re-hook: sirf call kaafi nahi, portal pe bhi poori shikayat. Link Part 1: Complaint ID bank muaavza form mein. Sach: guarantee nahi, FIR nahi, OTP/PIN madad ke naam pe bhi mat do. 24 ghante wali deadline (purani 155260 doc) jaanbujh ke nahi boli - current official source nahi mila.",
+  "hook": "Scam hua? 1930 pe pehle ye 5 cheez bolo",
+  "slot": "evening",
+  "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2290377",
+    "https://www.nicdc.in/images/MHA-CitizenManualReportOtherCyberCrime-v10.pdf",
+    "https://nicdc.in/images/instructions_citizenreportingcyberfrauds_nw.pdf",
+    "https://telanganatoday.com/golden-hour-rule-to-rescue-of-cyber-fraud-victims-in-hyderabad",
+    "https://www.bajajfinserv.in/report-cyber-crime-india",
+    "https://cyberpeace.org/resources/blogs/from-a-helpline-to-a-policy-instrument-what-the-1930-revamp-really-signals"
+  ],
+  "id": "2026-12-20-evening",
+  "duration": 90.2,
+  "built_at": "2026-12-20T10:03:00.258341Z",
+  "status": "ready"
+}
