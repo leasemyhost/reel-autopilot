@@ -1,0 +1,15 @@
+{
+  "title": "Holiday homework time table, free Gemini se",
+  "topic": "Series Part 2 (20 Dec morning holiday project reel ka follow-up): poori sardi ki chhutti ke holiday homework ka roz ka time table free Gemini app se 2 minute mein. Steps: copy se har vishay ka kaam likho (example Hindi 10 page, Maths 2 chapter, 1 project); prompt 'Class 5, 12 din ki chhutti. Ye homework roz ke time table mein baanto' + list paste; shartein: roz padhai 1 ghante se zyada nahi, chhote hisse, khel/aaram, table: Din/Vishay/Kaam/Tick; re-hook: project ke din alag + aakhri 2 din khaali (backup), shaadi/trip din batao to table dobara; screenshot/print, computer pe 'Export to Sheets' (Gemini Apps Help 14184041: table response ke neeche Export to Sheets, sign-in zaroori, sirf computer tab verified); deewar pe roz tick. Sach: Gemini galti kar sakta (Google disclaimer), copy se milao; homework bachcha khud kare. Koi state vacation date nahi bola (official order nahi). Series closed.",
+  "hook": "Aakhri 2 din ka rona band. Free time table, 2 minute",
+  "slot": "morning",
+  "sources": [
+    "https://support.google.com/gemini/answer/14184041?hl=en",
+    "https://gemini.google.com/",
+    "https://news.careers360.com/school-winter-vacation-2026-27-dates-out-check-state-wise-holidays-delhi-up-15-days-bihar-punjab/amp"
+  ],
+  "id": "2026-12-21-morning",
+  "duration": 82.0,
+  "built_at": "2026-12-21T00:02:21.469421Z",
+  "status": "ready"
+}
