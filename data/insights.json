@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 46,
-    "media_count": 83,
+    "media_count": 84,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -662,6 +662,15 @@
       "posted_at": "2026-12-21T03:28:09.445084Z",
       "permalink": "https://www.instagram.com/reel/DhMgrsyu0hM/",
       "error": "GET https://graph.facebook.com/v22.0/18147626695719263/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-21-noon",
+      "title": "English form ka matlab Hindi mein, phone camera se",
+      "hook": "Bank ka English form? 10 second mein Hindi",
+      "topic": "English form/bill/notice ka matlab Hindi mein, bina typing (free_tools, concrete output = samjha hua form). Step A: Google Translate app > upar From English, To Hindi > Camera > form pe phone, Shutter se freeze (Google Translate Help answer/6142483 'Translate images'); tip: Hindi pehle download karo to camera translation offline (Help answer/6142473 + 6142483). Re-hook asli trick: Gemini app > + (plus) > Camera (9to5Google 21 Nov 2026 Gemini camera redesign, plus menu) > form ki photo + prompt 'Is form ko aasaan Hindi mein samjhao. Mujhe kaunse khane bharne hain? Har khane ka example' + mushkil shabd poochho (Nominee). Pehle kisi ka intezaar vs ab 2 minute khud. Sach: photo se pehle Aadhaar/khata no./sign dhako, anuvaad galat ho sakta (Help: small/unclear text may not be accurate) - bank se pakka karo, form ke naam pe OTP kabhi nahi. 'Free' claim voice mein nahi kiya. Medical parcha nahi.",
+      "posted_at": "2026-12-21T07:28:02.532995Z",
+      "permalink": "https://www.instagram.com/reel/DhM8KF3RPgX/",
+      "error": "GET https://graph.facebook.com/v22.0/18146035459619857/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
