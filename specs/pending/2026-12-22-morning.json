@@ -1,0 +1,454 @@
+{
+  "id": "2026-12-22-morning",
+  "topic": "Series Part 2 (1 Dec evening 'Tumhara pehla client, 1 free demo se' ka follow-up, learnings 6/13/20 Dec mein pending ai_kamai): demo ke baad website deal pakki - free ChatGPT se 1 WhatsApp deal message. Steps: 4 baatein likho (kya banega, daam, kab tak, kitne badlav - example 1 page, ₹2,000, 5 din, 2 badlav free); prompt 'Dukaan wale ke liye website deal ka chhota WhatsApp message likho, aasaan Hindi mein' + paste; asli trick: 50% advance pehle, 50% site live hone par, advance ke baad hi kaam; 2 badlav ke baad extra paise; domain/hosting client ke naam pe, kharcha unka; jawab mein 'haan' = likhit samjhauta; live se pehle Gemini demo link pe final haan. Math 3 x ₹2,000 = ₹6,000 sirf hisaab, guarantee nahi. Sach: kai log advance se mana karenge, AI galti - message khud padho. Koi naya external fact claim nahi (sirf business tareeka + part 1 ke verified Gemini Canvas share link).",
+  "title": "Website client se deal pakki, free ChatGPT message se",
+  "hook": "Free demo ke baad ₹2,000 aise maango",
+  "benefit": "Website/freelance kaam shuru karne wala viewer free ChatGPT se 2 minute mein ek WhatsApp deal message bana payega (kaam, daam, date, badlav limit, 50% advance, domain client ke naam) - jisse zubaani deal mein paise atakne, anginat badlav aur bahas se bachega",
+  "trend": "Evergreen ai_kamai + series due (Part 1: 1 Dec evening pehla client reel, 722 views). Aaj (22 Dec) subah ki searches mein India ka koi naya 24-72 ghante wala AI/tech trend niche se match nahi hua (Gemini Helium 18 Dec - 3 din se purana).",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "ai_kamai",
+  "cover": "Client se [PAISE] pakke",
+  "cover_badge": "PART 2",
+  "cover_sub": "1 message, advance haath mein",
+  "seo_title": "Website Client Se Paise Kaise Le - Free ChatGPT Deal Message",
+  "seo_desc": "Demo ke baad client ne haan bola? Free ChatGPT se WhatsApp deal message banao - daam, advance, badlav limit, domain. Ready prompt aur aam galtiyan Hindi mein.",
+  "sources": [
+    "https://support.google.com/gemini/answer/16047321?hl=en",
+    "https://chatgpt.com/",
+    "https://www.whatsapp.com/legal/messaging-guidelines?lang=en"
+  ],
+  "lines": [
+    {
+      "hi": "फ़्री डेमो के बाद, दो हज़ार रुपये ऐसे माँगो।",
+      "cap": "Demo ke baad [Paise] aise maango"
+    },
+    {
+      "hi": "वेबसाइट क्लाइंट का पार्ट टू। दुकान वाले ने डेमो देखा, और हाँ बोला।",
+      "cap": "Part 2: Client ne [Haan] bola"
+    },
+    {
+      "hi": "ज़्यादातर लोग यहीं ग़लती करते हैं। सब कुछ बस ज़ुबानी।",
+      "cap": "Sab kuch [Zubaani]",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "फिर बार बार बदलाव, और पैसे महीनों बाद।",
+      "cap": "Paise [Mahino] baad",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "आज एक मैसेज से सब पक्का करो, फ़्री चैटजीपीटी से।",
+      "cap": "1 message, [Free] ChatGPT"
+    },
+    {
+      "hi": "स्टेप वन: पहले चार बातें लिख लो।",
+      "cap": "Step 1: [4 Baatein] likho"
+    },
+    {
+      "hi": "क्या बनेगा, कितने पैसे, कब तक, और कितने बदलाव।",
+      "cap": "Kaam, daam, date aur [Badlav]",
+      "v": {
+        "type": "check",
+        "items": [
+          "Kya banega",
+          "Kitne paise",
+          "Kab tak",
+          "Kitne badlav"
+        ],
+        "upto": 4
+      }
+    },
+    {
+      "hi": "जैसे: एक पेज, दो हज़ार रुपये, पाँच दिन, दो बदलाव फ़्री।",
+      "cap": "Jaise 1 page, [5 Din] mein"
+    },
+    {
+      "hi": "स्टेप टू: चैटजीपीटी खोलो, और ये लिखो।",
+      "cap": "Step 2: [ChatGPT] kholo"
+    },
+    {
+      "hi": "दुकान वाले के लिए, वेबसाइट डील का छोटा व्हाट्सऐप मैसेज लिखो, आसान हिंदी में।",
+      "cap": "Ye [Prompt] likho",
+      "v": {
+        "type": "chat",
+        "title": "ChatGPT",
+        "text": "Dukaan wale ke liye website deal ka chhota WhatsApp message likho, aasaan Hindi mein"
+      }
+    },
+    {
+      "hi": "नीचे अपनी चार बातें पेस्ट कर दो।",
+      "cap": "4 baatein [Paste] karo"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "मैसेज में लिखवाओ: आधे पैसे पहले, आधे साइट लाइव होने पर।",
+      "cap": "[Aadhe] pehle, aadhe baad",
+      "v": {
+        "type": "chat",
+        "title": "ChatGPT",
+        "text": "Aadhe paise pehle, aadhe site live hone par"
+      }
+    },
+    {
+      "hi": "एडवांस मिले, तभी काम शुरू करो।",
+      "cap": "Advance ke baad [Kaam]"
+    },
+    {
+      "hi": "दो बदलाव के बाद, हर नया बदलाव अलग पैसे का।",
+      "cap": "Extra badlav, [Extra] paise"
+    },
+    {
+      "hi": "और डोमेन, होस्टिंग का ख़र्च क्लाइंट देगा, उनके अपने नाम पे।",
+      "cap": "Domain [Client] ke naam"
+    },
+    {
+      "hi": "स्टेप थ्री: मैसेज भेजो, और जवाब में हाँ लिखवा लो।",
+      "cap": "Step 3: [Haan] likhwao"
+    },
+    {
+      "hi": "यही तुम्हारा लिखित समझौता है, बाद में बहस नहीं।",
+      "cap": "Likhit = [Bahas] nahi"
+    },
+    {
+      "hi": "स्टेप फ़ोर: साइट लाइव करने से पहले, डेमो लिंक पे फ़ाइनल हाँ लो।",
+      "cap": "Step 4: Final [Haan] lo"
+    },
+    {
+      "hi": "पहले: ज़ुबानी डील, और पैसे अटके।",
+      "cap": "Pehle: [Zubaani] deal",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "अब: एक मैसेज, और एडवांस हाथ में।",
+      "cap": "Ab: [Advance] haath mein"
+    },
+    {
+      "hi": "तीन क्लाइंट, दो दो हज़ार, यानी छह हज़ार। ये गारंटी नहीं, सिर्फ़ हिसाब।",
+      "cap": "3 client se [6,000] rupaye",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 6000,
+        "label": "Sirf hisaab, guarantee nahi"
+      }
+    },
+    {
+      "hi": "सच भी सुनो।",
+      "cap": "Sach bhi [Suno]"
+    },
+    {
+      "hi": "कई लोग एडवांस से मना करेंगे, छोटे काम से भरोसा बनाओ।",
+      "cap": "Kai log [Mana] karenge",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "एआई ग़लती करता है, भेजने से पहले मैसेज ख़ुद पढ़ो।",
+      "cap": "Bhejne se pehle [Padho]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "तुम एक पेज का कितना लोगे? कमेंट करो, सबको रिप्लाई करूँगा।",
+      "cap": "Kitna loge? [Comment] karo"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        1
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Website Client",
+        "title": "Deal Pakki",
+        "subtitle": "Free demo ke baad",
+        "badge": "PART 2",
+        "stat_label": "Pehla kaam",
+        "stat_from": 0,
+        "stat_to": 2000,
+        "stat_style": "inr",
+        "stat_at": "l0+1",
+        "stat_chip": "EXAMPLE",
+        "checklist_title": "Plan",
+        "items": [
+          "01  4 baatein",
+          "02  1 message",
+          "03  Advance"
+        ],
+        "check_at": "l1+0.5",
+        "phone": {
+          "title": "SHARMA",
+          "subtitle": "SALON",
+          "cta": "Book on WhatsApp",
+          "line": "Demo website"
+        }
+      }
+    },
+    {
+      "lines": [
+        2,
+        4
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Zubaani deal",
+            "sub": "Kuch likha nahi"
+          },
+          {
+            "title": "Baar baar badlav",
+            "sub": "Koi limit nahi"
+          },
+          {
+            "title": "Paise late",
+            "sub": "Mahino baad"
+          }
+        ],
+        "cross_at": [
+          "l0+0.6",
+          "l1+0.3",
+          "l1+1.4"
+        ],
+        "final": {
+          "title": "1 message",
+          "sub": "Sab pakka",
+          "bar_label": "Free ChatGPT",
+          "at": "l2+0.3"
+        }
+      }
+    },
+    {
+      "lines": [
+        5,
+        7
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Pehle likho",
+        "from": 0,
+        "to": 4,
+        "style": "plain",
+        "sub": "Kaam, daam, date, badlav",
+        "chips": [
+          "1 page",
+          "₹2,000",
+          "5 din"
+        ]
+      }
+    },
+    {
+      "lines": [
+        8,
+        10
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt",
+        "contact": "ChatGPT",
+        "status": "online",
+        "phone": {
+          "title": "CHATGPT",
+          "subtitle": "FREE",
+          "cta": "Bhejo",
+          "line": "Hindi mein bhi"
+        },
+        "messages": [
+          {
+            "text": "Dukaan wale ke liye website deal ka chhota WhatsApp message likho, aasaan Hindi mein",
+            "mine": true,
+            "at": "l1+0.3"
+          },
+          {
+            "text": "1 page, ₹2,000, 5 din, 2 badlav free",
+            "mine": true,
+            "at": "l2+0.2"
+          }
+        ],
+        "stamp": "PASTE",
+        "stamp_at": "l2+1.2"
+      }
+    },
+    {
+      "lines": [
+        11,
+        13
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Asli trick",
+        "window": "ChatGPT",
+        "prompts": [
+          {
+            "text": "> Aadhe paise pehle,",
+            "at": "l1+0.3"
+          },
+          {
+            "text": "> aadhe site live hone par",
+            "at": "l1+1.4"
+          }
+        ],
+        "results": [
+          {
+            "text": "Advance mila = kaam shuru ✓",
+            "at": "l2+0.2"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Advance",
+            "sub": "Serious client"
+          },
+          {
+            "chip": "✓",
+            "title": "Kaam shuru",
+            "sub": "Uske baad",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        14,
+        18
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Message mein",
+        "items": [
+          {
+            "title": "2 badlav free",
+            "sub": "Phir extra paise",
+            "at": "l0+0.4"
+          },
+          {
+            "title": "Domain client ka",
+            "sub": "Unke naam pe",
+            "at": "l1+0.4"
+          },
+          {
+            "title": "Jawab mein haan",
+            "sub": "Likhit samjhauta",
+            "at": "l2+0.4"
+          },
+          {
+            "title": "Final haan",
+            "sub": "Demo link pe",
+            "at": "l4+0.4"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        19,
+        20
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Zubaani deal",
+            "Paise atke"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "1 message",
+            "Advance haath mein"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Free ChatGPT se"
+      }
+    },
+    {
+      "lines": [
+        21,
+        21
+      ],
+      "card": "stats",
+      "params": {
+        "window": "Sirf hisaab",
+        "label": "3 client x 2,000",
+        "start_value": 0,
+        "end_value": 6000,
+        "style": "inr",
+        "grow_at": "l0+0.4",
+        "bars": 3,
+        "bar_label_fmt": "{n} client",
+        "footer": "Guarantee nahi",
+        "chip": "EXAMPLE",
+        "chip_at": "l0+1.5"
+      }
+    },
+    {
+      "lines": [
+        22,
+        24
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Sach",
+        "heading": "Dhyan rakho",
+        "counter_fmt": "{n}/2 yaad",
+        "items": [
+          {
+            "name": "Advance",
+            "from": "Kai mana",
+            "to": "Chhota kaam",
+            "flip_at": "l1+0.8"
+          },
+          {
+            "name": "AI message",
+            "from": "Galti",
+            "to": "Khud padho",
+            "flip_at": "l2+0.8"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        25,
+        26
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "RATE",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "1 page ka kitna loge?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Website client ne demo ke baad haan bola? Free ChatGPT se 1 WhatsApp message mein deal pakki karo.\nWebsite se kamai Part 2: rate, advance aur badlav, sab likhit mein.\n\n4 step:\n1. Pehle 4 baatein likho: kya banega, kitne paise, kab tak, kitne badlav free (jaise 1 page, ₹2,000, 5 din, 2 badlav).\n2. ChatGPT kholo aur likho: \"Dukaan wale ke liye website deal ka chhota WhatsApp message likho, aasaan Hindi mein.\" Neeche 4 baatein paste karo.\n3. Message mein likhwao: aadhe paise pehle, aadhe site live hone par. 2 badlav ke baad har badlav alag paise ka. Domain aur hosting client ke naam pe, kharcha unka.\n4. Message bhejo, jawab mein \"haan\" likhwa lo. Site live karne se pehle demo link pe final haan lo.\n\nHisaab: 3 client x ₹2,000 = ₹6,000. Ye sirf example hai, guarantee nahi. Kai log advance se mana karenge, chhote kaam se bharosa banao. AI galti karta hai, bhejne se pehle message khud padho.\n\nTum 1 page website ka kitna loge? Comment karo, sabko reply karunga.\n\n#aitools #chatgpthindi #aitoolsforfree #websitebusiness #freelancingindia",
+  "article": "Pichhli guide mein humne dekha tha ki free Gemini Canvas se kisi local dukaan ki 1 page demo website kaise banao aur dukaan pe jaakar phone pe kaise dikhao. Maan lo dukaan wale ko demo pasand aa gaya aur unhone \"haan, bana do\" bol diya. Ab asli kaam shuru hota hai: deal ko saaf aur likhit banana. Is guide mein hum free ChatGPT se ek chhota WhatsApp message banayenge jisme kaam, daam, date, badlav ki limit aur advance sab likha ho.\n\n## Ye guide kiske kaam ki hai\n\nYe un logon ke liye hai jo AI tools se website, poster, ya koi bhi chhota digital kaam banake pehle client dhundh rahe hain. Student, ghar se kaam karne wale, ya part time freelancer, sabke liye. Pehle client ke saath sabse badi galti hoti hai sab kuch zubaani rakhna. Phir client baar baar badlav maangta hai, date aage khisakti rehti hai, aur paise mahino baad aate hain, ya aate hi nahi.\n\n## Zaroori cheezein\n\n- Phone ya computer\n- Free ChatGPT account (chatgpt.com ya app)\n- Client ka WhatsApp number, jo unhone khud apni marzi se diya ho\n- Demo website ka link (Gemini Canvas ka share link)\n\n## Step-by-step tareeka\n\n**Step 1: 4 baatein pehle khud likho.** AI ke paas jaane se pehle ye tay karo:\n\n1. Kya banega - jaise 1 page mobile website, service list, timing, WhatsApp button.\n2. Kitne paise - jaise ₹2,000 (ye sirf example hai, tum apne area aur kaam ke hisaab se rakho).\n3. Kab tak - jaise 5 din.\n4. Kitne badlav free - jaise 2 baar.\n\n**Step 2: ChatGPT kholo aur prompt likho.** Neeche wala prompt copy karo, aur uske neeche apni 4 baatein paste karo.\n\n**Step 3: Message mein 3 shartein jodo.** Aadhe paise pehle, aadhe site live hone par. 2 badlav ke baad har naya badlav alag paise ka. Domain aur hosting client ke apne naam pe, kharcha unka.\n\n**Step 4: Message bhejo aur \"haan\" likhwa lo.** Client ka \"haan\" ya \"OK\" wala jawab hi tumhara likhit samjhauta hai. Advance aane ke baad hi kaam shuru karo.\n\n**Step 5: Live karne se pehle final haan.** Poori site banne ke baad pehle demo link pe client ko dikhao. Wo final haan bole, tab site live karo aur baaki aadhe paise lo.\n\n## Copy karne layak prompt\n\n\"Dukaan wale ke liye website deal ka chhota WhatsApp message likho, aasaan Hindi mein. Isme ye baatein ho: [kya banega], [daam], [kitne din], [kitne badlav free]. Ye bhi likho: aadhe paise pehle, aadhe site live hone par. 2 badlav ke baad har badlav ka alag charge. Domain aur hosting client ke naam pe, kharcha client ka. Message 8 line se chhota, izzat wali bhasha, aakhir mein likho ki haan bolein to kaam shuru.\"\n\nJawab aane ke baad usi chat mein bol sakte ho: \"aur chhota karo\" ya \"thoda friendly banao\".\n\n## 3 aam galtiyan\n\n1. **Bina advance kaam shuru karna.** Advance se pata chalta hai ki client sach mein serious hai. Pehle client ke saath chhota advance bhi chalega, par kuch to ho.\n2. **Badlav ki limit na likhna.** \"Bas ek chhota sa badlav\" kabhi khatam nahi hota. Number pehle se tay karo.\n3. **Domain apne naam pe le lena.** Baad mein jhagda ya client chhoot jaaye to unki website tumhare paas atak jaati hai. Domain client ke naam pe rakho, ye bharose ke liye bhi achha hai.\n\n## FAQ\n\n**Pehli website ka kitna charge karun?**\nKoi fixed rate nahi hai. Apne area mein 2-3 log kitna lete hain wo dekho, aur pehle client ke liye chhota kaam chhote daam pe rakho. Reel mein ₹2,000 sirf example hai.\n\n**Client advance dene se mana kare to?**\nKai log mana karenge, ye normal hai. Kaam ko chhota karo (jaise pehle sirf 1 section) ya kam advance maango. Par bina kisi bharose ke poora kaam muft mein mat karo.\n\n**Kya WhatsApp message kaafi hai, ya agreement chahiye?**\nChhote kaam ke liye saaf WhatsApp message aur client ka \"haan\" bahut madad karta hai, kyunki baad mein sab likha mil jaata hai. Bada kaam ho to kisi jaankar se sahi agreement banwao. Ye legal salah nahi hai.\n\n## Limit aur sach\n\nChatGPT ka message galat ya adhura ho sakta hai, bhejne se pehle khud padho aur daam milao. Gemini ka share link sirf demo ke liye hai, asli site ke liye domain aur hosting alag lagte hain aur wo kharcha client ko pehle hi bata do. 3 client x ₹2,000 = ₹6,000 sirf ek hisaab hai, kamai ki koi guarantee nahi. Anjaan logon ko baar baar message mat bhejo, WhatsApp aisa karne pe account band kar sakta hai. Client ka number sirf unki marzi se lo."
+}

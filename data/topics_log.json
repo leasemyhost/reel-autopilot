@@ -528,5 +528,12 @@
     "topic": "Viral 'New Year 2026 → 2027 transition' trend (Daily Jagran 18 Dec 2026: Instagram par AI New Year 2027 transition reels viral - sunehre 2026 ank chingaari/dhuen mein 2027 bante; ek photo se) ka FREE version: Gemini app (Nano Banana 3 - Google blog 8 Dec 2026: 'All Gemini users 18 and older have access... limits vary depending on your subscription', SynthID) mein + se apni photo, prompt (New Year poster, chehra mat badlo, sunehre 2026 chingaari bankar 2027, lambi Insta story jaisi), same chat 'sirf background badlo'; re-hook asli trick: Google Photos > Create > Photo to video > Try Now > Add photo > Subtle movements / I'm feeling lucky (Google Photos Help answer/16763021: limited generations per day, AI plan se zyada, not available in all regions, text prompt 18+, personal account). Pehle editing app/editor ko paise vs ab phone mein 2 minute. Sach: free limit, video har phone/region mein nahi, sirf apni/poochkar photo. Profile trigger: 16 Dec New Year wish card reel. Paid video tools (Flow/Gemini video paid) jaanbujh ke nahi bataye.",
     "hook": "Stop! 2027 trend ke liye app mat khareedo",
     "pillar": "ai_banao"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "morning",
+    "topic": "Series Part 2 (1 Dec evening 'Tumhara pehla client, 1 free demo se' ka follow-up, learnings 6/13/20 Dec mein pending ai_kamai): demo ke baad website deal pakki - free ChatGPT se 1 WhatsApp deal message. Steps: 4 baatein likho (kya banega, daam, kab tak, kitne badlav - example 1 page, ₹2,000, 5 din, 2 badlav free); prompt 'Dukaan wale ke liye website deal ka chhota WhatsApp message likho, aasaan Hindi mein' + paste; asli trick: 50% advance pehle, 50% site live hone par, advance ke baad hi kaam; 2 badlav ke baad extra paise; domain/hosting client ke naam pe, kharcha unka; jawab mein 'haan' = likhit samjhauta; live se pehle Gemini demo link pe final haan. Math 3 x ₹2,000 = ₹6,000 sirf hisaab, guarantee nahi. Sach: kai log advance se mana karenge, AI galti - message khud padho. Koi naya external fact claim nahi (sirf business tareeka + part 1 ke verified Gemini Canvas share link).",
+    "pillar": "ai_kamai",
+    "hook": "Free demo ke baad ₹2,000 aise maango"
   }
 ]
