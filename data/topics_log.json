@@ -514,5 +514,12 @@
     "topic": "Series Part 2 (20 Dec morning holiday project reel ka follow-up): poori sardi ki chhutti ke holiday homework ka roz ka time table free Gemini app se 2 minute mein. Steps: copy se har vishay ka kaam likho (example Hindi 10 page, Maths 2 chapter, 1 project); prompt 'Class 5, 12 din ki chhutti. Ye homework roz ke time table mein baanto' + list paste; shartein: roz padhai 1 ghante se zyada nahi, chhote hisse, khel/aaram, table: Din/Vishay/Kaam/Tick; re-hook: project ke din alag + aakhri 2 din khaali (backup), shaadi/trip din batao to table dobara; screenshot/print, computer pe 'Export to Sheets' (Gemini Apps Help 14184041: table response ke neeche Export to Sheets, sign-in zaroori, sirf computer tab verified); deewar pe roz tick. Sach: Gemini galti kar sakta (Google disclaimer), copy se milao; homework bachcha khud kare. Koi state vacation date nahi bola (official order nahi). Series closed.",
     "hook": "Aakhri 2 din ka rona band. Free time table, 2 minute",
     "pillar": "ai_banao"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "noon",
+    "topic": "English form/bill/notice ka matlab Hindi mein, bina typing (free_tools, concrete output = samjha hua form). Step A: Google Translate app > upar From English, To Hindi > Camera > form pe phone, Shutter se freeze (Google Translate Help answer/6142483 'Translate images'); tip: Hindi pehle download karo to camera translation offline (Help answer/6142473 + 6142483). Re-hook asli trick: Gemini app > + (plus) > Camera (9to5Google 21 Nov 2026 Gemini camera redesign, plus menu) > form ki photo + prompt 'Is form ko aasaan Hindi mein samjhao. Mujhe kaunse khane bharne hain? Har khane ka example' + mushkil shabd poochho (Nominee). Pehle kisi ka intezaar vs ab 2 minute khud. Sach: photo se pehle Aadhaar/khata no./sign dhako, anuvaad galat ho sakta (Help: small/unclear text may not be accurate) - bank se pakka karo, form ke naam pe OTP kabhi nahi. 'Free' claim voice mein nahi kiya. Medical parcha nahi.",
+    "hook": "Bank ka English form? 10 second mein Hindi",
+    "pillar": "free_tools"
   }
 ]
