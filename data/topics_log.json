@@ -521,5 +521,12 @@
     "topic": "English form/bill/notice ka matlab Hindi mein, bina typing (free_tools, concrete output = samjha hua form). Step A: Google Translate app > upar From English, To Hindi > Camera > form pe phone, Shutter se freeze (Google Translate Help answer/6142483 'Translate images'); tip: Hindi pehle download karo to camera translation offline (Help answer/6142473 + 6142483). Re-hook asli trick: Gemini app > + (plus) > Camera (9to5Google 21 Nov 2026 Gemini camera redesign, plus menu) > form ki photo + prompt 'Is form ko aasaan Hindi mein samjhao. Mujhe kaunse khane bharne hain? Har khane ka example' + mushkil shabd poochho (Nominee). Pehle kisi ka intezaar vs ab 2 minute khud. Sach: photo se pehle Aadhaar/khata no./sign dhako, anuvaad galat ho sakta (Help: small/unclear text may not be accurate) - bank se pakka karo, form ke naam pe OTP kabhi nahi. 'Free' claim voice mein nahi kiya. Medical parcha nahi.",
     "hook": "Bank ka English form? 10 second mein Hindi",
     "pillar": "free_tools"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "evening",
+    "topic": "Viral 'New Year 2026 → 2027 transition' trend (Daily Jagran 18 Dec 2026: Instagram par AI New Year 2027 transition reels viral - sunehre 2026 ank chingaari/dhuen mein 2027 bante; ek photo se) ka FREE version: Gemini app (Nano Banana 3 - Google blog 8 Dec 2026: 'All Gemini users 18 and older have access... limits vary depending on your subscription', SynthID) mein + se apni photo, prompt (New Year poster, chehra mat badlo, sunehre 2026 chingaari bankar 2027, lambi Insta story jaisi), same chat 'sirf background badlo'; re-hook asli trick: Google Photos > Create > Photo to video > Try Now > Add photo > Subtle movements / I'm feeling lucky (Google Photos Help answer/16763021: limited generations per day, AI plan se zyada, not available in all regions, text prompt 18+, personal account). Pehle editing app/editor ko paise vs ab phone mein 2 minute. Sach: free limit, video har phone/region mein nahi, sirf apni/poochkar photo. Profile trigger: 16 Dec New Year wish card reel. Paid video tools (Flow/Gemini video paid) jaanbujh ke nahi bataye.",
+    "hook": "Stop! 2027 trend ke liye app mat khareedo",
+    "pillar": "ai_banao"
   }
 ]

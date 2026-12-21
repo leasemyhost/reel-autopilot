@@ -1,0 +1,429 @@
+{
+  "id": "2026-12-21-evening",
+  "topic": "Viral 'New Year 2026 → 2027 transition' trend (Daily Jagran 18 Dec 2026: Instagram par AI New Year 2027 transition reels viral - sunehre 2026 ank chingaari/dhuen mein 2027 bante; ek photo se) ka FREE version: Gemini app (Nano Banana 3 - Google blog 8 Dec 2026: 'All Gemini users 18 and older have access... limits vary depending on your subscription', SynthID) mein + se apni photo, prompt (New Year poster, chehra mat badlo, sunehre 2026 chingaari bankar 2027, lambi Insta story jaisi), same chat 'sirf background badlo'; re-hook asli trick: Google Photos > Create > Photo to video > Try Now > Add photo > Subtle movements / I'm feeling lucky (Google Photos Help answer/16763021: limited generations per day, AI plan se zyada, not available in all regions, text prompt 18+, personal account). Pehle editing app/editor ko paise vs ab phone mein 2 minute. Sach: free limit, video har phone/region mein nahi, sirf apni/poochkar photo. Profile trigger: 16 Dec New Year wish card reel. Paid video tools (Flow/Gemini video paid) jaanbujh ke nahi bataye.",
+  "title": "2026 se 2027 viral New Year photo, free Gemini se",
+  "hook": "Stop! 2027 trend ke liye app mat khareedo",
+  "benefit": "Viewer apni ek photo se Instagram ka viral 2026→2027 New Year photo free Gemini mein 2 minute mein bana ke post/story laga payega, aur Google Photos (jahan feature ho) se usi photo ki chalti clip - bina paid app ya editor ke paise",
+  "trend": "New Year 2027 AI transition reels viral on Instagram - Daily Jagran 18 Dec 2026; prompt sites (promptseen, meraprompt, capleez, Dreamina) same trend Dec 2026",
+  "handle": "Jayant Ke Guides",
+  "slot": "evening",
+  "pillar": "ai_banao",
+  "cover": "Viral [2027] photo free",
+  "cover_badge": "NEW YEAR AI TREND",
+  "cover_sub": "Ek photo → 2027 poster",
+  "seo_title": "2026 Se 2027 New Year AI Photo Kaise Banaye Free - Gemini Prompt",
+  "seo_desc": "Instagram ka viral 2026 se 2027 New Year photo trend apni photo se free Gemini app mein banao, aur Google Photos se video. Copy prompt, steps aur limit Hindi mein.",
+  "sources": [
+    "https://www.thedailyjagran.com/technology/news/new-year-2027-instagram-transition-reels-going-viral-heres-how-you-can-create-yours-10340428",
+    "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+    "https://support.google.com/photos/answer/16763021",
+    "https://9to5google.com/2026/11/21/gemini-camera-redesign/"
+  ],
+  "lines": [
+    {
+      "hi": "स्टॉप! दो हज़ार सत्ताईस वाले ट्रेंड के लिए, ऐप मत ख़रीदो।",
+      "cap": "Stop! [2027] trend ke liye app mat lo"
+    },
+    {
+      "hi": "इंस्टा पे सब, छब्बीस से सत्ताईस वाली नए साल की फ़ोटो डाल रहे हैं।",
+      "cap": "Insta pe [2027] wali photo"
+    },
+    {
+      "hi": "तुम ये अपनी एक फ़ोटो से, फ़्री में बना सकते हो।",
+      "cap": "Apni photo se [Free] mein"
+    },
+    {
+      "hi": "बस जेमिनी ऐप चाहिए, और अठारह साल से बड़े का अकाउंट।",
+      "cap": "Bas [Gemini] app, 18+"
+    },
+    {
+      "hi": "स्टेप एक: जेमिनी ऐप खोलो, प्लस दबाओ, अपनी फ़ोटो जोड़ो।",
+      "cap": "Step 1: [Photo] jodo"
+    },
+    {
+      "hi": "फ़ोटो ऐसी लो, जिसमें चेहरा साफ़ दिखे और रोशनी अच्छी हो।",
+      "cap": "Chehra [Saaf] dikhe",
+      "v": {
+        "type": "check",
+        "items": [
+          "Chehra saaf",
+          "Achhi roshni"
+        ],
+        "upto": 2
+      }
+    },
+    {
+      "hi": "स्टेप दो: अब ये प्रॉम्प्ट लिखो।",
+      "cap": "Step 2: [Prompt] likho"
+    },
+    {
+      "hi": "मेरी इस फ़ोटो से न्यू ईयर पोस्टर बनाओ, चेहरा मत बदलो।",
+      "cap": "Chehra [Same] rahe",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Meri is photo se New Year poster banao, chehra mat badlo"
+      }
+    },
+    {
+      "hi": "पीछे सुनहरे अंकों में दो हज़ार छब्बीस, जो चिंगारी बनकर दो हज़ार सत्ताईस बन रहा हो।",
+      "cap": "[2026] se 2027",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Peeche sunehre 2026, jo chingaari bankar 2027 ban raha ho"
+      }
+    },
+    {
+      "hi": "और लिखो, लंबी फ़ोटो, इंस्टा स्टोरी जैसी।",
+      "cap": "[Story] jaisi lambi",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Lambi photo, Insta story jaisi"
+      }
+    },
+    {
+      "hi": "बस, कुछ ही देर में तुम्हारी फ़ोटो तैयार।",
+      "cap": "Photo [Ready]"
+    },
+    {
+      "hi": "पसंद नहीं आई? उसी चैट में बोलो, सिर्फ़ बैकग्राउंड बदलो।",
+      "cap": "Sirf [Background] badlo"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "इसी फ़ोटो को चलता हुआ वीडियो बनाओ, गूगल फ़ोटोज़ से।",
+      "cap": "Photo se [Video]"
+    },
+    {
+      "hi": "गूगल फ़ोटोज़ खोलो, क्रिएट दबाओ, फिर फ़ोटो टू वीडियो।",
+      "cap": "[Create] dabao"
+    },
+    {
+      "hi": "ट्राई नाउ, फिर ऐड फ़ोटो, और अपनी नई फ़ोटो चुनो।",
+      "cap": "[Add] photo"
+    },
+    {
+      "hi": "सबटल मूवमेंट्स, या आई एम फ़ीलिंग लकी चुनो।",
+      "cap": "[Effect] chuno",
+      "v": {
+        "type": "check",
+        "items": [
+          "Subtle movements",
+          "I'm feeling lucky"
+        ],
+        "upto": 2
+      }
+    },
+    {
+      "hi": "कुछ देर में, तुम्हारी चलती हुई न्यू ईयर क्लिप तैयार।",
+      "cap": "Chalti [Clip] ready"
+    },
+    {
+      "hi": "पहले: एडिटिंग ऐप या एडिटर को पैसे दो।",
+      "cap": "Pehle: [Paise] do",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "अब: फ़ोन में ही, दो मिनट।",
+      "cap": "Ab: [2] minute",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 2,
+        "label": "minute"
+      }
+    },
+    {
+      "hi": "सच भी जान लो।",
+      "cap": "Sach bhi [Jaan] lo"
+    },
+    {
+      "hi": "फ़्री में रोज़ की लिमिट है, इसलिए प्रॉम्प्ट सोच के लिखो।",
+      "cap": "Roz ki [Limit]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "फ़ोटो टू वीडियो अभी हर फ़ोन में नहीं दिखता।",
+      "cap": "Har phone mein [Nahi]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "और सिर्फ़ अपनी, या पूछकर किसी और की फ़ोटो लगाओ।",
+      "cap": "Sirf [Apni] photo",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "न्यू ईयर विश कार्ड वाली ट्रिक भी, प्रोफ़ाइल पे है।",
+      "cap": "Wish card [Profile] pe"
+    },
+    {
+      "hi": "बन गई? कमेंट में दो हज़ार सत्ताईस लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Comment karo [2027]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        3
+      ],
+      "card": "hero",
+      "params": {
+        "window": "New Year 2027",
+        "title": "2026 → 2027",
+        "subtitle": "Apni photo se",
+        "badge": "FREE",
+        "stat_label": "Minute",
+        "stat_from": 0,
+        "stat_to": 2,
+        "stat_style": "plain",
+        "stat_at": "l0+1",
+        "stat_chip": "TREND",
+        "checklist_title": "Chahiye",
+        "items": [
+          "01  Ek photo",
+          "02  Gemini app",
+          "03  18+ account"
+        ],
+        "check_at": "l2+0.3",
+        "phone": {
+          "title": "GEMINI",
+          "subtitle": "IMAGE",
+          "cta": "Photo jodo",
+          "line": "2026 se 2027"
+        }
+      }
+    },
+    {
+      "lines": [
+        4,
+        6
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Gemini",
+        "items": [
+          {
+            "title": "+ dabao",
+            "sub": "Apni photo jodo",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Saaf photo",
+            "sub": "Chehra + roshni",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "Prompt likho",
+            "sub": "Neeche dekho",
+            "at": "l2+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        7,
+        10
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt",
+        "contact": "Gemini",
+        "status": "online",
+        "phone": {
+          "title": "GEMINI",
+          "subtitle": "CHAT",
+          "cta": "Bhejo",
+          "line": "Copy karo"
+        },
+        "messages": [
+          {
+            "text": "Meri is photo se New Year poster banao, chehra mat badlo",
+            "mine": true,
+            "at": "l0+0.3"
+          },
+          {
+            "text": "Peeche sunehre 2026, jo chingaari bankar 2027 ban raha ho",
+            "mine": true,
+            "at": "l1+0.3"
+          },
+          {
+            "text": "Lambi photo, Insta story jaisi",
+            "mine": true,
+            "at": "l2+0.3"
+          }
+        ],
+        "stamp": "PHOTO READY",
+        "stamp_at": "l3+0.5"
+      }
+    },
+    {
+      "lines": [
+        11,
+        13
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Asli trick",
+        "window": "Google Photos",
+        "prompts": [
+          {
+            "text": "> Same chat: sirf background badlo",
+            "at": "l0+0.3"
+          },
+          {
+            "text": "> Google Photos kholo",
+            "at": "l2+0.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "Photo → Video ✓",
+            "at": "l2+1.5"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Sirf photo",
+            "sub": "Ruki hui"
+          },
+          {
+            "chip": "✓",
+            "title": "Video",
+            "sub": "Chalti clip",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        14,
+        17
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Google Photos",
+        "heading": "Photo to video",
+        "counter_fmt": "{n}/3 done",
+        "items": [
+          {
+            "name": "Create",
+            "from": "Tab",
+            "to": "Photo to video",
+            "flip_at": "l0+0.8"
+          },
+          {
+            "name": "Try now",
+            "from": "Add photo",
+            "to": "Nayi photo",
+            "flip_at": "l1+0.8"
+          },
+          {
+            "name": "Effect",
+            "from": "Subtle",
+            "to": "Feeling lucky",
+            "flip_at": "l2+0.8"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        18,
+        19
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Editing app",
+            "Editor ko paise"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "Phone mein",
+            "2 minute"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Free limit mein"
+      }
+    },
+    {
+      "lines": [
+        20,
+        23
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Bina soche prompt",
+            "sub": "Roz ki limit hai"
+          },
+          {
+            "title": "Har phone mein",
+            "sub": "Video abhi nahi"
+          },
+          {
+            "title": "Kisi ki bhi photo",
+            "sub": "Sirf apni / poochkar"
+          }
+        ],
+        "cross_at": [
+          "l1+0.4",
+          "l2+0.4",
+          "l3+0.4"
+        ],
+        "final": {
+          "title": "2027 photo ready",
+          "sub": "Free mein",
+          "bar_label": "Post karo",
+          "at": "l3+2.0"
+        }
+      }
+    },
+    {
+      "lines": [
+        24,
+        26
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "2027",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Photo ban gayi?",
+        "dm_sub": "Comment karo 2027"
+      }
+    }
+  ],
+  "caption": "New Year 2027 ka viral AI photo trend, apni ek photo se, free Gemini AI mein. Koi paid app nahi.\nPhir Google Photos se usi photo ka chhota video bhi bana sakte ho.\n\n3 step:\n1. Gemini app kholo, + dabao, apni saaf photo jodo (chehra aur roshni achhi).\n2. Prompt likho: \"Meri is photo se New Year poster banao, chehra mat badlo. Peeche sunehre ankon mein 2026, jo chingaari bankar 2027 ban raha ho. Lambi photo, Insta story jaisi.\"\n3. Pasand na aaye to usi chat mein bolo: \"sirf background badlo\".\n\nAsli trick: Google Photos > Create > Photo to video > Try now > Add photo, phir Subtle movements ya I'm feeling lucky chuno.\n\nSach: free mein roz ki limit hai. Photo to video abhi har phone/region mein nahi dikhta. Gemini image ke liye 18+ account chahiye. Sirf apni ya poochkar kisi ki photo lagao.\n\nBan gayi? Comment mein 2027 likho, sabko reply karunga.\n\n#aitools #geminiai #newyear2027 #aitoolsforfree #aihindi",
+  "article": "Naya saal aate hi Instagram par ek trend har taraf dikh raha hai: peeche bade sunehre ankon mein 2026 likha hota hai, jo chingaari aur dhuen ke saath 2027 mein badal jaata hai, aur saamne insaan khada hota hai. Daily Jagran ne 18 December 2026 ki report mein bataya ki ye New Year 2027 transition reels viral ho rahi hain aur ek hi photo se bani hoti hain. Bahut log iske liye paid app ya editor dhoondhte hain. Is guide mein hum dekhenge ki iska photo wala version free Gemini app mein apni ek photo se kaise banta hai, aur phir Google Photos se usi photo ki chhoti chalti clip kaise ban sakti hai.\n\n## Ye kiske kaam ka hai\n\nYe guide har us insaan ke liye hai jo naye saal par apni ek achhi photo post karna chahta hai - Instagram post, story, WhatsApp status ya DP. Isme koi designing ya editing aani zaroori nahi hai. Bas phone aur thoda dhyaan se likha hua prompt.\n\n## Zaroori cheezein\n\n1. Gemini app (ya computer par gemini.google.com) aur Google account.\n2. Account 18 saal ya usse bade insaan ka ho. Google ke 8 December 2026 ke blog ke hisaab se Nano Banana 3 (Gemini ka naya image model) 18+ sabhi Gemini users ke liye hai, par limit plan ke hisaab se alag hoti hai.\n3. Apni ek saaf photo - chehra saaf dikhe, roshni achhi ho, peeche zyada bheed na ho.\n4. Video wale hisse ke liye Google Photos app (personal Google account).\n\n## Step by step: photo banao\n\n1. Gemini app kholo. Neeche type karne wale box ke paas plus (+) button dabao aur apni photo jodo.\n2. Ab ye prompt likho (copy kar lo):\n\n\"Meri is photo se New Year poster banao, chehra mat badlo. Peeche sunehre ankon mein 2026, jo chingaari bankar 2027 ban raha ho. Lambi photo, Insta story jaisi.\"\n\n3. Bhejo aur thoda intezaar karo. Photo ban jaayegi.\n4. Pasand na aaye to poora dobara mat karo. Usi chat mein likho: \"sirf background badlo\" ya \"chingaari thodi kam karo\". Isse baaki photo waisi hi rehti hai.\n5. Photo download karo aur post ya story mein lagao.\n\n## Asli trick: photo ko video banao\n\nViral reels mein photo chalti hui dikhti hai. Iske liye Google Photos ka Photo to video feature kaam aata hai. Google Photos Help ke hisaab se steps ye hain:\n\n1. Google Photos app kholo.\n2. Create dabao, phir Photo to video.\n3. Try now dabao, phir Add photo se Gemini wali nayi photo chuno.\n4. Effect chuno: Subtle movements (halki asli jaisi harkat, jaise muskurana ya haath hilana) ya I'm feeling lucky (kabhi confetti, balloon jaise effects).\n5. Video banne do, phir Save ya Share dabao.\n\nLandscape photo apne aap portrait video ke size mein kat jaati hai, isliye lambi (story jaisi) photo yahan bhi behtar rehti hai.\n\n## Copy karne layak aur prompts\n\n- \"Is photo mein mere kapde wahi rakho, sirf peeche raat ka aasman aur aatishbaazi daalo, upar Happy New Year 2027 likho.\"\n- \"Isi photo ko halki sunehri roshni wala cinematic poster banao, chehra bilkul mat badlo.\"\n- \"Neeche chhote akshar mein mera naam likho: Rahul.\" (Naam spelling hamesha khud padho.)\n\n## 3 aam galtiyan\n\n1. Dhundhli ya door se li photo dena. AI chehra theek se nahi pakad paata aur chehra badal sakta hai.\n2. Har baar naya chat shuru karna. Badlav usi chat mein maango, warna limit jaldi khatam hoti hai.\n3. Kisi aur ki photo bina poochhe lagana. Sirf apni, ya jisse poochh liya ho uski photo use karo.\n\n## FAQ\n\n**Kya ye sach mein free hai?**\nGemini mein image banana 18+ users ke liye hai aur free mein bhi milta hai, par roz ki limit hai jo plan ke hisaab se badalti hai. Google Photos mein bhi roz ki limited generations milti hain; paid Google AI plan se zyada milti hain.\n\n**Mere phone mein Photo to video nahi dikh raha, kyun?**\nGoogle ke apne Help page ke hisaab se ye features abhi sabhi regions mein available nahi hain. App update karke dekho; na dikhe to sirf photo wala hissa use karo.\n\n**Kya AI photo par koi nishaan hota hai?**\nGoogle ke mutabik Nano Banana 3 se bani images mein na dikhne wala SynthID watermark aur Content Credentials hote hain, taaki pata chal sake ki ye AI se bani hai.\n\n## Limit aur sach\n\nFree limit roz ki hai, isliye prompt pehle soch kar likho. Video wala feature har phone aur region mein abhi nahi hai. AI kabhi chehra thoda badal deta hai ya spelling galat kar deta hai - post karne se pehle dhyaan se dekho. Ye sirf mazedaar post ke liye hai; isse koi kamai ya followers ki guarantee nahi hai."
+}
