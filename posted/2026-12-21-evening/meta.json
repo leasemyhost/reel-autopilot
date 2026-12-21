@@ -1,0 +1,16 @@
+{
+  "title": "2026 se 2027 viral New Year photo, free Gemini se",
+  "topic": "Viral 'New Year 2026 → 2027 transition' trend (Daily Jagran 18 Dec 2026: Instagram par AI New Year 2027 transition reels viral - sunehre 2026 ank chingaari/dhuen mein 2027 bante; ek photo se) ka FREE version: Gemini app (Nano Banana 3 - Google blog 8 Dec 2026: 'All Gemini users 18 and older have access... limits vary depending on your subscription', SynthID) mein + se apni photo, prompt (New Year poster, chehra mat badlo, sunehre 2026 chingaari bankar 2027, lambi Insta story jaisi), same chat 'sirf background badlo'; re-hook asli trick: Google Photos > Create > Photo to video > Try Now > Add photo > Subtle movements / I'm feeling lucky (Google Photos Help answer/16763021: limited generations per day, AI plan se zyada, not available in all regions, text prompt 18+, personal account). Pehle editing app/editor ko paise vs ab phone mein 2 minute. Sach: free limit, video har phone/region mein nahi, sirf apni/poochkar photo. Profile trigger: 16 Dec New Year wish card reel. Paid video tools (Flow/Gemini video paid) jaanbujh ke nahi bataye.",
+  "hook": "Stop! 2027 trend ke liye app mat khareedo",
+  "slot": "evening",
+  "sources": [
+    "https://www.thedailyjagran.com/technology/news/new-year-2027-instagram-transition-reels-going-viral-heres-how-you-can-create-yours-10340428",
+    "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+    "https://support.google.com/photos/answer/16763021",
+    "https://9to5google.com/2026/11/21/gemini-camera-redesign/"
+  ],
+  "id": "2026-12-21-evening",
+  "duration": 92.9,
+  "built_at": "2026-12-21T10:04:06.374344Z",
+  "status": "ready"
+}
