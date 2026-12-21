@@ -1,8 +1,8 @@
 {
   "account": {
     "id": "17841451212571971",
-    "followers_count": 45,
-    "media_count": 82,
+    "followers_count": 46,
+    "media_count": 83,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -653,6 +653,15 @@
       "posted_at": "2026-12-20T05:04:31.610488Z",
       "permalink": "https://www.instagram.com/reel/DhKG7QjPjPS/",
       "error": "GET https://graph.facebook.com/v22.0/18008070279040238/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-21-morning",
+      "title": "Holiday homework time table, free Gemini se",
+      "hook": "Aakhri 2 din ka rona band. Free time table, 2 minute",
+      "topic": "Series Part 2 (20 Dec morning holiday project reel ka follow-up): poori sardi ki chhutti ke holiday homework ka roz ka time table free Gemini app se 2 minute mein. Steps: copy se har vishay ka kaam likho (example Hindi 10 page, Maths 2 chapter, 1 project); prompt 'Class 5, 12 din ki chhutti. Ye homework roz ke time table mein baanto' + list paste; shartein: roz padhai 1 ghante se zyada nahi, chhote hisse, khel/aaram, table: Din/Vishay/Kaam/Tick; re-hook: project ke din alag + aakhri 2 din khaali (backup), shaadi/trip din batao to table dobara; screenshot/print, computer pe 'Export to Sheets' (Gemini Apps Help 14184041: table response ke neeche Export to Sheets, sign-in zaroori, sirf computer tab verified); deewar pe roz tick. Sach: Gemini galti kar sakta (Google disclaimer), copy se milao; homework bachcha khud kare. Koi state vacation date nahi bola (official order nahi). Series closed.",
+      "posted_at": "2026-12-21T03:28:09.445084Z",
+      "permalink": "https://www.instagram.com/reel/DhMgrsyu0hM/",
+      "error": "GET https://graph.facebook.com/v22.0/18147626695719263/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
