@@ -1,0 +1,16 @@
+{
+  "title": "English form ka matlab Hindi mein, phone camera se",
+  "topic": "English form/bill/notice ka matlab Hindi mein, bina typing (free_tools, concrete output = samjha hua form). Step A: Google Translate app > upar From English, To Hindi > Camera > form pe phone, Shutter se freeze (Google Translate Help answer/6142483 'Translate images'); tip: Hindi pehle download karo to camera translation offline (Help answer/6142473 + 6142483). Re-hook asli trick: Gemini app > + (plus) > Camera (9to5Google 21 Nov 2026 Gemini camera redesign, plus menu) > form ki photo + prompt 'Is form ko aasaan Hindi mein samjhao. Mujhe kaunse khane bharne hain? Har khane ka example' + mushkil shabd poochho (Nominee). Pehle kisi ka intezaar vs ab 2 minute khud. Sach: photo se pehle Aadhaar/khata no./sign dhako, anuvaad galat ho sakta (Help: small/unclear text may not be accurate) - bank se pakka karo, form ke naam pe OTP kabhi nahi. 'Free' claim voice mein nahi kiya. Medical parcha nahi.",
+  "hook": "Bank ka English form? 10 second mein Hindi",
+  "slot": "noon",
+  "sources": [
+    "https://support.google.com/translate/answer/6142483?hl=en",
+    "https://support.google.com/translate/answer/6142473?hl=en",
+    "https://9to5google.com/2026/11/21/gemini-camera-redesign/",
+    "https://blog.google/intl/en-in/products/google-search-ai-mode-now-available-in-hindi/"
+  ],
+  "id": "2026-12-21-noon",
+  "duration": 80.3,
+  "built_at": "2026-12-21T04:03:37.212012Z",
+  "status": "ready"
+}

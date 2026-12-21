@@ -1,0 +1,15 @@
+English form ka matlab Hindi mein, sirf phone camera se. Bank form, bijli bill, school notice, bina typing.
+Google Translate camera aur Gemini app se khud samjho, khud bharo.
+
+3 step:
+1. Google Translate app kholo, upar English se Hindi chuno.
+2. Camera dabao, form pe phone rakho. Shutter dabao to anuvaad ruk jayega.
+3. Hindi pehle download kar lo, phir bina internet bhi chalega.
+
+Asli trick: Gemini app mein + dabao, Camera se form ki photo lo aur likho: "Is form ko aasaan Hindi mein samjhao. Mujhe kaunse khane bharne hain? Har khane ka example do." Jo shabd samajh na aaye (jaise Nominee), wahi poochh lo.
+
+Sach: photo se pehle Aadhaar number, khata number aur sign dhak do. Anuvaad galat ho sakta hai, zaroori baat bank se pakki karo. Form ke naam pe koi OTP maange to kabhi mat do.
+
+Kaunsa form sabse mushkil lagta hai? Comment karo, sabko reply karunga.
+
+#aitools #googletranslate #geminihindi #aitoolsforfree #techtipshindi
