@@ -1,0 +1,15 @@
+{
+  "title": "Website client se deal pakki, free ChatGPT message se",
+  "topic": "Series Part 2 (1 Dec evening 'Tumhara pehla client, 1 free demo se' ka follow-up, learnings 6/13/20 Dec mein pending ai_kamai): demo ke baad website deal pakki - free ChatGPT se 1 WhatsApp deal message. Steps: 4 baatein likho (kya banega, daam, kab tak, kitne badlav - example 1 page, ₹2,000, 5 din, 2 badlav free); prompt 'Dukaan wale ke liye website deal ka chhota WhatsApp message likho, aasaan Hindi mein' + paste; asli trick: 50% advance pehle, 50% site live hone par, advance ke baad hi kaam; 2 badlav ke baad extra paise; domain/hosting client ke naam pe, kharcha unka; jawab mein 'haan' = likhit samjhauta; live se pehle Gemini demo link pe final haan. Math 3 x ₹2,000 = ₹6,000 sirf hisaab, guarantee nahi. Sach: kai log advance se mana karenge, AI galti - message khud padho. Koi naya external fact claim nahi (sirf business tareeka + part 1 ke verified Gemini Canvas share link).",
+  "hook": "Free demo ke baad ₹2,000 aise maango",
+  "slot": "morning",
+  "sources": [
+    "https://support.google.com/gemini/answer/16047321?hl=en",
+    "https://chatgpt.com/",
+    "https://www.whatsapp.com/legal/messaging-guidelines?lang=en"
+  ],
+  "id": "2026-12-22-morning",
+  "duration": 102.2,
+  "built_at": "2026-12-22T00:04:59.929972Z",
+  "status": "ready"
+}
