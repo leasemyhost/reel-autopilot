@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 47,
-    "media_count": 87,
+    "media_count": 88,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -680,6 +680,15 @@
       "posted_at": "2026-12-21T07:28:02.532995Z",
       "permalink": "https://www.instagram.com/reel/DhM8KF3RPgX/",
       "error": "GET https://graph.facebook.com/v22.0/18146035459619857/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-22-evening",
+      "title": "ChatGPT Santa voice - bachche ki Santa se baat, free",
+      "hook": "Christmas pe bachche ki Santa se baat, free",
+      "topic": "Christmas 2026 trend (25 Dec; Times Now 22 Dec 2026 'Merry Christmas 2026 viral trend' Gemini/ChatGPT) - ChatGPT Santa voice wapas (Android Headlines 18 Dec 2026, TheModems 18 Dec, BigGo 18 Dec: Free/Go/Plus/Pro, iOS+Android+web, Voice > snowflake upar kone mein, dobara dabao to normal awaaz, chalti chat mein bhi Santa bula sakte ho, 1 January tak / saal ke ant tak). Steps: app update > Voice > snowflake; parent pehle bole 'Santa, mere bete Aarav se Hindi mein baat karo, wo 7 saal ka hai', phone bachche ko, saath baitho. Re-hook asli trick: bachche ke naam ki 2 min Christmas kahani + seekh (daant saaf), same baatcheet mein ₹500 ke andar 3 gift idea, snowflake dobara = normal. Pehle dress/party kharcha vs ab phone mein free. Sach: AI awaaz, ChatGPT 13+ (OpenAI Terms of Use) - apne account se apne saamne, bachche ka pata/school/photo nahi, free voice limit ho sakti hai, 1 Jan ko khatam. Pillar tricks (is hafte 0 the); kal shaam ka NY photo trend (Gemini/Google Photos) se alag tool + format.",
+      "posted_at": "2026-12-22T10:37:04.434712Z",
+      "permalink": "https://www.instagram.com/reel/DhP2kF1SRID/",
+      "error": "GET https://graph.facebook.com/v22.0/18111846032372094/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     },
     {
       "id": "2026-12-22-morning",
