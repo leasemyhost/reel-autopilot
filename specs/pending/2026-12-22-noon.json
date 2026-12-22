@@ -1,0 +1,443 @@
+{
+  "id": "2026-12-22-noon",
+  "topic": "Interview ka pehla sawaal 'apne baare mein batao' (Tell me about yourself) ka 1 minute ka apna jawab free AI se. Steps: kaagaz pe 4 baatein (padhai, ek project/kaam, 2 khoobiyan, naukri kyun); free ChatGPT (help.openai.com 9275245: free users everyday text messages) mein prompt '1 minute ka jawab, kram: abhi kya hoon -> pehle kya kiya -> aage kya chahiye' + 4 baatein paste (Naukri.com campus guide: naam + degree/goal, phir achievements/internship/project, skills, aakhir mein role ke liye utsah; galtiyan: bina structure, 'hard worker' jaise general claim bina example, ratta jaisa lagna); re-hook asli trick: khaali shabd hatao, har khoobi ke saath project se sachcha example; Gemini Live (Google blog 14 Dec 2026 biggest upgrade: free, Android+iOS, 70+ languages, 18+, kuch features subscription; Hindi - Google for India Oct 2024) mein mock interview 'tum interviewer ho' + 'kya lamba tha, kya chhoota', roz 5 min x 3 din. Sach: jo kiya nahi wo mat daalo, AI galti - khud padho apne shabdon mein bolo, naukri guarantee nahi. Open loop: Part 2 kal 1 baje 'tumhari kamzori kya hai' ka jawab. Learnings 20 Dec idea #3.",
+  "title": "Apne baare mein batao - 1 minute jawab free AI se",
+  "hook": "Apne baare mein batao? Tumhara jawab, 2 minute mein free",
+  "benefit": "Viewer interview ke pehle sawaal 'apne baare mein batao' ka apni asli baaton wala 1 minute ka jawab 2 minute mein bana lega aur phone pe Gemini Live se bolne ki practice karke interview mein atakne se bachega - bina coaching ke paise",
+  "trend": "Aaj (22 Dec) India tech trend: 1 Jan 2027 rules (SIM binding, TRAI validity, bank SMS - Gizbot/BusinessToday 16 Dec) pehle hi cover ho chuke aur 29-31 Dec checklist planned; naya broad AI trend nahi mila. Isliye evergreen ai_banao (naukri) - learnings 20 Dec idea #3. Morning ai_kamai (website deal) tha, pillar alag.",
+  "handle": "Jayant Ke Guides",
+  "slot": "noon",
+  "pillar": "ai_banao",
+  "cover": "Interview ka [PEHLA] sawaal",
+  "cover_badge": "FREE AI TRICK",
+  "cover_sub": "1 minute jawab, ready",
+  "seo_title": "Tell Me About Yourself Ka Jawab Kaise De - Free AI Se Hindi Mein",
+  "seo_desc": "Interview mein 'apne baare mein batao' pe atakte ho? Free ChatGPT se apni baaton wala 1 minute ka jawab banao aur Gemini Live se practice karo. Prompt, kram aur galtiyan Hindi mein.",
+  "sources": [
+    "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+    "https://www.naukri.com/campus/career-guidance/how-to-answer-tell-me-about-yourself",
+    "https://ppc.land/gemini-live-keeps-working-after-users-hang-up-free-in-70-languages/",
+    "https://support.google.com/gemini/answer/15274899"
+  ],
+  "lines": [
+    {
+      "hi": "अपने बारे में बताओ? तुम्हारा जवाब, दो मिनट में, फ़्री।",
+      "cap": "Apne baare mein [Batao]"
+    },
+    {
+      "hi": "इंटरव्यू में ये सवाल, अक्सर सबसे पहले आता है।",
+      "cap": "Interview ka [Pehla] sawaal"
+    },
+    {
+      "hi": "और कई लोग, नाम और शहर बोलकर अटक जाते हैं।",
+      "cap": "Naam bolke [Atak] gaye",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "आज तुम्हारे पास, एक मिनट का अपना जवाब होगा।",
+      "cap": "1 minute ka [Jawab]",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 60,
+        "label": "second"
+      }
+    },
+    {
+      "hi": "स्टेप एक: कागज़ पे चार बातें लिखो।",
+      "cap": "Step 1: Kaagaz pe [4 baatein]"
+    },
+    {
+      "hi": "पढ़ाई, एक प्रोजेक्ट या काम, दो खूबियाँ, और ये नौकरी क्यों चाहिए।",
+      "cap": "Padhai, kaam, [Khoobi]",
+      "v": {
+        "type": "check",
+        "items": [
+          "Padhai",
+          "Project / kaam",
+          "2 khoobiyan",
+          "Naukri kyun"
+        ],
+        "upto": 4
+      }
+    },
+    {
+      "hi": "स्टेप दो: फ़्री चैटजीपीटी खोलो, और ये लिखो।",
+      "cap": "Step 2: [ChatGPT] kholo"
+    },
+    {
+      "hi": "मेरे लिए, अपने बारे में बताओ का, एक मिनट का जवाब लिखो।",
+      "cap": "1 minute ka [Jawab] likho",
+      "v": {
+        "type": "chat",
+        "title": "ChatGPT",
+        "text": "Mere liye 'apne baare mein batao' ka 1 minute ka jawab likho"
+      }
+    },
+    {
+      "hi": "क्रम रखो: अभी क्या हूँ, पहले क्या किया, आगे क्या चाहिए।",
+      "cap": "Abhi, pehle, [Aage]",
+      "v": {
+        "type": "chat",
+        "title": "ChatGPT",
+        "text": "Kram: abhi kya hoon, pehle kya kiya, aage kya chahiye"
+      }
+    },
+    {
+      "hi": "नीचे अपनी चार बातें पेस्ट करो, और भेजो।",
+      "cap": "4 baatein [Paste] karo"
+    },
+    {
+      "hi": "पहले: घंटा भर सोचो, फिर भी इंटरव्यू में अटको।",
+      "cap": "Pehle: [Ghanta] bhar",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "अब: दो मिनट में, तुम्हारी अपनी बातों से जवाब।",
+      "cap": "Ab: [2] minute",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 2,
+        "label": "minute"
+      }
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "जवाब में हार्ड वर्किंग जैसे खाली शब्द हों, तो उदाहरण माँगो।",
+      "cap": "Khaali shabd [Hatao]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "लिखो: हर खूबी के साथ, मेरे प्रोजेक्ट से एक सच्चा उदाहरण जोड़ो।",
+      "cap": "Har khoobi ka [Example]",
+      "v": {
+        "type": "chat",
+        "title": "ChatGPT",
+        "text": "Har khoobi ke saath mere project se ek sachcha example jodo"
+      }
+    },
+    {
+      "hi": "स्टेप तीन: जेमिनी ऐप खोलो, और लाइव दबाओ।",
+      "cap": "Step 3: [Gemini] Live"
+    },
+    {
+      "hi": "बोलो: तुम इंटरव्यूअर हो, मुझसे अपने बारे में पूछो।",
+      "cap": "Tum [Interviewer] ho",
+      "v": {
+        "type": "chat",
+        "title": "Gemini Live",
+        "text": "Tum interviewer ho. Mujhse 'apne baare mein batao' poochho"
+      }
+    },
+    {
+      "hi": "जवाब बोलो, फिर पूछो: क्या लंबा था, क्या छूट गया?",
+      "cap": "Kya [Chhoota] poochho",
+      "v": {
+        "type": "chat",
+        "title": "Gemini Live",
+        "text": "Kya lamba tha? Kya chhoot gaya?"
+      }
+    },
+    {
+      "hi": "रोज़ पाँच मिनट, तीन दिन। रटना नहीं, अपनी बात बोलनी है।",
+      "cap": "Roz 5 min, [3] din"
+    },
+    {
+      "hi": "सच भी जान लो।",
+      "cap": "Sach bhi [Jaan] lo"
+    },
+    {
+      "hi": "जो किया नहीं, वो जवाब में मत डालो। इंटरव्यूअर पूछ लेगा।",
+      "cap": "Jhooth [Mat] daalo",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "एआई गलती कर सकता है, हर लाइन ख़ुद पढ़ो, अपने शब्दों में बोलो।",
+      "cap": "Khud [Padho]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "और नौकरी की गारंटी कोई नहीं देता, तैयारी तुम्हारे हाथ में है।",
+      "cap": "Guarantee [Nahi]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "पार्ट टू कल दोपहर एक बजे: तुम्हारी कमज़ोरी क्या है, उसका जवाब।",
+      "cap": "Part 2 kal: [Kamzori]"
+    },
+    {
+      "hi": "तुम्हें कौन सा सवाल डराता है? कमेंट करो, सबको रिप्लाई करूँगा।",
+      "cap": "Kaunsa sawaal? [Comment] karo"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        3
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Interview",
+        "title": "Apne Baare Mein",
+        "subtitle": "1 minute ka jawab",
+        "badge": "FREE AI",
+        "stat_label": "Second",
+        "stat_from": 0,
+        "stat_to": 60,
+        "stat_style": "plain",
+        "stat_at": "l3",
+        "stat_chip": "READY",
+        "checklist_title": "Jawab",
+        "items": [
+          "01  Abhi kya hoon",
+          "02  Pehle kya kiya",
+          "03  Aage kya chahiye"
+        ],
+        "check_at": "l1+0.3",
+        "phone": {
+          "title": "INTERVIEW",
+          "subtitle": "PEHLA SAWAAL",
+          "cta": "Taiyaar ho",
+          "line": "Apne baare mein batao"
+        }
+      }
+    },
+    {
+      "lines": [
+        4,
+        6
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Taiyaari",
+        "items": [
+          {
+            "title": "4 baatein likho",
+            "sub": "Kaagaz pe",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Padhai, kaam, khoobi",
+            "sub": "Naukri kyun",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "ChatGPT kholo",
+            "sub": "Free",
+            "at": "l2+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        7,
+        9
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt",
+        "contact": "ChatGPT",
+        "status": "online",
+        "phone": {
+          "title": "CHATGPT",
+          "subtitle": "CHAT",
+          "cta": "Bhejo",
+          "line": "Apni 4 baatein"
+        },
+        "messages": [
+          {
+            "text": "Mere liye 'apne baare mein batao' ka 1 minute ka jawab likho",
+            "mine": true,
+            "at": "l0+0.3"
+          },
+          {
+            "text": "Kram: abhi -> pehle -> aage",
+            "mine": true,
+            "at": "l1+0.3"
+          },
+          {
+            "text": "Meri 4 baatein: ...",
+            "mine": true,
+            "at": "l2+0.3"
+          }
+        ],
+        "stamp": "JAWAB READY",
+        "stamp_at": "l2+1.8"
+      }
+    },
+    {
+      "lines": [
+        10,
+        11
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Ghanta bhar socho",
+            "Phir bhi atko"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "2 minute",
+            "Apni baaton se"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Free ChatGPT se"
+      }
+    },
+    {
+      "lines": [
+        12,
+        14
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Asli trick",
+        "window": "ChatGPT",
+        "prompts": [
+          {
+            "text": "> 'Hard working' hatao",
+            "at": "l1+0.3"
+          },
+          {
+            "text": "> Har khoobi ka example",
+            "at": "l2+0.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "Sachcha jawab ✓",
+            "at": "l2+1.8"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Khaali shabd",
+            "sub": "Yaad nahi rehta"
+          },
+          {
+            "chip": "✓",
+            "title": "Example",
+            "sub": "Yaad reh jaata",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        15,
+        18
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Gemini Live",
+        "heading": "Mock interview",
+        "counter_fmt": "{n}/3 din",
+        "items": [
+          {
+            "name": "Din 1",
+            "from": "Atka",
+            "to": "Bola",
+            "flip_at": "l2+0.8"
+          },
+          {
+            "name": "Din 2",
+            "from": "Lamba",
+            "to": "Chhota",
+            "flip_at": "l3+0.6"
+          },
+          {
+            "name": "Din 3",
+            "from": "Ratta",
+            "to": "Apni baat",
+            "flip_at": "l3+1.6"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        19,
+        22
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Jhooth daalna",
+            "sub": "Interviewer poochh lega"
+          },
+          {
+            "title": "AI pe aankh band",
+            "sub": "Khud padho"
+          },
+          {
+            "title": "Guarantee",
+            "sub": "Koi nahi deta"
+          }
+        ],
+        "cross_at": [
+          "l1+0.4",
+          "l2+0.4",
+          "l3+0.4"
+        ],
+        "final": {
+          "title": "Apna jawab",
+          "sub": "Apne shabdon mein",
+          "bar_label": "Taiyaar",
+          "at": "l3+2.0"
+        }
+      }
+    },
+    {
+      "lines": [
+        23,
+        25
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "PART 2",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Kaunsa sawaal darata hai?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Interview mein \"apne baare mein batao\" pe atakna band. Free ChatGPT se 1 minute ka apna jawab, 2 minute mein.\nTell me about yourself ka jawab Hindi mein, phir Gemini Live se bolne ki practice.\n\n3 step:\n1. Kaagaz pe 4 baatein likho: padhai, ek project ya kaam, 2 khoobiyan, ye naukri kyun chahiye.\n2. Free ChatGPT mein likho: \"Mere liye 'apne baare mein batao' ka 1 minute ka jawab likho. Kram: abhi kya hoon, pehle kya kiya, aage kya chahiye.\" Neeche apni 4 baatein paste karo.\n3. Gemini app mein Live dabao aur bolo: \"Tum interviewer ho, mujhse apne baare mein poochho.\" Jawab bolo, phir poochho kya lamba tha, kya chhoot gaya.\n\nAsli trick: \"hard working\" jaise khaali shabd hatao. Har khoobi ke saath apne project se ek sachcha example jodo.\n\nSach: jo kiya nahi wo jawab mein mat daalo. AI galti kar sakta hai, har line khud padho aur apne shabdon mein bolo. Naukri ki guarantee koi nahi deta.\n\nPart 2 kal 1 baje: \"tumhari kamzori kya hai\" ka jawab. Tumhe kaunsa interview sawaal sabse zyada darata hai?\n\n#aitools #chatgpthindi #interviewtips #aitoolsforfree #naukri",
+  "article": "Interview chahe sarkari ho, private company ka ho ya campus placement ka, ek sawaal lagbhag har jagah aata hai: \"Apne baare mein batao\" ya English mein \"Tell me about yourself\". Ye sawaal aasaan lagta hai, lekin bahut log isi pe atak jaate hain. Naam, shehar aur degree bol dete hain, phir samajh nahi aata aage kya bolein. Is guide mein hum dekhenge ki free ChatGPT se apni asli baaton wala 1 minute ka jawab kaise banayein, aur phir phone pe Gemini Live se uski bolne ki practice kaise karein.\n\n## Ye kiske kaam ka hai\n\nYe guide freshers, college students, pehli naukri dhoondh rahe logon, aur job badalne wale sabke kaam ka hai. Hindi medium se padhe ho aur English interview se ghabrahat hoti hai, tab bhi kaam aayega, kyunki tum pehle Hindi mein jawab samajh sakte ho aur phir chaaho to English mein bhi bana sakte ho.\n\n## Kya chahiye\n\n1. Ek smartphone ya computer.\n2. ChatGPT (free account kaafi hai) - chatgpt.com ya ChatGPT app.\n3. Gemini app (bolne ki practice ke liye), Google account se login. Gemini Live 18 saal se upar ke users ke liye hai.\n4. Ek kaagaz aur pen, 5 minute.\n\n## Jawab ka dhancha: abhi, pehle, aage\n\nNaukri.com ki campus guide bhi lagbhag yahi kram batati hai: shuru mein naam aur tum abhi kya kar rahe ho, phir padhai, project ya internship jaisi khaas baatein, phir tumhari skills, aur aakhir mein ye role tumhe kyun chahiye. Seedha bolein to teen hisse:\n\n1. Abhi: main kaun hoon, abhi kya padh raha ya kar raha hoon.\n2. Pehle: maine kya kiya - ek project, internship, part-time kaam ya koi zimmedari.\n3. Aage: mujhe ye naukri kyun chahiye aur main yahan kya seekhna/dena chahta hoon.\n\n## Step-by-step\n\n1. Kaagaz pe 4 baatein likho: (a) padhai - degree, college, saal, (b) ek project ya kaam jo tumne sach mein kiya, (c) do khoobiyan, (d) ye naukri kyun chahiye.\n2. ChatGPT kholo aur neeche wala prompt copy karo.\n3. Prompt ke neeche apni 4 baatein paste karo aur bhejo.\n4. Jawab padho. Jo line tumhari nahi lagti, usse badalne ko bolo.\n5. Gemini app kholo, Live button dabao aur mock interview shuru karo.\n\n## Copy karne layak prompt\n\n\"Mere liye interview ke sawaal 'apne baare mein batao' ka 1 minute ka jawab likho, aasaan Hindi mein. Kram rakho: abhi main kya hoon, pehle maine kya kiya, aage mujhe kya chahiye. Sirf meri di hui baaton ka use karo, kuch nayi baat mat jodo. Meri baatein: ...\"\n\nAsli trick wala doosra prompt: \"Is jawab mein 'hard working' jaise khaali shabd hatao. Har khoobi ke saath mere project se ek sachcha example jodo.\"\n\nEnglish chahiye to: \"Ab yahi jawab simple English mein likho, chhote sentences mein.\"\n\nGemini Live mein bolo: \"Tum interviewer ho. Mujhse 'apne baare mein batao' poochho. Mere jawab ke baad batao kya lamba tha aur kya chhoot gaya.\"\n\n## 3 aam galtiyan\n\n1. Bina dhanche ke bolna. Idhar-udhar ki baatein, poora parivar, hobbies ki lambi list - interviewer ko tumhara kaam se juda safar sunna hai.\n2. Khaali shabd. \"Main hard working hoon\" har koi bolta hai. Ek chhota example (\"college fest mein 20 logon ki team sambhali\") zyada yaad rehta hai.\n3. Ratta lagana. Ratta wala jawab robot jaisa lagta hai aur ek shabd bhoole to sab bhool jaate ho. Point yaad rakho, shabd apne bolo. Roz 5 minute, 3 din practice kaafi hai.\n\n## FAQ\n\n**Jawab kitna lamba ho?**\nGuides alag-alag samay batati hain, lekin lagbhag 1 minute ka saaf jawab achha maana jaata hai. Interviewer aur poochhe to tab detail do.\n\n**Kya experience nahi hai to bhi chalega?**\nHaan. College project, internship, ghar ki dukaan sambhalna, koi volunteer kaam - jo sach mein kiya hai wahi \"pehle\" wale hisse mein daalo.\n\n**Kya Gemini Live Hindi samajhta hai?**\nGoogle ke mutabik Gemini Live 70 se zyada bhashaon mein chalta hai, Hindi bhi. Android aur iPhone dono pe free hai, lekin kuch features ke liye setup ya subscription lag sakta hai.\n\n## Sach aur limit\n\nAI tumhare liye jawab ka dhancha bana sakta hai, lekin interview tumhe dena hai. Jo kaam tumne nahi kiya, wo jawab mein mat daalo - interviewer usi pe sawaal poochh lega. AI galti kar sakta hai ya badha-chadha ke likh sakta hai, isliye har line khud padho aur apne shabdon mein bolo. Aur koi bhi tool ya guide naukri ki guarantee nahi deta; taiyaari aur imaandari tumhare haath mein hai. Agla part kal: \"tumhari kamzori kya hai\" ka imaandaar jawab."
+}
