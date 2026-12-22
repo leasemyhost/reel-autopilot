@@ -1,0 +1,417 @@
+{
+  "id": "2026-12-23-morning",
+  "topic": "Free Gemini file generation (Google blog 29 Apr 2026 'Generate files in Gemini': sabhi Gemini app users globally, Docs/Sheets/Slides, .xlsx, .csv; Workspace Updates 29 Oct 2026: spreadsheets web only, Open in Google Sheets, personal accounts bhi) se ghar ka mahine ka budget Google Sheet 2 minute mein: gemini.google.com computer pe, pichhle mahine ke kharch kaagaz pe (kiraya, ration, bijli, phone, fees), prompt (Google Sheet, column kharch/socha/asal/fark, neeche total, upar kamai), Google Sheets mein kholo + rakam bharo; asli trick (re-hook): usi chat mein 'kaunse 3 kharch thode kam ho sakte hain' - chhupe kharch (bahar khana, bhoole subscription, chhoti shopping), har mahine sheet copy; pehle diary vs ab 2 minute; sach: AI total galat kar sakta - calculator se milao, OTP/password/khata no. chat mein nahi, free limit, sheet paisa nahi badhati. Koi investment advice/return claim nahi. Open loop: Part 2 kal subah - isi sheet se bachat goal.",
+  "title": "Ghar ka budget sheet",
+  "hook": "Salary 20 tareekh tak khatam? Ye free sheet banao",
+  "benefit": "Viewer free Gemini se 2 minute mein apne ghar ka mahine ka budget Google Sheet bana payega, dekh payega paisa kahan ja raha hai aur 3 chhupe kharch pakad payega - mahine ke aakhir ki tangi kam karne ka pehla kadam",
+  "trend": "Seasonal: naya saal 2027 (8 din) - nayi saal ki planning/budget; aaj ki searches (India tech news, Gemini/ChatGPT is hafte, viral AI trend India) mein koi naya bada India trend nahi mila jo pichhle 3 din mein cover na hua ho (Christmas Santa 22 Dec, NY photo 21 Dec; 1 Jan rules checklist 29-31 Dec ke liye planned)",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "ai_banao",
+  "cover": "Paisa [KAHAN] gaya",
+  "cover_badge": "FREE GEMINI",
+  "cover_sub": "2 minute ki budget sheet",
+  "seo_title": "Ghar Ka Budget Sheet Kaise Banaye Free Gemini Se - 2 Minute Mein",
+  "seo_desc": "Free Gemini AI se 2 minute mein ghar ka mahine ka budget Google Sheet banao. Ready prompt, chhupe kharch pakadne ki trick aur 3 aam galtiyan Hindi mein.",
+  "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini",
+    "https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html"
+  ],
+  "lines": [
+    {
+      "hi": "सैलरी बीस तारीख़ तक ख़त्म? ये फ़्री शीट बनाओ।",
+      "cap": "Salary 20 tak [Khatam]"
+    },
+    {
+      "hi": "हर महीने वही सवाल, पैसा आख़िर गया कहाँ?",
+      "cap": "Paisa gaya [Kahan]",
+      "v": {
+        "type": "no",
+        "sym": "?"
+      }
+    },
+    {
+      "hi": "फ़्री जेमिनी से, दो मिनट में, घर का बजट शीट।",
+      "cap": "Free [Gemini] budget sheet"
+    },
+    {
+      "hi": "कमाई, ख़र्च और बचत, सब एक पेज पर।",
+      "cap": "Kamai, kharch, [Bachat]"
+    },
+    {
+      "hi": "स्टेप एक: कंप्यूटर पर जेमिनी डॉट गूगल डॉट कॉम खोलो।",
+      "cap": "Step 1: [Gemini] web kholo"
+    },
+    {
+      "hi": "शीट वाली फ़ाइल अभी वेब पर ही बनती है, फ़ोन ऐप में नहीं।",
+      "cap": "Sheet abhi [Web] pe",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "स्टेप दो: पिछले महीने के ख़र्च काग़ज़ पर लिखो।",
+      "cap": "Step 2: kharch [Likho]",
+      "v": {
+        "type": "check",
+        "title": "Pichhla mahina",
+        "items": [
+          "Kiraya",
+          "Ration",
+          "Bijli, phone",
+          "Fees, petrol"
+        ],
+        "upto": 4
+      }
+    },
+    {
+      "hi": "किराया, राशन, बिजली, फ़ोन, फ़ीस, जो भी याद हो।",
+      "cap": "Jo [Yaad] ho"
+    },
+    {
+      "hi": "स्टेप तीन: लिखो, घर के महीने के बजट की गूगल शीट बनाओ।",
+      "cap": "Step 3: likho [Prompt]",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Ghar ke mahine ke budget ki Google Sheet banao"
+      }
+    },
+    {
+      "hi": "कॉलम: ख़र्च का नाम, सोचा कितना, असल में कितना, और फ़र्क़।",
+      "cap": "Socha vs [Asal]",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Column: kharch, socha kitna, asal kitna, fark"
+      }
+    },
+    {
+      "hi": "सबसे नीचे टोटल, और ऊपर इस महीने की कमाई।",
+      "cap": "Neeche [Total]",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Neeche total, upar is mahine ki kamai"
+      }
+    },
+    {
+      "hi": "शीट बन गई? उसे गूगल शीट्स में खोलो और अपनी रक़में भरो।",
+      "cap": "Sheets mein [Bharo]"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "ख़र्च लिखना आसान है, बचाना मुश्किल।",
+      "cap": "Bachana [Mushkil]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "उसी चैट में लिखो: मेरे ख़र्च देखो, कौन से तीन ख़र्च थोड़े कम हो सकते हैं?",
+      "cap": "3 kharch [Kam] karo",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Mere kharch dekho. Kaunse 3 kharch thode kam ho sakte hain?"
+      }
+    },
+    {
+      "hi": "जैसे बाहर का खाना, भूले हुए सब्सक्रिप्शन, या हर हफ़्ते की छोटी शॉपिंग।",
+      "cap": "Chhupe [Kharch] pakdo",
+      "v": {
+        "type": "check",
+        "title": "Chhupe kharch",
+        "items": [
+          "Bahar ka khana",
+          "Bhoole subscription",
+          "Chhoti shopping"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "हर महीने की पहली तारीख़ को वही शीट कॉपी करो, नया महीना।",
+      "cap": "Har mahine [Copy] karo"
+    },
+    {
+      "hi": "पहले: डायरी में हिसाब, और महीने के अंत में कुछ याद नहीं।",
+      "cap": "Pehle: [Diary] ka hisaab",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "अब: दो मिनट में शीट, और रोज़ रात एक मिनट भरना।",
+      "cap": "Ab: [2] minute",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 2,
+        "label": "minute"
+      }
+    },
+    {
+      "hi": "सच भी जान लो।",
+      "cap": "Sach bhi [Jaan] lo"
+    },
+    {
+      "hi": "एआई गलती कर सकता है, टोटल एक बार कैलकुलेटर से मिला लो।",
+      "cap": "Total [Check] karo",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "बैंक का पासवर्ड, ओटीपी या खाता नंबर चैट में कभी मत डालो।",
+      "cap": "OTP [Kabhi] nahi",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "फ़्री प्लान में लिमिट है, और शीट पैसा नहीं बढ़ाती, बस दिखाती है।",
+      "cap": "Sheet sirf [Dikhati] hai"
+    },
+    {
+      "hi": "कल सुबह पार्ट दो: इसी शीट से अपना बचत का गोल।",
+      "cap": "Kal Part 2: [Bachat] goal"
+    },
+    {
+      "hi": "तुम्हारा सबसे बड़ा ख़र्च कौन सा है? कमेंट में लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Sabse bada kharch? [Comment]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        3
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Gemini · Sheet",
+        "title": "Ghar ka Budget",
+        "subtitle": "Kamai, kharch, bachat",
+        "badge": "2027",
+        "stat_label": "Minute",
+        "stat_from": 0,
+        "stat_to": 2,
+        "stat_style": "plain",
+        "stat_at": "l2",
+        "stat_chip": "FREE",
+        "checklist_title": "3 step",
+        "items": [
+          "01  Gemini web kholo",
+          "02  Kharch likho",
+          "03  Prompt bhejo"
+        ],
+        "check_at": "l3+0.3",
+        "phone": {
+          "title": "BUDGET",
+          "subtitle": "JANUARY",
+          "cta": "Sheet kholo",
+          "line": "Paisa kahan gaya"
+        }
+      }
+    },
+    {
+      "lines": [
+        4,
+        7
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Shuru karo",
+        "window": "gemini.google.com",
+        "prompts": [
+          {
+            "text": "> gemini.google.com",
+            "at": "l0+0.4"
+          },
+          {
+            "text": "> Sheet = sirf web",
+            "at": "l1+0.3"
+          },
+          {
+            "text": "> Kharch kaagaz pe",
+            "at": "l2+0.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "List ready ✓",
+            "at": "l3+1"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Computer",
+            "sub": "Web pe"
+          },
+          {
+            "chip": "✓",
+            "title": "Kharch list",
+            "sub": "Jo yaad ho",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        8,
+        11
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt",
+        "contact": "Gemini",
+        "status": "online",
+        "phone": {
+          "title": "PROMPT",
+          "subtitle": "COPY KARO",
+          "cta": "Send",
+          "line": "Budget sheet"
+        },
+        "messages": [
+          {
+            "text": "Ghar ke mahine ke budget ki Google Sheet banao",
+            "mine": true,
+            "at": "l0+0.8"
+          },
+          {
+            "text": "Column: kharch, socha kitna, asal kitna, fark",
+            "mine": true,
+            "at": "l1+0.5"
+          },
+          {
+            "text": "Neeche total, upar kamai",
+            "mine": true,
+            "at": "l2+0.4"
+          },
+          {
+            "text": "Ye rahi tumhari sheet",
+            "at": "l3"
+          }
+        ],
+        "stamp": "SHEET READY",
+        "stamp_at": "l3+0.5"
+      }
+    },
+    {
+      "lines": [
+        12,
+        16
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Bahar ka khana",
+            "sub": "Har hafte"
+          },
+          {
+            "title": "Subscription",
+            "sub": "Bhool gaye"
+          },
+          {
+            "title": "Chhoti shopping",
+            "sub": "Roz thodi"
+          }
+        ],
+        "cross_at": [
+          "l3+0.3",
+          "l3+1.0",
+          "l3+1.8"
+        ],
+        "final": {
+          "title": "3 kharch kam",
+          "sub": "Gemini se poochho",
+          "bar_label": "Har mahine copy",
+          "at": "l4"
+        }
+      }
+    },
+    {
+      "lines": [
+        17,
+        18
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Diary hisaab",
+            "Kuch yaad nahi"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "2 minute sheet",
+            "Roz 1 minute"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Free Gemini se"
+      }
+    },
+    {
+      "lines": [
+        19,
+        22
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Sach",
+        "items": [
+          {
+            "title": "Total check",
+            "sub": "Calculator se",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "OTP nahi",
+            "sub": "Chat mein kabhi",
+            "at": "l2+0.3"
+          },
+          {
+            "title": "Free limit",
+            "sub": "Sheet sirf dikhati",
+            "at": "l3+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        23,
+        25
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "KHARCH",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Sabse bada kharch?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Salary 20 tareekh tak khatam? Free Gemini AI se 2 minute mein ghar ka budget sheet banao aur dekho paisa kahan ja raha hai.\nMonthly budget, kharcha hisaab, Google Sheet: sab ek page pe, bina Excel seekhe.\n\n3 step:\n1. Computer pe gemini.google.com kholo (sheet wali file abhi web pe hi banti hai)\n2. Pichhle mahine ke kharch kaagaz pe likho: kiraya, ration, bijli, phone, fees\n3. Likho: \"Ghar ke mahine ke budget ki Google Sheet banao. Column: kharch ka naam, socha kitna, asal mein kitna, fark. Sabse neeche total, upar is mahine ki kamai.\" Phir sheet Google Sheets mein kholo aur apni rakam bharo.\n\nAsli trick: usi chat mein likho \"Mere kharch dekho. Kaunse 3 kharch thode kam ho sakte hain?\" Bahar ka khana, bhoole hue subscription, chhoti shopping: yahi chupke se paisa le jaate hain. Har mahine ki 1 tareekh ko wahi sheet copy karo.\n\nSach: AI galti kar sakta hai, total ek baar calculator se milao. Bank password, OTP ya khata number chat mein kabhi mat daalo. Free plan mein limit hai. Sheet paisa nahi badhati, bas dikhati hai kahan ja raha hai.\n\nPart 2 kal subah: isi sheet se apna bachat goal.\n\nTumhara sabse bada kharch kaunsa hai? Comment mein likho, sabko reply karunga.\n\n#aitools #geminihindi #budgetplanning #aitoolsforfree #newyear2027",
+  "article": "Mahine ki 1 tareekh ko salary aati hai aur 20 tareekh tak jeb khaali lagne lagti hai. Sabse badi pareshani ye nahi ki paisa kam hai, balki ye ki pata hi nahi chalta paisa gaya kahan. Is guide mein dekhte hain ki Google ke free Gemini se 2 minute mein apne ghar ka mahine ka budget Google Sheet kaise banaye, usme kharch kaise bharein, aur chhupe hue kharch kaise pakdein.\n\n## Ye kya hai aur kiske kaam ka hai\n\nBudget sheet ek simple table hai: upar is mahine ki kamai, neeche har kharch ka naam, tumne kitna sochaa tha, asal mein kitna gaya, aur dono ka fark. Sabse neeche total. Ek nazar mein dikh jaata hai ki kis cheez pe soche se zyada gaya.\n\nGemini mein file banane ka feature hai. Google ne 29 April 2026 ko apne blog par bataya ki Gemini app chat se seedha Google Docs, Sheets, Slides, PDF, Excel (.xlsx) aur CSV jaisi files bana sakta hai, aur ye sabhi Gemini app users ke liye globally available hai. 29 October 2026 ke Google Workspace Updates post ke mutabik spreadsheet banana aur edit karna abhi web par hai (PDF mobile par bhi), aur spreadsheet ko seedha Google Sheets mein khola ja sakta hai. Personal Google account wale bhi ye use kar sakte hain.\n\nYe har us ghar ke kaam ka hai jahan mahine ka hisaab diary mein ya dimaag mein chalta hai: naukri wale, ghar sambhalne wale, hostel mein rehne wale students, sab.\n\n## Zaroori cheezein\n\n- Computer ya laptop, browser mein gemini.google.com (sheet wali file abhi web par banti hai)\n- Google account se login\n- Pichhle mahine ke kharch ki rough list, kaagaz par\n- 10 minute, rakam bharne ke liye\n\n## Step-by-step\n\n**Step 1 - Gemini web kholo.** Computer ke browser mein gemini.google.com kholo aur Google account se login karo. Naya chat shuru karo.\n\n**Step 2 - Kharch kaagaz par likho.** Pichhle mahine ke saare kharch jo yaad hain: kiraya, ration, doodh, bijli, phone recharge, bachchon ki fees, petrol, dawai, EMI. Rakam andaaze se bhi chalegi, baad mein theek kar lena.\n\n**Step 3 - Prompt bhejo.** Neeche wala prompt copy karo aur bhejo. Gemini chat mein sheet banayega.\n\n**Step 4 - Google Sheets mein kholo.** Bani hui sheet ko Google Sheets mein kholo. Ab \"asal mein kitna\" wale column mein apni rakam bharo. Sheet tumhare Google Drive mein rahegi, phone ke Sheets app mein bhi khul jaayegi.\n\n**Step 5 - Roz ek minute.** Raat ko din ka kharch bhar do. Mahine ke aakhir mein fark wala column dekho.\n\n## Copy karne layak prompt\n\nPehla prompt:\n\n\"Ghar ke mahine ke budget ki Google Sheet banao. Upar is mahine ki kamai ka khana. Column: kharch ka naam, socha kitna, asal mein kitna, fark. Ye kharch daalo: kiraya, ration, bijli, phone, fees, petrol, bahar ka khana, baaki. Sabse neeche total aur kamai minus total = bacha hua.\"\n\nAsli trick wala doosra prompt (usi chat mein, rakam bharne ke baad ya list paste karke):\n\n\"Mere kharch dekho. Kaunse 3 kharch thode kam ho sakte hain? Har ek ke liye ek chhota, aasaan kadam batao.\"\n\nAksar jawab mein wahi aata hai jo hum sabko pata hai par dikhta nahi: har hafte bahar ka khana, bhoole hue OTT ya app subscription, aur roz ki chhoti online shopping.\n\nHar mahine ki 1 tareekh ko sheet ki copy bana lo (Sheets mein tab ka naam badal kar mahine ka naam), taaki mahine compare kar sako.\n\n## 3 aam galtiyan\n\n1. **Sirf bade kharch likhna.** Kiraya aur EMI to yaad rehte hain. Chai, recharge, delivery charge jaise chhote kharch hi mahine ke aakhir mein bade ban jaate hain. Unke liye \"baaki\" ki ek line zaroor rakho.\n\n2. **AI ka total bina check maan lena.** Sheet mein total galat formula se ya galat range se aa sakta hai. Pehli baar calculator se ek baar mila lo.\n\n3. **Chat mein bank details daalna.** Budget ke liye sirf rakam chahiye. Bank password, OTP, card ya khata number kabhi mat likho, na Gemini mein, na kisi aur chat mein.\n\n## FAQ\n\n**Kya Gemini se budget sheet banana free hai?**\nGemini ka free plan hai aur Google ke mutabik file banane ka feature sabhi Gemini app users ke liye hai. Free plan mein use ki limit hoti hai, isliye pehli baar mein poori baat saaf likho.\n\n**Kya ye mobile par ban jaayega?**\nGoogle ke 29 October 2026 ke post ke mutabik spreadsheet abhi web par banti hai. Ek baar computer par ban gayi to phone ke Google Sheets app mein khol kar roz bhar sakte ho.\n\n**Kya Gemini batayega paisa kahan invest karein?**\nYe guide sirf ghar ke kharch ka hisaab rakhne ke liye hai. Investment ka faisla AI ke kehne par mat lo; uske liye kisi registered salahkaar se baat karo.\n\n## Limit aur sach\n\nAI galti kar sakta hai, isliye total aur fark ek baar khud check karo. Free plan ki limit hai. Aur sabse zaroori: sheet paisa nahi badhati, sirf dikhati hai ki paisa kahan ja raha hai. Kharch kam karna tumhara faisla hai. Agla hissa kal subah: isi sheet se apna chhota bachat goal kaise banao.\n\nTumhara sabse bada kharch kaunsa hai? Reel par comment karo, sabko reply milega.\n"
+}
