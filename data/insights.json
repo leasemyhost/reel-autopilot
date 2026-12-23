@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 48,
-    "media_count": 89,
+    "media_count": 90,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -716,6 +716,15 @@
       "posted_at": "2026-12-23T03:28:23.651170Z",
       "permalink": "https://www.instagram.com/reel/DhRqRoABG3o/",
       "error": "GET https://graph.facebook.com/v22.0/18060704036588080/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-23-noon",
+      "title": "Tumhari kamzori kya hai - sachcha jawab free AI se",
+      "hook": "Tumhari kamzori kya hai? Tumhara jawab, 2 minute mein free",
+      "topic": "Series Part 2 (22 Dec noon 'apne baare mein batao' ka follow-up): interview sawaal 'tumhari kamzori kya hai' ka imaandaar 1 minute jawab free AI se. Galat: 'perfectionist/workaholic' jaise ghise-pite jawab (Coursera India guide: overused weaknesses exclude karo) aur job ke core kaam wali kamzori (Coursera + Naukri campus guide: weakness core competency se na takraye). Steps: sachchi chhoti kamzori + sudhaar ka kadam likho (Naukri STAR-P: specific weakness, situation, action, result, progress; examples public speaking, delegation, over-detail); free ChatGPT (help.openai.com 9275245) prompt 'kamzori -> example -> sudhaar -> ab kya badla'; re-hook asli trick: 'interviewer bankar jaancho, kahan bahana lagta hai' + sachcha number jodo (Naukri sample: 20-30 logon ke saamne present); Gemini Live mock 'tum HR ho' + follow-up sawaal (Naukri: follow-ups jaise improve karne ke liye kya kiya), roz 5 min. Sach: nakli kamzori nahi, AI galti, naukri guarantee nahi. Open loop: Part 3 kal 1 baje 'hum tumhe kyun rakhein'.",
+      "posted_at": "2026-12-23T07:28:14.812109Z",
+      "permalink": "https://www.instagram.com/reel/DhSFva4JmpJ/",
+      "error": "GET https://graph.facebook.com/v22.0/18159523414535953/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
