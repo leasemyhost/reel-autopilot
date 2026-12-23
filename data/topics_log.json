@@ -561,5 +561,12 @@
     "topic": "Series Part 2 (22 Dec noon 'apne baare mein batao' ka follow-up): interview sawaal 'tumhari kamzori kya hai' ka imaandaar 1 minute jawab free AI se. Galat: 'perfectionist/workaholic' jaise ghise-pite jawab (Coursera India guide: overused weaknesses exclude karo) aur job ke core kaam wali kamzori (Coursera + Naukri campus guide: weakness core competency se na takraye). Steps: sachchi chhoti kamzori + sudhaar ka kadam likho (Naukri STAR-P: specific weakness, situation, action, result, progress; examples public speaking, delegation, over-detail); free ChatGPT (help.openai.com 9275245) prompt 'kamzori -> example -> sudhaar -> ab kya badla'; re-hook asli trick: 'interviewer bankar jaancho, kahan bahana lagta hai' + sachcha number jodo (Naukri sample: 20-30 logon ke saamne present); Gemini Live mock 'tum HR ho' + follow-up sawaal (Naukri: follow-ups jaise improve karne ke liye kya kiya), roz 5 min. Sach: nakli kamzori nahi, AI galti, naukri guarantee nahi. Open loop: Part 3 kal 1 baje 'hum tumhe kyun rakhein'.",
     "hook": "Tumhari kamzori kya hai? Tumhara jawab, 2 minute mein free",
     "pillar": "tricks"
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "evening",
+    "topic": "Google Connected Apps India launch (Google India blog 22 Dec 2026 'Bringing Connected Apps to AI Mode in Search and the Gemini app in India'; FoneArena 22 Dec, The Mobile Indian 22 Dec, medianews4u): 8 apps - bigbasket, Swiggy Instamart, Zepto, Urban Company, Canva, Adobe, YouTube Music, Calm (Calm AI Mode mein, Gemini mein coming soon). Gemini app: Connected Apps settings mein connect ya chat mein @ / app ka naam; pehli baar Google Account Linking (ek baar = Search + Gemini dono). Kaagaz ki haath se likhi grocery list ki photo ya YouTube recipe link se cart, live local rupee pricing; follow-up mein dobara tag nahi (official example: 'Remove atta and milk ... add garam masala'). Checkout dabao = partner app/website khulta, wahi items/price/delivery review + payment partner ko. Sach: English mein shuru, Android + iOS rolling out (sabko abhi nahi), opt-in, myaccount.google.com/connections se disconnect, OTP/UPI PIN chat mein nahi. 'Free' claim nahi kiya (blog mein nahi). Profile trigger: 17/18 Dec Muse reels. Muse (Meta) se alag tool; 5 din baad.",
+    "hook": "Gemini se Zepto cart, but pehle ye dekho",
+    "pillar": "tech_news"
   }
 ]

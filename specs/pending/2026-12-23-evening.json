@@ -1,0 +1,403 @@
+{
+  "id": "2026-12-23-evening",
+  "topic": "Google Connected Apps India launch (Google India blog 22 Dec 2026 'Bringing Connected Apps to AI Mode in Search and the Gemini app in India'; FoneArena 22 Dec, The Mobile Indian 22 Dec, medianews4u): 8 apps - bigbasket, Swiggy Instamart, Zepto, Urban Company, Canva, Adobe, YouTube Music, Calm (Calm AI Mode mein, Gemini mein coming soon). Gemini app: Connected Apps settings mein connect ya chat mein @ / app ka naam; pehli baar Google Account Linking (ek baar = Search + Gemini dono). Kaagaz ki haath se likhi grocery list ki photo ya YouTube recipe link se cart, live local rupee pricing; follow-up mein dobara tag nahi (official example: 'Remove atta and milk ... add garam masala'). Checkout dabao = partner app/website khulta, wahi items/price/delivery review + payment partner ko. Sach: English mein shuru, Android + iOS rolling out (sabko abhi nahi), opt-in, myaccount.google.com/connections se disconnect, OTP/UPI PIN chat mein nahi. 'Free' claim nahi kiya (blog mein nahi). Profile trigger: 17/18 Dec Muse reels. Muse (Meta) se alag tool; 5 din baad.",
+  "title": "Gemini Connected Apps - list ki photo se Zepto/Instamart cart",
+  "hook": "Gemini se Zepto cart, but pehle ye dekho",
+  "benefit": "Viewer Gemini app mein Zepto/Instamart/bigbasket jodkar kaagaz ki saman list ki ek photo (ya recipe video link) se cart banwa payega - list type karne aur ek-ek saman dhoondhne ka time bachega - aur checkout pe daam/pata khud padhkar, OTP/PIN safe rakhkar pay karega",
+  "trend": "Google Connected Apps India launch - Google India blog 22 Dec 2026; FoneArena 22 Dec 2026; The Mobile Indian 22 Dec 2026",
+  "handle": "Jayant Ke Guides",
+  "slot": "evening",
+  "pillar": "tech_news",
+  "cover": "List ki photo, [CART] ready",
+  "cover_badge": "GEMINI NEW",
+  "cover_sub": "Zepto, Instamart, bigbasket",
+  "seo_title": "Gemini Connected Apps Kya Hai - List Ki Photo Se Zepto Cart Banaye",
+  "seo_desc": "Gemini app mein Zepto, Instamart, bigbasket kaise jode aur kaagaz ki list ki photo se cart banaye. Steps, prompts, checkout se pehle checks aur limit Hindi mein.",
+  "sources": [
+    "https://blog.google/intl/en-in/products/bringing-connected-apps-to-ai-mode-in-search-and-the-gemini-app-in-india/",
+    "https://www.fonearena.com/blog/499160/google-connected-apps-ai-mode-search-gemini-india.html",
+    "https://themobileindian.com/news/google-launches-connected-apps-in-ai-mode-in-search-and-gemini-app-in-india",
+    "https://www.medianews4u.com/google-brings-connected-apps-to-ai-mode-gemini-in-india-integrates-bigbasket-swiggy-instamart-zepto/"
+  ],
+  "lines": [
+    {
+      "hi": "जेमिनी अब तुम्हारा ज़ेप्टो कार्ट भरेगा, पर पहले ये देखो।",
+      "cap": "Gemini bharega tumhara [Cart]"
+    },
+    {
+      "hi": "कल गूगल ने भारत में, कनेक्टेड ऐप्स शुरू किए हैं।",
+      "cap": "Google ka naya [Connected] Apps"
+    },
+    {
+      "hi": "जेमिनी ऐप में अब बिगबास्केट, स्विगी इंस्टामार्ट और ज़ेप्टो जुड़ते हैं।",
+      "cap": "Gemini mein [Grocery] apps",
+      "v": {
+        "type": "check",
+        "items": [
+          "bigbasket",
+          "Swiggy Instamart",
+          "Zepto"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "मतलब, लिस्ट टाइप करने और एक-एक सामान ढूँढने की ज़रूरत नहीं।",
+      "cap": "Ek-ek [Search] nahi",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "स्टेप एक: जेमिनी ऐप खोलो, और कनेक्टेड ऐप्स की सेटिंग में ज़ेप्टो जोड़ो।",
+      "cap": "Step 1: [Connect] karo"
+    },
+    {
+      "hi": "पहली बार, गूगल अकाउंट लिंकिंग से, अपना ज़ेप्टो अकाउंट जोड़ना होगा।",
+      "cap": "Account ek baar [Link] karo"
+    },
+    {
+      "hi": "स्टेप दो: चैट में ऐट का निशान लिखो, और ज़ेप्टो चुनो।",
+      "cap": "Step 2: [Zepto] chuno",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "@Zepto"
+      }
+    },
+    {
+      "hi": "स्टेप तीन: काग़ज़ वाली सामान लिस्ट की फ़ोटो डालो।",
+      "cap": "Step 3: List ki [Photo]"
+    },
+    {
+      "hi": "और लिखो: इस लिस्ट का सारा सामान, मेरे कार्ट में डालो।",
+      "cap": "Cart mein [Daalo]",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Is list ka saara saman mere cart mein daalo"
+      }
+    },
+    {
+      "hi": "जेमिनी, आज के लोकल दाम के साथ, रुपये में कार्ट बना देगा।",
+      "cap": "Rupaye mein [Daam] ke saath",
+      "v": {
+        "type": "icon",
+        "sym": "₹"
+      }
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "उसी चैट में बोलो: आटा और दूध हटाओ, वो घर में है।",
+      "cap": "Atta, doodh [Hatao]",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Atta aur doodh hatao, wo ghar mein hai"
+      }
+    },
+    {
+      "hi": "ऐप का नाम दोबारा नहीं लिखना, जेमिनी बात याद रखता है।",
+      "cap": "Dobara [Tag] nahi"
+    },
+    {
+      "hi": "कुछ बनाना है? यूट्यूब रेसिपी वीडियो का लिंक डालो।",
+      "cap": "Recipe video ka [Link]"
+    },
+    {
+      "hi": "और बोलो: इस रेसिपी का पूरा सामान, कार्ट में डालो।",
+      "cap": "Poora [Saman] cart mein",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Is recipe ka poora saman cart mein daalo"
+      }
+    },
+    {
+      "hi": "पहले: लिस्ट टाइप करो, और हर सामान अलग ढूँढो।",
+      "cap": "Pehle: [Typing] aur search",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "अब: एक फ़ोटो, और कार्ट तैयार।",
+      "cap": "Ab: [1] photo",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 1,
+        "label": "photo"
+      }
+    },
+    {
+      "hi": "सच भी जान लो।",
+      "cap": "Sach bhi [Jaan] lo"
+    },
+    {
+      "hi": "पैसे जेमिनी में नहीं कटते। चेकआउट दबाओ, तो ज़ेप्टो का ऐप खुलेगा।",
+      "cap": "Payment [Zepto] app mein"
+    },
+    {
+      "hi": "वहाँ सामान, दाम और पता, ख़ुद पढ़ो, फिर ही पेमेंट करो।",
+      "cap": "Pehle [Padho], phir pay",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "अभी ये अंग्रेज़ी में शुरू हुआ है, और सबके फ़ोन में धीरे-धीरे आएगा।",
+      "cap": "Abhi [English] mein",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "ओटीपी या यूपीआई पिन, किसी भी चैट में मत लिखो।",
+      "cap": "OTP, PIN [Mat] likho",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "हटाना हो, तो गूगल अकाउंट सेटिंग में, कनेक्शन्स से डिस्कनेक्ट करो।",
+      "cap": "Connection [Hatao] kabhi bhi"
+    },
+    {
+      "hi": "व्हाट्सऐप के म्यूज़ वाली रील भी, प्रोफ़ाइल पे है।",
+      "cap": "Muse wali reel [Profile] pe"
+    },
+    {
+      "hi": "तुम पहले किस ऐप से मँगवाओगे? कमेंट करो, सबको रिप्लाई करूँगा।",
+      "cap": "Kaunsa [App] pehle?"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        3
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Google, 22 Dec",
+        "title": "Connected Apps",
+        "subtitle": "Gemini mein",
+        "badge": "NEW",
+        "stat_label": "Grocery apps",
+        "stat_from": 0,
+        "stat_to": 3,
+        "stat_style": "plain",
+        "stat_at": "l2+0.3",
+        "stat_chip": "INDIA",
+        "checklist_title": "Judte hain",
+        "items": [
+          "01  bigbasket",
+          "02  Instamart",
+          "03  Zepto"
+        ],
+        "check_at": "l2+0.3",
+        "phone": {
+          "title": "GEMINI",
+          "subtitle": "CART",
+          "cta": "1 photo do",
+          "line": "Cart ready"
+        }
+      }
+    },
+    {
+      "lines": [
+        4,
+        7
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Gemini app",
+        "items": [
+          {
+            "title": "Zepto connect",
+            "sub": "Connected Apps",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "@Zepto likho",
+            "sub": "Chat mein",
+            "at": "l2+0.3"
+          },
+          {
+            "title": "List ki photo",
+            "sub": "Kaagaz wali",
+            "at": "l3+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        8,
+        9
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Bas ye likho",
+        "contact": "Gemini",
+        "status": "@Zepto",
+        "phone": {
+          "title": "GEMINI",
+          "subtitle": "CHAT",
+          "cta": "Bhejo",
+          "line": "Cart ban raha"
+        },
+        "messages": [
+          {
+            "text": "[List ki photo]",
+            "mine": true,
+            "at": "l0+0.2"
+          },
+          {
+            "text": "Is list ka saara saman mere cart mein daalo",
+            "mine": true,
+            "at": "l0+1.2"
+          },
+          {
+            "text": "Cart ready, aaj ke daam ke saath",
+            "mine": false,
+            "at": "l1+0.3"
+          }
+        ],
+        "stamp": "RS MEIN DAAM",
+        "stamp_at": "l1+0.8"
+      }
+    },
+    {
+      "lines": [
+        10,
+        14
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Asli trick",
+        "window": "Gemini + Zepto",
+        "prompts": [
+          {
+            "text": "> Atta, doodh hatao",
+            "at": "l1+0.3"
+          },
+          {
+            "text": "> Recipe video link",
+            "at": "l3+0.3"
+          },
+          {
+            "text": "> Poora saman daalo",
+            "at": "l4+0.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "Cart update ✓",
+            "at": "l4+1.5"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Har baar @",
+            "sub": "Zaroori nahi"
+          },
+          {
+            "chip": "✓",
+            "title": "Same chat",
+            "sub": "Yaad rakhta",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        15,
+        16
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "List typing",
+            "Ek-ek search"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "1 photo",
+            "Cart ready"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Payment tum khud"
+      }
+    },
+    {
+      "lines": [
+        17,
+        22
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Bina padhe pay",
+            "sub": "Daam, pata check"
+          },
+          {
+            "title": "Hindi abhi nahi",
+            "sub": "English mein shuru"
+          },
+          {
+            "title": "OTP / UPI PIN",
+            "sub": "Chat mein nahi"
+          }
+        ],
+        "cross_at": [
+          "l2+0.4",
+          "l3+0.4",
+          "l4+0.4"
+        ],
+        "final": {
+          "title": "Disconnect",
+          "sub": "Kabhi bhi",
+          "bar_label": "Control tumhara",
+          "at": "l5+0.5"
+        }
+      }
+    },
+    {
+      "lines": [
+        23,
+        25
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "APP",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Kaunsa app pehle?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Kaagaz ki saman list ki 1 photo, aur Gemini tumhara Zepto cart bhar dega.\nGoogle Connected Apps ab India mein: Gemini app se Zepto, Swiggy Instamart, bigbasket ka grocery cart.\n\n3 step:\n1. Gemini app kholo, Connected Apps settings mein Zepto jodo. Pehli baar Google Account Linking se apna account link karna hoga.\n2. Chat mein @ likho aur Zepto chuno.\n3. List ki photo daalo aur likho: \"Is list ka saara saman mere cart mein daalo.\"\n\nAsli trick: usi chat mein bolo \"Atta aur doodh hatao, wo ghar mein hai.\" App ka naam dobara nahi likhna. Kuch banana hai? YouTube recipe video ka link daalo aur bolo \"Is recipe ka poora saman cart mein daalo.\"\n\nSach: paise Gemini mein nahi katte. Checkout dabao to Zepto ka app khulta hai, wahan saman, daam aur pata khud padho, phir pay karo. Abhi ye English mein shuru hua hai aur sabke phone mein dheere-dheere aa raha hai. OTP ya UPI PIN kisi chat mein mat likho. Hatana ho to Google Account settings > Connections se disconnect karo.\n\nTum pehle kis app se mangwaoge? Comment karo, sabko reply karunga.\n\n#aitools #techhindi #geminiai #googlegemini #zepto\n",
+  "article": "Gemini Connected Apps kya hai aur kiske kaam ka hai\n\n22 December 2026 ko Google ne India mein \"Connected Apps\" shuru kiye. Iska matlab hai ki ab Gemini app aur Google Search ke AI Mode ke andar se kuch doosre apps ka kaam karwa sakte ho. Shuruaat mein 8 apps hain: bigbasket, Swiggy Instamart, Zepto (grocery), Urban Company (ghar ki services), Canva aur Adobe (design), YouTube Music aur Calm (meditation). Calm abhi AI Mode mein hai, Gemini app mein Google ke hisaab se jaldi aayega.\n\nSabse kaam ki cheez grocery wali hai. Tum kaagaz pe likhi saman ki list ki photo do, ya kisi YouTube recipe video ka link do, aur Gemini us app mein tumhara cart bana deta hai, aaj ke local daam ke saath, rupaye mein. Ye har us ghar ke kaam ka hai jahan hafte ka saman online aata hai: mummy-papa, hostel ya kiraye pe rehne wale students, naukri wale log jinke paas time kam hai.\n\nZaroori cheezein\n\n1. Phone mein Gemini app (Android ya iPhone), Google account se login.\n2. Jis grocery app ko jodna hai (Zepto, Swiggy Instamart ya bigbasket) uska account, aur usme tumhara sahi pata.\n3. Ek saaf likhi saman list, ya recipe video ka link.\n\nGoogle ke mutabik ye feature abhi English mein shuru hua hai aur Android aur iOS pe dheere-dheere aa raha hai. Isliye ho sakta hai tumhare phone mein abhi na dikhe. App update karke thoda intezaar karo.\n\nStep by step: list ki photo se cart\n\nStep 1: Gemini app kholo. Settings mein Connected Apps wala hissa dhoondo aur wahan Zepto (ya jo app chahiye) jodo. Chaho to seedha chat mein bhi app ka naam ya @ likh kar jod sakte ho.\n\nStep 2: Pehli baar Google Account Linking ki screen aayegi. Yahan apna Zepto account link karo. Google kehta hai ki ek baar link karne ke baad ye Search ke AI Mode aur Gemini app, dono mein chalega.\n\nStep 3: Chat mein @ likho aur list mein se Zepto chuno.\n\nStep 4: Kaagaz wali list ki photo daalo. Photo ujaale mein lo, taaki likhawat saaf padhi jaye.\n\nStep 5: Ye likho aur bhejo. Gemini cart bana dega.\n\nStep 6: Cart ready hone par Checkout dabao. Zepto ka app ya website khulegi. Wahan saman, daam aur delivery ka pata dekho, aur payment wahin Zepto ko karo. Gemini ke andar paise nahi katte.\n\nCopy karne layak prompts\n\nAbhi English mein shuru hua hai, isliye prompt saral English ya Hinglish mein likho:\n\n\"Add all the items in this list to my cart.\"\n\n\"Remove atta and milk, I already have them at home.\"\n\n\"Add all the ingredients from this recipe video to my cart.\" (saath mein YouTube link)\n\n\"Make it for 4 people.\"\n\nAsli trick: same chat mein badlav\n\nGoogle ke example mein, cart banne ke baad usi chat mein bola gaya ki atta aur doodh hatao, ghar mein hai, aur garam masala jodo. App ka naam dobara tag nahi karna padta, kyunki baat usi chat mein yaad rehti hai. Isliye pehli list thodi galat bhi ho to poora kaam dobara mat karo, bas usi chat mein sudhaar bolo.\n\n3 aam galtiyan\n\n1. Bina padhe payment. AI list padhne mein galti kar sakta hai: 1 kilo ki jagah 5 kilo, ya galat brand. Checkout ke baad har item, quantity, daam aur pata khud padho.\n\n2. OTP ya UPI PIN chat mein likhna. Cart banane ke liye Gemini ko ye kabhi nahi chahiye. Payment sirf grocery app ki apni screen pe karo. Koi call ya message \"cart confirm karne\" ke naam pe OTP maange to mat do.\n\n3. Har app jod dena. Sirf wahi app jodo jo sach mein use karte ho. Baad mein zaroorat na ho to hata do.\n\nFAQ\n\nKya Gemini se seedha payment hota hai?\nNahi. Google ke hisaab se Checkout dabane par partner ka app ya website khulti hai, aur payment wahin hota hai.\n\nKya ye Hindi mein chalta hai?\nGoogle ne kaha hai ki ye English mein shuru hua hai. Hindi ke baare mein abhi koi announcement nahi hai.\n\nJode hue app kaise hataye?\nGoogle Account settings mein Connections (myaccount.google.com/connections) pe jaakar kabhi bhi disconnect kar sakte ho.\n\nLimit aur sach\n\nYe feature naya hai aur sabke phone mein ek saath nahi aaya. Daam aur stock grocery app ke hisaab se hain. Gemini galti kar sakta hai, isliye final cart hamesha khud check karo. Ye feature tumhara samay bachata hai, lekin saman sasta karne ki koi guarantee nahi hai; daam wahi hain jo us app mein hain.\n"
+}
