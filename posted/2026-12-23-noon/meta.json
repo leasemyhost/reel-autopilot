@@ -1,0 +1,16 @@
+{
+  "title": "Tumhari kamzori kya hai - sachcha jawab free AI se",
+  "topic": "Series Part 2 (22 Dec noon 'apne baare mein batao' ka follow-up): interview sawaal 'tumhari kamzori kya hai' ka imaandaar 1 minute jawab free AI se. Galat: 'perfectionist/workaholic' jaise ghise-pite jawab (Coursera India guide: overused weaknesses exclude karo) aur job ke core kaam wali kamzori (Coursera + Naukri campus guide: weakness core competency se na takraye). Steps: sachchi chhoti kamzori + sudhaar ka kadam likho (Naukri STAR-P: specific weakness, situation, action, result, progress; examples public speaking, delegation, over-detail); free ChatGPT (help.openai.com 9275245) prompt 'kamzori -> example -> sudhaar -> ab kya badla'; re-hook asli trick: 'interviewer bankar jaancho, kahan bahana lagta hai' + sachcha number jodo (Naukri sample: 20-30 logon ke saamne present); Gemini Live mock 'tum HR ho' + follow-up sawaal (Naukri: follow-ups jaise improve karne ke liye kya kiya), roz 5 min. Sach: nakli kamzori nahi, AI galti, naukri guarantee nahi. Open loop: Part 3 kal 1 baje 'hum tumhe kyun rakhein'.",
+  "hook": "Tumhari kamzori kya hai? Tumhara jawab, 2 minute mein free",
+  "slot": "noon",
+  "sources": [
+    "https://www.naukri.com/campus/career-guidance/hr-interview-question-and-answers-what-are-your-weaknesses",
+    "https://www.coursera.org/in/articles/weaknesses-for-job-interview",
+    "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+    "https://support.google.com/gemini/answer/15274899"
+  ],
+  "id": "2026-12-23-noon",
+  "duration": 97.4,
+  "built_at": "2026-12-23T04:02:06.433778Z",
+  "status": "ready"
+}
