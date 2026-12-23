@@ -1,0 +1,14 @@
+{
+  "title": "Ghar ka budget sheet",
+  "topic": "Free Gemini file generation (Google blog 29 Apr 2026 'Generate files in Gemini': sabhi Gemini app users globally, Docs/Sheets/Slides, .xlsx, .csv; Workspace Updates 29 Oct 2026: spreadsheets web only, Open in Google Sheets, personal accounts bhi) se ghar ka mahine ka budget Google Sheet 2 minute mein: gemini.google.com computer pe, pichhle mahine ke kharch kaagaz pe (kiraya, ration, bijli, phone, fees), prompt (Google Sheet, column kharch/socha/asal/fark, neeche total, upar kamai), Google Sheets mein kholo + rakam bharo; asli trick (re-hook): usi chat mein 'kaunse 3 kharch thode kam ho sakte hain' - chhupe kharch (bahar khana, bhoole subscription, chhoti shopping), har mahine sheet copy; pehle diary vs ab 2 minute; sach: AI total galat kar sakta - calculator se milao, OTP/password/khata no. chat mein nahi, free limit, sheet paisa nahi badhati. Koi investment advice/return claim nahi. Open loop: Part 2 kal subah - isi sheet se bachat goal.",
+  "hook": "Salary 20 tareekh tak khatam? Ye free sheet banao",
+  "slot": "morning",
+  "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini",
+    "https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html"
+  ],
+  "id": "2026-12-23-morning",
+  "duration": 85.8,
+  "built_at": "2026-12-23T00:03:20.981832Z",
+  "status": "ready"
+}

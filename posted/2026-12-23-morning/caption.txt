@@ -1,0 +1,17 @@
+Salary 20 tareekh tak khatam? Free Gemini AI se 2 minute mein ghar ka budget sheet banao aur dekho paisa kahan ja raha hai.
+Monthly budget, kharcha hisaab, Google Sheet: sab ek page pe, bina Excel seekhe.
+
+3 step:
+1. Computer pe gemini.google.com kholo (sheet wali file abhi web pe hi banti hai)
+2. Pichhle mahine ke kharch kaagaz pe likho: kiraya, ration, bijli, phone, fees
+3. Likho: "Ghar ke mahine ke budget ki Google Sheet banao. Column: kharch ka naam, socha kitna, asal mein kitna, fark. Sabse neeche total, upar is mahine ki kamai." Phir sheet Google Sheets mein kholo aur apni rakam bharo.
+
+Asli trick: usi chat mein likho "Mere kharch dekho. Kaunse 3 kharch thode kam ho sakte hain?" Bahar ka khana, bhoole hue subscription, chhoti shopping: yahi chupke se paisa le jaate hain. Har mahine ki 1 tareekh ko wahi sheet copy karo.
+
+Sach: AI galti kar sakta hai, total ek baar calculator se milao. Bank password, OTP ya khata number chat mein kabhi mat daalo. Free plan mein limit hai. Sheet paisa nahi badhati, bas dikhati hai kahan ja raha hai.
+
+Part 2 kal subah: isi sheet se apna bachat goal.
+
+Tumhara sabse bada kharch kaunsa hai? Comment mein likho, sabko reply karunga.
+
+#aitools #geminihindi #budgetplanning #aitoolsforfree #newyear2027
