@@ -568,5 +568,12 @@
     "topic": "Google Connected Apps India launch (Google India blog 22 Dec 2026 'Bringing Connected Apps to AI Mode in Search and the Gemini app in India'; FoneArena 22 Dec, The Mobile Indian 22 Dec, medianews4u): 8 apps - bigbasket, Swiggy Instamart, Zepto, Urban Company, Canva, Adobe, YouTube Music, Calm (Calm AI Mode mein, Gemini mein coming soon). Gemini app: Connected Apps settings mein connect ya chat mein @ / app ka naam; pehli baar Google Account Linking (ek baar = Search + Gemini dono). Kaagaz ki haath se likhi grocery list ki photo ya YouTube recipe link se cart, live local rupee pricing; follow-up mein dobara tag nahi (official example: 'Remove atta and milk ... add garam masala'). Checkout dabao = partner app/website khulta, wahi items/price/delivery review + payment partner ko. Sach: English mein shuru, Android + iOS rolling out (sabko abhi nahi), opt-in, myaccount.google.com/connections se disconnect, OTP/UPI PIN chat mein nahi. 'Free' claim nahi kiya (blog mein nahi). Profile trigger: 17/18 Dec Muse reels. Muse (Meta) se alag tool; 5 din baad.",
     "hook": "Gemini se Zepto cart, but pehle ye dekho",
     "pillar": "tech_news"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "morning",
+    "pillar": "ai_banao",
+    "topic": "Series Part 2 (23 Dec morning budget sheet reel ka follow-up): kal wali free Gemini budget Google Sheet se 2027 ka chhota bachat goal. Facts: Gemini file generation (Google blog 29 Apr 2026 'Generate files in Gemini': 'available to all Gemini app users globally', Docs/Sheets/Slides, .xlsx, .csv; Workspace Updates 29 Oct 2026: spreadsheet web pe, Open in Google Sheets). Steps: gemini.google.com pe kal wali chat kholo (nayi ho to kamai/kharch paste), goal ek line (example: agle Dec tak ₹12,000 ka phone = 12 mahine x ₹1,000 - sirf math), prompt 'meri sheet mein bachat goal ka naya tab jodo' + column mahina/dalna tha/dala/baaki + upar % pura; re-hook: bada goal chhoot jaata - 'mere kharch dekh kar batao har mahine kitna bachana aasan rahega', kal ke 3 kam kharch ka paisa goal mein, salary din pehle alag rakho; pehle vs ab; sach: AI hisaab galat kar sakta (calculator), OTP/password/khata no. nahi, ye savings hisaab hai investment advice/return guarantee nahi, free limit + sheet web pe. Comment: 2027 ka goal.",
+    "hook": "2027 mein ₹12,000 bachane hain? Sheet bata degi"
   }
 ]
