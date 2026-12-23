@@ -1,0 +1,463 @@
+{
+  "id": "2026-12-23-noon",
+  "topic": "Series Part 2 (22 Dec noon 'apne baare mein batao' ka follow-up): interview sawaal 'tumhari kamzori kya hai' ka imaandaar 1 minute jawab free AI se. Galat: 'perfectionist/workaholic' jaise ghise-pite jawab (Coursera India guide: overused weaknesses exclude karo) aur job ke core kaam wali kamzori (Coursera + Naukri campus guide: weakness core competency se na takraye). Steps: sachchi chhoti kamzori + sudhaar ka kadam likho (Naukri STAR-P: specific weakness, situation, action, result, progress; examples public speaking, delegation, over-detail); free ChatGPT (help.openai.com 9275245) prompt 'kamzori -> example -> sudhaar -> ab kya badla'; re-hook asli trick: 'interviewer bankar jaancho, kahan bahana lagta hai' + sachcha number jodo (Naukri sample: 20-30 logon ke saamne present); Gemini Live mock 'tum HR ho' + follow-up sawaal (Naukri: follow-ups jaise improve karne ke liye kya kiya), roz 5 min. Sach: nakli kamzori nahi, AI galti, naukri guarantee nahi. Open loop: Part 3 kal 1 baje 'hum tumhe kyun rakhein'.",
+  "title": "Tumhari kamzori kya hai - sachcha jawab free AI se",
+  "hook": "Tumhari kamzori kya hai? Tumhara jawab, 2 minute mein free",
+  "benefit": "Viewer interview ke sawaal 'tumhari kamzori kya hai' ka sachcha, sudhaar ke saboot wala 1 minute ka jawab free ChatGPT se 2 minute mein bana lega aur Gemini Live pe follow-up sawaal ki practice karke ghise-pite 'perfectionist' jawab se bachega - bina coaching ke paise",
+  "trend": "Aaj (23 Dec) koi naya broad AI/phone trend niche mein nahi mila (Google Year in Search 2026 - blog.google India, 2-3 hafte purana); series.json mein ye Part 2 aaj noon ke liye due tha (22 Dec reel mein promise). Morning ai_banao (budget sheet, paisa) tha, noon naukri/interview - alag topic.",
+  "handle": "Jayant Ke Guides",
+  "slot": "noon",
+  "pillar": "tricks",
+  "cover": "Kamzori ka [SACHCHA] jawab",
+  "cover_badge": "INTERVIEW PART 2",
+  "cover_sub": "Perfectionist mat bolna",
+  "seo_title": "Tumhari Kamzori Kya Hai Ka Jawab Kaise De - Free AI Se Hindi Mein",
+  "seo_desc": "Interview mein 'what is your weakness' pe atakte ho? Free ChatGPT se sachchi kamzori aur sudhaar wala 1 minute jawab banao, Gemini Live se practice. Prompt aur galtiyan Hindi mein.",
+  "sources": [
+    "https://www.naukri.com/campus/career-guidance/hr-interview-question-and-answers-what-are-your-weaknesses",
+    "https://www.coursera.org/in/articles/weaknesses-for-job-interview",
+    "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+    "https://support.google.com/gemini/answer/15274899"
+  ],
+  "lines": [
+    {
+      "hi": "तुम्हारी कमज़ोरी क्या है? तुम्हारा जवाब, दो मिनट में, फ़्री।",
+      "cap": "Tumhari [Kamzori] kya hai"
+    },
+    {
+      "hi": "कल हमने, अपने बारे में बताओ का जवाब बनाया था।",
+      "cap": "Kal: apne baare mein [Batao]"
+    },
+    {
+      "hi": "आज, इंटरव्यू का सबसे डरावना सवाल।",
+      "cap": "Sabse [Darawna] sawaal"
+    },
+    {
+      "hi": "ज़्यादातर लोग कह देते हैं, मैं परफ़ेक्शनिस्ट हूँ।",
+      "cap": "Main [Perfectionist] hoon?",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "इंटरव्यूअर ये घिसा-पिटा जवाब, बहुत बार सुन चुके होते हैं।",
+      "cap": "Ghisa-pita [Jawab]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "और ऐसी कमज़ोरी मत चुनो, जो नौकरी का मुख्य काम हो।",
+      "cap": "Job ka main kaam [Nahi]",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "स्टेप एक: एक सच्ची, छोटी कमज़ोरी लिखो।",
+      "cap": "Step 1: Sachchi [Kamzori]"
+    },
+    {
+      "hi": "जैसे, लोगों के सामने बोलने में घबराहट, या काम बाँट न पाना।",
+      "cap": "Jaise: [Ghabrahat]",
+      "v": {
+        "type": "check",
+        "items": [
+          "Stage pe ghabrahat",
+          "Time pe kaam nahi",
+          "Kaam baant nahi paate"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "साथ में लिखो, उसे सुधारने के लिए, तुमने क्या किया।",
+      "cap": "Sudhaar ka [Kadam]"
+    },
+    {
+      "hi": "स्टेप दो: फ़्री चैटजीपीटी खोलो, और ये लिखो।",
+      "cap": "Step 2: [ChatGPT] kholo"
+    },
+    {
+      "hi": "मेरी कमज़ोरी और सुधार का कदम, एक मिनट के जवाब में लिखो।",
+      "cap": "1 minute ka [Jawab]",
+      "v": {
+        "type": "chat",
+        "title": "ChatGPT",
+        "text": "Meri kamzori aur sudhaar ka kadam, 1 minute ke jawab mein likho"
+      }
+    },
+    {
+      "hi": "क्रम रखो: कमज़ोरी, एक उदाहरण, सुधार, और अब क्या बदला।",
+      "cap": "Kamzori, example, [Sudhaar]",
+      "v": {
+        "type": "chat",
+        "title": "ChatGPT",
+        "text": "Kram: kamzori -> example -> sudhaar -> ab kya badla"
+      }
+    },
+    {
+      "hi": "पहले: घबराकर बोल दो, मेरी कोई कमज़ोरी नहीं है।",
+      "cap": "Pehle: koi [Kamzori] nahi",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "अब: सच्ची कमज़ोरी, और सुधार का सबूत।",
+      "cap": "Ab: [Sach] + sudhaar"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "लिखो: इंटरव्यूअर बनकर मेरा जवाब जाँचो, कहाँ बहाना लगता है?",
+      "cap": "[Bahana] kahan hai",
+      "v": {
+        "type": "chat",
+        "title": "ChatGPT",
+        "text": "Interviewer bankar mera jawab jaancho. Kahan bahana lagta hai?"
+      }
+    },
+    {
+      "hi": "जहाँ बहाना लगे, वहाँ एक सच्चा नंबर या नतीजा जोड़ो।",
+      "cap": "Number [Jodo]"
+    },
+    {
+      "hi": "जैसे, अगर सच हो: पहले पाँच के सामने अटकता था, अब बीस के सामने बोलता हूँ।",
+      "cap": "5 se [20] log",
+      "v": {
+        "type": "count",
+        "from": 5,
+        "to": 20,
+        "label": "log"
+      }
+    },
+    {
+      "hi": "स्टेप तीन: जेमिनी ऐप खोलो, और लाइव दबाओ।",
+      "cap": "Step 3: [Gemini] Live"
+    },
+    {
+      "hi": "बोलो: तुम एचआर हो, मेरी कमज़ोरी पूछो, फिर अगला सवाल भी।",
+      "cap": "Tum [HR] ho",
+      "v": {
+        "type": "chat",
+        "title": "Gemini Live",
+        "text": "Tum HR ho. Meri kamzori poochho, phir agla sawaal bhi"
+      }
+    },
+    {
+      "hi": "क्योंकि अगला सवाल आता है: और क्या कर रहे हो? रोज़ पाँच मिनट प्रैक्टिस।",
+      "cap": "Roz [5] minute",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 5,
+        "label": "minute"
+      }
+    },
+    {
+      "hi": "सच भी जान लो।",
+      "cap": "Sach bhi [Jaan] lo"
+    },
+    {
+      "hi": "नकली कमज़ोरी मत बनाओ, उदाहरण पूछते ही पकड़े जाओगे।",
+      "cap": "Nakli [Mat] banao",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "एआई गलती कर सकता है, हर लाइन ख़ुद पढ़ो, अपने शब्दों में बोलो।",
+      "cap": "Khud [Padho]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "और नौकरी की गारंटी कोई नहीं देता, तैयारी तुम्हारे हाथ में है।",
+      "cap": "Guarantee [Nahi]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "पार्ट थ्री कल दोपहर एक बजे: हम तुम्हें ही क्यों रखें, उसका जवाब।",
+      "cap": "Part 3 kal: [Kyun] rakhein"
+    },
+    {
+      "hi": "अगला कौन सा सवाल चाहिए? कमेंट करो, सबको रिप्लाई करूँगा।",
+      "cap": "Agla sawaal? [Comment] karo"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Interview",
+        "title": "Tumhari Kamzori?",
+        "subtitle": "Sachcha jawab",
+        "badge": "FREE AI",
+        "stat_label": "Minute",
+        "stat_from": 0,
+        "stat_to": 2,
+        "stat_style": "plain",
+        "stat_at": "l2",
+        "stat_chip": "READY",
+        "checklist_title": "Jawab",
+        "items": [
+          "01  Kamzori",
+          "02  Example",
+          "03  Sudhaar"
+        ],
+        "check_at": "l1+0.3",
+        "phone": {
+          "title": "INTERVIEW",
+          "subtitle": "PART 2",
+          "cta": "Taiyaar ho",
+          "line": "Tumhari kamzori kya hai"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        5
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Galat jawab",
+        "heading": "Ye mat bolo",
+        "counter_fmt": "{n}/3 hataye",
+        "items": [
+          {
+            "name": "Perfectionist",
+            "from": "Ghisa-pita",
+            "to": "Hatao",
+            "flip_at": "l0+1.2"
+          },
+          {
+            "name": "Workaholic",
+            "from": "Ghisa-pita",
+            "to": "Hatao",
+            "flip_at": "l1+1.0"
+          },
+          {
+            "name": "Job ka main kaam",
+            "from": "Khatra",
+            "to": "Mat chuno",
+            "flip_at": "l2+1.2"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        6,
+        9
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Taiyaari",
+        "items": [
+          {
+            "title": "Sachchi kamzori",
+            "sub": "Chhoti, ek",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Sudhaar ka kadam",
+            "sub": "Jo sach mein kiya",
+            "at": "l2+0.3"
+          },
+          {
+            "title": "ChatGPT kholo",
+            "sub": "Free",
+            "at": "l3+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        10,
+        11
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt",
+        "contact": "ChatGPT",
+        "status": "online",
+        "phone": {
+          "title": "CHATGPT",
+          "subtitle": "CHAT",
+          "cta": "Bhejo",
+          "line": "Kamzori + sudhaar"
+        },
+        "messages": [
+          {
+            "text": "Meri kamzori aur sudhaar ka kadam, 1 minute ke jawab mein likho",
+            "mine": true,
+            "at": "l0+0.3"
+          },
+          {
+            "text": "Kram: kamzori -> example -> sudhaar -> ab",
+            "mine": true,
+            "at": "l1+0.3"
+          }
+        ],
+        "stamp": "JAWAB READY",
+        "stamp_at": "l1+2.0"
+      }
+    },
+    {
+      "lines": [
+        12,
+        13
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Koi kamzori nahi",
+            "Bharosa gaya"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "Sachchi kamzori",
+            "Sudhaar ka saboot"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Free ChatGPT se"
+      }
+    },
+    {
+      "lines": [
+        14,
+        17
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Asli trick",
+        "window": "ChatGPT",
+        "prompts": [
+          {
+            "text": "> Bahana kahan lagta hai?",
+            "at": "l1+0.3"
+          },
+          {
+            "text": "> Sachcha number jodo",
+            "at": "l2+0.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "5 -> 20 log ✓",
+            "at": "l3+1.0"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Bahana",
+            "sub": "Bharosa nahi"
+          },
+          {
+            "chip": "✓",
+            "title": "Number",
+            "sub": "Yaad rehta",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        18,
+        20
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Gemini Live practice",
+        "from": 0,
+        "to": 5,
+        "style": "plain",
+        "sub": "minute roz",
+        "chips": [
+          "Tum HR ho",
+          "Agla sawaal",
+          "Apne shabd"
+        ]
+      }
+    },
+    {
+      "lines": [
+        21,
+        24
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Nakli kamzori",
+            "sub": "Pakde jaoge"
+          },
+          {
+            "title": "AI pe aankh band",
+            "sub": "Khud padho"
+          },
+          {
+            "title": "Guarantee",
+            "sub": "Koi nahi deta"
+          }
+        ],
+        "cross_at": [
+          "l1+0.4",
+          "l2+0.4",
+          "l3+0.4"
+        ],
+        "final": {
+          "title": "Sachcha jawab",
+          "sub": "Apne shabdon mein",
+          "bar_label": "Taiyaar",
+          "at": "l3+2.0"
+        }
+      }
+    },
+    {
+      "lines": [
+        25,
+        27
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "PART 3",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Agla sawaal kaunsa?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Interview mein \"tumhari kamzori kya hai\" pe atakna band. Free ChatGPT se sachcha 1 minute jawab, 2 minute mein.\nWhat is your weakness ka jawab Hindi mein, phir Gemini Live pe practice.\n\nPehle ye mat bolo: \"main perfectionist hoon\" ya \"workaholic hoon\". Interviewer ye bahut baar sun chuke hote hain. Aur aisi kamzori mat chuno jo us naukri ka main kaam ho.\n\n3 step:\n1. Ek sachchi, chhoti kamzori likho (jaise stage pe ghabrahat) aur usse sudhaarne ke liye jo kiya, wo bhi.\n2. Free ChatGPT mein likho: \"Meri kamzori aur sudhaar ka kadam, 1 minute ke jawab mein likho. Kram: kamzori, ek example, sudhaar, ab kya badla.\"\n3. Gemini app mein Live dabao aur bolo: \"Tum HR ho, meri kamzori poochho, phir agla sawaal bhi.\"\n\nAsli trick: ChatGPT se bolo \"interviewer bankar mera jawab jaancho, kahan bahana lagta hai?\" Wahan ek sachcha number ya nateeja jodo.\n\nSach: nakli kamzori mat banao, example poochhte hi pakde jaoge. AI galti kar sakta hai, har line khud padho. Naukri ki guarantee koi nahi deta.\n\nPart 3 kal 1 baje: \"hum tumhe hi kyun rakhein\" ka jawab. Agla kaunsa interview sawaal chahiye? Comment karo.\n\n#aitools #chatgpthindi #interviewtips #aitoolsforfree #naukri",
+  "article": "Interview mein \"apne baare mein batao\" ke baad jo sawaal sabse zyada ghabrahat deta hai, wo hai: \"Tumhari kamzori kya hai?\" ya English mein \"What is your weakness?\". Bahut log ya to bol dete hain \"meri koi kamzori nahi hai\", ya fir ek ratta hua jawab: \"main perfectionist hoon\". Dono se interviewer ka bharosa kam hota hai. Is guide mein hum dekhenge ki free ChatGPT se apni sachchi kamzori aur uske sudhaar wala 1 minute ka jawab kaise banayein, aur phone pe Gemini Live se follow-up sawaalon ki practice kaise karein.\n\n## Ye kiske kaam ka hai\n\nYe guide freshers, college students, pehli naukri dhoondh rahe logon aur job badalne wale sabke kaam ka hai. Sarkari, private ya campus, HR round mein ye sawaal bahut aam hai. Kal ki guide mein humne \"apne baare mein batao\" ka jawab banaya tha; ye uska Part 2 hai.\n\n## Interviewer ye sawaal kyun poochhta hai\n\nInterviewer tumhe girana nahi chahta. Wo dekhna chahta hai ki tum khud ko kitna samajhte ho, apni galti maan sakte ho ya nahi, aur usse sudhaarne ke liye kuch karte ho ya nahi. Isliye jawab ka asli hissa kamzori nahi, sudhaar hai.\n\n## Kya chahiye\n\n1. Ek smartphone ya computer.\n2. ChatGPT (free account kaafi hai) - chatgpt.com ya ChatGPT app.\n3. Gemini app, Google account se login (bolne ki practice ke liye). Gemini Live 18 saal se upar ke users ke liye hai.\n4. Kaagaz, pen aur 5 minute.\n\n## Jawab ka dhancha\n\nNaukri.com ki campus guide ek dhancha batati hai jise wo STAR-P kehti hai: ek specific kamzori, wo kis situation mein dikhi, tumne kya kadam uthaya, uska kya nateeja aaya, aur aage ka sudhaar kya chal raha hai. Seedhe shabdon mein chaar hisse:\n\n1. Kamzori: ek sachchi, chhoti kamzori.\n2. Example: kab ye dikhi.\n3. Sudhaar: tumne kya kiya.\n4. Ab: kya badla, aur aage kya kar rahe ho.\n\nCoursera ki India guide bhi kehti hai ki \"perfectionist\" ya \"workaholic\" jaise ghise-pite jawab mat do, aur aisi kamzori chuno jo us role ka main kaam na ho. Jaise accountant ki naukri mein \"hisaab mein galti hoti hai\" bolna theek nahi.\n\nAam taur pe chalne wali kamzoriyan: logon ke saamne bolne mein ghabrahat, kaam doosron ko na baant paana, ya chhoti detail pe zarurat se zyada samay lagana. Lekin wahi chuno jo tumhare saath sach mein hai.\n\n## Step-by-step\n\n1. Kaagaz pe ek sachchi, chhoti kamzori likho.\n2. Uske neeche likho ki usse sudhaarne ke liye tumne kya kiya (koi class, practice, aadat, tool).\n3. Agar sach mein kuch badla hai to ek number ya nateeja likho.\n4. ChatGPT kholo, neeche wala prompt copy karo, apni baatein paste karo aur bhejo.\n5. Jawab padho. Jo line tumhari nahi lagti, use badalne ko bolo.\n6. Gemini app kholo, Live button dabao aur mock interview karo.\n\n## Copy karne layak prompt\n\n\"Interview ke sawaal 'tumhari kamzori kya hai' ka 1 minute ka jawab aasaan Hindi mein likho. Kram rakho: kamzori, ek example, sudhaar ka kadam, ab kya badla. Sirf meri di hui baaton ka use karo, kuch nayi baat mat jodo. Meri baatein: ...\"\n\nAsli trick wala doosra prompt: \"Ab interviewer bankar mera jawab jaancho. Kahan bahana lagta hai ya baat gol-mol hai? Wahan kya jodun?\"\n\nJahan bahana lage, wahan ek sachcha nateeja jodo. Jaise, agar sach ho: \"pehle 5 logon ke saamne bolne mein atakta tha, ab college mein 20 logon ke saamne presentation deta hoon.\"\n\nEnglish chahiye to: \"Yahi jawab simple English mein, chhote sentences mein likho.\"\n\nGemini Live mein bolo: \"Tum HR ho. Mujhse meri kamzori poochho, mere jawab ke baad ek follow-up sawaal bhi poochho.\" Naukri ki guide ke mutabik follow-up mein aksar poochha jaata hai ki sudhaar ke liye aur kya kar rahe ho, ya is kamzori ka tumhare kaam pe kya asar pada. Roz 5 minute, 3 din practice kaafi hai.\n\n## 3 aam galtiyan\n\n1. \"Meri koi kamzori nahi.\" Isse lagta hai ki tum khud ko jaante nahi ya sach chhupa rahe ho.\n2. Ghisa-pita jawab. \"Perfectionist\" ya \"workaholic\" interviewer bahut baar sun chuka hota hai.\n3. Naukri ke main kaam wali kamzori. Sales ki naukri mein \"logon se baat karna pasand nahi\" bolna nuksaan karega.\n\n## FAQ\n\n**Kya ek se zyada kamzori batani chahiye?**\nShuru mein ek kaafi hai. Interviewer doosri poochhe to ek aur chhoti, sachchi kamzori taiyaar rakho.\n\n**Kya fresher bhi ye jawab de sakta hai?**\nHaan. College project, presentation, exam ki taiyaari ya ghar ki zimmedari se example lo.\n\n**Kya Gemini Live Hindi samajhta hai?**\nGoogle ke mutabik Gemini Live kai bhashaon mein chalta hai, Hindi bhi. Kuch features ke liye setup ya subscription lag sakta hai.\n\n## Sach aur limit\n\nAI dhancha bana sakta hai, lekin kamzori aur sudhaar tumhare apne hone chahiye. Nakli kamzori banaoge to interviewer ke example poochhte hi pakde jaoge. AI galti kar sakta hai ya badha-chadha ke likh sakta hai, isliye har line khud padho aur apne shabdon mein bolo. Koi bhi tool ya guide naukri ki guarantee nahi deta; taiyaari aur imaandari tumhare haath mein hai. Agla part kal: \"hum tumhe hi kyun rakhein\" ka jawab."
+}
