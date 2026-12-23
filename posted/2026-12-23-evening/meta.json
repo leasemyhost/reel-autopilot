@@ -1,0 +1,16 @@
+{
+  "title": "Gemini Connected Apps - list ki photo se Zepto/Instamart cart",
+  "topic": "Google Connected Apps India launch (Google India blog 22 Dec 2026 'Bringing Connected Apps to AI Mode in Search and the Gemini app in India'; FoneArena 22 Dec, The Mobile Indian 22 Dec, medianews4u): 8 apps - bigbasket, Swiggy Instamart, Zepto, Urban Company, Canva, Adobe, YouTube Music, Calm (Calm AI Mode mein, Gemini mein coming soon). Gemini app: Connected Apps settings mein connect ya chat mein @ / app ka naam; pehli baar Google Account Linking (ek baar = Search + Gemini dono). Kaagaz ki haath se likhi grocery list ki photo ya YouTube recipe link se cart, live local rupee pricing; follow-up mein dobara tag nahi (official example: 'Remove atta and milk ... add garam masala'). Checkout dabao = partner app/website khulta, wahi items/price/delivery review + payment partner ko. Sach: English mein shuru, Android + iOS rolling out (sabko abhi nahi), opt-in, myaccount.google.com/connections se disconnect, OTP/UPI PIN chat mein nahi. 'Free' claim nahi kiya (blog mein nahi). Profile trigger: 17/18 Dec Muse reels. Muse (Meta) se alag tool; 5 din baad.",
+  "hook": "Gemini se Zepto cart, but pehle ye dekho",
+  "slot": "evening",
+  "sources": [
+    "https://blog.google/intl/en-in/products/bringing-connected-apps-to-ai-mode-in-search-and-the-gemini-app-in-india/",
+    "https://www.fonearena.com/blog/499160/google-connected-apps-ai-mode-search-gemini-india.html",
+    "https://themobileindian.com/news/google-launches-connected-apps-in-ai-mode-in-search-and-gemini-app-in-india",
+    "https://www.medianews4u.com/google-brings-connected-apps-to-ai-mode-gemini-in-india-integrates-bigbasket-swiggy-instamart-zepto/"
+  ],
+  "id": "2026-12-23-evening",
+  "duration": 87.9,
+  "built_at": "2026-12-23T10:05:29.958564Z",
+  "status": "ready"
+}

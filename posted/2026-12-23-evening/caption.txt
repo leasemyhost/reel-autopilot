@@ -1,0 +1,15 @@
+Kaagaz ki saman list ki 1 photo, aur Gemini tumhara Zepto cart bhar dega.
+Google Connected Apps ab India mein: Gemini app se Zepto, Swiggy Instamart, bigbasket ka grocery cart.
+
+3 step:
+1. Gemini app kholo, Connected Apps settings mein Zepto jodo. Pehli baar Google Account Linking se apna account link karna hoga.
+2. Chat mein @ likho aur Zepto chuno.
+3. List ki photo daalo aur likho: "Is list ka saara saman mere cart mein daalo."
+
+Asli trick: usi chat mein bolo "Atta aur doodh hatao, wo ghar mein hai." App ka naam dobara nahi likhna. Kuch banana hai? YouTube recipe video ka link daalo aur bolo "Is recipe ka poora saman cart mein daalo."
+
+Sach: paise Gemini mein nahi katte. Checkout dabao to Zepto ka app khulta hai, wahan saman, daam aur pata khud padho, phir pay karo. Abhi ye English mein shuru hua hai aur sabke phone mein dheere-dheere aa raha hai. OTP ya UPI PIN kisi chat mein mat likho. Hatana ho to Google Account settings > Connections se disconnect karo.
+
+Tum pehle kis app se mangwaoge? Comment karo, sabko reply karunga.
+
+#aitools #techhindi #geminiai #googlegemini #zepto
