@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 48,
-    "media_count": 90,
+    "media_count": 91,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -707,6 +707,15 @@
       "posted_at": "2026-12-22T07:33:37.578739Z",
       "permalink": "https://www.instagram.com/reel/DhPhke4Clc5/",
       "error": "GET https://graph.facebook.com/v22.0/18148945660625669/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-23-evening",
+      "title": "Gemini Connected Apps - list ki photo se Zepto/Instamart cart",
+      "hook": "Gemini se Zepto cart, but pehle ye dekho",
+      "topic": "Google Connected Apps India launch (Google India blog 22 Dec 2026 'Bringing Connected Apps to AI Mode in Search and the Gemini app in India'; FoneArena 22 Dec, The Mobile Indian 22 Dec, medianews4u): 8 apps - bigbasket, Swiggy Instamart, Zepto, Urban Company, Canva, Adobe, YouTube Music, Calm (Calm AI Mode mein, Gemini mein coming soon). Gemini app: Connected Apps settings mein connect ya chat mein @ / app ka naam; pehli baar Google Account Linking (ek baar = Search + Gemini dono). Kaagaz ki haath se likhi grocery list ki photo ya YouTube recipe link se cart, live local rupee pricing; follow-up mein dobara tag nahi (official example: 'Remove atta and milk ... add garam masala'). Checkout dabao = partner app/website khulta, wahi items/price/delivery review + payment partner ko. Sach: English mein shuru, Android + iOS rolling out (sabko abhi nahi), opt-in, myaccount.google.com/connections se disconnect, OTP/UPI PIN chat mein nahi. 'Free' claim nahi kiya (blog mein nahi). Profile trigger: 17/18 Dec Muse reels. Muse (Meta) se alag tool; 5 din baad.",
+      "posted_at": "2026-12-23T10:38:08.752870Z",
+      "permalink": "https://www.instagram.com/reel/DhSbe71K_Mp/",
+      "error": "GET https://graph.facebook.com/v22.0/18028890827929981/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     },
     {
       "id": "2026-12-23-morning",
