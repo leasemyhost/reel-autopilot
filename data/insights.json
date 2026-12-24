@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 48,
-    "media_count": 91,
+    "media_count": 92,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -734,6 +734,15 @@
       "posted_at": "2026-12-23T07:28:14.812109Z",
       "permalink": "https://www.instagram.com/reel/DhSFva4JmpJ/",
       "error": "GET https://graph.facebook.com/v22.0/18159523414535953/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-24-morning",
+      "title": "Bachat goal sheet",
+      "hook": "2027 mein ₹12,000 bachane hain? Sheet bata degi",
+      "topic": "Series Part 2 (23 Dec morning budget sheet reel ka follow-up): kal wali free Gemini budget Google Sheet se 2027 ka chhota bachat goal. Facts: Gemini file generation (Google blog 29 Apr 2026 'Generate files in Gemini': 'available to all Gemini app users globally', Docs/Sheets/Slides, .xlsx, .csv; Workspace Updates 29 Oct 2026: spreadsheet web pe, Open in Google Sheets). Steps: gemini.google.com pe kal wali chat kholo (nayi ho to kamai/kharch paste), goal ek line (example: agle Dec tak ₹12,000 ka phone = 12 mahine x ₹1,000 - sirf math), prompt 'meri sheet mein bachat goal ka naya tab jodo' + column mahina/dalna tha/dala/baaki + upar % pura; re-hook: bada goal chhoot jaata - 'mere kharch dekh kar batao har mahine kitna bachana aasan rahega', kal ke 3 kam kharch ka paisa goal mein, salary din pehle alag rakho; pehle vs ab; sach: AI hisaab galat kar sakta (calculator), OTP/password/khata no. nahi, ye savings hisaab hai investment advice/return guarantee nahi, free limit + sheet web pe. Comment: 2027 ka goal.",
+      "posted_at": "2026-12-24T03:28:15.030945Z",
+      "permalink": "https://www.instagram.com/reel/DhUPEqeIVKp/",
+      "error": "GET https://graph.facebook.com/v22.0/18140045254849939/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
