@@ -1,0 +1,472 @@
+{
+  "id": "2026-12-24-noon",
+  "topic": "Series Part 3 (22 Dec noon 'apne baare mein batao' -> 23 Dec noon 'kamzori' -> aaj): interview sawaal 'hum tumhe hi kyun rakhein' (why should we hire you) ka sachcha 1 minute jawab free AI se. Galat: 'hard worker' jaisa generic bina saboot (Naukri blog freshers + Robert Half: generic traits bina example ke mat bolo) aur 'main sabse achha candidate' (dono: arrogance). Steps: job description se 2-3 baar-baar wali zaroorat + har ek ka sachcha example (Naukri: JD padho, ~3 strengths match karo; formula Strength + Proof + Value for company); free ChatGPT (help.openai.com 9275245) prompt 'job post + examples se 1 minute jawab, kram taaqat -> saboot -> company ka fayda'; re-hook: 'HR bankar batao kaunsi baat khaali daawa lagti hai' + sachcha number (Naukri: interviewers believe facts more than claims; Robert Half: specific examples and numbers); fresher ke liye seekhne ka saboot (Naukri: enthusiasm for learning); Gemini Live mock 'tum HR ho, toko bhi'; length 45-60 sec (Naukri). Sach: jhootha daawa nahi (Robert Half: embellish mat karo), AI galti, naukri guarantee nahi. Series close; comment se agla sawaal.",
+  "title": "Hum tumhe kyun rakhein - sachcha jawab free AI se",
+  "hook": "Tumhe kyun rakhein? Free AI se 3 line, 2 minute",
+  "benefit": "Viewer interview ke sawaal 'hum tumhe kyun rakhein' ka job post se match karta, saboot wala 45-60 second ka jawab free ChatGPT se 2 minute mein bana lega aur Gemini Live pe practice karke 'main hard worker hoon' jaise khaali jawab se bachega - bina coaching ke paise",
+  "trend": "Aaj (24 Dec) niche mein koi naya broad AI/phone trend nahi mila (searches: India tech news today, ChatGPT/Gemini new feature this week); series.json mein ye Part 3 aaj noon ke liye due tha (23 Dec reel line 25 + caption mein promise). Morning ai_banao (bachat goal sheet, paisa) tha, noon naukri/interview - alag topic.",
+  "handle": "Jayant Ke Guides",
+  "slot": "noon",
+  "pillar": "tricks",
+  "cover": "Tumhe [KYUN] rakhein?",
+  "cover_badge": "INTERVIEW PART 3",
+  "cover_sub": "Hard worker mat bolna",
+  "seo_title": "Why Should We Hire You Ka Jawab Kaise De - Free AI Se Hindi Mein",
+  "seo_desc": "Interview mein 'hum tumhe kyun rakhein' pe atakte ho? Job post se match karta 1 minute jawab free ChatGPT se banao. Prompt, steps aur galtiyan Hindi mein.",
+  "sources": [
+    "https://www.naukri.com/blog/how-to-answer-why-should-we-hire-you-for-freshers/",
+    "https://www.roberthalf.com/us/en/insights/landing-job/how-to-answer-why-should-we-hire-you",
+    "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+    "https://support.google.com/gemini/answer/15274899"
+  ],
+  "lines": [
+    {
+      "hi": "तुम्हें क्यों रखें? फ़्री एआई से तीन लाइन, दो मिनट में।",
+      "cap": "Tumhe [Kyun] rakhein"
+    },
+    {
+      "hi": "कल हमने, कमज़ोरी का सच्चा जवाब बनाया था।",
+      "cap": "Kal: [Kamzori] ka jawab"
+    },
+    {
+      "hi": "आज पार्ट थ्री, इंटरव्यू का आख़िरी बड़ा सवाल।",
+      "cap": "Part 3: aakhri [Sawaal]"
+    },
+    {
+      "hi": "ज़्यादातर लोग कहते हैं, मैं हार्ड वर्कर हूँ।",
+      "cap": "Main [Hard worker] hoon?",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "बिना सबूत के, ये बात तो हर कोई बोलता है।",
+      "cap": "Bina [Saboot] bekaar",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "और ये मत बोलो, मैं सबसे अच्छा हूँ। ये घमंड लगता है।",
+      "cap": "Sabse achha? [Ghamand]",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "स्टेप एक: नौकरी का विज्ञापन खोलो, यानी जॉब डिस्क्रिप्शन।",
+      "cap": "Step 1: [Job post] kholo"
+    },
+    {
+      "hi": "उसमें तीन ज़रूरतें ढूँढो, जो बार-बार लिखी हैं।",
+      "cap": "3 [Zaroorat] dhundo",
+      "v": {
+        "type": "check",
+        "items": [
+          "Excel aata ho",
+          "Customer se baat",
+          "Time pe report"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "हर ज़रूरत के आगे, अपना एक सच्चा उदाहरण लिखो।",
+      "cap": "Har ek ka [Example]"
+    },
+    {
+      "hi": "स्टेप दो: फ़्री चैटजीपीटी खोलो, और ये लिखो।",
+      "cap": "Step 2: [ChatGPT] kholo"
+    },
+    {
+      "hi": "इस जॉब पोस्ट और मेरे उदाहरणों से, एक मिनट का जवाब बनाओ।",
+      "cap": "1 minute ka [Jawab]",
+      "v": {
+        "type": "chat",
+        "title": "ChatGPT",
+        "text": "Is job post aur mere examples se 1 minute ka jawab banao"
+      }
+    },
+    {
+      "hi": "क्रम रखो: मेरी ताक़त, उसका सबूत, और कंपनी का फ़ायदा।",
+      "cap": "Taaqat, saboot, [Fayda]",
+      "v": {
+        "type": "chat",
+        "title": "ChatGPT",
+        "text": "Kram: taaqat -> saboot -> company ka fayda"
+      }
+    },
+    {
+      "hi": "पहले: मैं मेहनती हूँ, बस एक मौक़ा दीजिए।",
+      "cap": "Pehle: [Mehnati] hoon",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "अब: आपकी ज़रूरत, मेरा सबूत, आपका फ़ायदा।",
+      "cap": "Ab: [Saboot] ke saath"
+    },
+    {
+      "hi": "पर असली फ़र्क़, यहाँ पड़ता है।",
+      "cap": "Asli [Farq] yahan"
+    },
+    {
+      "hi": "लिखो: एचआर बनकर बताओ, इसमें कौन सी बात ख़ाली दावा लगती है?",
+      "cap": "Khaali [Daawa] kahan",
+      "v": {
+        "type": "chat",
+        "title": "ChatGPT",
+        "text": "HR bankar batao: kaunsi baat khaali daawa lagti hai?"
+      }
+    },
+    {
+      "hi": "हर दावे के साथ, एक नंबर या नतीजा जोड़ो।",
+      "cap": "Number [Jodo]"
+    },
+    {
+      "hi": "जैसे, अगर सच हो: प्रोजेक्ट में तीस लोगों का डेटा सँभाला।",
+      "cap": "30 logon ka [Data]",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 30,
+        "label": "log"
+      }
+    },
+    {
+      "hi": "फ़्रेशर हो? तो सीखने का एक सबूत दो, जैसे कोई कोर्स पूरा किया।",
+      "cap": "Fresher? [Seekhne] ka saboot"
+    },
+    {
+      "hi": "स्टेप तीन: जेमिनी ऐप खोलो, और लाइव दबाओ।",
+      "cap": "Step 3: [Gemini] Live"
+    },
+    {
+      "hi": "बोलो: तुम एचआर हो, ये सवाल पूछो, और बीच में टोको भी।",
+      "cap": "Tum [HR] ho",
+      "v": {
+        "type": "chat",
+        "title": "Gemini Live",
+        "text": "Tum HR ho. Poochho hum tumhe kyun rakhein, phir toko bhi"
+      }
+    },
+    {
+      "hi": "जवाब पैंतालीस से साठ सेकंड में रखो, घड़ी लगाकर बोलो।",
+      "cap": "[60] second max",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 60,
+        "label": "second"
+      }
+    },
+    {
+      "hi": "कुछ सच भी, ध्यान से सुनो।",
+      "cap": "Kuch [Sach] suno"
+    },
+    {
+      "hi": "झूठा दावा मत करो, अगला सवाल उसी पर आएगा।",
+      "cap": "Jhootha daawa [Mat]",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "एआई गलती कर सकता है, हर लाइन ख़ुद जाँचो, अपने शब्दों में बोलो।",
+      "cap": "Khud [Jaancho]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "और नौकरी की गारंटी कोई नहीं देता, तैयारी तुम्हारे हाथ में है।",
+      "cap": "Guarantee [Nahi]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "तीनों पार्ट सेव कर लो, इंटरव्यू से पहले एक बार देख लेना।",
+      "cap": "Teeno part [Save] karo"
+    },
+    {
+      "hi": "अगला कौन सा सवाल चाहिए? कमेंट करो, सबको रिप्लाई करूँगा।",
+      "cap": "Agla sawaal? [Comment] karo"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Interview",
+        "title": "Tumhe Kyun Rakhein?",
+        "subtitle": "3 line jawab",
+        "badge": "FREE AI",
+        "stat_label": "Minute",
+        "stat_from": 0,
+        "stat_to": 2,
+        "stat_style": "plain",
+        "stat_at": "l2",
+        "stat_chip": "READY",
+        "checklist_title": "Jawab",
+        "items": [
+          "01  Taaqat",
+          "02  Saboot",
+          "03  Fayda"
+        ],
+        "check_at": "l1+0.3",
+        "phone": {
+          "title": "INTERVIEW",
+          "subtitle": "PART 3",
+          "cta": "Taiyaar ho",
+          "line": "Hum tumhe kyun rakhein"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        5
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Galat jawab",
+        "heading": "Ye mat bolo",
+        "counter_fmt": "{n}/3 hataye",
+        "items": [
+          {
+            "name": "Hard worker hoon",
+            "from": "Ghisa-pita",
+            "to": "Hatao",
+            "flip_at": "l0+1.2"
+          },
+          {
+            "name": "Bina saboot",
+            "from": "Khaali",
+            "to": "Hatao",
+            "flip_at": "l1+1.0"
+          },
+          {
+            "name": "Main sabse achha",
+            "from": "Ghamand",
+            "to": "Mat bolo",
+            "flip_at": "l2+1.2"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        6,
+        9
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Taiyaari",
+        "items": [
+          {
+            "title": "Job post kholo",
+            "sub": "Job description",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "3 zaroorat",
+            "sub": "Baar-baar likhi",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "Har ek ka example",
+            "sub": "Sachcha",
+            "at": "l2+0.3"
+          },
+          {
+            "title": "ChatGPT kholo",
+            "sub": "Free",
+            "at": "l3+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        10,
+        11
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt",
+        "contact": "ChatGPT",
+        "status": "online",
+        "phone": {
+          "title": "CHATGPT",
+          "subtitle": "CHAT",
+          "cta": "Bhejo",
+          "line": "Job post + examples"
+        },
+        "messages": [
+          {
+            "text": "Is job post aur mere examples se 1 minute ka jawab banao",
+            "mine": true,
+            "at": "l0+0.3"
+          },
+          {
+            "text": "Kram: taaqat -> saboot -> fayda",
+            "mine": true,
+            "at": "l1+0.3"
+          }
+        ],
+        "stamp": "JAWAB READY",
+        "stamp_at": "l1+2.0"
+      }
+    },
+    {
+      "lines": [
+        12,
+        13
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Main mehnati hoon",
+            "Bas mauka do"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "Aapki zaroorat",
+            "Mera saboot"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Free ChatGPT se"
+      }
+    },
+    {
+      "lines": [
+        14,
+        18
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Asli farq",
+        "window": "ChatGPT",
+        "prompts": [
+          {
+            "text": "> Khaali daawa kahan?",
+            "at": "l1+0.3"
+          },
+          {
+            "text": "> Number jodo",
+            "at": "l2+0.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "30 log ka data ✓",
+            "at": "l3+1.0"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Daawa",
+            "sub": "Bharosa nahi"
+          },
+          {
+            "chip": "✓",
+            "title": "Saboot",
+            "sub": "Yaad rehta",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        19,
+        21
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Gemini Live practice",
+        "from": 0,
+        "to": 60,
+        "style": "plain",
+        "sub": "second max",
+        "chips": [
+          "Tum HR ho",
+          "Beech mein toko",
+          "Apne shabd"
+        ]
+      }
+    },
+    {
+      "lines": [
+        22,
+        25
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Jhootha daawa",
+            "sub": "Pakde jaoge"
+          },
+          {
+            "title": "AI pe aankh band",
+            "sub": "Khud jaancho"
+          },
+          {
+            "title": "Guarantee",
+            "sub": "Koi nahi deta"
+          }
+        ],
+        "cross_at": [
+          "l1+0.4",
+          "l2+0.4",
+          "l3+0.4"
+        ],
+        "final": {
+          "title": "Sachcha jawab",
+          "sub": "Apne shabdon mein",
+          "bar_label": "Taiyaar",
+          "at": "l3+2.0"
+        }
+      }
+    },
+    {
+      "lines": [
+        26,
+        28
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "SAVE",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Agla sawaal kaunsa?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Interview mein \"hum tumhe kyun rakhein\" pe atakna band. Free ChatGPT se 1 minute ka jawab.\nJob post ke hisaab se, 2 minute mein.\nWhy should we hire you ka jawab Hindi mein, phir Gemini Live pe practice.\n\nYe mat bolo: \"main hard worker hoon\" (bina saboot ke har koi bolta hai) ya \"main sabse achha hoon\" (ghamand lagta hai).\n\n3 step:\n1. Job post (job description) kholo. Usme 3 zaroorat dhundo jo baar-baar likhi hain, aur har ek ke aage apna ek sachcha example likho.\n2. Free ChatGPT mein likho: \"Is job post aur mere examples se 1 minute ka jawab banao. Kram: meri taaqat, uska saboot, company ka fayda.\"\n3. Gemini app mein Live dabao aur bolo: \"Tum HR ho, poochho hum tumhe kyun rakhein, phir beech mein toko bhi.\"\n\nAsli farq: ChatGPT se poochho \"HR bankar batao, kaunsi baat khaali daawa lagti hai?\" Wahan ek sachcha number ya nateeja jodo. Jawab 45-60 second ka rakho.\n\nSach: jhootha daawa mat karo, agla sawaal usi pe aayega. AI galti kar sakta hai, har line khud jaancho. Naukri ki guarantee koi nahi deta.\n\nInterview series ke teeno part save karo. Agla kaunsa sawaal chahiye? Comment karo, sabko reply karunga.\n\n#aitools #chatgpthindi #interviewtips #aitoolsforfree #naukri",
+  "article": "Interview ke aakhir mein aksar ek sawaal aata hai: \"Hum tumhe hi kyun rakhein?\" ya English mein \"Why should we hire you?\". Ye sawaal sunke bahut log ya to ghabra jaate hain, ya bol dete hain \"main bahut mehnati hoon, bas ek mauka dijiye\". Is guide mein hum dekhenge ki free ChatGPT se job post ke hisaab se 45-60 second ka sachcha jawab kaise banayein, aur phone pe Gemini Live se uski practice kaise karein.\n\n## Ye kiske kaam ka hai\n\nYe guide freshers, college students, pehli naukri dhoondh rahe logon aur job badalne wale sabke kaam ka hai. Private naukri, campus placement ya internship, HR round mein ye sawaal bahut aam hai. Ye hamari interview series ka Part 3 hai. Part 1 mein \"apne baare mein batao\" aur Part 2 mein \"tumhari kamzori kya hai\" ka jawab banaya tha.\n\n## Interviewer ye sawaal kyun poochhta hai\n\nInterviewer jaanna chahta hai ki tum us naukri ki zaroorat samajhte ho ya nahi, aur tumhare paas uska koi saboot hai ya nahi. Naukri.com ki freshers guide ek seedha formula deti hai: Strength + Proof + Value for Company. Yaani ek kaam ki taaqat, uska ek chhota saboot, aur company ko usse kya fayda hoga. Wahi guide kehti hai ki interviewer daavon se zyada facts pe bharosa karte hain.\n\n## Kya chahiye\n\n1. Jis naukri ke liye interview hai, uska job post ya job description.\n2. ChatGPT (free account kaafi hai) - chatgpt.com ya ChatGPT app.\n3. Gemini app, Google account se login (bolne ki practice ke liye).\n4. Kaagaz, pen aur 10 minute.\n\n## Step-by-step\n\n1. Job post kholo aur dhyan se padho. Jo kaam ya skill baar-baar likhi hai, unme se 3 chuno. Jaise: Excel aana chahiye, customer se baat karni hogi, time pe report deni hogi.\n2. Har zaroorat ke aage apna ek sachcha example likho. College project, internship, ghar ka koi kaam, part-time job, kuch bhi jo sach mein kiya ho.\n3. Agar ho sake to har example mein ek number ya nateeja jodo. Jaise \"college project mein 30 logon ka data Excel mein sambhala\" (sirf tab jab sach ho).\n4. ChatGPT kholo, neeche wala prompt copy karo, job post aur apne examples paste karo aur bhejo.\n5. Jawab padho. Jo line tumhari nahi lagti ya badha-chadha ke likhi hai, use hatane ko bolo.\n6. Gemini app kholo, Live button dabao aur mock interview karo.\n\n## Copy karne layak prompt\n\n\"Interview ke sawaal 'hum tumhe kyun rakhein' ka 1 minute ka jawab aasaan Hindi mein likho. Kram rakho: meri taaqat, uska saboot, company ka fayda. Sirf neeche di hui baaton ka use karo, kuch nayi baat mat jodo. Job post: ... Mere examples: ...\"\n\nDoosra prompt, jo sabse zyada kaam aata hai: \"Ab HR bankar mera jawab padho. Kaunsi baat khaali daawa lagti hai, jiska koi saboot nahi? Wahan kya jodun?\"\n\nEnglish mein chahiye to: \"Yahi jawab simple English mein, chhote sentences mein likho.\"\n\nGemini Live mein bolo: \"Tum HR ho. Mujhse poochho hum tumhe kyun rakhein, aur jahan baat gol-mol lage wahan beech mein toko.\" Phone pe timer lagao aur jawab 45 se 60 second mein khatam karne ki koshish karo. Naukri ki guide bhi itni hi lambai batati hai.\n\n## Fresher ho to kya bolein\n\nAgar kaam ka experience nahi hai to sikhne ka saboot do. Jaise koi online course poora kiya, college mein koi event sambhala, ya khud se koi chhota project banaya. Naukri ki guide freshers ko seekhne ki lagan dikhane ki salah deti hai, lekin wo bhi example ke saath.\n\n## 3 aam galtiyan\n\n1. Generic baat bina saboot. \"Main hard worker hoon\" ya \"jaldi seekhta hoon\" har koi bolta hai. Robert Half ki guide kehti hai ki aisi baat tabhi bolo jab saath mein example ho.\n2. Ghamand. \"Main sabse achha candidate hoon\" sunke interviewer ko ghamand lagta hai, aur tum doosre candidates ko jaante bhi nahi.\n3. Majboori dikhana. \"Mujhe naukri ki bahut zaroorat hai\" tumhari majboori batata hai, company ka fayda nahi.\n\n## FAQ\n\n**Jawab kitna lamba hona chahiye?**\nLagbhag 45 se 60 second. Isse lamba hoga to interviewer ka dhyan hat sakta hai.\n\n**Har interview ke liye naya jawab banana padega?**\nHaan, thoda badalna chahiye. Har job post ki zaroorat alag hoti hai, isliye har baar 3 zaroorat naye sire se chuno. Examples wahi reh sakte hain.\n\n**Kya ChatGPT ka jawab ratta maar ke bol doon?**\nNahi. Ratta hua jawab sunke pata chal jaata hai. Dhancha yaad rakho - taaqat, saboot, fayda - aur apne shabdon mein bolo.\n\n## Sach aur limit\n\nAI dhancha bana sakta hai, lekin taaqat aur saboot tumhare apne hone chahiye. Jhootha daawa karoge to agla sawaal usi pe aayega aur pakde jaoge. AI galti kar sakta hai ya baat badha-chadha ke likh sakta hai, isliye har line khud jaancho. Free ChatGPT aur Gemini mein use ki limit ho sakti hai. Aur koi bhi tool ya guide naukri ki guarantee nahi deta; taiyaari aur imaandari tumhare haath mein hai."
+}

@@ -575,5 +575,12 @@
     "pillar": "ai_banao",
     "topic": "Series Part 2 (23 Dec morning budget sheet reel ka follow-up): kal wali free Gemini budget Google Sheet se 2027 ka chhota bachat goal. Facts: Gemini file generation (Google blog 29 Apr 2026 'Generate files in Gemini': 'available to all Gemini app users globally', Docs/Sheets/Slides, .xlsx, .csv; Workspace Updates 29 Oct 2026: spreadsheet web pe, Open in Google Sheets). Steps: gemini.google.com pe kal wali chat kholo (nayi ho to kamai/kharch paste), goal ek line (example: agle Dec tak ₹12,000 ka phone = 12 mahine x ₹1,000 - sirf math), prompt 'meri sheet mein bachat goal ka naya tab jodo' + column mahina/dalna tha/dala/baaki + upar % pura; re-hook: bada goal chhoot jaata - 'mere kharch dekh kar batao har mahine kitna bachana aasan rahega', kal ke 3 kam kharch ka paisa goal mein, salary din pehle alag rakho; pehle vs ab; sach: AI hisaab galat kar sakta (calculator), OTP/password/khata no. nahi, ye savings hisaab hai investment advice/return guarantee nahi, free limit + sheet web pe. Comment: 2027 ka goal.",
     "hook": "2027 mein ₹12,000 bachane hain? Sheet bata degi"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "noon",
+    "pillar": "tricks",
+    "topic": "Series Part 3 (22 Dec noon 'apne baare mein batao' -> 23 Dec noon 'kamzori' -> aaj): interview sawaal 'hum tumhe hi kyun rakhein' (why should we hire you) ka sachcha 1 minute jawab free AI se. Galat: 'hard worker' jaisa generic bina saboot (Naukri blog freshers + Robert Half: generic traits bina example ke mat bolo) aur 'main sabse achha candidate' (dono: arrogance). Steps: job description se 2-3 baar-baar wali zaroorat + har ek ka sachcha example (Naukri: JD padho, ~3 strengths match karo; formula Strength + Proof + Value for company); free ChatGPT (help.openai.com 9275245) prompt 'job post + examples se 1 minute jawab, kram taaqat -> saboot -> company ka fayda'; re-hook: 'HR bankar batao kaunsi baat khaali daawa lagti hai' + sachcha number (Naukri: interviewers believe facts more than claims; Robert Half: specific examples and numbers); fresher ke liye seekhne ka saboot (Naukri: enthusiasm for learning); Gemini Live mock 'tum HR ho, toko bhi'; length 45-60 sec (Naukri). Sach: jhootha daawa nahi (Robert Half: embellish mat karo), AI galti, naukri guarantee nahi. Series close; comment se agla sawaal.",
+    "hook": "Tumhe kyun rakhein? Free AI se 3 line, 2 minute"
   }
 ]
