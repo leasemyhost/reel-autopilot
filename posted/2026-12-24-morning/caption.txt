@@ -1,0 +1,15 @@
+2027 mein ₹12,000 bachane hain? Free Gemini AI se kal wali budget sheet mein 2 minute mein apna bachat goal tab banao.
+Bachat plan, saving goal, Google Sheet: har mahine kitna rakhna hai, kitna ho gaya, kitna baaki, sab ek jagah.
+
+3 step:
+1. Computer pe gemini.google.com par kal wali budget chat kholo (nayi chat ho to kamai aur kharch paste kar do)
+2. Goal ek line mein: jaise agle December tak ₹12,000 ka phone. 12 mahine, yaani ₹1,000 har mahine
+3. Likho: "Meri sheet mein bachat goal ka naya tab jodo. Column: mahina, kitna daalna tha, kitna daala, kitna baaki. Sabse upar goal kitne % pura hua." Phir Google Sheets mein kholo.
+
+Asli trick: bahut bada goal doosre mahine chhoot jaata hai. Usi chat mein poochho "Mere kharch dekh kar batao, har mahine kitna bachana aasan rahega?" Kal wale 3 kam hone wale kharch ka paisa seedha goal mein. Salary wale din hi goal ka paisa alag rakh do.
+
+Sach: AI hisaab mein galti kar sakta hai, calculator se milao. OTP, password ya khata number chat mein kabhi mat daalo. Ye sirf bachat ka hisaab hai, investment advice nahi, koi return guarantee nahi. Free plan mein limit hai, sheet wali file abhi web pe banti hai.
+
+Tumhara 2027 ka goal kya hai? Comment mein likho, sabko reply karunga.
+
+#aitools #geminihindi #savingtips #aitoolsforfree #newyear2027
