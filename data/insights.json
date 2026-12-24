@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 48,
-    "media_count": 94,
+    "media_count": 95,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -734,6 +734,15 @@
       "posted_at": "2026-12-23T07:28:14.812109Z",
       "permalink": "https://www.instagram.com/reel/DhSFva4JmpJ/",
       "error": "GET https://graph.facebook.com/v22.0/18159523414535953/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-24-evening",
+      "title": "New Year party link APK scam - 2 Android setting",
+      "hook": "Stop! New Year party ka ye link mat kholo",
+      "topic": "New Year 2027 'singles party' invite / greeting link APK scam (Telangana Police warning - Telangana Today 21 Dec 2026 'Police warn of strangers party fraud'; The Hans India 24 Dec 2026, ACP Cybercrime Hyderabad RG Siva Maruthi: AI videos/messages se singles 25-40 ko New Year party invite, registration/entry fee, link dabane pe APK download -> phone hack, bank khaali; registration photo se honeytrap/blackmail; 1930/cybercrime.gov.in). Pichhle saal greeting scam (Gulf News 31 Dec 2025: Hyderabad Cyber Crime/TGCSB - 'Happy New Year' greeting/gift links se malware, trusted contacts ke hacked account se aate; messaging se aaye apps install mat karo; click ho gaya to internet off, app uninstall, bank ko batao). 2 Android setting: Play Store > profile icon > Play Protect > Settings > 'Scan apps with Play Protect' ON (Android Help 2812853); Settings > Apps > Special app access > Install unknown apps > app > 'Allow from this source' OFF (Pixel Help 7391672) - reel mein Settings search bola (brand menu alag). Re-hook: Play Protect har khatra nahi pakadta. Sach: Android-only settings; 2-step verification aur 1930 reels profile pe (14 Dec, 20 Dec). Koi guarantee claim nahi.",
+      "posted_at": "2026-12-24T10:47:22.135708Z",
+      "permalink": "https://www.instagram.com/reel/DhVBU7MSawg/",
+      "error": "GET https://graph.facebook.com/v22.0/17925390036541419/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     },
     {
       "id": "2026-12-24-morning",
