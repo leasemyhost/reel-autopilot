@@ -1,0 +1,16 @@
+{
+  "title": "Hum tumhe kyun rakhein - sachcha jawab free AI se",
+  "topic": "Series Part 3 (22 Dec noon 'apne baare mein batao' -> 23 Dec noon 'kamzori' -> aaj): interview sawaal 'hum tumhe hi kyun rakhein' (why should we hire you) ka sachcha 1 minute jawab free AI se. Galat: 'hard worker' jaisa generic bina saboot (Naukri blog freshers + Robert Half: generic traits bina example ke mat bolo) aur 'main sabse achha candidate' (dono: arrogance). Steps: job description se 2-3 baar-baar wali zaroorat + har ek ka sachcha example (Naukri: JD padho, ~3 strengths match karo; formula Strength + Proof + Value for company); free ChatGPT (help.openai.com 9275245) prompt 'job post + examples se 1 minute jawab, kram taaqat -> saboot -> company ka fayda'; re-hook: 'HR bankar batao kaunsi baat khaali daawa lagti hai' + sachcha number (Naukri: interviewers believe facts more than claims; Robert Half: specific examples and numbers); fresher ke liye seekhne ka saboot (Naukri: enthusiasm for learning); Gemini Live mock 'tum HR ho, toko bhi'; length 45-60 sec (Naukri). Sach: jhootha daawa nahi (Robert Half: embellish mat karo), AI galti, naukri guarantee nahi. Series close; comment se agla sawaal.",
+  "hook": "Tumhe kyun rakhein? Free AI se 3 line, 2 minute",
+  "slot": "noon",
+  "sources": [
+    "https://www.naukri.com/blog/how-to-answer-why-should-we-hire-you-for-freshers/",
+    "https://www.roberthalf.com/us/en/insights/landing-job/how-to-answer-why-should-we-hire-you",
+    "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+    "https://support.google.com/gemini/answer/15274899"
+  ],
+  "id": "2026-12-24-noon",
+  "duration": 104.1,
+  "built_at": "2026-12-24T04:00:10.378752Z",
+  "status": "ready"
+}
