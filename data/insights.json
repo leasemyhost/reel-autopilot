@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 48,
-    "media_count": 92,
+    "media_count": 94,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -743,6 +743,15 @@
       "posted_at": "2026-12-24T03:28:15.030945Z",
       "permalink": "https://www.instagram.com/reel/DhUPEqeIVKp/",
       "error": "GET https://graph.facebook.com/v22.0/18140045254849939/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-24-noon",
+      "title": "Hum tumhe kyun rakhein - sachcha jawab free AI se",
+      "hook": "Tumhe kyun rakhein? Free AI se 3 line, 2 minute",
+      "topic": "Series Part 3 (22 Dec noon 'apne baare mein batao' -> 23 Dec noon 'kamzori' -> aaj): interview sawaal 'hum tumhe hi kyun rakhein' (why should we hire you) ka sachcha 1 minute jawab free AI se. Galat: 'hard worker' jaisa generic bina saboot (Naukri blog freshers + Robert Half: generic traits bina example ke mat bolo) aur 'main sabse achha candidate' (dono: arrogance). Steps: job description se 2-3 baar-baar wali zaroorat + har ek ka sachcha example (Naukri: JD padho, ~3 strengths match karo; formula Strength + Proof + Value for company); free ChatGPT (help.openai.com 9275245) prompt 'job post + examples se 1 minute jawab, kram taaqat -> saboot -> company ka fayda'; re-hook: 'HR bankar batao kaunsi baat khaali daawa lagti hai' + sachcha number (Naukri: interviewers believe facts more than claims; Robert Half: specific examples and numbers); fresher ke liye seekhne ka saboot (Naukri: enthusiasm for learning); Gemini Live mock 'tum HR ho, toko bhi'; length 45-60 sec (Naukri). Sach: jhootha daawa nahi (Robert Half: embellish mat karo), AI galti, naukri guarantee nahi. Series close; comment se agla sawaal.",
+      "posted_at": "2026-12-24T07:28:31.477627Z",
+      "permalink": "https://www.instagram.com/reel/DhUqk1vB9EO/",
+      "error": "GET https://graph.facebook.com/v22.0/18139950266503616/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
