@@ -1,0 +1,17 @@
+{
+  "title": "New Year party link APK scam - 2 Android setting",
+  "topic": "New Year 2027 'singles party' invite / greeting link APK scam (Telangana Police warning - Telangana Today 21 Dec 2026 'Police warn of strangers party fraud'; The Hans India 24 Dec 2026, ACP Cybercrime Hyderabad RG Siva Maruthi: AI videos/messages se singles 25-40 ko New Year party invite, registration/entry fee, link dabane pe APK download -> phone hack, bank khaali; registration photo se honeytrap/blackmail; 1930/cybercrime.gov.in). Pichhle saal greeting scam (Gulf News 31 Dec 2025: Hyderabad Cyber Crime/TGCSB - 'Happy New Year' greeting/gift links se malware, trusted contacts ke hacked account se aate; messaging se aaye apps install mat karo; click ho gaya to internet off, app uninstall, bank ko batao). 2 Android setting: Play Store > profile icon > Play Protect > Settings > 'Scan apps with Play Protect' ON (Android Help 2812853); Settings > Apps > Special app access > Install unknown apps > app > 'Allow from this source' OFF (Pixel Help 7391672) - reel mein Settings search bola (brand menu alag). Re-hook: Play Protect har khatra nahi pakadta. Sach: Android-only settings; 2-step verification aur 1930 reels profile pe (14 Dec, 20 Dec). Koi guarantee claim nahi.",
+  "hook": "Stop! New Year party ka ye link mat kholo",
+  "slot": "evening",
+  "sources": [
+    "https://telanganatoday.com/police-warn-of-strangers-party-fraud",
+    "https://www.thehansindia.com/news/cities/hyderabad/unmarried-individuals-main-target-attractive-videos-on-sm-1154976",
+    "https://gulfnews.com/world/asia/india/happy-new-year-whatsapp-text-could-empty-your-bank-account-think-before-you-click-1.500395487",
+    "https://support.google.com/android/answer/2812853/help-protect-against-harmful-apps-with-google-play-protect?hl=en-GB",
+    "https://support.google.com/pixelphone/answer/7391672?hl=en"
+  ],
+  "id": "2026-12-24-evening",
+  "duration": 82.8,
+  "built_at": "2026-12-24T10:07:12.753362Z",
+  "status": "ready"
+}
