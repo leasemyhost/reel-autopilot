@@ -1,593 +1,593 @@
 [
- {
-  "date": "2026-11-22",
-  "slot": "example",
-  "topic": "AI se website banakar local business se kamai"
- },
- {
-  "date": "2026-11-22",
-  "slot": "morning",
-  "topic": "5 FREE AI tools with verified free limits (Gemini, Perplexity, Claude, Bing Image Creator, TTSMaker)",
-  "pillar": "free_tools",
-  "hook": "Har mahine AI ke paise mat do. Ye 5 tools free hain"
- },
- {
-  "date": "2026-11-22",
-  "slot": "noon",
-  "topic": "ChatGPT audio file upload se transcript + notes (paid only) + free camera photo jugaad",
-  "pillar": "chatgpt_claude_tricks",
-  "hook": "Ghante bhar ki recording sunna band karo. ChatGPT ab audio file se notes banata hai"
- },
- {
-  "date": "2026-11-22",
-  "slot": "evening",
-  "topic": "Gemini Canvas (free) se local dukaan ki website + share link WhatsApp demo + Netlify free plan pe pakki site; example math 5 x Rs 3,000",
-  "pillar": "ai_kamai",
-  "hook": "Dukaan ki website, free AI se, 1 ghante mein"
- },
- {
-  "date": "2026-11-23",
-  "slot": "morning",
-  "topic": "Purani phati/blur photo ko Gemini app (free, 18+, roz ki limit) se restore + rang; 2-message trick; Google Photos Unblur bonus",
-  "pillar": "free_tools",
-  "hook": "Studio ke paise mat do. Purani phati photo free mein nayi"
- },
- {
-  "date": "2026-11-23",
-  "slot": "noon",
-  "topic": "ChatGPT/Claude free plan se ATS friendly resume - JD copy + details + exact prompt; har job naya resume; 1 column/no photo/DOCX; sach: AI galti, jhooth nahi, free limit",
-  "pillar": "chatgpt_claude_tricks",
-  "hook": "Tumhara resume 10 minute mein, free AI se"
- },
- {
-  "date": "2026-11-23",
-  "slot": "evening",
-  "topic": "College students (18+) ke liye Google AI Plus 1 saal free - one.google.com/ai-student, SheerID, 31 Dec 2026 deadline; card zaroori, 1 saal baad ~Rs 399/mahina auto renew - reminder + cancel; non-student ke liye free Gemini app",
-  "pillar": "free_tools",
-  "hook": "College mein ho? Rs 4000 ka AI, free"
- },
- {
-  "date": "2026-11-24",
-  "slot": "morning",
-  "topic": "Gemini Tasks (agent mode) 17 Nov 2026 se India mein free - Task toggle, inbox safai example, scheduled task; shartein 18+, personal account, max 15 ek saath, confirm before kharidari, galti, password mat likho",
-  "pillar": "free_tools",
-  "hook": "Tumhara kaam ab Gemini khud karega. Free mein"
- },
- {
-  "date": "2026-11-24",
-  "slot": "noon",
-  "topic": "ChatGPT Live Dictation (18 Nov 2026) sabhi plans mein free bhi - mic icon se bolke likho, text live, 10 min limit hati, edit before send, waveform tap se text chhupao; sach: galat sun sakta, audio chat history mein save, delete par ~30 din, password/bank detail mat bolo",
-  "pillar": "chatgpt_claude_tricks",
-  "hook": "Typing chhodo. Tum bolo, ChatGPT likhega"
- },
- {
-  "date": "2026-11-24",
-  "slot": "evening",
-  "topic": "ChatGPT Go India free saal khatam - har user ki joining date se 12 mahine baad ₹399/mahina auto renew; Settings>Billing date, jahan se liya wahi cancel (web/Play Store/iPhone), UPI AutoPay mandate, 1 din pehle; app delete se cancel nahi; free plan chalta rahega",
-  "pillar": "ai_news",
-  "hook": "Free ChatGPT Go khatam? ₹399 katne wale"
- },
- {
-  "date": "2026-11-29",
-  "slot": "morning",
-  "topic": "Gemini app se chat mein PDF/Word/Excel file banao + chat ke andar edit (29 Oct 2026, sabhi users): chhutti application PDF prompt, full screen type, line select se rewrite, download/Drive; notes photo se PDF study guide, rate list Excel; phone pe sirf PDF edit, baaki web; AI galti, Aadhaar/bank mat daalo",
-  "pillar": "free_tools",
-  "hook": "Tumhari application ab 2 minute mein, free"
- },
- {
-  "date": "2026-11-29",
-  "slot": "noon",
-  "topic": "Claude 'Install as app' (beta, 24 Nov 2026, Free plan bhi): Claude desktop app (Windows/Mac) mein bolkar tool banao, Share menu > Install as app se asli desktop app; example dukaan bill calculator, padhai timer + notification permission; sach: beta sabko ek saath nahi, phone pe nahi, internet + login, free limit kharch, anjaan app ko Full access nahi",
-  "pillar": "chatgpt_claude_tricks",
-  "hook": "Tum bolo, Claude app bana dega. Free"
- },
- {
-  "date": "2026-11-29",
-  "slot": "evening",
-  "topic": "Gemini Notebook (pehle NotebookLM) interactive sites (16 Nov 2026, personal account 18+, web only, dheere rollout): PDF/notes daalo, chat mein 'make me a site' + timeline, Studio > Open in a new tab; trick clickable periodic table, deadline tracker; sach: 18+, sirf web, free limit, AI galti, share pe files dikh sakti, personal file mat daalo",
-  "pillar": "free_tools",
-  "hook": "Tumhare notes ab website banenge. Free"
- },
- {
-  "date": "2026-11-30",
-  "slot": "morning",
-  "topic": "Free ChatGPT/Gemini se naukri ka application email (cover letter) 2 minute mein: JD + resume + company naam, exact prompt (150 shabd, subject line), pehli line mein 'kyun sahi ho'; asli trick: bhejne se pehle bracket/placeholder dhoondo (2024 Delhi CEO ne '[mention your key skills]' wala letter share kiya - Business Today); sach: guarantee nahi, jhoothi skill nahi, har company naya email, free limit",
-  "pillar": "ai_kamai",
-  "hook": "Naukri ka email, 2 minute mein, free"
- },
- {
-  "date": "2026-11-30",
-  "slot": "noon",
-  "topic": "Gemini app Canvas (free, sabhi users) se phone par dukaan ka bill app: Add > Canvas, exact prompt (saman/daam/matra se auto total + bill copy button), Preview se test, bolke badlaav (naam bada, discount), Share & export > Share > Copy link (browser mein khulta); sach: link wala data dekh/badal sakta, customer ki personal info mat daalo, AI galti - pehle bill khud jaancho",
-  "pillar": "chatgpt_claude_tricks",
-  "hook": "Tumhari dukaan ka bill app, 5 minute mein, free"
- },
- {
-  "date": "2026-11-30",
-  "slot": "evening",
-  "topic": "Gemini Canvas (free) se dukaan ka QR rate list/menu website: Add > Canvas, exact prompt (dukaan naam, har item daam, har item pe WhatsApp order button - wa.me click to chat), order button test, Share & export > Share > Copy link, Chrome se QR code banao + print karke counter pe; daam badle to bolke badlo + scan se check; sach: link gemini.google.com pe khulta - dusre phone se test, link wala data dekh sakta - customer info mat lo, AI galti - daam khud milao",
-  "pillar": "ai_kamai",
-  "hook": "Tumhari dukaan ka QR menu, 10 minute mein, free"
- },
- {
-  "date": "2026-12-01",
-  "slot": "morning",
-  "topic": "Free Gemini Live (Android + iPhone, Hindi bhi) se phone par mock HR interview: Gemini app > Live button, exact prompt (job ka naam, HR ban ke ek-ek sawaal, 'apne baare mein batao' se shuru, feedback end mein), jawab bolke do; asli trick: 'interview khatam' bolke feedback lo (kya achha, kya kami, behtar jawab) + sabse kamzor jawab dobara practice; STAR tareeka (Google ka career coach page); sach: practice hai guarantee nahi, AI galti, kuch features 18+, Aadhaar/bank/salary slip jaisi personal detail mat bolo",
-  "pillar": "ai_kamai",
-  "hook": "Tumhara mock interview, phone pe, free"
- },
- {
-  "date": "2026-12-01",
-  "slot": "noon",
-  "topic": "Gemini Canvas (free Gemini, browser - gemini.google.com) se 10 slide presentation: Add > Canvas, notes PDF optional, exact prompt (notes se jal sanrakshan pe 10 slide, har slide 3 point, aasaan bhasha), theme+photo khud, likh ke edit; asli trick: Share & export > Export to Slides (Drive mein save) > Google Slides File > Download > PowerPoint .pptx; sach: free limit, browser mein best (app mein slides export documented nahi), AI galat facts - khud jaancho, ratta nahi",
-  "pillar": "chatgpt_claude_tricks",
-  "hook": "Tumhari PPT, 2 minute mein, free"
- },
- {
-  "date": "2026-12-01",
-  "slot": "evening",
-  "topic": "Website ka pehla client, free AI demo se: Google Maps pe area ki dukaan jinke page pe Website button nahi (5 chuno), free Gemini app Add > Canvas se us dukaan ki 1 page mobile demo website (service+daam, timing, WhatsApp booking button), Share & export > Copy link; asli trick: WhatsApp pe anjaan ko message mat bhejo (WhatsApp messaging guidelines: repeated unwanted contact / bulk = account suspend), dukaan jaake phone pe demo dikhao; ChatGPT se 3 line pitch (fayda, link, daam), number marzi se; math ₹2,000 x 3 = ₹6,000 guarantee nahi; sach: Gemini link sirf demo, domain/hosting kharcha alag batao, AI galti - daam khud milao",
-  "pillar": "ai_kamai",
-  "hook": "Tumhara pehla client, 1 free demo se"
- },
- {
-  "date": "2026-12-02",
-  "slot": "morning",
-  "topic": "Free Gemini (Images, Nano Banana 2) se shaadi ka WhatsApp e-invite card 5 minute mein: side menu > Images, pehle 4 details (naam, tareekh, samay, venue) + spelling, exact prompt (laal-sunehra, Rahul & Priya 14 Dec 7 baje, Sharma Garden Jaipur, phone jaisa lamba card); asli trick: galti ho to naya mat banao, usi chat mein 'sirf tareekh badlo, baaki design same' (limit bachti); border/rang bolke, Download full size, WhatsApp group; sach: free limit (Settings > Usage limits, 5 ghante refresh), image edit 18+, AI galti - naam/tareekh/pata khud 2 baar padho",
-  "pillar": "chatgpt_claude_tricks",
-  "hook": "Tumhara shaadi ka card, 5 minute mein, free"
- },
- {
-  "date": "2026-12-02",
-  "slot": "noon",
-  "topic": "Free ChatGPT se Naukri.com profile 5 minute mein: JD copy + purana resume, exact prompt (12 shabd headline, 4 line profile summary, 10 key skills, sirf jo resume mein sach hai); asli trick: headline mein 'hardworking/team player' nahi, Naukri formula Job title + saal ka anubhav + asli skill (Accountant, 3 saal, Tally + GST); Naukri app > Profile mein Resume headline, Profile summary, Key skills paste, mobile/email verify (Naukri: recruiter skills se search karte, authentic candidate se zyada contact); sach: naukri ki guarantee nahi, jhoothi skill nahi, AI galti - paste se pehle padho",
-  "pillar": "ai_kamai",
-  "hook": "Tumhara Naukri profile, 5 minute mein, free AI se"
- },
- {
-  "date": "2026-12-02",
-  "slot": "evening",
-  "topic": "Free Google Business Profile + free ChatGPT se dukaan Google Maps/Search pe: business.google.com/add > Add your business to Google, naam/category/pata/number, Google jo verification bole (phone/SMS/email/video); ChatGPT prompt se description (750 characters limit, link nahi, offer/daam nahi) > Edit profile > Description > Save; asli trick: naam board wala hi (best/sasta/phone number nahi - Google guidelines), photo bahar+andar (Google GBP playbook 2026: photo wali businesses ko 42% zyada direction requests); sach: verification review 5 working day tak, nakli/virtual pata nahi, review ke badle discount nahi (Google incentivized reviews policy), grahak ki guarantee nahi",
-  "pillar": "ai_kamai",
-  "hook": "Tumhari dukaan Google Maps pe, free AI se"
- },
- {
-  "date": "2026-12-03",
-  "slot": "morning",
-  "topic": "Free ChatGPT se Excel/Google Sheets formula Hindi mein bolke: kaunsa data kis column mein (C2 se marks) dekho, exact prompt (column C mein marks, 60 ya zyada pe Pass warna Fail, Excel formula do, Hindi mein samjhao), =IF(C2>=60,\"Pass\",\"Fail\") D2 mein paste + Enter, fill handle se neeche kheecho (Microsoft support); asli trick: prompt mein column + pehli row batao, har hissa Hindi mein samjhao; salary/attendance/GST/stock bhi aise hi; sach: AI galat formula de sakta hai, pehli 2-3 row haath se check, asli naam/salary/personal data chat mein mat daalo; ChatGPT for Excel add-in free plan mein nahi isliye nahi bataya",
-  "pillar": "chatgpt_claude_tricks",
-  "hook": "Excel formula? Hindi mein bolo, free AI likhega"
- },
- {
-  "date": "2026-12-03",
-  "slot": "noon",
-  "topic": "Free Gemini app (file generation, sabhi users, PDF phone+web) se ghar ki tuition ka 1 page PDF pamphlet: exact prompt (class 6-8 Maths+Science, shaam 4-6, ₹500/mahina, 1 page PDF bade akshar), bolke edit (number bada, pata jodo), download + print; asli trick: apne baare mein kam, bachche ka fayda (weekly test, parents report), upar 'pehli class free demo'; math 5 x ₹500 = ₹2,500 sirf example, guarantee nahi; sach: school teacher ho to RTE Act Section 28 private tuition mana, AI galti - number/fees 2 baar padho",
-  "pillar": "ai_kamai",
-  "hook": "Tuition ka pamphlet, 2 minute mein, free"
- },
- {
-  "date": "2026-12-03",
-  "slot": "evening",
-  "topic": "Google Photos Video maker (1 Dec 2026 upgrade - templates + beat sync, Create > Video maker) se phone par dukaan ka video ad: Use template, saman ki 5-6 photo/video ya Help me select, Add text se offer (sardi sale ₹100 chhoot example) + dukaan naam + WhatsApp number, Save, WhatsApp Status; asli trick: offer wali clip press-and-hold karke sabse pehle, din ki roshni mein photo; sach: Photos music sirf personal non-commercial (help page) - dukaan ad mein gaana hatao, video ki apni awaaz rakho; purane phone pe shayad na chale; daam/number khud jaancho",
-  "pillar": "ai_kamai",
-  "hook": "Tumhari dukaan ka video ad, 5 minute mein, free"
- },
- {
-  "date": "2026-12-04",
-  "slot": "morning",
-  "topic": "Free WhatsApp Business app + free ChatGPT se dukaan ka auto-reply 5 minute mein: ChatGPT prompt (kirana dukaan, 3 chhote message - swagat, dukaan band, rate list, aasaan Hindi); Business tools > Greeting message ON (naye customer ke pehle message pe khud), Away message ON + Schedule 'Outside of business hours'; asli trick: Business tools > Quick replies > Add, rate list + shortcut 'rate', chat mein / likho > chuno > 1 tap send, max 50 quick replies (WhatsApp FAQ); sach: auto reply sirf jawab, order khud dekho, daam badle to quick reply update (WhatsApp Business guide), AI galti - paste se pehle padho",
-  "pillar": "ai_kamai",
-  "hook": "Tumhari dukaan ka WhatsApp auto-reply, 5 minute mein, free"
- },
- {
-  "date": "2026-12-04",
-  "slot": "noon",
-  "topic": "Angrezi kagaz (bank letter, bijli bill, office notice) ko 2 minute mein aasaan Hindi mein samjho, free: Google Translate app > Camera, English > Hindi, photo; Hindi language download = offline camera translation (Google Translate help); asli trick: free ChatGPT mein usi kagaz ki photo + exact prompt (aasaan Hindi, kis baare mein, kya karna, last date, kitne paise); sach: account/Aadhaar number chhupao, free plan mein upload limit (OpenAI free tier FAQ), AI galti - bank/office se pakka, OTP/PIN maange to ruko - RBI: OTP/PIN kisi ko nahi, bank officials ko bhi nahi",
-  "pillar": "chatgpt_claude_tricks",
-  "hook": "Tumhara angrezi letter, ab Hindi mein, 2 minute, free"
- },
- {
-  "date": "2026-12-04",
-  "slot": "evening",
-  "topic": "WhatsApp SIM binding (DoT niyam, compliance deadline 31 Dec 2026, 1 Jan 2027 se): registered SIM usi phone mein na ho / nikala / badla / band hua to app ruk sakta (Business Standard, Hans India); 3 check: Settings > profile photo pe number dekho, wahi SIM isi phone mein; number chalu/recharge; Settings > Chats > Chat backup > Back up; number badalna ho to Settings > Account > Change number (naya account nahi); risk: SIM doosre phone mein, Wi-Fi tablet, band number (BusinessToday 3 Dec); sach: WhatsApp sarkar se behas (Meta ne sirf 3-4% high-risk users ka proposal diya, panel ne reject), tareeka pakka nahi, deadline March se Dec badhi, 6 ghante web logout wala hissa hata (Beebom); 'WhatsApp band hoga OTP batao' call = fraud",
-  "pillar": "tech_news",
-  "hook": "Warning: 1 January se SIM bina WhatsApp band"
- },
- {
-  "date": "2026-12-05",
-  "slot": "morning",
-  "topic": "Free Gemini app (file generation - sabhi users, PDF phone pe edit) se shaadi ka biodata 1 page PDF 5 minute mein: pehle details likho (naam, janm tareekh, padhai, naukri, parivar), exact prompt (shaadi ke liye 1 page biodata PDF, naam bada, design saaf + details paste), PDF full screen kholo, galti wahin type karke theek, download + WhatsApp; asli trick: usi chat mein 'yahi biodata English mein bhi, design wahi' - Hindi bado ke liye, English baaki ke liye; photo AI se nahi, asli alag se; sach: Aadhaar/pura pata nahi (sirf shehar, PDF aage jaati hai), jhoothi padhai/tankhwah nahi, AI galti - 2 baar padho",
-  "pillar": "ai_kamai",
-  "hook": "Shaadi ka biodata? 5 minute mein, free"
- },
- {
-  "date": "2026-12-05",
-  "slot": "noon",
-  "topic": "Free ChatGPT (image upload, free tier limited) se dukaan ki udhaar copy ki photo se hisaab: photo se pehle page seedha, roshni, grahak ke phone number dhako; ChatGPT app > + > photo, exact prompt (is udhaar copy se table banao - har naam, har entry, kul udhaar; na padh sako to ?); asli check: har naam ka jod step by step dikhao + 2-3 naam calculator se milao; asli trick (re-hook): usi chat mein har naam ka pyaar se WhatsApp reminder (raqam + UPI option, dhamki nahi), sirf apne grahak, khud bhejo; sach: free mein upload limit (baad mein reset), AI likhawat galat padh sakta, asli copy sambhalo",
-  "pillar": "chatgpt_claude_tricks",
-  "hook": "Tumhara udhaar ka hisaab, 2 minute mein, free"
- },
- {
-  "date": "2026-12-05",
-  "slot": "evening",
-  "topic": "WhatsApp Business app (free) Catalog + free ChatGPT se dukaan ki online catalog 10 minute mein: normal WhatsApp mein catalog nahi; ChatGPT prompt (kapde ki dukaan, 5 saman ke naam + 2 line description, aasaan Hindi, saman+daam jaise cotton kurta ₹499); Settings > Business tools > Catalog > Add new item, photo (din ki roshni), naam, daam, description paste, Save; asli trick: Catalog mein upar link button > copy, Status/Instagram bio/naye grahak ko bhejo, grahak wahin se message (WhatsApp blog: catalog links); sach: save ke baad item review, Commerce Policy mein dawai/sharab/tambaku mana, AI galti - daam khud milao + daam badle to catalog update, max 500 item (WhatsApp FAQ), order ki guarantee nahi",
-  "pillar": "ai_kamai",
-  "hook": "Tumhari dukaan ka catalog, WhatsApp pe, free"
- },
- {
-  "date": "2026-12-06",
-  "slot": "morning",
-  "topic": "Free Gemini Canvas se naukri ke liye 1 page portfolio website 10 minute mein: Gemini app Add > Canvas, exact prompt (mere resume se 1 page portfolio website - upar naam + kaam, skills, projects, email button) + resume text paste, preview, bolke rang badlo; asli trick: sirf skills nahi, har project mein kaam + nateeja (Tally mein 200 bill ka GST hisaab), 'hardworking' se behtar saboot; Share & export > Share > Copy link, resume mein email ke neeche, Naukri work sample + LinkedIn contact info; sach: link public (jiske paas link wo dekh sakta - Gemini help), phone/pura pata/Aadhaar nahi sirf email, link gemini.google.com pe khulta apna domain nahi, Settings > Your public links se delete, AI galti + jhoothi skill nahi, naukri guarantee nahi",
-  "pillar": "ai_kamai",
-  "hook": "Tumhari naukri wali website, 10 minute, free"
- },
- {
-  "date": "2026-12-06",
-  "slot": "noon",
-  "topic": "Free Gemini (Images, Nano Banana 2 - free users ke liye bhi) se dukaan ka logo 2 minute mein: pehle naam (spelling sahi), kya bechte, rang; Gemini > side menu > Images; exact prompt (mithai dukaan ka simple logo, Gupta Sweets, laal-sunehra, safed background, gol, Hindi+English naam); asli trick: usi chat mein 'yahi logo DP ke liye chaukor' + 'board ke liye lamba banner, design wahi' (aspect ratio control); Download full size > WhatsApp DP; sach: free limit, image edit 18+, AI spelling galti, bade brand ka logo copy nahi, India mein free users ke liye visible Gemini watermark nahi hatta (setting sirf AI Ultra), bada board - printer ko design dikha ke banwao",
-  "pillar": "chatgpt_claude_tricks",
-  "hook": "Tumhari dukaan ka logo, 2 minute mein, free"
- },
- {
-  "date": "2026-12-06",
-  "slot": "evening",
-  "topic": "Free Gemini app (file generation - sabhi users, PDF preview + edit phone/web) se kaam ka quotation 1 page PDF 2 minute mein (electrician, painter, tent house, darzi): pehle 4 cheezein likho (apna naam/dukaan/phone, grahak ka naam, har kaam, har rate); exact prompt (grahak ke liye 1 page quotation PDF, har kaam ki line, rate, neeche kul rakam) + list paste; kul rakam calculator se milao (example wiring 10 point x ₹150 = ₹1,500 + 2 fan ₹400 + MCB box ₹1,200 = ₹3,100), galti wahin type karke theek; asli trick: usi chat mein neeche sharten jodo (advance kitna, kitne din mein kaam, rate kitne din valid) - baad mein jhagda kam, professional; download + WhatsApp; sach: rate khud tay karo AI se nahi, AI jod mein galti, quotation se kaam ki guarantee nahi",
-  "pillar": "ai_kamai",
-  "hook": "Tumhara quotation, 2 minute mein, free"
- },
- {
-  "date": "2026-12-07",
-  "slot": "morning",
-  "topic": "Fresher resume (0 experience) free Gemini app se 1 page PDF 5 minute mein: pehle 4 cheezein (padhai, college project, internship/course, job description); experience nahi to project hi experience (Internshala); exact prompt (meri details se fresher ka 1 page resume, JD ke keywords, simple layout, na photo na table, PDF file) - Gemini file generation PDF/Word sabhi users (Google blog 29 Apr 2026); ATS: photo/table/column se bacho, JD ke shabd, file naam Naam_Resume, PDF/docx (Naukri.com); sach: jo kiya nahi wo mat likho, interview mein wahi poochenge, guarantee nahi bas mauka, har job naya PDF",
-  "pillar": "ai_banao",
-  "hook": "Fresher ho? Resume 5 minute mein, free"
- },
- {
-  "date": "2026-12-07",
-  "slot": "noon",
-  "topic": "Google Fake Call Detection India mein (Google blog 1 Dec 2026: 'expanding to India this month', Android 12+, 10 lakh+ suspected fake calls flagged): saved contact ke number se spoofed call pe warning; kaam karta jab dono phone pe Phone by Google + Google Messages RCS ON (Help Net Security, MakeUseOf); asli trick: mummy-papa ka phone bhi set karo, iPhone/doosra dialer = no warning; aadat: paise maange to kaato + saved number pe khud call; thagi pe 1930 / cybercrime.gov.in; sach: dheere rollout, guarantee nahi",
-  "pillar": "tech_news",
-  "hook": "Papa ke number se fake call? 3 settings abhi"
- },
- {
-  "date": "2026-12-07",
-  "slot": "evening",
-  "topic": "RBI repo rate hike 4 Dec 2026 (5.5% se 6%, 50 bps; BoB/PNB/BOI/Indian Bank/IOB ne repo-linked rate 0.5% badhaye, 4-5 Dec): ₹50L 20 saal 8.5%->9% example - EMI ~₹1,595 zyada (~₹3.8L byaaj) ya tenure ~27 mahine lamba (~₹11.8L byaaj, Business Standard/Anand Rathi); apna hisaab: baaki loan + naya rate + bache mahine (RBI: har timahi statement), free ChatGPT/Gemini se EMI + byaaj table, bank calculator se milao; asli baat (re-hook): RBI 18 Aug 2023 circular - reset pe EMI badhao/tenure/dono chuno, fixed rate option (bank policy, charge), prepayment kabhi bhi; sach: example hai, salah nahi, 'EMI kam karwa denge' call pe OTP nahi; part 2 kal: bank ko application free AI se",
-  "pillar": "tech_news",
-  "hook": "Repo rate badha: ₹1,600 EMI ya ₹11 lakh byaaj?"
- },
- {
-  "date": "2026-12-08",
-  "slot": "morning",
-  "topic": "Free Gemini (gemini.google.com, file generation - sabhi Gemini users, Google ka apna example 'budget ko Excel mein export') se ghar ka monthly budget Excel sheet 2 minute mein: pehle 1 mahine ke kharche likho (kiraya, ration, bijli, recharge, petrol, bahar khana, shopping), browser mein gemini.google.com (phone Chrome bhi), exact prompt (salary 25,000 + kharche, zaroori/gair-zaroori alag, total + bachat), download/Drive; example: kharcha 21,100, bachat 3,900; asli trick (re-hook): usi chat mein '3 kharche kam' - bahar khana aadha = 1,250/mahina = 15,000/saal; har mahine compare; sach: AI jod galat kar sakta (calculator), account/password/Aadhaar mat daalo, nivesh salah nahi; part 2 kal subah: bachat goal",
-  "pillar": "ai_banao",
-  "hook": "Paisa kahan gaya? Tumhara budget, 2 minute, free"
- },
- {
-  "date": "2026-12-08",
-  "slot": "noon",
-  "topic": "Free Gemini Live (Gemini app > neeche Live button, Android + iPhone, Hindi support) ko English speaking partner banao, roz 10 minute: pehli line 'tum mere English teacher ho, aasaan English, galti pe sahi vakya + Hindi mein samjhao, dheere bolo, ek sawaal' (Google blog: Live mein language practice + speed control); example 'I going to market' -> 'I am going to the market'; asli trick: roz ek asli situation ka roleplay (interview intro, bank, customer care call), end mein 'aaj ki meri 3 galtiyan', copy mein likho; 10 min x 30 din = 300 minute; sach: AI bhi galat sudhaar sakta, personal details mat batao, 1 hafte mein fluent nahi - aadat se farak",
-  "pillar": "tricks",
-  "hook": "English atakti hai? Roz 10 minute, free AI"
- },
- {
-  "date": "2026-12-08",
-  "slot": "evening",
-  "topic": "EMI part 2 (series 7 Dec): repo hike ke baad (RBI 4 Dec 6%; kam se kam 12 bank ne repo-linked rate 0.5% badhaye - BoB, PNB, BOI, Indian Bank, IOB, Union, UCO, ICICI, Canara; Business Standard 5-6 Dec, Moneycontrol/Inshorts 7 Dec) bank ko application free ChatGPT/Gemini se: pehle 4 cheezein (naam, branch, loan type, chuna option), account number AI mein nahi - baad mein khud; prompt: manager ko application, 'EMI badhao, tenure nahi' (example), RBI 18 Aug 2023 circular (reset pe EMI/tenure/dono, fixed rate switch bank policy pe, prepayment kabhi bhi, quarterly statement), nayi EMI + bachi kisht likhit mein; asli trick (re-hook): usi chat mein 2 sawaal jodo - fixed rate option + charge, prepayment charge; bhejo: branch + receiving copy ya official website wala email; sach: AI galti, khud padho, OTP nahi, salah nahi",
-  "pillar": "tech_news",
-  "hook": "Loan 27 mahine lamba? Bank ko ye letter bhejo"
- },
- {
-  "date": "2026-12-09",
-  "slot": "morning",
-  "topic": "Budget part 2 (series 8 Dec): kal wali free Gemini budget sheet (gemini.google.com, file generation sabhi Gemini users - Google blog 29 Apr 2026; Sheets/Excel web pe) se bachat goal plan: kal wali chat kholo (side menu chats) ya kharche dobara daalo; prompt (goal ₹50,000 10 mahine, har mahine kitna alag, kami ho to kaunsa gair-zaroori kharcha kitna kam); example ₹5,000/mahina chahiye, bachat ₹3,900, kami ₹1,100, bahar khana aadha (₹1,250) -> bachat ₹5,150; asli trick (re-hook): 10 mahine ki tracking sheet (target, asli, kul), kisi mahine ₹2,000 kam -> baaki 7 mahine ~₹290 extra; aadat: salary aate hi pehle alag rakho; sach: AI jod galti (calculator), account/Aadhaar nahi, nivesh salah/guarantee nahi",
-  "pillar": "ai_banao",
-  "hook": "Bachat goal? Tumhara plan 2 minute mein, free"
- },
- {
-  "date": "2026-12-09",
-  "slot": "noon",
-  "topic": "Viral AI video check (trend: Chennai Vandalur zoo / Arignar Anna Zoological Park se tiger bhaaga (Sat 6 Dec), AI-generated tiger videos viral - auto se mol-bhaav, biryani shop, brands ke ads; Scroll 7 Dec, Free Press Journal 8 Dec, Inshorts): free Gemini app / gemini.google.com mein + se video upload, 'kya ye AI se bana?' - SynthID (Google ka invisible watermark) audio+visual mein, kaunse segment (Google blog 18 Dec 2025: sab Gemini countries/languages); limit 90 sec, 100 MB, ~10 video checks/24h (Gemini Help); asli baat (re-hook): sirf Google AI pakadta hai, 'nahi mila' != asli (Gemini Help); 3 check: haath/akshar, Google Lens screenshot search, police/official page; paise maangne wala jaana-pehchana chehra -> saved number pe call; 1930/cybercrime.gov.in; sach: 100% nahi",
-  "pillar": "tricks",
-  "hook": "Tiger video asli hai? Free mein check karo"
- },
- {
-  "date": "2026-12-09",
-  "slot": "evening",
-  "topic": "UPI/online payment SMS alert band ₹500 tak (1 Jan 2027): RBI niyam - ₹500 se upar SMS zaroori, ₹500 tak bank ki policy, email alert har electronic transaction ka (agar email registered); HDFC 1 Jan se UPI ≤₹500 SMS nahi, ICICI 7 Jan se electronic txn ≤₹500 (Angel One/Telangana Tribune 8 Dec, Upstox 8 Dec, Free Press Journal 29 Nov); 3 kaam: bank mein email check/update, bank app notification ON, bank mail spam se nikalo (Not spam); asli khatra (re-hook): chhoti katauti/bhoola auto-pay bina SMS chhoot jaati - hafte mein UPI history + statement milao; anjaan payment turant bank, 1930/cybercrime.gov.in; mummy-papa ka phone bhi; har bank alag - official site; 'SMS chalu karo' link/call pe OTP nahi",
-  "pillar": "tech_news",
-  "hook": "Warning: 1 January se ₹500 tak SMS band"
- },
- {
-  "date": "2026-12-10",
-  "slot": "morning",
-  "topic": "Nano Banana 3 (Google, 8 Dec 2026, Gemini app - sabhi 18+ Gemini users, free bhi, limit plan ke hisaab se): photo se anjaan log/kooda/taar ek line prompt se hatao, baaki photo same; steps (Gemini app ya gemini.google.com > + > photo > saaf prompt 'peeche ke 2 log hatao, chehra/kapde/rang mat badlo'), usi chat mein sudhar; re-hook: naya editor Select tool se ek cheez chuno + Resize 9:16 status (editor rollout dheere, na dikhe to chat); sach: free roz limit (ginti nahi batate), SynthID chhupa watermark, sirf apni photo, ID photo edit nahi; part 2 kal: transparent background",
-  "pillar": "free_tools",
-  "hook": "Photo mein anjaan log? Nano Banana 3 se gayab, free"
- },
- {
-  "date": "2026-12-10",
-  "slot": "noon",
-  "topic": "WhatsApp Scam Alert India (Meta + SEBI, 8 Dec 2026, phased rollout, default OFF): anjaan number se stock tip/paisa double message pe reply se pehle chat pause, sender kahan se + common groups dikhata, block/report ya continue; jaanch phone pe (on-device), E2E encrypted; on karo: WhatsApp update > Settings > Account > Scam Alert ON (na dikhe to kuch din baad); re-hook: mummy-papa ke phone mein bhi aaj on; sach: abhi sirf English messages, calls cover nahi, saved contacts check nahi, galat warning ho sakti; SEBI: bina maange tip / bahut munafa = khatra; thagi pe 1930 / cybercrime.gov.in",
-  "pillar": "tech_news",
-  "hook": "WhatsApp mein Scam Alert off hai? 1 minute mein on karo"
- },
- {
-  "date": "2026-12-10",
-  "slot": "evening",
-  "topic": "Google Year in Search 2026 India (9 Dec): top 10 trending mein Google Gemini #9, Claude #10 (gold rate, IPL ke saath; Republic/Storyboard18/Gogi 9 Dec, Zoom News 10 Dec); dono free: Gemini app/gemini.google.com, Claude app/claude.ai free plan, Google login; ek kaam (3 din chhutti email) ek hi prompt dono mein, 3 check (chhota/saaf, tareekh sahi, apni bhasha); asli trick (re-hook): ek ka jawab dusre mein paste 'galti, kami, faltu baat dhoondo aur sudharo' + ulta; resume/shikayat patra/notes pe bhi; sach: dono galti kar sakte, khud padho, free limit (Claude 5 ghante reset - support.claude.com), Aadhaar/bank/OTP nahi",
-  "pillar": "tricks",
-  "hook": "2026 ka top search: Gemini, Claude. Dono free"
- },
- {
-  "date": "2026-12-11",
-  "slot": "morning",
-  "topic": "Nano Banana 3 part 2 (series 10 Dec): free Gemini (Google blog 8 Dec 2026 - 'stickers, icons, assets on transparent backgrounds, pull subjects out of existing images', 18+ sabhi Gemini users, limit plan ke hisaab se) se apni photo ka background hata ke transparent PNG: Menu > Images (web: left Images), + photo, prompt 'background hata do, sirf mujhe rakho, transparent background, chehra/kapde mat badlo', Download full size PNG; re-hook: rangeen background pe rakh ke check, check-dibbe = nakli, usi chat mein 'asli transparent PNG'; bina photo sticker/logo/icon; sach: free roz limit, 18+, dheere rollout, SynthID, sirf apni photo",
-  "pillar": "free_tools",
-  "hook": "Stop! Background hatane ke paise mat do, Nano Banana 3 free hai"
- },
- {
-  "date": "2026-12-13",
-  "slot": "morning",
-  "topic": "WhatsApp SIM binding update (DoT letter/order 10 Dec 2026): 31 Dec 2026 tak bane existing accounts ka 1 Jan ko achanak lock nahi; graded non-intrusive rollout - app khud background SIM check, in-app notice/guidance, phir phased restrictions, aakhir mein SIM binding zaroori (ThePrint 11 Dec, Gizbot 11 Dec, 91mobiles 11 Dec, MyMobileIndia 12 Dec); apps WhatsApp, Telegram, Signal, Snapchat, Arattai, ShareChat, Josh, JioChat; 3 kaam: Settings > photo pe number dekho + wahi SIM isi phone mein, recharge chalu, Settings > Chats > Chat backup > Back up; notice app ke andar hi; re-hook: 'SIM verify karo warna band' call + 6 ankon ka code = fraud, code mat do, 1930; sach: transition kitna lamba sarkar ne nahi bataya, 6 ghante web logout fixed nahi (risk-based); part 2 kal subah: 2-step verification. (4 Dec evening reel ka follow-up/correction)",
-  "pillar": "tech_news",
-  "hook": "Warning: WhatsApp ka SIM rule badla, ye 3 kaam abhi karo"
- },
- {
-  "date": "2026-12-13",
-  "slot": "noon",
-  "topic": "Free Gemini file generation (Google blog 29 Apr 2026: sabhi Gemini app users globally, PDF/Docs/.docx; Workspace Updates 29 Oct 2026: chat mein preview + edit, PDF web + mobile, baaki formats web only) se college/office project report PDF 5 minute mein: pehle 4 cheezein (vishay, college/class, naam, pages), Gemini app, exact prompt (10 page PDF - title page, index, parichay, 4 chapter, nishkarsh, references; aasaan Hindi/English), chat se download, Word ke liye browser gemini.google.com; asli trick (re-hook): usi chat mein apne notes/survey data paste, 'chapter 3 mein table' - apna kaam, copy nahi; sach: AI references/link galat bana sakta - har link kholo, viva ke liye har page khud padho; part 2 kal 1 baje: isi report se viva ke 10 sawaal",
-  "pillar": "ai_banao",
-  "hook": "Project report: 3 ghante ka kaam, ab 5 minute, free"
- },
- {
-  "date": "2026-12-13",
-  "slot": "weekly",
-  "topic": "Free Claude (support.claude.com 'Create and edit files': Free plan mein bhi code execution + file creation, Settings > Capabilities toggle, iOS/Android/web, PDF/xlsx/docx/pptx, chat se download; MacRumors 11 Feb 2026 free tier file creation) se 2027 ka personal printable calendar PDF 2 minute mein - ghar ke birthday, saalgirah, bill ki tareekh chhapi hui; steps: kaagaz pe list, Claude app/claude.ai free, Settings > Capabilities file creation ON, exact prompt (2027 calendar PDF A4 har mahina 1 page, tareekhon pe naam, Ravivar laal, notes jagah), download + print; asli trick (re-hook): usi chat mein poore saal ka 1 page calendar - fridge/family WhatsApp group; sach: tyohaar/chhutti date AI galat de sakta - panchang/sarkari list se milao, Aadhaar/bank/OTP nahi, free limit",
-  "pillar": "tricks",
-  "hook": "2027 ka calendar mat khareedo, free mein banao"
- },
- {
-  "date": "2026-12-13",
-  "slot": "evening",
-  "topic": "Aadhaar App se email add/update free 31 Dec 2026 tak (UIDAI/PIB 3 Jul 2026: 'free service via Aadhaar App only, effective 1 July 2026 for six months'; aam taur pe ₹75 - AngelOne 1 Jul, NewsDrum 4 Dec, Geekman 12 Dec): fayda - har Aadhaar authentication pe real-time email alert (PIB); steps: UIDAI Aadhaar App update, Aadhaar no + mobile OTP login, Services > Email, naye email pe OTP, face authentication, submit + request number; re-hook: Security > Authentication History (kab/kahan use), anjaan entry pe 1947; sach: free sirf app (center pe charges), link pe paise = thagi, OTP mat do, email zaroori nahi, deadline badhegi ya nahi pakka nahi; part 2 kal shaam: biometric lock.",
-  "hook": "Warning: tumhare Aadhaar ka ye kaam 31 Dec tak free",
-  "pillar": "tech_news"
- },
- {
-  "date": "2026-12-14",
-  "slot": "morning",
-  "topic": "Series Part 2 (13 Dec morning SIM rule reel ka follow-up): WhatsApp two-step verification - Settings > Account > Two-step verification > Turn on/Enable, 6 ank ka PIN do baar, optional email (PIN bhoolne pe reset link), Save/Done; PIN SMS wale 6-digit registration code se alag; hafte mein ek baar PIN reminder; email nahi to PIN reset ke liye intezaar (din ka number reel mein nahi); galti: birthday/123456 PIN, PIN kisi ko batana; sach: fraud se poori chhutti nahi, code+PIN kisi ko nahi, 1930. Sources: WhatsApp Help Center (About two-step verification; About registration and two-step verification), Malwarebytes Sep 2025.",
-  "hook": "Stop! WhatsApp pe 6 ank ka taala abhi lagao",
-  "pillar": "tricks"
- },
- {
-  "date": "2026-12-14",
-  "slot": "noon",
-  "topic": "Series Part 2 (13 Dec noon project report reel ka follow-up): free Gemini se apni project report se viva ke 10 sambhavit sawaal + 2 line jawab - kal wali chat kholo ya + se report PDF upload (free users: PDF/DOCX upload web+Android+iOS, ~50 page, upload ki usage limit - 9to5Google 25 Feb 2025); prompt (10 sawaal, 2 line jawab report se hi, aasaan se mushkil), copy mein likho; asli trick (re-hook): Gemini Live (free Android+iOS - TechRadar 20 May 2025; app mein input box ke right Live icon) mein bolkar mock viva - 'tum mere teacher ho, ek-ek sawaal poocho, jawab ke baad batao kya chhoota'; roz 5 min x 3 din; sach: teacher doosre sawaal bhi poochenge, ratna nahi samjho, AI jawab galat ho sakta - kitaab se milao, free upload limit; koi pass/number guarantee nahi. Sources: 9to5Google 20/25 Feb 2025 (free doc upload), TechRadar 20 May 2025 (Gemini Live free).",
-  "hook": "Tumhara viva: 10 sawaal pehle hi, free AI se",
-  "pillar": "ai_banao"
- },
- {
-  "date": "2026-12-14",
-  "slot": "evening",
-  "topic": "Series Part 2 (13 Dec evening Aadhaar email reel ka follow-up): Aadhaar biometric lock - khatra: AePS (bank mitra machine) pe Aadhaar no + angootha se paise, Karnataka CID/Bengaluru police case: kaagazon se nishaan copy, OTP nahi aata (Deccan Herald); lock ON = fingerprint/iris/face auth fail, error 330 (UIDAI FAQ); steps: Aadhaar App login > Security > Biometric Lock > ON + confirm (Geekman 12 Dec 2026, BS 28 Jan 2026 one-click lock), ya myAadhaar website; registered mobile zaroori (UIDAI); re-hook: KYC/ration/SIM ke liye pehle unlock, kaam, phir turant lock; sach: OTP thagi nahi rokta, OTP mat do, paise kate to bank + 1930; unlock duration ka number reel mein nahi (verified nahi).",
-  "hook": "Stop! Tumhara Aadhaar angootha clone ho sakta hai",
-  "pillar": "tech_news"
- },
- {
-  "date": "2026-12-15",
-  "slot": "morning",
-  "topic": "Gemini app se YouTube video (English lecture/tutorial) ke aasaan Hindi notes minton mein: YouTube > Share > Copy link, Gemini app mein paste + 'is video ke aasaan Hindi mein notes banao'; asli trick: har point ke saath video ka minute maango (timestamps) taaki seedha wahi hissa dekho; pehle vs ab (1 ghanta video + 30 min notes vs minton mein). Sach: Gemini Apps Activity ON zaroori (support.google.com/gemini/answer/16622858), sirf supported public YouTube content, AI galti kar sakta hai - numbers/naam video mein check karo. 'Free' claim nahi kiya (official page plan nahi batata). Part 2 kal: notes se 10 sawaal ka mock test.",
-  "hook": "1 ghante ka video, 2 minute mein notes",
-  "pillar": "tricks"
- },
- {
-  "date": "2026-12-15",
-  "slot": "noon",
-  "topic": "Google Photos 2026 Recap (Google blog 7 Dec 2026: Android+iOS, rollout globally 'over the next few days'; Memories carousel ya Collections tab): share se pehle check - Edit (Share/Save ke paas) se photo hatao/badlo, insaan chhupao, gaana badlo, Update; Share > WhatsApp status/Insta; re-hook: Recap nahi dikha - 3 wajah: backup band (phone-only photo nahi ginti), galat Google account, Face Groups off (TechRepublic, Google checklist) + rollout dheere; sach: Gemini captions/stories sirf select countries (India pakka nahi), doston ki photo public se pehle poochho. 'Free' claim nahi kiya. Stat: saal ke moments, selfie count, sabse zyada kiski photo (9to5Google).",
-  "hook": "Stop! 2026 Recap share karne se pehle ye dekho",
-  "pillar": "ai_banao"
- },
- {
-  "date": "2026-12-15",
-  "slot": "evening",
-  "topic": "UPI failed transaction ka haq (RBI TAT circular RBI/2019-20/67, DPSS.CO.PD No.629, 20 Sep 2019): P2P debit hua par beneficiary ko credit nahi = auto-reversal T+1, P2M (dukaan) = T+5, deri pe ₹100/din compensation, suo moto bina shikayat; steps: UPI app > payment > Help/Raise dispute, UTR (12 ank) screenshot, bank customer care; re-hook: bank 30 din mein jawab na de ya jawab theek na lage to RBI Integrated Ombudsman (cms.rbi.org.in, free); trend: NPCI UPI OC No.241/2026-27 (4 Nov 2026) - 23 Dec 2026 se P2M disputes payee PSP (dukaan ke bank) ko route, customer process + TAT + compensation same (credonomics 20 Nov, oxonfintech 8 Dec, fastfee 13 Dec); sach: thagi/galat number pe bheja = failed txn nahi, 1930, PIN/OTP mat do; dispute refund guarantee nahi. Part 2 kal shaam: galat UPI ID/number pe gaye paise kaise maange.",
-  "hook": "UPI fail, paise kate? Late hua to ₹100 roz",
-  "pillar": "tech_news"
- },
- {
-  "date": "2026-12-16",
-  "slot": "morning",
-  "topic": "Series Part 2 (15 Dec morning YouTube notes reel ka follow-up): kal ke Gemini Hindi notes se 10 sawaal ka mock test/quiz - kal wali chat kholo ya notes paste karo, prompt 'in notes se 10 sawaal ka quiz banao, Hindi mein'; quiz mein jawab ke baad feedback + hint (Workspace Updates May 2025: hints, instant feedback, overall score, accuracy breakdown, areas to improve); asli trick: galat sawaalon pe 5 naye sawaal maango. Sach: login zaroori, Google Help (answer/16275879) ke steps computer (gemini.google.com) ke liye, phone pe alag dikh sakta; AI galti kar sakta - kitaab se milao. 'Free' claim nahi. Part 3 kal: flashcards.",
-  "hook": "Stop! Notes dobara mat padho, 10 sawaal ka test lo",
-  "pillar": "tricks"
- },
- {
-  "date": "2026-12-16",
-  "slot": "noon",
-  "topic": "Free Gemini (Nano Banana 3 - Google blog 8 Dec 2026: sabhi 18+ Gemini users, limit plan ke hisaab se; templates/styles gallery, invites ke liye text control; SynthID) se apni/parivar ki photo + naam wala Happy New Year 2027 WhatsApp wish card 2 minute mein: Menu > Images (web gemini.google.com left Images), + photo, prompt (upar Happy New Year 2027, neeche Sharma Parivar, chehre mat badlo, status jaisa lamba card); asli trick: usi chat mein 'sirf neeche ka naam badlo, design same' - har rishtedaar/dost ka alag card; Download > WhatsApp/status; sach: free limit, photo edit 18+, sirf apni/poochkar photo, AI spelling galti - naam 2 baar padho. Learnings 13 Dec idea #1 (shaadi card 807 ka follow-up).",
-  "hook": "Tumhara New Year wish card, 2 minute mein, free",
-  "pillar": "ai_banao"
- },
- {
-  "date": "2026-12-16",
-  "slot": "evening",
-  "topic": "Series Part 2 (15 Dec evening UPI failed txn reel ka follow-up): galat UPI ID/number pe gaye paise kaise maange - Google Pay Help 15277081: PIN ke baad cancel nahi, pehle receiver se maango, phir bank (UPI ref ID), phir NPCI dispute redressal 3 din ke andar ya 1800-120-1740; PhonePe blog: bank reverse nahi kar sakta, receiver ki consent zaroori, 30 din baad Banking Ombudsman; NPCI DRM: TPAP app > PSP bank > bank > NPCI > Ombudsman; re-hook: jumped deposit / 'galti se bheje' scam (PhonePe trust & safety) - lene ke liye PIN nahi lagta, request decline, usse bank jaane bolo; sach: wapsi guarantee nahi, thagi 1930",
-  "pillar": "tech_news",
-  "hook": "Galat UPI pe ₹5000 gaye? Aise wapas maango"
- },
- {
-  "date": "2026-12-17",
-  "slot": "morning",
-  "topic": "Series Part 3 (15 Dec YouTube notes -> 16 Dec mock test -> aaj flashcards): Gemini mein kal wali notes chat kholo ya notes paste karo, prompt 'in notes se 20 flashcards banao, Hindi mein' (Google Help answer/16275879: example prompt 'Create flashcards about', computer pe gemini.google.com, Canvas panel right side; Next se flip/agla card, Hint, Shuffle mode, Text to speech, Restart; share by link, work/school accounts share nahi kar sakte; signed-in zaroori). Asli trick: kal ke quiz mein jo galat hue sirf unke flashcards (Workspace Updates 17 Oct 2025: flashcards from quiz results to focus on weak areas). Roz shuffle + 2 minute revision. Sach: login zaroori, steps computer ke, phone pe alag; AI galti kar sakta. 'Free' claim nahi.",
-  "hook": "Padha hua bhool jaate ho? No ratta, 2 minute flashcards",
-  "pillar": "tricks"
- },
- {
-  "date": "2026-12-17",
-  "slot": "noon",
-  "pillar": "ai_banao",
-  "topic": "Free Gemini file generation (Google blog 29 Apr 2026: sabhi Gemini app users globally, PDF/Docs/.docx/.xlsx; Workspace Updates 29 Oct 2026: PDF preview+edit web + mobile, personal accounts bhi) se 2027 New Year resolution ka 1 page printable habit tracker PDF 2 minute mein: Gemini app/gemini.google.com, sirf 3 aadat (20 min walk, 10 English shabd, 10 baje phone band), prompt (January 2027 ka 1 page habit tracker PDF, upar naam, left 3 aadat, 31 din ke khane, saada black-white A4), download; asli trick (re-hook): usi chat mein 'har aadat ko roz ke 10 minute ke kaam mein todo' (bada goal nahi, 'roz 10 shabd'), har Ravivar review line, fridge/table pe chipkao; pehle paid planner/printable vs ab 2 minute; sach: AI dates galti - print se pehle milao, free limit, tracker jaadu nahi.",
-  "hook": "2027 tracker mat khareedo, free mein banao"
- },
- {
-  "date": "2026-12-17",
-  "slot": "evening",
-  "topic": "Meta Muse India launch (Meta newsroom 15/16 Dec 2026 'Muse Is Now Available in India'; TechCrunch 15 Dec, TechRepublic, ANI 16 Dec): personal AI agent iOS app + WhatsApp ke andar (alag app nahi), Android app 'coming soon' - Android users abhi WhatsApp se; 18+; 'free for most of what people need', paid plans zyada use ke liye; ~20 Indian partners (Zomato, Blinkit, Swiggy, Instamart, BookMyShow, MakeMyTrip, Uber Parcel, BigBasket, Practo, cult.fit). Setup (Digit how-to): WhatsApp Chats > Muse icon / Try Muse > Continue (Meta account) > profiles/actions review > Get started. 3 mistakes: (1) bina padhe haan - Muse purchase/email se pehle go-ahead maangta (Meta), saman/pata/rakam padho; (2) har app jodna - apps choose/disconnect (Meta); (3) AI training setting - Settings mein off (Meta), memory control. Sach: sirf Muse chat dekhta, baaki WhatsApp chats nahi (TechRepublic/Digit); Meta claim: password/card nahi dekhta - phir bhi OTP/PIN mat likho; AI galti kar sakta; Hindi support confirm nahi isliye mention nahi. Part 2 kal shaam: Muse se roz ke 3 kaam.",
-  "hook": "WhatsApp ka naya AI Muse: 3 mistakes mat karo",
-  "pillar": "tech_news"
- },
- {
-  "date": "2026-12-18",
-  "slot": "morning",
-  "topic": "Gemini app/web (gemini.google.com) chat mein seedha slide deck banao aur PPTX download - Google blog 29 Apr 2026 'Generate files in Gemini' (sabhi Gemini app users globally; Docs/Sheets/Slides, PDF, docx, xlsx) + Workspace Updates 29 Oct 2026 'Create, preview and edit files directly in the Gemini app' (slide decks: preview in chat, edit/changes, open in Google Slides ya download PPTX/PDF; personal Google accounts bhi; PDF ke alawa baaki formats sirf web). PPT (1 Dec, Canvas route, 1.1K) ka naya angle: Canvas nahi, seedha chat. Steps: computer pe gemini.google.com + login, prompt (Plastic pradushan par 8 slide, Class 10, har slide 3 point), 'Slide 4 mein aasaan example jodo' se edit, PPTX download / Google Slides; asli trick (re-hook): usi chat mein har slide ke bolne ki 2 line (speaker notes chat mein); pehle 3 ghante vs ab 2 minute dhancha; sach: slides abhi web pe (phone app mein nahi), AI galat facts - kitaab se milao, free limit, teacher ko apne shabdon mein. Open loop: Part 2 kal subah - isi PPT ki bolne ki practice phone pe (Gemini Live).",
-  "pillar": "ai_banao",
-  "hook": "PPT pe 3 ghante mat do. 8 slide, 2 minute, free"
- },
- {
-  "date": "2026-12-18",
-  "slot": "noon",
-  "topic": "Free Claude Design se kisi bhi function/party/coaching batch ka poster PDF 2 minute mein - claude.com changelog 14 Dec 2026 'Claude Design built into Claude' (standalone claude.ai/design band, ab har chat mein; plans: Free, Pro, Max, Ultra, Team, Enterprise) + Help Center 'Get started with Claude Design' (chat mein Output > Design; canvas pe click karke inline comment se targeted badlav, drag/resize; upar daayen Export: PDF, PPTX, Google Slides, HTML, zip, Canva ko bhejo; usage Claude ki shared limit se). Example: society New Year function, 31 Dec 7 baje community hall, Hindi, chamkile rang. Re-hook: poora dobara nahi - hisse pe click + comment 'tareekh badi karo'. Sach: free limit, Hindi spelling/date khud check, bina ijazat logo/photo nahi. Broad audience (ghar/society/coaching), dukaandaar-only nahi.",
-  "pillar": "tricks",
-  "hook": "Poster ke paise mat do. Claude free mein bana dega"
- },
- {
-  "date": "2026-12-18",
-  "slot": "evening",
-  "topic": "Series Part 2 (17 Dec evening Meta Muse reel ka follow-up): Meta Muse (India launch 15-16 Dec 2026, WhatsApp + iOS) se roz ke 3 kaam. (1) Grocery order: Instamart/Swiggy/Zomato connect, saved address + order history se cart, UPI payment request approval ke liye, COD nahi (TelecomTalk 16 Dec); saman/pata/rakam padho. (2) Plan: Meta newsroom 'Muse can build a tracker, an itinerary, a study guide' - example 7 din ki maths study guide. (3) Email: Gmail connector (Meta), Muse email bhejne se pehle poochta ('will ask before taking actions like sending an email or making a purchase' - Meta). Sach: Hindi support Meta ne confirm nahi (Digit: 'regular English'), free for most + paid plans (Meta), OTP/PIN mat likho, sabko abhi nahi dikha. Profile visit trigger: Part 1 mistakes reel.",
-  "hook": "Stop! WhatsApp Muse se ye 3 kaam karwao",
-  "pillar": "tech_news"
- },
- {
-  "date": "2026-12-19",
-  "slot": "morning",
-  "topic": "Series Part 2 (18 Dec morning Gemini chat PPT reel ka follow-up): usi PPT ki bolne ki practice phone pe Gemini Live se. Facts: Gemini Live Android + iOS par free (Google I/O 20 May 2025 - TechRadar; Google blog 14 Dec 2026 'The biggest upgrade to Gemini Live yet': free, 70+ languages, Android/iOS, 18+, kuch features setup/subscription); Hindi (Google for India, 3 Oct 2024 - Business Standard/Beebom); steps (Google Help answer/15274899): Gemini app > neeche Live > bolo, End se band, transcript (14 Dec blog: History on ho to); presentation rehearse + pace/tone/word choice feedback (Google UK blog 20 Nov 2024 '5 ways Gemini Live'). Re-hook: teacher ban ke 3 mushkil sawaal poochhe (Q&A practice). Sach: 18+, AI feedback perfect nahi - ghar walon ke saamne bhi bolo, kuch features paid. Profile trigger: Part 1 (PPT banana) profile pe.",
-  "hook": "Presentation mein atakte ho? Tumhara free coach phone mein",
-  "pillar": "tricks"
- },
- {
-  "date": "2026-12-19",
-  "slot": "noon",
-  "topic": "TRAI outage muaavza (TRAI Press Release 167/2026, 1 Dec 2026: Standards of QoS of Access and Broadband (Wireline and Wireless) (Amendment) Regulations 2026 - Significant Network Outage ab circle ke 10%+ cells 4 ghante se zyada band bhi (pehle sirf poora district), zyaadatar provisions 1 Jan 2027 se, kuch 1 Apr 2027; PolicyEdge 1 Dec + TelecomTalk 2 Dec: 24 ghante se lamba qualifying outage = prepaid validity utne din badhegi, postpaid proportional rental rebate agle bill mein, ek din mein 12+ ghante outage = poora din; Gizbot 14/16 Dec). Steps: No Service screenshot time ke saath, network lautne pe validity/bill check, na badhe to company app/customer care pe shikayat. Re-hook: 12 ghante = 1 din. Sach: sirf apne ghar ka kamzor signal pe nahi lagta, bada area 24+ ghante band hona chahiye, mila ya nahi khud check (automatic hai ya nahi, sources mein saaf nahi). Sabke phone/paise wali news with deadline (pillar c).",
-  "hook": "Network 24 ghante gaya to tumhe free validity, 1 January se",
-  "pillar": "news"
- },
- {
-  "date": "2026-12-19",
-  "slot": "evening",
-  "topic": "RBI digital fraud muaavza (Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Third Amendment Directions, 2026 - RBI/2026-27/167, DOR.MCS.REC.No.130/01-01-032/2026-27, 24 June 2026; 7 directions sab bank categories; lagu 1 Jan 2027 ke baad ke electronic banking transactions pe): customer negligence (OTP/PIN share bhi) wali fraud mein gross loss ₹50,000 tak = net loss ka 85% ya ₹25,000 jo kam, zindagi mein ek baar, 1 Jan 2027 se 1 saal ki transactions; shart: 5 calendar din mein bank + NCRP/1930 dono ko report; bank form (Annex II) milne ke 5 din mein pay; bank negligence = zero liability (kabhi bhi report), third-party breach = zero liability agar 5 din mein report; burden of proof bank pe; complaint 45 din (cross-border 60). Steps: bank fraud line call + card/UPI block + complaint no., 1930/cybercrime.gov.in, bank se form. Sach: ₹50k+ loss pe ye scheme nahi, 5 din baad nahi, purani thagi nahi, OTP mat do; bank check karega - guarantee nahi. Part 2 kal shaam: 1930/cybercrime.gov.in shikayat step by step. Pillar c (sabke paise wali news + deadline).",
-  "hook": "Scam mein paise gaye? ₹25,000 tak wapas",
-  "pillar": "tech_news"
- },
- {
-  "date": "2026-12-20",
-  "slot": "morning",
-  "topic": "Sardi ki chhuttiyon ka school project (holiday homework) free Gemini app se 5 minute mein plan: prompt 'Class 5, Science. Ghar ke saaman se project ke 3 idea do' + har idea ka kharcha/samay/mushkil, phir chuna hua idea - saaman list + step by step tarika, ghar mein na ho to uski jagah kya; re-hook: teacher ke 5 sambhavit sawaal + aasaan jawab; chart paper layout (heading/drawing/points) - bachcha haath se banaye. Facts: Gemini app free (Google), Gemini galti kar sakta hai (Google ka apna disclaimer). Sach: hoobahu copy nahi, AI galti, kainchi/gond/bijli bado ke saath. Open loop: Part 2 kal subah - poori chhutti ke homework ka time table. Koi date/price claim nahi.",
-  "hook": "Chhutti ka project? Ghar ke saaman se, 3 idea, free",
-  "pillar": "ai_banao"
- },
- {
-  "date": "2026-12-20",
-  "slot": "noon",
-  "pillar": "tricks",
-  "topic": "Naye saal 2027 ka resolution ek line ka vaada nahi - free ChatGPT se 30 din ka roz ka chhota plan (example: phone screen time roz 2 ghante kam). Steps: Android Settings > Digital Wellbeing chart se screen time + sabse zyada wala app dekho (support.google.com/android/answer/9346420; iPhone: Settings > Screen Time); ChatGPT free (help.openai.com 9275245: free users unlimited everyday text messages, abuse safeguards ke saath) mein prompt 'Mera screen time roz 5 ghante hai, 30 din mein 2 ghante kam karna hai. Roz ka ek chhota kaam do, 10 minute se kam, table mein: Din, Kaam, Kiya ya nahi. Pehla hafta aasaan'; re-hook: trigger (bore/bistar) ke badle kaam - Google Keyword blog 19 Dec 2025 'habit replacement' idea; Digital Wellbeing > App timers > Set timer, time khatam = app band + icon dim, midnight reset (Google Help); table screenshot + roz raat tick. Sach: karna khud hai, ChatGPT galti kar sakta, settings naam phone ke hisaab se alag. Koi stat/guarantee claim nahi.",
-  "hook": "Stop: 2027 resolution nahi, 30 din plan banao"
- },
- {
-  "date": "2026-12-20",
-  "slot": "weekly",
-  "topic": "Free Gemini app ka Storybook Gem (Google blog 5 Aug 2025 'Storybook': globally desktop + mobile, 45+ languages, 10 page book custom art + audio read-aloud, apni photo/files ya bachche ki drawing se; gemini.google/overview/storybook: 'available to all Gemini users over the age of 18', 'narration is currently limited to certain languages'; Gemini Apps Help answer/16434396 Android steps: Menu > Gems > Storybook ya Explore Gems, prompt, Submit > Open, Listen, Share > Copy link, usually 10-12 pages, 1-2 min) se bachche ke naam wali 10 page chitron wali kahani kitaab 2 minute mein - sardi ki chhuttiyan/New Year gift; prompt (Aarav 5 saal, Hindi, baadal pe chaand tak, seekh hari sabzi, cartoon); asli trick (re-hook): aadat chhudani ho to wahi seekh (phone chhod ke bahar khelna), bachche ki drawing ki photo se kahani, link Dadi Nani ko WhatsApp; sach: sirf 18+ account (mummy papa ka phone), Hindi awaaz har baar nahi - khud padho, AI galti - pehle padho, bachche ki photo ki jagah drawing. Weekly @jayantkeguides.",
-  "hook": "Bachche ki 10 page kitaab, 2 minute mein",
-  "pillar": "ai_banao"
- },
- {
-  "date": "2026-12-20",
-  "slot": "evening",
-  "topic": "Series Part 2 (19 Dec evening RBI fraud muaavza reel ka follow-up): online fraud ke baad 1930 + cybercrime.gov.in pe shikayat step by step. Facts: 1930 toll-free helpline, CFCFRMS 2021 se, 30.06.2026 tak 32.80 lakh complaints mein ₹11,158 crore bachaye (PIB/MHA 28 Jul 2026, PRID 2290377); golden hour - jitna jaldi report utna mauka (Hyderabad police, Telangana Today Jun 2026); call pe details: paise/date/time, transaction ID, bank/wallet, thag ka UPI ID/account/number, screenshot (I4C citizen instructions via nicdc.in; Bajaj Finserv guide: evidence delete mat karo); portal steps (MHA NCRP citizen manual v10): File a complaint > I Accept > category > mobile + Get OTP login > incident details (category, date/time, evidence upload max 5MB) > suspect > complainant > Preview & Submit > Confirm & Submit, Complaint ID screen + SMS/email, Complaint ID FIR nahi. Re-hook: sirf call kaafi nahi, portal pe bhi poori shikayat. Link Part 1: Complaint ID bank muaavza form mein. Sach: guarantee nahi, FIR nahi, OTP/PIN madad ke naam pe bhi mat do. 24 ghante wali deadline (purani 155260 doc) jaanbujh ke nahi boli - current official source nahi mila.",
-  "hook": "Scam hua? 1930 pe pehle ye 5 cheez bolo",
-  "pillar": "tech_news"
- },
- {
-  "date": "2026-12-21",
-  "slot": "morning",
-  "topic": "Series Part 2 (20 Dec morning holiday project reel ka follow-up): poori sardi ki chhutti ke holiday homework ka roz ka time table free Gemini app se 2 minute mein. Steps: copy se har vishay ka kaam likho (example Hindi 10 page, Maths 2 chapter, 1 project); prompt 'Class 5, 12 din ki chhutti. Ye homework roz ke time table mein baanto' + list paste; shartein: roz padhai 1 ghante se zyada nahi, chhote hisse, khel/aaram, table: Din/Vishay/Kaam/Tick; re-hook: project ke din alag + aakhri 2 din khaali (backup), shaadi/trip din batao to table dobara; screenshot/print, computer pe 'Export to Sheets' (Gemini Apps Help 14184041: table response ke neeche Export to Sheets, sign-in zaroori, sirf computer tab verified); deewar pe roz tick. Sach: Gemini galti kar sakta (Google disclaimer), copy se milao; homework bachcha khud kare. Koi state vacation date nahi bola (official order nahi). Series closed.",
-  "hook": "Aakhri 2 din ka rona band. Free time table, 2 minute",
-  "pillar": "ai_banao"
- },
- {
-  "date": "2026-12-21",
-  "slot": "noon",
-  "topic": "English form/bill/notice ka matlab Hindi mein, bina typing (free_tools, concrete output = samjha hua form). Step A: Google Translate app > upar From English, To Hindi > Camera > form pe phone, Shutter se freeze (Google Translate Help answer/6142483 'Translate images'); tip: Hindi pehle download karo to camera translation offline (Help answer/6142473 + 6142483). Re-hook asli trick: Gemini app > + (plus) > Camera (9to5Google 21 Nov 2026 Gemini camera redesign, plus menu) > form ki photo + prompt 'Is form ko aasaan Hindi mein samjhao. Mujhe kaunse khane bharne hain? Har khane ka example' + mushkil shabd poochho (Nominee). Pehle kisi ka intezaar vs ab 2 minute khud. Sach: photo se pehle Aadhaar/khata no./sign dhako, anuvaad galat ho sakta (Help: small/unclear text may not be accurate) - bank se pakka karo, form ke naam pe OTP kabhi nahi. 'Free' claim voice mein nahi kiya. Medical parcha nahi.",
-  "hook": "Bank ka English form? 10 second mein Hindi",
-  "pillar": "free_tools"
- },
- {
-  "date": "2026-12-21",
-  "slot": "evening",
-  "topic": "Viral 'New Year 2026 → 2027 transition' trend (Daily Jagran 18 Dec 2026: Instagram par AI New Year 2027 transition reels viral - sunehre 2026 ank chingaari/dhuen mein 2027 bante; ek photo se) ka FREE version: Gemini app (Nano Banana 3 - Google blog 8 Dec 2026: 'All Gemini users 18 and older have access... limits vary depending on your subscription', SynthID) mein + se apni photo, prompt (New Year poster, chehra mat badlo, sunehre 2026 chingaari bankar 2027, lambi Insta story jaisi), same chat 'sirf background badlo'; re-hook asli trick: Google Photos > Create > Photo to video > Try Now > Add photo > Subtle movements / I'm feeling lucky (Google Photos Help answer/16763021: limited generations per day, AI plan se zyada, not available in all regions, text prompt 18+, personal account). Pehle editing app/editor ko paise vs ab phone mein 2 minute. Sach: free limit, video har phone/region mein nahi, sirf apni/poochkar photo. Profile trigger: 16 Dec New Year wish card reel. Paid video tools (Flow/Gemini video paid) jaanbujh ke nahi bataye.",
-  "hook": "Stop! 2027 trend ke liye app mat khareedo",
-  "pillar": "ai_banao"
- },
- {
-  "date": "2026-12-22",
-  "slot": "morning",
-  "topic": "Series Part 2 (1 Dec evening 'Tumhara pehla client, 1 free demo se' ka follow-up, learnings 6/13/20 Dec mein pending ai_kamai): demo ke baad website deal pakki - free ChatGPT se 1 WhatsApp deal message. Steps: 4 baatein likho (kya banega, daam, kab tak, kitne badlav - example 1 page, ₹2,000, 5 din, 2 badlav free); prompt 'Dukaan wale ke liye website deal ka chhota WhatsApp message likho, aasaan Hindi mein' + paste; asli trick: 50% advance pehle, 50% site live hone par, advance ke baad hi kaam; 2 badlav ke baad extra paise; domain/hosting client ke naam pe, kharcha unka; jawab mein 'haan' = likhit samjhauta; live se pehle Gemini demo link pe final haan. Math 3 x ₹2,000 = ₹6,000 sirf hisaab, guarantee nahi. Sach: kai log advance se mana karenge, AI galti - message khud padho. Koi naya external fact claim nahi (sirf business tareeka + part 1 ke verified Gemini Canvas share link).",
-  "pillar": "ai_kamai",
-  "hook": "Free demo ke baad ₹2,000 aise maango"
- },
- {
-  "date": "2026-12-22",
-  "slot": "noon",
-  "topic": "Interview ka pehla sawaal 'apne baare mein batao' (Tell me about yourself) ka 1 minute ka apna jawab free AI se. Steps: kaagaz pe 4 baatein (padhai, ek project/kaam, 2 khoobiyan, naukri kyun); free ChatGPT (help.openai.com 9275245: free users everyday text messages) mein prompt '1 minute ka jawab, kram: abhi kya hoon -> pehle kya kiya -> aage kya chahiye' + 4 baatein paste (Naukri.com campus guide: naam + degree/goal, phir achievements/internship/project, skills, aakhir mein role ke liye utsah; galtiyan: bina structure, 'hard worker' jaise general claim bina example, ratta jaisa lagna); re-hook asli trick: khaali shabd hatao, har khoobi ke saath project se sachcha example; Gemini Live (Google blog 14 Dec 2026 biggest upgrade: free, Android+iOS, 70+ languages, 18+, kuch features subscription; Hindi - Google for India Oct 2024) mein mock interview 'tum interviewer ho' + 'kya lamba tha, kya chhoota', roz 5 min x 3 din. Sach: jo kiya nahi wo mat daalo, AI galti - khud padho apne shabdon mein bolo, naukri guarantee nahi. Open loop: Part 2 kal 1 baje 'tumhari kamzori kya hai' ka jawab. Learnings 20 Dec idea #3.",
-  "hook": "Apne baare mein batao? Tumhara jawab, 2 minute mein free",
-  "pillar": "ai_banao"
- },
- {
-  "date": "2026-12-22",
-  "slot": "evening",
-  "topic": "Christmas 2026 trend (25 Dec; Times Now 22 Dec 2026 'Merry Christmas 2026 viral trend' Gemini/ChatGPT) - ChatGPT Santa voice wapas (Android Headlines 18 Dec 2026, TheModems 18 Dec, BigGo 18 Dec: Free/Go/Plus/Pro, iOS+Android+web, Voice > snowflake upar kone mein, dobara dabao to normal awaaz, chalti chat mein bhi Santa bula sakte ho, 1 January tak / saal ke ant tak). Steps: app update > Voice > snowflake; parent pehle bole 'Santa, mere bete Aarav se Hindi mein baat karo, wo 7 saal ka hai', phone bachche ko, saath baitho. Re-hook asli trick: bachche ke naam ki 2 min Christmas kahani + seekh (daant saaf), same baatcheet mein ₹500 ke andar 3 gift idea, snowflake dobara = normal. Pehle dress/party kharcha vs ab phone mein free. Sach: AI awaaz, ChatGPT 13+ (OpenAI Terms of Use) - apne account se apne saamne, bachche ka pata/school/photo nahi, free voice limit ho sakti hai, 1 Jan ko khatam. Pillar tricks (is hafte 0 the); kal shaam ka NY photo trend (Gemini/Google Photos) se alag tool + format.",
-  "hook": "Christmas pe bachche ki Santa se baat, free",
-  "pillar": "tricks"
- },
- {
-  "date": "2026-12-23",
-  "slot": "morning",
-  "topic": "Free Gemini file generation (Google blog 29 Apr 2026 'Generate files in Gemini': sabhi Gemini app users globally, Docs/Sheets/Slides, .xlsx, .csv; Workspace Updates 29 Oct 2026: spreadsheets web only, Open in Google Sheets, personal accounts bhi) se ghar ka mahine ka budget Google Sheet 2 minute mein: gemini.google.com computer pe, pichhle mahine ke kharch kaagaz pe (kiraya, ration, bijli, phone, fees), prompt (Google Sheet, column kharch/socha/asal/fark, neeche total, upar kamai), Google Sheets mein kholo + rakam bharo; asli trick (re-hook): usi chat mein 'kaunse 3 kharch thode kam ho sakte hain' - chhupe kharch (bahar khana, bhoole subscription, chhoti shopping), har mahine sheet copy; pehle diary vs ab 2 minute; sach: AI total galat kar sakta - calculator se milao, OTP/password/khata no. chat mein nahi, free limit, sheet paisa nahi badhati. Koi investment advice/return claim nahi. Open loop: Part 2 kal subah - isi sheet se bachat goal."
- },
- {
-  "date": "2026-12-23",
-  "slot": "noon",
-  "topic": "Series Part 2 (22 Dec noon 'apne baare mein batao' ka follow-up): interview sawaal 'tumhari kamzori kya hai' ka imaandaar 1 minute jawab free AI se. Galat: 'perfectionist/workaholic' jaise ghise-pite jawab (Coursera India guide: overused weaknesses exclude karo) aur job ke core kaam wali kamzori (Coursera + Naukri campus guide: weakness core competency se na takraye). Steps: sachchi chhoti kamzori + sudhaar ka kadam likho (Naukri STAR-P: specific weakness, situation, action, result, progress; examples public speaking, delegation, over-detail); free ChatGPT (help.openai.com 9275245) prompt 'kamzori -> example -> sudhaar -> ab kya badla'; re-hook asli trick: 'interviewer bankar jaancho, kahan bahana lagta hai' + sachcha number jodo (Naukri sample: 20-30 logon ke saamne present); Gemini Live mock 'tum HR ho' + follow-up sawaal (Naukri: follow-ups jaise improve karne ke liye kya kiya), roz 5 min. Sach: nakli kamzori nahi, AI galti, naukri guarantee nahi. Open loop: Part 3 kal 1 baje 'hum tumhe kyun rakhein'.",
-  "hook": "Tumhari kamzori kya hai? Tumhara jawab, 2 minute mein free",
-  "pillar": "tricks"
- },
- {
-  "date": "2026-12-23",
-  "slot": "evening",
-  "topic": "Google Connected Apps India launch (Google India blog 22 Dec 2026 'Bringing Connected Apps to AI Mode in Search and the Gemini app in India'; FoneArena 22 Dec, The Mobile Indian 22 Dec, medianews4u): 8 apps - bigbasket, Swiggy Instamart, Zepto, Urban Company, Canva, Adobe, YouTube Music, Calm (Calm AI Mode mein, Gemini mein coming soon). Gemini app: Connected Apps settings mein connect ya chat mein @ / app ka naam; pehli baar Google Account Linking (ek baar = Search + Gemini dono). Kaagaz ki haath se likhi grocery list ki photo ya YouTube recipe link se cart, live local rupee pricing; follow-up mein dobara tag nahi (official example: 'Remove atta and milk ... add garam masala'). Checkout dabao = partner app/website khulta, wahi items/price/delivery review + payment partner ko. Sach: English mein shuru, Android + iOS rolling out (sabko abhi nahi), opt-in, myaccount.google.com/connections se disconnect, OTP/UPI PIN chat mein nahi. 'Free' claim nahi kiya (blog mein nahi). Profile trigger: 17/18 Dec Muse reels. Muse (Meta) se alag tool; 5 din baad.",
-  "hook": "Gemini se Zepto cart, but pehle ye dekho",
-  "pillar": "tech_news"
- },
- {
-  "date": "2026-12-24",
-  "slot": "morning",
-  "pillar": "ai_banao",
-  "topic": "Series Part 2 (23 Dec morning budget sheet reel ka follow-up): kal wali free Gemini budget Google Sheet se 2027 ka chhota bachat goal. Facts: Gemini file generation (Google blog 29 Apr 2026 'Generate files in Gemini': 'available to all Gemini app users globally', Docs/Sheets/Slides, .xlsx, .csv; Workspace Updates 29 Oct 2026: spreadsheet web pe, Open in Google Sheets). Steps: gemini.google.com pe kal wali chat kholo (nayi ho to kamai/kharch paste), goal ek line (example: agle Dec tak ₹12,000 ka phone = 12 mahine x ₹1,000 - sirf math), prompt 'meri sheet mein bachat goal ka naya tab jodo' + column mahina/dalna tha/dala/baaki + upar % pura; re-hook: bada goal chhoot jaata - 'mere kharch dekh kar batao har mahine kitna bachana aasan rahega', kal ke 3 kam kharch ka paisa goal mein, salary din pehle alag rakho; pehle vs ab; sach: AI hisaab galat kar sakta (calculator), OTP/password/khata no. nahi, ye savings hisaab hai investment advice/return guarantee nahi, free limit + sheet web pe. Comment: 2027 ka goal.",
-  "hook": "2027 mein ₹12,000 bachane hain? Sheet bata degi"
- },
- {
-  "date": "2026-12-24",
-  "slot": "noon",
-  "pillar": "tricks",
-  "topic": "Series Part 3 (22 Dec noon 'apne baare mein batao' -> 23 Dec noon 'kamzori' -> aaj): interview sawaal 'hum tumhe hi kyun rakhein' (why should we hire you) ka sachcha 1 minute jawab free AI se. Galat: 'hard worker' jaisa generic bina saboot (Naukri blog freshers + Robert Half: generic traits bina example ke mat bolo) aur 'main sabse achha candidate' (dono: arrogance). Steps: job description se 2-3 baar-baar wali zaroorat + har ek ka sachcha example (Naukri: JD padho, ~3 strengths match karo; formula Strength + Proof + Value for company); free ChatGPT (help.openai.com 9275245) prompt 'job post + examples se 1 minute jawab, kram taaqat -> saboot -> company ka fayda'; re-hook: 'HR bankar batao kaunsi baat khaali daawa lagti hai' + sachcha number (Naukri: interviewers believe facts more than claims; Robert Half: specific examples and numbers); fresher ke liye seekhne ka saboot (Naukri: enthusiasm for learning); Gemini Live mock 'tum HR ho, toko bhi'; length 45-60 sec (Naukri). Sach: jhootha daawa nahi (Robert Half: embellish mat karo), AI galti, naukri guarantee nahi. Series close; comment se agla sawaal.",
-  "hook": "Tumhe kyun rakhein? Free AI se 3 line, 2 minute"
- },
- {
-  "date": "2026-12-24",
-  "slot": "evening",
-  "pillar": "tech_news",
-  "topic": "New Year 2027 'singles party' invite / greeting link APK scam (Telangana Police warning - Telangana Today 21 Dec 2026 'Police warn of strangers party fraud'; The Hans India 24 Dec 2026, ACP Cybercrime Hyderabad RG Siva Maruthi: AI videos/messages se singles 25-40 ko New Year party invite, registration/entry fee, link dabane pe APK download -> phone hack, bank khaali; registration photo se honeytrap/blackmail; 1930/cybercrime.gov.in). Pichhle saal greeting scam (Gulf News 31 Dec 2025: Hyderabad Cyber Crime/TGCSB - 'Happy New Year' greeting/gift links se malware, trusted contacts ke hacked account se aate; messaging se aaye apps install mat karo; click ho gaya to internet off, app uninstall, bank ko batao). 2 Android setting: Play Store > profile icon > Play Protect > Settings > 'Scan apps with Play Protect' ON (Android Help 2812853); Settings > Apps > Special app access > Install unknown apps > app > 'Allow from this source' OFF (Pixel Help 7391672) - reel mein Settings search bola (brand menu alag). Re-hook: Play Protect har khatra nahi pakadta. Sach: Android-only settings; 2-step verification aur 1930 reels profile pe (14 Dec, 20 Dec). Koi guarantee claim nahi.",
-  "hook": "Stop! New Year party ka ye link mat kholo"
- }
+  {
+    "date": "2026-11-22",
+    "slot": "example",
+    "topic": "AI se website banakar local business se kamai"
+  },
+  {
+    "date": "2026-11-22",
+    "slot": "morning",
+    "topic": "5 FREE AI tools with verified free limits (Gemini, Perplexity, Claude, Bing Image Creator, TTSMaker)",
+    "pillar": "free_tools",
+    "hook": "Har mahine AI ke paise mat do. Ye 5 tools free hain"
+  },
+  {
+    "date": "2026-11-22",
+    "slot": "noon",
+    "topic": "ChatGPT audio file upload se transcript + notes (paid only) + free camera photo jugaad",
+    "pillar": "chatgpt_claude_tricks",
+    "hook": "Ghante bhar ki recording sunna band karo. ChatGPT ab audio file se notes banata hai"
+  },
+  {
+    "date": "2026-11-22",
+    "slot": "evening",
+    "topic": "Gemini Canvas (free) se local dukaan ki website + share link WhatsApp demo + Netlify free plan pe pakki site; example math 5 x Rs 3,000",
+    "pillar": "ai_kamai",
+    "hook": "Dukaan ki website, free AI se, 1 ghante mein"
+  },
+  {
+    "date": "2026-11-23",
+    "slot": "morning",
+    "topic": "Purani phati/blur photo ko Gemini app (free, 18+, roz ki limit) se restore + rang; 2-message trick; Google Photos Unblur bonus",
+    "pillar": "free_tools",
+    "hook": "Studio ke paise mat do. Purani phati photo free mein nayi"
+  },
+  {
+    "date": "2026-11-23",
+    "slot": "noon",
+    "topic": "ChatGPT/Claude free plan se ATS friendly resume - JD copy + details + exact prompt; har job naya resume; 1 column/no photo/DOCX; sach: AI galti, jhooth nahi, free limit",
+    "pillar": "chatgpt_claude_tricks",
+    "hook": "Tumhara resume 10 minute mein, free AI se"
+  },
+  {
+    "date": "2026-11-23",
+    "slot": "evening",
+    "topic": "College students (18+) ke liye Google AI Plus 1 saal free - one.google.com/ai-student, SheerID, 31 Dec 2026 deadline; card zaroori, 1 saal baad ~Rs 399/mahina auto renew - reminder + cancel; non-student ke liye free Gemini app",
+    "pillar": "free_tools",
+    "hook": "College mein ho? Rs 4000 ka AI, free"
+  },
+  {
+    "date": "2026-11-24",
+    "slot": "morning",
+    "topic": "Gemini Tasks (agent mode) 17 Nov 2026 se India mein free - Task toggle, inbox safai example, scheduled task; shartein 18+, personal account, max 15 ek saath, confirm before kharidari, galti, password mat likho",
+    "pillar": "free_tools",
+    "hook": "Tumhara kaam ab Gemini khud karega. Free mein"
+  },
+  {
+    "date": "2026-11-24",
+    "slot": "noon",
+    "topic": "ChatGPT Live Dictation (18 Nov 2026) sabhi plans mein free bhi - mic icon se bolke likho, text live, 10 min limit hati, edit before send, waveform tap se text chhupao; sach: galat sun sakta, audio chat history mein save, delete par ~30 din, password/bank detail mat bolo",
+    "pillar": "chatgpt_claude_tricks",
+    "hook": "Typing chhodo. Tum bolo, ChatGPT likhega"
+  },
+  {
+    "date": "2026-11-24",
+    "slot": "evening",
+    "topic": "ChatGPT Go India free saal khatam - har user ki joining date se 12 mahine baad ₹399/mahina auto renew; Settings>Billing date, jahan se liya wahi cancel (web/Play Store/iPhone), UPI AutoPay mandate, 1 din pehle; app delete se cancel nahi; free plan chalta rahega",
+    "pillar": "ai_news",
+    "hook": "Free ChatGPT Go khatam? ₹399 katne wale"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "morning",
+    "topic": "Gemini app se chat mein PDF/Word/Excel file banao + chat ke andar edit (29 Oct 2026, sabhi users): chhutti application PDF prompt, full screen type, line select se rewrite, download/Drive; notes photo se PDF study guide, rate list Excel; phone pe sirf PDF edit, baaki web; AI galti, Aadhaar/bank mat daalo",
+    "pillar": "free_tools",
+    "hook": "Tumhari application ab 2 minute mein, free"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "noon",
+    "topic": "Claude 'Install as app' (beta, 24 Nov 2026, Free plan bhi): Claude desktop app (Windows/Mac) mein bolkar tool banao, Share menu > Install as app se asli desktop app; example dukaan bill calculator, padhai timer + notification permission; sach: beta sabko ek saath nahi, phone pe nahi, internet + login, free limit kharch, anjaan app ko Full access nahi",
+    "pillar": "chatgpt_claude_tricks",
+    "hook": "Tum bolo, Claude app bana dega. Free"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "evening",
+    "topic": "Gemini Notebook (pehle NotebookLM) interactive sites (16 Nov 2026, personal account 18+, web only, dheere rollout): PDF/notes daalo, chat mein 'make me a site' + timeline, Studio > Open in a new tab; trick clickable periodic table, deadline tracker; sach: 18+, sirf web, free limit, AI galti, share pe files dikh sakti, personal file mat daalo",
+    "pillar": "free_tools",
+    "hook": "Tumhare notes ab website banenge. Free"
+  },
+  {
+    "date": "2026-11-30",
+    "slot": "morning",
+    "topic": "Free ChatGPT/Gemini se naukri ka application email (cover letter) 2 minute mein: JD + resume + company naam, exact prompt (150 shabd, subject line), pehli line mein 'kyun sahi ho'; asli trick: bhejne se pehle bracket/placeholder dhoondo (2024 Delhi CEO ne '[mention your key skills]' wala letter share kiya - Business Today); sach: guarantee nahi, jhoothi skill nahi, har company naya email, free limit",
+    "pillar": "ai_kamai",
+    "hook": "Naukri ka email, 2 minute mein, free"
+  },
+  {
+    "date": "2026-11-30",
+    "slot": "noon",
+    "topic": "Gemini app Canvas (free, sabhi users) se phone par dukaan ka bill app: Add > Canvas, exact prompt (saman/daam/matra se auto total + bill copy button), Preview se test, bolke badlaav (naam bada, discount), Share & export > Share > Copy link (browser mein khulta); sach: link wala data dekh/badal sakta, customer ki personal info mat daalo, AI galti - pehle bill khud jaancho",
+    "pillar": "chatgpt_claude_tricks",
+    "hook": "Tumhari dukaan ka bill app, 5 minute mein, free"
+  },
+  {
+    "date": "2026-11-30",
+    "slot": "evening",
+    "topic": "Gemini Canvas (free) se dukaan ka QR rate list/menu website: Add > Canvas, exact prompt (dukaan naam, har item daam, har item pe WhatsApp order button - wa.me click to chat), order button test, Share & export > Share > Copy link, Chrome se QR code banao + print karke counter pe; daam badle to bolke badlo + scan se check; sach: link gemini.google.com pe khulta - dusre phone se test, link wala data dekh sakta - customer info mat lo, AI galti - daam khud milao",
+    "pillar": "ai_kamai",
+    "hook": "Tumhari dukaan ka QR menu, 10 minute mein, free"
+  },
+  {
+    "date": "2026-12-01",
+    "slot": "morning",
+    "topic": "Free Gemini Live (Android + iPhone, Hindi bhi) se phone par mock HR interview: Gemini app > Live button, exact prompt (job ka naam, HR ban ke ek-ek sawaal, 'apne baare mein batao' se shuru, feedback end mein), jawab bolke do; asli trick: 'interview khatam' bolke feedback lo (kya achha, kya kami, behtar jawab) + sabse kamzor jawab dobara practice; STAR tareeka (Google ka career coach page); sach: practice hai guarantee nahi, AI galti, kuch features 18+, Aadhaar/bank/salary slip jaisi personal detail mat bolo",
+    "pillar": "ai_kamai",
+    "hook": "Tumhara mock interview, phone pe, free"
+  },
+  {
+    "date": "2026-12-01",
+    "slot": "noon",
+    "topic": "Gemini Canvas (free Gemini, browser - gemini.google.com) se 10 slide presentation: Add > Canvas, notes PDF optional, exact prompt (notes se jal sanrakshan pe 10 slide, har slide 3 point, aasaan bhasha), theme+photo khud, likh ke edit; asli trick: Share & export > Export to Slides (Drive mein save) > Google Slides File > Download > PowerPoint .pptx; sach: free limit, browser mein best (app mein slides export documented nahi), AI galat facts - khud jaancho, ratta nahi",
+    "pillar": "chatgpt_claude_tricks",
+    "hook": "Tumhari PPT, 2 minute mein, free"
+  },
+  {
+    "date": "2026-12-01",
+    "slot": "evening",
+    "topic": "Website ka pehla client, free AI demo se: Google Maps pe area ki dukaan jinke page pe Website button nahi (5 chuno), free Gemini app Add > Canvas se us dukaan ki 1 page mobile demo website (service+daam, timing, WhatsApp booking button), Share & export > Copy link; asli trick: WhatsApp pe anjaan ko message mat bhejo (WhatsApp messaging guidelines: repeated unwanted contact / bulk = account suspend), dukaan jaake phone pe demo dikhao; ChatGPT se 3 line pitch (fayda, link, daam), number marzi se; math ₹2,000 x 3 = ₹6,000 guarantee nahi; sach: Gemini link sirf demo, domain/hosting kharcha alag batao, AI galti - daam khud milao",
+    "pillar": "ai_kamai",
+    "hook": "Tumhara pehla client, 1 free demo se"
+  },
+  {
+    "date": "2026-12-02",
+    "slot": "morning",
+    "topic": "Free Gemini (Images, Nano Banana 2) se shaadi ka WhatsApp e-invite card 5 minute mein: side menu > Images, pehle 4 details (naam, tareekh, samay, venue) + spelling, exact prompt (laal-sunehra, Rahul & Priya 14 Dec 7 baje, Sharma Garden Jaipur, phone jaisa lamba card); asli trick: galti ho to naya mat banao, usi chat mein 'sirf tareekh badlo, baaki design same' (limit bachti); border/rang bolke, Download full size, WhatsApp group; sach: free limit (Settings > Usage limits, 5 ghante refresh), image edit 18+, AI galti - naam/tareekh/pata khud 2 baar padho",
+    "pillar": "chatgpt_claude_tricks",
+    "hook": "Tumhara shaadi ka card, 5 minute mein, free"
+  },
+  {
+    "date": "2026-12-02",
+    "slot": "noon",
+    "topic": "Free ChatGPT se Naukri.com profile 5 minute mein: JD copy + purana resume, exact prompt (12 shabd headline, 4 line profile summary, 10 key skills, sirf jo resume mein sach hai); asli trick: headline mein 'hardworking/team player' nahi, Naukri formula Job title + saal ka anubhav + asli skill (Accountant, 3 saal, Tally + GST); Naukri app > Profile mein Resume headline, Profile summary, Key skills paste, mobile/email verify (Naukri: recruiter skills se search karte, authentic candidate se zyada contact); sach: naukri ki guarantee nahi, jhoothi skill nahi, AI galti - paste se pehle padho",
+    "pillar": "ai_kamai",
+    "hook": "Tumhara Naukri profile, 5 minute mein, free AI se"
+  },
+  {
+    "date": "2026-12-02",
+    "slot": "evening",
+    "topic": "Free Google Business Profile + free ChatGPT se dukaan Google Maps/Search pe: business.google.com/add > Add your business to Google, naam/category/pata/number, Google jo verification bole (phone/SMS/email/video); ChatGPT prompt se description (750 characters limit, link nahi, offer/daam nahi) > Edit profile > Description > Save; asli trick: naam board wala hi (best/sasta/phone number nahi - Google guidelines), photo bahar+andar (Google GBP playbook 2026: photo wali businesses ko 42% zyada direction requests); sach: verification review 5 working day tak, nakli/virtual pata nahi, review ke badle discount nahi (Google incentivized reviews policy), grahak ki guarantee nahi",
+    "pillar": "ai_kamai",
+    "hook": "Tumhari dukaan Google Maps pe, free AI se"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "morning",
+    "topic": "Free ChatGPT se Excel/Google Sheets formula Hindi mein bolke: kaunsa data kis column mein (C2 se marks) dekho, exact prompt (column C mein marks, 60 ya zyada pe Pass warna Fail, Excel formula do, Hindi mein samjhao), =IF(C2>=60,\"Pass\",\"Fail\") D2 mein paste + Enter, fill handle se neeche kheecho (Microsoft support); asli trick: prompt mein column + pehli row batao, har hissa Hindi mein samjhao; salary/attendance/GST/stock bhi aise hi; sach: AI galat formula de sakta hai, pehli 2-3 row haath se check, asli naam/salary/personal data chat mein mat daalo; ChatGPT for Excel add-in free plan mein nahi isliye nahi bataya",
+    "pillar": "chatgpt_claude_tricks",
+    "hook": "Excel formula? Hindi mein bolo, free AI likhega"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "noon",
+    "topic": "Free Gemini app (file generation, sabhi users, PDF phone+web) se ghar ki tuition ka 1 page PDF pamphlet: exact prompt (class 6-8 Maths+Science, shaam 4-6, ₹500/mahina, 1 page PDF bade akshar), bolke edit (number bada, pata jodo), download + print; asli trick: apne baare mein kam, bachche ka fayda (weekly test, parents report), upar 'pehli class free demo'; math 5 x ₹500 = ₹2,500 sirf example, guarantee nahi; sach: school teacher ho to RTE Act Section 28 private tuition mana, AI galti - number/fees 2 baar padho",
+    "pillar": "ai_kamai",
+    "hook": "Tuition ka pamphlet, 2 minute mein, free"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "evening",
+    "topic": "Google Photos Video maker (1 Dec 2026 upgrade - templates + beat sync, Create > Video maker) se phone par dukaan ka video ad: Use template, saman ki 5-6 photo/video ya Help me select, Add text se offer (sardi sale ₹100 chhoot example) + dukaan naam + WhatsApp number, Save, WhatsApp Status; asli trick: offer wali clip press-and-hold karke sabse pehle, din ki roshni mein photo; sach: Photos music sirf personal non-commercial (help page) - dukaan ad mein gaana hatao, video ki apni awaaz rakho; purane phone pe shayad na chale; daam/number khud jaancho",
+    "pillar": "ai_kamai",
+    "hook": "Tumhari dukaan ka video ad, 5 minute mein, free"
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "morning",
+    "topic": "Free WhatsApp Business app + free ChatGPT se dukaan ka auto-reply 5 minute mein: ChatGPT prompt (kirana dukaan, 3 chhote message - swagat, dukaan band, rate list, aasaan Hindi); Business tools > Greeting message ON (naye customer ke pehle message pe khud), Away message ON + Schedule 'Outside of business hours'; asli trick: Business tools > Quick replies > Add, rate list + shortcut 'rate', chat mein / likho > chuno > 1 tap send, max 50 quick replies (WhatsApp FAQ); sach: auto reply sirf jawab, order khud dekho, daam badle to quick reply update (WhatsApp Business guide), AI galti - paste se pehle padho",
+    "pillar": "ai_kamai",
+    "hook": "Tumhari dukaan ka WhatsApp auto-reply, 5 minute mein, free"
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "noon",
+    "topic": "Angrezi kagaz (bank letter, bijli bill, office notice) ko 2 minute mein aasaan Hindi mein samjho, free: Google Translate app > Camera, English > Hindi, photo; Hindi language download = offline camera translation (Google Translate help); asli trick: free ChatGPT mein usi kagaz ki photo + exact prompt (aasaan Hindi, kis baare mein, kya karna, last date, kitne paise); sach: account/Aadhaar number chhupao, free plan mein upload limit (OpenAI free tier FAQ), AI galti - bank/office se pakka, OTP/PIN maange to ruko - RBI: OTP/PIN kisi ko nahi, bank officials ko bhi nahi",
+    "pillar": "chatgpt_claude_tricks",
+    "hook": "Tumhara angrezi letter, ab Hindi mein, 2 minute, free"
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "evening",
+    "topic": "WhatsApp SIM binding (DoT niyam, compliance deadline 31 Dec 2026, 1 Jan 2027 se): registered SIM usi phone mein na ho / nikala / badla / band hua to app ruk sakta (Business Standard, Hans India); 3 check: Settings > profile photo pe number dekho, wahi SIM isi phone mein; number chalu/recharge; Settings > Chats > Chat backup > Back up; number badalna ho to Settings > Account > Change number (naya account nahi); risk: SIM doosre phone mein, Wi-Fi tablet, band number (BusinessToday 3 Dec); sach: WhatsApp sarkar se behas (Meta ne sirf 3-4% high-risk users ka proposal diya, panel ne reject), tareeka pakka nahi, deadline March se Dec badhi, 6 ghante web logout wala hissa hata (Beebom); 'WhatsApp band hoga OTP batao' call = fraud",
+    "pillar": "tech_news",
+    "hook": "Warning: 1 January se SIM bina WhatsApp band"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "morning",
+    "topic": "Free Gemini app (file generation - sabhi users, PDF phone pe edit) se shaadi ka biodata 1 page PDF 5 minute mein: pehle details likho (naam, janm tareekh, padhai, naukri, parivar), exact prompt (shaadi ke liye 1 page biodata PDF, naam bada, design saaf + details paste), PDF full screen kholo, galti wahin type karke theek, download + WhatsApp; asli trick: usi chat mein 'yahi biodata English mein bhi, design wahi' - Hindi bado ke liye, English baaki ke liye; photo AI se nahi, asli alag se; sach: Aadhaar/pura pata nahi (sirf shehar, PDF aage jaati hai), jhoothi padhai/tankhwah nahi, AI galti - 2 baar padho",
+    "pillar": "ai_kamai",
+    "hook": "Shaadi ka biodata? 5 minute mein, free"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "noon",
+    "topic": "Free ChatGPT (image upload, free tier limited) se dukaan ki udhaar copy ki photo se hisaab: photo se pehle page seedha, roshni, grahak ke phone number dhako; ChatGPT app > + > photo, exact prompt (is udhaar copy se table banao - har naam, har entry, kul udhaar; na padh sako to ?); asli check: har naam ka jod step by step dikhao + 2-3 naam calculator se milao; asli trick (re-hook): usi chat mein har naam ka pyaar se WhatsApp reminder (raqam + UPI option, dhamki nahi), sirf apne grahak, khud bhejo; sach: free mein upload limit (baad mein reset), AI likhawat galat padh sakta, asli copy sambhalo",
+    "pillar": "chatgpt_claude_tricks",
+    "hook": "Tumhara udhaar ka hisaab, 2 minute mein, free"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "evening",
+    "topic": "WhatsApp Business app (free) Catalog + free ChatGPT se dukaan ki online catalog 10 minute mein: normal WhatsApp mein catalog nahi; ChatGPT prompt (kapde ki dukaan, 5 saman ke naam + 2 line description, aasaan Hindi, saman+daam jaise cotton kurta ₹499); Settings > Business tools > Catalog > Add new item, photo (din ki roshni), naam, daam, description paste, Save; asli trick: Catalog mein upar link button > copy, Status/Instagram bio/naye grahak ko bhejo, grahak wahin se message (WhatsApp blog: catalog links); sach: save ke baad item review, Commerce Policy mein dawai/sharab/tambaku mana, AI galti - daam khud milao + daam badle to catalog update, max 500 item (WhatsApp FAQ), order ki guarantee nahi",
+    "pillar": "ai_kamai",
+    "hook": "Tumhari dukaan ka catalog, WhatsApp pe, free"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "morning",
+    "topic": "Free Gemini Canvas se naukri ke liye 1 page portfolio website 10 minute mein: Gemini app Add > Canvas, exact prompt (mere resume se 1 page portfolio website - upar naam + kaam, skills, projects, email button) + resume text paste, preview, bolke rang badlo; asli trick: sirf skills nahi, har project mein kaam + nateeja (Tally mein 200 bill ka GST hisaab), 'hardworking' se behtar saboot; Share & export > Share > Copy link, resume mein email ke neeche, Naukri work sample + LinkedIn contact info; sach: link public (jiske paas link wo dekh sakta - Gemini help), phone/pura pata/Aadhaar nahi sirf email, link gemini.google.com pe khulta apna domain nahi, Settings > Your public links se delete, AI galti + jhoothi skill nahi, naukri guarantee nahi",
+    "pillar": "ai_kamai",
+    "hook": "Tumhari naukri wali website, 10 minute, free"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "noon",
+    "topic": "Free Gemini (Images, Nano Banana 2 - free users ke liye bhi) se dukaan ka logo 2 minute mein: pehle naam (spelling sahi), kya bechte, rang; Gemini > side menu > Images; exact prompt (mithai dukaan ka simple logo, Gupta Sweets, laal-sunehra, safed background, gol, Hindi+English naam); asli trick: usi chat mein 'yahi logo DP ke liye chaukor' + 'board ke liye lamba banner, design wahi' (aspect ratio control); Download full size > WhatsApp DP; sach: free limit, image edit 18+, AI spelling galti, bade brand ka logo copy nahi, India mein free users ke liye visible Gemini watermark nahi hatta (setting sirf AI Ultra), bada board - printer ko design dikha ke banwao",
+    "pillar": "chatgpt_claude_tricks",
+    "hook": "Tumhari dukaan ka logo, 2 minute mein, free"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "evening",
+    "topic": "Free Gemini app (file generation - sabhi users, PDF preview + edit phone/web) se kaam ka quotation 1 page PDF 2 minute mein (electrician, painter, tent house, darzi): pehle 4 cheezein likho (apna naam/dukaan/phone, grahak ka naam, har kaam, har rate); exact prompt (grahak ke liye 1 page quotation PDF, har kaam ki line, rate, neeche kul rakam) + list paste; kul rakam calculator se milao (example wiring 10 point x ₹150 = ₹1,500 + 2 fan ₹400 + MCB box ₹1,200 = ₹3,100), galti wahin type karke theek; asli trick: usi chat mein neeche sharten jodo (advance kitna, kitne din mein kaam, rate kitne din valid) - baad mein jhagda kam, professional; download + WhatsApp; sach: rate khud tay karo AI se nahi, AI jod mein galti, quotation se kaam ki guarantee nahi",
+    "pillar": "ai_kamai",
+    "hook": "Tumhara quotation, 2 minute mein, free"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "morning",
+    "topic": "Fresher resume (0 experience) free Gemini app se 1 page PDF 5 minute mein: pehle 4 cheezein (padhai, college project, internship/course, job description); experience nahi to project hi experience (Internshala); exact prompt (meri details se fresher ka 1 page resume, JD ke keywords, simple layout, na photo na table, PDF file) - Gemini file generation PDF/Word sabhi users (Google blog 29 Apr 2026); ATS: photo/table/column se bacho, JD ke shabd, file naam Naam_Resume, PDF/docx (Naukri.com); sach: jo kiya nahi wo mat likho, interview mein wahi poochenge, guarantee nahi bas mauka, har job naya PDF",
+    "pillar": "ai_banao",
+    "hook": "Fresher ho? Resume 5 minute mein, free"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "noon",
+    "topic": "Google Fake Call Detection India mein (Google blog 1 Dec 2026: 'expanding to India this month', Android 12+, 10 lakh+ suspected fake calls flagged): saved contact ke number se spoofed call pe warning; kaam karta jab dono phone pe Phone by Google + Google Messages RCS ON (Help Net Security, MakeUseOf); asli trick: mummy-papa ka phone bhi set karo, iPhone/doosra dialer = no warning; aadat: paise maange to kaato + saved number pe khud call; thagi pe 1930 / cybercrime.gov.in; sach: dheere rollout, guarantee nahi",
+    "pillar": "tech_news",
+    "hook": "Papa ke number se fake call? 3 settings abhi"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "evening",
+    "topic": "RBI repo rate hike 4 Dec 2026 (5.5% se 6%, 50 bps; BoB/PNB/BOI/Indian Bank/IOB ne repo-linked rate 0.5% badhaye, 4-5 Dec): ₹50L 20 saal 8.5%->9% example - EMI ~₹1,595 zyada (~₹3.8L byaaj) ya tenure ~27 mahine lamba (~₹11.8L byaaj, Business Standard/Anand Rathi); apna hisaab: baaki loan + naya rate + bache mahine (RBI: har timahi statement), free ChatGPT/Gemini se EMI + byaaj table, bank calculator se milao; asli baat (re-hook): RBI 18 Aug 2023 circular - reset pe EMI badhao/tenure/dono chuno, fixed rate option (bank policy, charge), prepayment kabhi bhi; sach: example hai, salah nahi, 'EMI kam karwa denge' call pe OTP nahi; part 2 kal: bank ko application free AI se",
+    "pillar": "tech_news",
+    "hook": "Repo rate badha: ₹1,600 EMI ya ₹11 lakh byaaj?"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "morning",
+    "topic": "Free Gemini (gemini.google.com, file generation - sabhi Gemini users, Google ka apna example 'budget ko Excel mein export') se ghar ka monthly budget Excel sheet 2 minute mein: pehle 1 mahine ke kharche likho (kiraya, ration, bijli, recharge, petrol, bahar khana, shopping), browser mein gemini.google.com (phone Chrome bhi), exact prompt (salary 25,000 + kharche, zaroori/gair-zaroori alag, total + bachat), download/Drive; example: kharcha 21,100, bachat 3,900; asli trick (re-hook): usi chat mein '3 kharche kam' - bahar khana aadha = 1,250/mahina = 15,000/saal; har mahine compare; sach: AI jod galat kar sakta (calculator), account/password/Aadhaar mat daalo, nivesh salah nahi; part 2 kal subah: bachat goal",
+    "pillar": "ai_banao",
+    "hook": "Paisa kahan gaya? Tumhara budget, 2 minute, free"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "noon",
+    "topic": "Free Gemini Live (Gemini app > neeche Live button, Android + iPhone, Hindi support) ko English speaking partner banao, roz 10 minute: pehli line 'tum mere English teacher ho, aasaan English, galti pe sahi vakya + Hindi mein samjhao, dheere bolo, ek sawaal' (Google blog: Live mein language practice + speed control); example 'I going to market' -> 'I am going to the market'; asli trick: roz ek asli situation ka roleplay (interview intro, bank, customer care call), end mein 'aaj ki meri 3 galtiyan', copy mein likho; 10 min x 30 din = 300 minute; sach: AI bhi galat sudhaar sakta, personal details mat batao, 1 hafte mein fluent nahi - aadat se farak",
+    "pillar": "tricks",
+    "hook": "English atakti hai? Roz 10 minute, free AI"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "evening",
+    "topic": "EMI part 2 (series 7 Dec): repo hike ke baad (RBI 4 Dec 6%; kam se kam 12 bank ne repo-linked rate 0.5% badhaye - BoB, PNB, BOI, Indian Bank, IOB, Union, UCO, ICICI, Canara; Business Standard 5-6 Dec, Moneycontrol/Inshorts 7 Dec) bank ko application free ChatGPT/Gemini se: pehle 4 cheezein (naam, branch, loan type, chuna option), account number AI mein nahi - baad mein khud; prompt: manager ko application, 'EMI badhao, tenure nahi' (example), RBI 18 Aug 2023 circular (reset pe EMI/tenure/dono, fixed rate switch bank policy pe, prepayment kabhi bhi, quarterly statement), nayi EMI + bachi kisht likhit mein; asli trick (re-hook): usi chat mein 2 sawaal jodo - fixed rate option + charge, prepayment charge; bhejo: branch + receiving copy ya official website wala email; sach: AI galti, khud padho, OTP nahi, salah nahi",
+    "pillar": "tech_news",
+    "hook": "Loan 27 mahine lamba? Bank ko ye letter bhejo"
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "morning",
+    "topic": "Budget part 2 (series 8 Dec): kal wali free Gemini budget sheet (gemini.google.com, file generation sabhi Gemini users - Google blog 29 Apr 2026; Sheets/Excel web pe) se bachat goal plan: kal wali chat kholo (side menu chats) ya kharche dobara daalo; prompt (goal ₹50,000 10 mahine, har mahine kitna alag, kami ho to kaunsa gair-zaroori kharcha kitna kam); example ₹5,000/mahina chahiye, bachat ₹3,900, kami ₹1,100, bahar khana aadha (₹1,250) -> bachat ₹5,150; asli trick (re-hook): 10 mahine ki tracking sheet (target, asli, kul), kisi mahine ₹2,000 kam -> baaki 7 mahine ~₹290 extra; aadat: salary aate hi pehle alag rakho; sach: AI jod galti (calculator), account/Aadhaar nahi, nivesh salah/guarantee nahi",
+    "pillar": "ai_banao",
+    "hook": "Bachat goal? Tumhara plan 2 minute mein, free"
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "noon",
+    "topic": "Viral AI video check (trend: Chennai Vandalur zoo / Arignar Anna Zoological Park se tiger bhaaga (Sat 6 Dec), AI-generated tiger videos viral - auto se mol-bhaav, biryani shop, brands ke ads; Scroll 7 Dec, Free Press Journal 8 Dec, Inshorts): free Gemini app / gemini.google.com mein + se video upload, 'kya ye AI se bana?' - SynthID (Google ka invisible watermark) audio+visual mein, kaunse segment (Google blog 18 Dec 2025: sab Gemini countries/languages); limit 90 sec, 100 MB, ~10 video checks/24h (Gemini Help); asli baat (re-hook): sirf Google AI pakadta hai, 'nahi mila' != asli (Gemini Help); 3 check: haath/akshar, Google Lens screenshot search, police/official page; paise maangne wala jaana-pehchana chehra -> saved number pe call; 1930/cybercrime.gov.in; sach: 100% nahi",
+    "pillar": "tricks",
+    "hook": "Tiger video asli hai? Free mein check karo"
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "evening",
+    "topic": "UPI/online payment SMS alert band ₹500 tak (1 Jan 2027): RBI niyam - ₹500 se upar SMS zaroori, ₹500 tak bank ki policy, email alert har electronic transaction ka (agar email registered); HDFC 1 Jan se UPI ≤₹500 SMS nahi, ICICI 7 Jan se electronic txn ≤₹500 (Angel One/Telangana Tribune 8 Dec, Upstox 8 Dec, Free Press Journal 29 Nov); 3 kaam: bank mein email check/update, bank app notification ON, bank mail spam se nikalo (Not spam); asli khatra (re-hook): chhoti katauti/bhoola auto-pay bina SMS chhoot jaati - hafte mein UPI history + statement milao; anjaan payment turant bank, 1930/cybercrime.gov.in; mummy-papa ka phone bhi; har bank alag - official site; 'SMS chalu karo' link/call pe OTP nahi",
+    "pillar": "tech_news",
+    "hook": "Warning: 1 January se ₹500 tak SMS band"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "morning",
+    "topic": "Nano Banana 3 (Google, 8 Dec 2026, Gemini app - sabhi 18+ Gemini users, free bhi, limit plan ke hisaab se): photo se anjaan log/kooda/taar ek line prompt se hatao, baaki photo same; steps (Gemini app ya gemini.google.com > + > photo > saaf prompt 'peeche ke 2 log hatao, chehra/kapde/rang mat badlo'), usi chat mein sudhar; re-hook: naya editor Select tool se ek cheez chuno + Resize 9:16 status (editor rollout dheere, na dikhe to chat); sach: free roz limit (ginti nahi batate), SynthID chhupa watermark, sirf apni photo, ID photo edit nahi; part 2 kal: transparent background",
+    "pillar": "free_tools",
+    "hook": "Photo mein anjaan log? Nano Banana 3 se gayab, free"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "noon",
+    "topic": "WhatsApp Scam Alert India (Meta + SEBI, 8 Dec 2026, phased rollout, default OFF): anjaan number se stock tip/paisa double message pe reply se pehle chat pause, sender kahan se + common groups dikhata, block/report ya continue; jaanch phone pe (on-device), E2E encrypted; on karo: WhatsApp update > Settings > Account > Scam Alert ON (na dikhe to kuch din baad); re-hook: mummy-papa ke phone mein bhi aaj on; sach: abhi sirf English messages, calls cover nahi, saved contacts check nahi, galat warning ho sakti; SEBI: bina maange tip / bahut munafa = khatra; thagi pe 1930 / cybercrime.gov.in",
+    "pillar": "tech_news",
+    "hook": "WhatsApp mein Scam Alert off hai? 1 minute mein on karo"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "evening",
+    "topic": "Google Year in Search 2026 India (9 Dec): top 10 trending mein Google Gemini #9, Claude #10 (gold rate, IPL ke saath; Republic/Storyboard18/Gogi 9 Dec, Zoom News 10 Dec); dono free: Gemini app/gemini.google.com, Claude app/claude.ai free plan, Google login; ek kaam (3 din chhutti email) ek hi prompt dono mein, 3 check (chhota/saaf, tareekh sahi, apni bhasha); asli trick (re-hook): ek ka jawab dusre mein paste 'galti, kami, faltu baat dhoondo aur sudharo' + ulta; resume/shikayat patra/notes pe bhi; sach: dono galti kar sakte, khud padho, free limit (Claude 5 ghante reset - support.claude.com), Aadhaar/bank/OTP nahi",
+    "pillar": "tricks",
+    "hook": "2026 ka top search: Gemini, Claude. Dono free"
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "morning",
+    "topic": "Nano Banana 3 part 2 (series 10 Dec): free Gemini (Google blog 8 Dec 2026 - 'stickers, icons, assets on transparent backgrounds, pull subjects out of existing images', 18+ sabhi Gemini users, limit plan ke hisaab se) se apni photo ka background hata ke transparent PNG: Menu > Images (web: left Images), + photo, prompt 'background hata do, sirf mujhe rakho, transparent background, chehra/kapde mat badlo', Download full size PNG; re-hook: rangeen background pe rakh ke check, check-dibbe = nakli, usi chat mein 'asli transparent PNG'; bina photo sticker/logo/icon; sach: free roz limit, 18+, dheere rollout, SynthID, sirf apni photo",
+    "pillar": "free_tools",
+    "hook": "Stop! Background hatane ke paise mat do, Nano Banana 3 free hai"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "morning",
+    "topic": "WhatsApp SIM binding update (DoT letter/order 10 Dec 2026): 31 Dec 2026 tak bane existing accounts ka 1 Jan ko achanak lock nahi; graded non-intrusive rollout - app khud background SIM check, in-app notice/guidance, phir phased restrictions, aakhir mein SIM binding zaroori (ThePrint 11 Dec, Gizbot 11 Dec, 91mobiles 11 Dec, MyMobileIndia 12 Dec); apps WhatsApp, Telegram, Signal, Snapchat, Arattai, ShareChat, Josh, JioChat; 3 kaam: Settings > photo pe number dekho + wahi SIM isi phone mein, recharge chalu, Settings > Chats > Chat backup > Back up; notice app ke andar hi; re-hook: 'SIM verify karo warna band' call + 6 ankon ka code = fraud, code mat do, 1930; sach: transition kitna lamba sarkar ne nahi bataya, 6 ghante web logout fixed nahi (risk-based); part 2 kal subah: 2-step verification. (4 Dec evening reel ka follow-up/correction)",
+    "pillar": "tech_news",
+    "hook": "Warning: WhatsApp ka SIM rule badla, ye 3 kaam abhi karo"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "noon",
+    "topic": "Free Gemini file generation (Google blog 29 Apr 2026: sabhi Gemini app users globally, PDF/Docs/.docx; Workspace Updates 29 Oct 2026: chat mein preview + edit, PDF web + mobile, baaki formats web only) se college/office project report PDF 5 minute mein: pehle 4 cheezein (vishay, college/class, naam, pages), Gemini app, exact prompt (10 page PDF - title page, index, parichay, 4 chapter, nishkarsh, references; aasaan Hindi/English), chat se download, Word ke liye browser gemini.google.com; asli trick (re-hook): usi chat mein apne notes/survey data paste, 'chapter 3 mein table' - apna kaam, copy nahi; sach: AI references/link galat bana sakta - har link kholo, viva ke liye har page khud padho; part 2 kal 1 baje: isi report se viva ke 10 sawaal",
+    "pillar": "ai_banao",
+    "hook": "Project report: 3 ghante ka kaam, ab 5 minute, free"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "weekly",
+    "topic": "Free Claude (support.claude.com 'Create and edit files': Free plan mein bhi code execution + file creation, Settings > Capabilities toggle, iOS/Android/web, PDF/xlsx/docx/pptx, chat se download; MacRumors 11 Feb 2026 free tier file creation) se 2027 ka personal printable calendar PDF 2 minute mein - ghar ke birthday, saalgirah, bill ki tareekh chhapi hui; steps: kaagaz pe list, Claude app/claude.ai free, Settings > Capabilities file creation ON, exact prompt (2027 calendar PDF A4 har mahina 1 page, tareekhon pe naam, Ravivar laal, notes jagah), download + print; asli trick (re-hook): usi chat mein poore saal ka 1 page calendar - fridge/family WhatsApp group; sach: tyohaar/chhutti date AI galat de sakta - panchang/sarkari list se milao, Aadhaar/bank/OTP nahi, free limit",
+    "pillar": "tricks",
+    "hook": "2027 ka calendar mat khareedo, free mein banao"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "evening",
+    "topic": "Aadhaar App se email add/update free 31 Dec 2026 tak (UIDAI/PIB 3 Jul 2026: 'free service via Aadhaar App only, effective 1 July 2026 for six months'; aam taur pe ₹75 - AngelOne 1 Jul, NewsDrum 4 Dec, Geekman 12 Dec): fayda - har Aadhaar authentication pe real-time email alert (PIB); steps: UIDAI Aadhaar App update, Aadhaar no + mobile OTP login, Services > Email, naye email pe OTP, face authentication, submit + request number; re-hook: Security > Authentication History (kab/kahan use), anjaan entry pe 1947; sach: free sirf app (center pe charges), link pe paise = thagi, OTP mat do, email zaroori nahi, deadline badhegi ya nahi pakka nahi; part 2 kal shaam: biometric lock.",
+    "hook": "Warning: tumhare Aadhaar ka ye kaam 31 Dec tak free",
+    "pillar": "tech_news"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "morning",
+    "topic": "Series Part 2 (13 Dec morning SIM rule reel ka follow-up): WhatsApp two-step verification - Settings > Account > Two-step verification > Turn on/Enable, 6 ank ka PIN do baar, optional email (PIN bhoolne pe reset link), Save/Done; PIN SMS wale 6-digit registration code se alag; hafte mein ek baar PIN reminder; email nahi to PIN reset ke liye intezaar (din ka number reel mein nahi); galti: birthday/123456 PIN, PIN kisi ko batana; sach: fraud se poori chhutti nahi, code+PIN kisi ko nahi, 1930. Sources: WhatsApp Help Center (About two-step verification; About registration and two-step verification), Malwarebytes Sep 2025.",
+    "hook": "Stop! WhatsApp pe 6 ank ka taala abhi lagao",
+    "pillar": "tricks"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "noon",
+    "topic": "Series Part 2 (13 Dec noon project report reel ka follow-up): free Gemini se apni project report se viva ke 10 sambhavit sawaal + 2 line jawab - kal wali chat kholo ya + se report PDF upload (free users: PDF/DOCX upload web+Android+iOS, ~50 page, upload ki usage limit - 9to5Google 25 Feb 2025); prompt (10 sawaal, 2 line jawab report se hi, aasaan se mushkil), copy mein likho; asli trick (re-hook): Gemini Live (free Android+iOS - TechRadar 20 May 2025; app mein input box ke right Live icon) mein bolkar mock viva - 'tum mere teacher ho, ek-ek sawaal poocho, jawab ke baad batao kya chhoota'; roz 5 min x 3 din; sach: teacher doosre sawaal bhi poochenge, ratna nahi samjho, AI jawab galat ho sakta - kitaab se milao, free upload limit; koi pass/number guarantee nahi. Sources: 9to5Google 20/25 Feb 2025 (free doc upload), TechRadar 20 May 2025 (Gemini Live free).",
+    "hook": "Tumhara viva: 10 sawaal pehle hi, free AI se",
+    "pillar": "ai_banao"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "evening",
+    "topic": "Series Part 2 (13 Dec evening Aadhaar email reel ka follow-up): Aadhaar biometric lock - khatra: AePS (bank mitra machine) pe Aadhaar no + angootha se paise, Karnataka CID/Bengaluru police case: kaagazon se nishaan copy, OTP nahi aata (Deccan Herald); lock ON = fingerprint/iris/face auth fail, error 330 (UIDAI FAQ); steps: Aadhaar App login > Security > Biometric Lock > ON + confirm (Geekman 12 Dec 2026, BS 28 Jan 2026 one-click lock), ya myAadhaar website; registered mobile zaroori (UIDAI); re-hook: KYC/ration/SIM ke liye pehle unlock, kaam, phir turant lock; sach: OTP thagi nahi rokta, OTP mat do, paise kate to bank + 1930; unlock duration ka number reel mein nahi (verified nahi).",
+    "hook": "Stop! Tumhara Aadhaar angootha clone ho sakta hai",
+    "pillar": "tech_news"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "morning",
+    "topic": "Gemini app se YouTube video (English lecture/tutorial) ke aasaan Hindi notes minton mein: YouTube > Share > Copy link, Gemini app mein paste + 'is video ke aasaan Hindi mein notes banao'; asli trick: har point ke saath video ka minute maango (timestamps) taaki seedha wahi hissa dekho; pehle vs ab (1 ghanta video + 30 min notes vs minton mein). Sach: Gemini Apps Activity ON zaroori (support.google.com/gemini/answer/16622858), sirf supported public YouTube content, AI galti kar sakta hai - numbers/naam video mein check karo. 'Free' claim nahi kiya (official page plan nahi batata). Part 2 kal: notes se 10 sawaal ka mock test.",
+    "hook": "1 ghante ka video, 2 minute mein notes",
+    "pillar": "tricks"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "noon",
+    "topic": "Google Photos 2026 Recap (Google blog 7 Dec 2026: Android+iOS, rollout globally 'over the next few days'; Memories carousel ya Collections tab): share se pehle check - Edit (Share/Save ke paas) se photo hatao/badlo, insaan chhupao, gaana badlo, Update; Share > WhatsApp status/Insta; re-hook: Recap nahi dikha - 3 wajah: backup band (phone-only photo nahi ginti), galat Google account, Face Groups off (TechRepublic, Google checklist) + rollout dheere; sach: Gemini captions/stories sirf select countries (India pakka nahi), doston ki photo public se pehle poochho. 'Free' claim nahi kiya. Stat: saal ke moments, selfie count, sabse zyada kiski photo (9to5Google).",
+    "hook": "Stop! 2026 Recap share karne se pehle ye dekho",
+    "pillar": "ai_banao"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "evening",
+    "topic": "UPI failed transaction ka haq (RBI TAT circular RBI/2019-20/67, DPSS.CO.PD No.629, 20 Sep 2019): P2P debit hua par beneficiary ko credit nahi = auto-reversal T+1, P2M (dukaan) = T+5, deri pe ₹100/din compensation, suo moto bina shikayat; steps: UPI app > payment > Help/Raise dispute, UTR (12 ank) screenshot, bank customer care; re-hook: bank 30 din mein jawab na de ya jawab theek na lage to RBI Integrated Ombudsman (cms.rbi.org.in, free); trend: NPCI UPI OC No.241/2026-27 (4 Nov 2026) - 23 Dec 2026 se P2M disputes payee PSP (dukaan ke bank) ko route, customer process + TAT + compensation same (credonomics 20 Nov, oxonfintech 8 Dec, fastfee 13 Dec); sach: thagi/galat number pe bheja = failed txn nahi, 1930, PIN/OTP mat do; dispute refund guarantee nahi. Part 2 kal shaam: galat UPI ID/number pe gaye paise kaise maange.",
+    "hook": "UPI fail, paise kate? Late hua to ₹100 roz",
+    "pillar": "tech_news"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "morning",
+    "topic": "Series Part 2 (15 Dec morning YouTube notes reel ka follow-up): kal ke Gemini Hindi notes se 10 sawaal ka mock test/quiz - kal wali chat kholo ya notes paste karo, prompt 'in notes se 10 sawaal ka quiz banao, Hindi mein'; quiz mein jawab ke baad feedback + hint (Workspace Updates May 2025: hints, instant feedback, overall score, accuracy breakdown, areas to improve); asli trick: galat sawaalon pe 5 naye sawaal maango. Sach: login zaroori, Google Help (answer/16275879) ke steps computer (gemini.google.com) ke liye, phone pe alag dikh sakta; AI galti kar sakta - kitaab se milao. 'Free' claim nahi. Part 3 kal: flashcards.",
+    "hook": "Stop! Notes dobara mat padho, 10 sawaal ka test lo",
+    "pillar": "tricks"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "noon",
+    "topic": "Free Gemini (Nano Banana 3 - Google blog 8 Dec 2026: sabhi 18+ Gemini users, limit plan ke hisaab se; templates/styles gallery, invites ke liye text control; SynthID) se apni/parivar ki photo + naam wala Happy New Year 2027 WhatsApp wish card 2 minute mein: Menu > Images (web gemini.google.com left Images), + photo, prompt (upar Happy New Year 2027, neeche Sharma Parivar, chehre mat badlo, status jaisa lamba card); asli trick: usi chat mein 'sirf neeche ka naam badlo, design same' - har rishtedaar/dost ka alag card; Download > WhatsApp/status; sach: free limit, photo edit 18+, sirf apni/poochkar photo, AI spelling galti - naam 2 baar padho. Learnings 13 Dec idea #1 (shaadi card 807 ka follow-up).",
+    "hook": "Tumhara New Year wish card, 2 minute mein, free",
+    "pillar": "ai_banao"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "evening",
+    "topic": "Series Part 2 (15 Dec evening UPI failed txn reel ka follow-up): galat UPI ID/number pe gaye paise kaise maange - Google Pay Help 15277081: PIN ke baad cancel nahi, pehle receiver se maango, phir bank (UPI ref ID), phir NPCI dispute redressal 3 din ke andar ya 1800-120-1740; PhonePe blog: bank reverse nahi kar sakta, receiver ki consent zaroori, 30 din baad Banking Ombudsman; NPCI DRM: TPAP app > PSP bank > bank > NPCI > Ombudsman; re-hook: jumped deposit / 'galti se bheje' scam (PhonePe trust & safety) - lene ke liye PIN nahi lagta, request decline, usse bank jaane bolo; sach: wapsi guarantee nahi, thagi 1930",
+    "pillar": "tech_news",
+    "hook": "Galat UPI pe ₹5000 gaye? Aise wapas maango"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "morning",
+    "topic": "Series Part 3 (15 Dec YouTube notes -> 16 Dec mock test -> aaj flashcards): Gemini mein kal wali notes chat kholo ya notes paste karo, prompt 'in notes se 20 flashcards banao, Hindi mein' (Google Help answer/16275879: example prompt 'Create flashcards about', computer pe gemini.google.com, Canvas panel right side; Next se flip/agla card, Hint, Shuffle mode, Text to speech, Restart; share by link, work/school accounts share nahi kar sakte; signed-in zaroori). Asli trick: kal ke quiz mein jo galat hue sirf unke flashcards (Workspace Updates 17 Oct 2025: flashcards from quiz results to focus on weak areas). Roz shuffle + 2 minute revision. Sach: login zaroori, steps computer ke, phone pe alag; AI galti kar sakta. 'Free' claim nahi.",
+    "hook": "Padha hua bhool jaate ho? No ratta, 2 minute flashcards",
+    "pillar": "tricks"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "noon",
+    "pillar": "ai_banao",
+    "topic": "Free Gemini file generation (Google blog 29 Apr 2026: sabhi Gemini app users globally, PDF/Docs/.docx/.xlsx; Workspace Updates 29 Oct 2026: PDF preview+edit web + mobile, personal accounts bhi) se 2027 New Year resolution ka 1 page printable habit tracker PDF 2 minute mein: Gemini app/gemini.google.com, sirf 3 aadat (20 min walk, 10 English shabd, 10 baje phone band), prompt (January 2027 ka 1 page habit tracker PDF, upar naam, left 3 aadat, 31 din ke khane, saada black-white A4), download; asli trick (re-hook): usi chat mein 'har aadat ko roz ke 10 minute ke kaam mein todo' (bada goal nahi, 'roz 10 shabd'), har Ravivar review line, fridge/table pe chipkao; pehle paid planner/printable vs ab 2 minute; sach: AI dates galti - print se pehle milao, free limit, tracker jaadu nahi.",
+    "hook": "2027 tracker mat khareedo, free mein banao"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "evening",
+    "topic": "Meta Muse India launch (Meta newsroom 15/16 Dec 2026 'Muse Is Now Available in India'; TechCrunch 15 Dec, TechRepublic, ANI 16 Dec): personal AI agent iOS app + WhatsApp ke andar (alag app nahi), Android app 'coming soon' - Android users abhi WhatsApp se; 18+; 'free for most of what people need', paid plans zyada use ke liye; ~20 Indian partners (Zomato, Blinkit, Swiggy, Instamart, BookMyShow, MakeMyTrip, Uber Parcel, BigBasket, Practo, cult.fit). Setup (Digit how-to): WhatsApp Chats > Muse icon / Try Muse > Continue (Meta account) > profiles/actions review > Get started. 3 mistakes: (1) bina padhe haan - Muse purchase/email se pehle go-ahead maangta (Meta), saman/pata/rakam padho; (2) har app jodna - apps choose/disconnect (Meta); (3) AI training setting - Settings mein off (Meta), memory control. Sach: sirf Muse chat dekhta, baaki WhatsApp chats nahi (TechRepublic/Digit); Meta claim: password/card nahi dekhta - phir bhi OTP/PIN mat likho; AI galti kar sakta; Hindi support confirm nahi isliye mention nahi. Part 2 kal shaam: Muse se roz ke 3 kaam.",
+    "hook": "WhatsApp ka naya AI Muse: 3 mistakes mat karo",
+    "pillar": "tech_news"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "morning",
+    "topic": "Gemini app/web (gemini.google.com) chat mein seedha slide deck banao aur PPTX download - Google blog 29 Apr 2026 'Generate files in Gemini' (sabhi Gemini app users globally; Docs/Sheets/Slides, PDF, docx, xlsx) + Workspace Updates 29 Oct 2026 'Create, preview and edit files directly in the Gemini app' (slide decks: preview in chat, edit/changes, open in Google Slides ya download PPTX/PDF; personal Google accounts bhi; PDF ke alawa baaki formats sirf web). PPT (1 Dec, Canvas route, 1.1K) ka naya angle: Canvas nahi, seedha chat. Steps: computer pe gemini.google.com + login, prompt (Plastic pradushan par 8 slide, Class 10, har slide 3 point), 'Slide 4 mein aasaan example jodo' se edit, PPTX download / Google Slides; asli trick (re-hook): usi chat mein har slide ke bolne ki 2 line (speaker notes chat mein); pehle 3 ghante vs ab 2 minute dhancha; sach: slides abhi web pe (phone app mein nahi), AI galat facts - kitaab se milao, free limit, teacher ko apne shabdon mein. Open loop: Part 2 kal subah - isi PPT ki bolne ki practice phone pe (Gemini Live).",
+    "pillar": "ai_banao",
+    "hook": "PPT pe 3 ghante mat do. 8 slide, 2 minute, free"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "noon",
+    "topic": "Free Claude Design se kisi bhi function/party/coaching batch ka poster PDF 2 minute mein - claude.com changelog 14 Dec 2026 'Claude Design built into Claude' (standalone claude.ai/design band, ab har chat mein; plans: Free, Pro, Max, Ultra, Team, Enterprise) + Help Center 'Get started with Claude Design' (chat mein Output > Design; canvas pe click karke inline comment se targeted badlav, drag/resize; upar daayen Export: PDF, PPTX, Google Slides, HTML, zip, Canva ko bhejo; usage Claude ki shared limit se). Example: society New Year function, 31 Dec 7 baje community hall, Hindi, chamkile rang. Re-hook: poora dobara nahi - hisse pe click + comment 'tareekh badi karo'. Sach: free limit, Hindi spelling/date khud check, bina ijazat logo/photo nahi. Broad audience (ghar/society/coaching), dukaandaar-only nahi.",
+    "pillar": "tricks",
+    "hook": "Poster ke paise mat do. Claude free mein bana dega"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "evening",
+    "topic": "Series Part 2 (17 Dec evening Meta Muse reel ka follow-up): Meta Muse (India launch 15-16 Dec 2026, WhatsApp + iOS) se roz ke 3 kaam. (1) Grocery order: Instamart/Swiggy/Zomato connect, saved address + order history se cart, UPI payment request approval ke liye, COD nahi (TelecomTalk 16 Dec); saman/pata/rakam padho. (2) Plan: Meta newsroom 'Muse can build a tracker, an itinerary, a study guide' - example 7 din ki maths study guide. (3) Email: Gmail connector (Meta), Muse email bhejne se pehle poochta ('will ask before taking actions like sending an email or making a purchase' - Meta). Sach: Hindi support Meta ne confirm nahi (Digit: 'regular English'), free for most + paid plans (Meta), OTP/PIN mat likho, sabko abhi nahi dikha. Profile visit trigger: Part 1 mistakes reel.",
+    "hook": "Stop! WhatsApp Muse se ye 3 kaam karwao",
+    "pillar": "tech_news"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "morning",
+    "topic": "Series Part 2 (18 Dec morning Gemini chat PPT reel ka follow-up): usi PPT ki bolne ki practice phone pe Gemini Live se. Facts: Gemini Live Android + iOS par free (Google I/O 20 May 2025 - TechRadar; Google blog 14 Dec 2026 'The biggest upgrade to Gemini Live yet': free, 70+ languages, Android/iOS, 18+, kuch features setup/subscription); Hindi (Google for India, 3 Oct 2024 - Business Standard/Beebom); steps (Google Help answer/15274899): Gemini app > neeche Live > bolo, End se band, transcript (14 Dec blog: History on ho to); presentation rehearse + pace/tone/word choice feedback (Google UK blog 20 Nov 2024 '5 ways Gemini Live'). Re-hook: teacher ban ke 3 mushkil sawaal poochhe (Q&A practice). Sach: 18+, AI feedback perfect nahi - ghar walon ke saamne bhi bolo, kuch features paid. Profile trigger: Part 1 (PPT banana) profile pe.",
+    "hook": "Presentation mein atakte ho? Tumhara free coach phone mein",
+    "pillar": "tricks"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "noon",
+    "topic": "TRAI outage muaavza (TRAI Press Release 167/2026, 1 Dec 2026: Standards of QoS of Access and Broadband (Wireline and Wireless) (Amendment) Regulations 2026 - Significant Network Outage ab circle ke 10%+ cells 4 ghante se zyada band bhi (pehle sirf poora district), zyaadatar provisions 1 Jan 2027 se, kuch 1 Apr 2027; PolicyEdge 1 Dec + TelecomTalk 2 Dec: 24 ghante se lamba qualifying outage = prepaid validity utne din badhegi, postpaid proportional rental rebate agle bill mein, ek din mein 12+ ghante outage = poora din; Gizbot 14/16 Dec). Steps: No Service screenshot time ke saath, network lautne pe validity/bill check, na badhe to company app/customer care pe shikayat. Re-hook: 12 ghante = 1 din. Sach: sirf apne ghar ka kamzor signal pe nahi lagta, bada area 24+ ghante band hona chahiye, mila ya nahi khud check (automatic hai ya nahi, sources mein saaf nahi). Sabke phone/paise wali news with deadline (pillar c).",
+    "hook": "Network 24 ghante gaya to tumhe free validity, 1 January se",
+    "pillar": "news"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "evening",
+    "topic": "RBI digital fraud muaavza (Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Third Amendment Directions, 2026 - RBI/2026-27/167, DOR.MCS.REC.No.130/01-01-032/2026-27, 24 June 2026; 7 directions sab bank categories; lagu 1 Jan 2027 ke baad ke electronic banking transactions pe): customer negligence (OTP/PIN share bhi) wali fraud mein gross loss ₹50,000 tak = net loss ka 85% ya ₹25,000 jo kam, zindagi mein ek baar, 1 Jan 2027 se 1 saal ki transactions; shart: 5 calendar din mein bank + NCRP/1930 dono ko report; bank form (Annex II) milne ke 5 din mein pay; bank negligence = zero liability (kabhi bhi report), third-party breach = zero liability agar 5 din mein report; burden of proof bank pe; complaint 45 din (cross-border 60). Steps: bank fraud line call + card/UPI block + complaint no., 1930/cybercrime.gov.in, bank se form. Sach: ₹50k+ loss pe ye scheme nahi, 5 din baad nahi, purani thagi nahi, OTP mat do; bank check karega - guarantee nahi. Part 2 kal shaam: 1930/cybercrime.gov.in shikayat step by step. Pillar c (sabke paise wali news + deadline).",
+    "hook": "Scam mein paise gaye? ₹25,000 tak wapas",
+    "pillar": "tech_news"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "morning",
+    "topic": "Sardi ki chhuttiyon ka school project (holiday homework) free Gemini app se 5 minute mein plan: prompt 'Class 5, Science. Ghar ke saaman se project ke 3 idea do' + har idea ka kharcha/samay/mushkil, phir chuna hua idea - saaman list + step by step tarika, ghar mein na ho to uski jagah kya; re-hook: teacher ke 5 sambhavit sawaal + aasaan jawab; chart paper layout (heading/drawing/points) - bachcha haath se banaye. Facts: Gemini app free (Google), Gemini galti kar sakta hai (Google ka apna disclaimer). Sach: hoobahu copy nahi, AI galti, kainchi/gond/bijli bado ke saath. Open loop: Part 2 kal subah - poori chhutti ke homework ka time table. Koi date/price claim nahi.",
+    "hook": "Chhutti ka project? Ghar ke saaman se, 3 idea, free",
+    "pillar": "ai_banao"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "noon",
+    "pillar": "tricks",
+    "topic": "Naye saal 2027 ka resolution ek line ka vaada nahi - free ChatGPT se 30 din ka roz ka chhota plan (example: phone screen time roz 2 ghante kam). Steps: Android Settings > Digital Wellbeing chart se screen time + sabse zyada wala app dekho (support.google.com/android/answer/9346420; iPhone: Settings > Screen Time); ChatGPT free (help.openai.com 9275245: free users unlimited everyday text messages, abuse safeguards ke saath) mein prompt 'Mera screen time roz 5 ghante hai, 30 din mein 2 ghante kam karna hai. Roz ka ek chhota kaam do, 10 minute se kam, table mein: Din, Kaam, Kiya ya nahi. Pehla hafta aasaan'; re-hook: trigger (bore/bistar) ke badle kaam - Google Keyword blog 19 Dec 2025 'habit replacement' idea; Digital Wellbeing > App timers > Set timer, time khatam = app band + icon dim, midnight reset (Google Help); table screenshot + roz raat tick. Sach: karna khud hai, ChatGPT galti kar sakta, settings naam phone ke hisaab se alag. Koi stat/guarantee claim nahi.",
+    "hook": "Stop: 2027 resolution nahi, 30 din plan banao"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "weekly",
+    "topic": "Free Gemini app ka Storybook Gem (Google blog 5 Aug 2025 'Storybook': globally desktop + mobile, 45+ languages, 10 page book custom art + audio read-aloud, apni photo/files ya bachche ki drawing se; gemini.google/overview/storybook: 'available to all Gemini users over the age of 18', 'narration is currently limited to certain languages'; Gemini Apps Help answer/16434396 Android steps: Menu > Gems > Storybook ya Explore Gems, prompt, Submit > Open, Listen, Share > Copy link, usually 10-12 pages, 1-2 min) se bachche ke naam wali 10 page chitron wali kahani kitaab 2 minute mein - sardi ki chhuttiyan/New Year gift; prompt (Aarav 5 saal, Hindi, baadal pe chaand tak, seekh hari sabzi, cartoon); asli trick (re-hook): aadat chhudani ho to wahi seekh (phone chhod ke bahar khelna), bachche ki drawing ki photo se kahani, link Dadi Nani ko WhatsApp; sach: sirf 18+ account (mummy papa ka phone), Hindi awaaz har baar nahi - khud padho, AI galti - pehle padho, bachche ki photo ki jagah drawing. Weekly @jayantkeguides.",
+    "hook": "Bachche ki 10 page kitaab, 2 minute mein",
+    "pillar": "ai_banao"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "evening",
+    "topic": "Series Part 2 (19 Dec evening RBI fraud muaavza reel ka follow-up): online fraud ke baad 1930 + cybercrime.gov.in pe shikayat step by step. Facts: 1930 toll-free helpline, CFCFRMS 2021 se, 30.06.2026 tak 32.80 lakh complaints mein ₹11,158 crore bachaye (PIB/MHA 28 Jul 2026, PRID 2290377); golden hour - jitna jaldi report utna mauka (Hyderabad police, Telangana Today Jun 2026); call pe details: paise/date/time, transaction ID, bank/wallet, thag ka UPI ID/account/number, screenshot (I4C citizen instructions via nicdc.in; Bajaj Finserv guide: evidence delete mat karo); portal steps (MHA NCRP citizen manual v10): File a complaint > I Accept > category > mobile + Get OTP login > incident details (category, date/time, evidence upload max 5MB) > suspect > complainant > Preview & Submit > Confirm & Submit, Complaint ID screen + SMS/email, Complaint ID FIR nahi. Re-hook: sirf call kaafi nahi, portal pe bhi poori shikayat. Link Part 1: Complaint ID bank muaavza form mein. Sach: guarantee nahi, FIR nahi, OTP/PIN madad ke naam pe bhi mat do. 24 ghante wali deadline (purani 155260 doc) jaanbujh ke nahi boli - current official source nahi mila.",
+    "hook": "Scam hua? 1930 pe pehle ye 5 cheez bolo",
+    "pillar": "tech_news"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "morning",
+    "topic": "Series Part 2 (20 Dec morning holiday project reel ka follow-up): poori sardi ki chhutti ke holiday homework ka roz ka time table free Gemini app se 2 minute mein. Steps: copy se har vishay ka kaam likho (example Hindi 10 page, Maths 2 chapter, 1 project); prompt 'Class 5, 12 din ki chhutti. Ye homework roz ke time table mein baanto' + list paste; shartein: roz padhai 1 ghante se zyada nahi, chhote hisse, khel/aaram, table: Din/Vishay/Kaam/Tick; re-hook: project ke din alag + aakhri 2 din khaali (backup), shaadi/trip din batao to table dobara; screenshot/print, computer pe 'Export to Sheets' (Gemini Apps Help 14184041: table response ke neeche Export to Sheets, sign-in zaroori, sirf computer tab verified); deewar pe roz tick. Sach: Gemini galti kar sakta (Google disclaimer), copy se milao; homework bachcha khud kare. Koi state vacation date nahi bola (official order nahi). Series closed.",
+    "hook": "Aakhri 2 din ka rona band. Free time table, 2 minute",
+    "pillar": "ai_banao"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "noon",
+    "topic": "English form/bill/notice ka matlab Hindi mein, bina typing (free_tools, concrete output = samjha hua form). Step A: Google Translate app > upar From English, To Hindi > Camera > form pe phone, Shutter se freeze (Google Translate Help answer/6142483 'Translate images'); tip: Hindi pehle download karo to camera translation offline (Help answer/6142473 + 6142483). Re-hook asli trick: Gemini app > + (plus) > Camera (9to5Google 21 Nov 2026 Gemini camera redesign, plus menu) > form ki photo + prompt 'Is form ko aasaan Hindi mein samjhao. Mujhe kaunse khane bharne hain? Har khane ka example' + mushkil shabd poochho (Nominee). Pehle kisi ka intezaar vs ab 2 minute khud. Sach: photo se pehle Aadhaar/khata no./sign dhako, anuvaad galat ho sakta (Help: small/unclear text may not be accurate) - bank se pakka karo, form ke naam pe OTP kabhi nahi. 'Free' claim voice mein nahi kiya. Medical parcha nahi.",
+    "hook": "Bank ka English form? 10 second mein Hindi",
+    "pillar": "free_tools"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "evening",
+    "topic": "Viral 'New Year 2026 → 2027 transition' trend (Daily Jagran 18 Dec 2026: Instagram par AI New Year 2027 transition reels viral - sunehre 2026 ank chingaari/dhuen mein 2027 bante; ek photo se) ka FREE version: Gemini app (Nano Banana 3 - Google blog 8 Dec 2026: 'All Gemini users 18 and older have access... limits vary depending on your subscription', SynthID) mein + se apni photo, prompt (New Year poster, chehra mat badlo, sunehre 2026 chingaari bankar 2027, lambi Insta story jaisi), same chat 'sirf background badlo'; re-hook asli trick: Google Photos > Create > Photo to video > Try Now > Add photo > Subtle movements / I'm feeling lucky (Google Photos Help answer/16763021: limited generations per day, AI plan se zyada, not available in all regions, text prompt 18+, personal account). Pehle editing app/editor ko paise vs ab phone mein 2 minute. Sach: free limit, video har phone/region mein nahi, sirf apni/poochkar photo. Profile trigger: 16 Dec New Year wish card reel. Paid video tools (Flow/Gemini video paid) jaanbujh ke nahi bataye.",
+    "hook": "Stop! 2027 trend ke liye app mat khareedo",
+    "pillar": "ai_banao"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "morning",
+    "topic": "Series Part 2 (1 Dec evening 'Tumhara pehla client, 1 free demo se' ka follow-up, learnings 6/13/20 Dec mein pending ai_kamai): demo ke baad website deal pakki - free ChatGPT se 1 WhatsApp deal message. Steps: 4 baatein likho (kya banega, daam, kab tak, kitne badlav - example 1 page, ₹2,000, 5 din, 2 badlav free); prompt 'Dukaan wale ke liye website deal ka chhota WhatsApp message likho, aasaan Hindi mein' + paste; asli trick: 50% advance pehle, 50% site live hone par, advance ke baad hi kaam; 2 badlav ke baad extra paise; domain/hosting client ke naam pe, kharcha unka; jawab mein 'haan' = likhit samjhauta; live se pehle Gemini demo link pe final haan. Math 3 x ₹2,000 = ₹6,000 sirf hisaab, guarantee nahi. Sach: kai log advance se mana karenge, AI galti - message khud padho. Koi naya external fact claim nahi (sirf business tareeka + part 1 ke verified Gemini Canvas share link).",
+    "pillar": "ai_kamai",
+    "hook": "Free demo ke baad ₹2,000 aise maango"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "noon",
+    "topic": "Interview ka pehla sawaal 'apne baare mein batao' (Tell me about yourself) ka 1 minute ka apna jawab free AI se. Steps: kaagaz pe 4 baatein (padhai, ek project/kaam, 2 khoobiyan, naukri kyun); free ChatGPT (help.openai.com 9275245: free users everyday text messages) mein prompt '1 minute ka jawab, kram: abhi kya hoon -> pehle kya kiya -> aage kya chahiye' + 4 baatein paste (Naukri.com campus guide: naam + degree/goal, phir achievements/internship/project, skills, aakhir mein role ke liye utsah; galtiyan: bina structure, 'hard worker' jaise general claim bina example, ratta jaisa lagna); re-hook asli trick: khaali shabd hatao, har khoobi ke saath project se sachcha example; Gemini Live (Google blog 14 Dec 2026 biggest upgrade: free, Android+iOS, 70+ languages, 18+, kuch features subscription; Hindi - Google for India Oct 2024) mein mock interview 'tum interviewer ho' + 'kya lamba tha, kya chhoota', roz 5 min x 3 din. Sach: jo kiya nahi wo mat daalo, AI galti - khud padho apne shabdon mein bolo, naukri guarantee nahi. Open loop: Part 2 kal 1 baje 'tumhari kamzori kya hai' ka jawab. Learnings 20 Dec idea #3.",
+    "hook": "Apne baare mein batao? Tumhara jawab, 2 minute mein free",
+    "pillar": "ai_banao"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "evening",
+    "topic": "Christmas 2026 trend (25 Dec; Times Now 22 Dec 2026 'Merry Christmas 2026 viral trend' Gemini/ChatGPT) - ChatGPT Santa voice wapas (Android Headlines 18 Dec 2026, TheModems 18 Dec, BigGo 18 Dec: Free/Go/Plus/Pro, iOS+Android+web, Voice > snowflake upar kone mein, dobara dabao to normal awaaz, chalti chat mein bhi Santa bula sakte ho, 1 January tak / saal ke ant tak). Steps: app update > Voice > snowflake; parent pehle bole 'Santa, mere bete Aarav se Hindi mein baat karo, wo 7 saal ka hai', phone bachche ko, saath baitho. Re-hook asli trick: bachche ke naam ki 2 min Christmas kahani + seekh (daant saaf), same baatcheet mein ₹500 ke andar 3 gift idea, snowflake dobara = normal. Pehle dress/party kharcha vs ab phone mein free. Sach: AI awaaz, ChatGPT 13+ (OpenAI Terms of Use) - apne account se apne saamne, bachche ka pata/school/photo nahi, free voice limit ho sakti hai, 1 Jan ko khatam. Pillar tricks (is hafte 0 the); kal shaam ka NY photo trend (Gemini/Google Photos) se alag tool + format.",
+    "hook": "Christmas pe bachche ki Santa se baat, free",
+    "pillar": "tricks"
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "morning",
+    "topic": "Free Gemini file generation (Google blog 29 Apr 2026 'Generate files in Gemini': sabhi Gemini app users globally, Docs/Sheets/Slides, .xlsx, .csv; Workspace Updates 29 Oct 2026: spreadsheets web only, Open in Google Sheets, personal accounts bhi) se ghar ka mahine ka budget Google Sheet 2 minute mein: gemini.google.com computer pe, pichhle mahine ke kharch kaagaz pe (kiraya, ration, bijli, phone, fees), prompt (Google Sheet, column kharch/socha/asal/fark, neeche total, upar kamai), Google Sheets mein kholo + rakam bharo; asli trick (re-hook): usi chat mein 'kaunse 3 kharch thode kam ho sakte hain' - chhupe kharch (bahar khana, bhoole subscription, chhoti shopping), har mahine sheet copy; pehle diary vs ab 2 minute; sach: AI total galat kar sakta - calculator se milao, OTP/password/khata no. chat mein nahi, free limit, sheet paisa nahi badhati. Koi investment advice/return claim nahi. Open loop: Part 2 kal subah - isi sheet se bachat goal."
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "noon",
+    "topic": "Series Part 2 (22 Dec noon 'apne baare mein batao' ka follow-up): interview sawaal 'tumhari kamzori kya hai' ka imaandaar 1 minute jawab free AI se. Galat: 'perfectionist/workaholic' jaise ghise-pite jawab (Coursera India guide: overused weaknesses exclude karo) aur job ke core kaam wali kamzori (Coursera + Naukri campus guide: weakness core competency se na takraye). Steps: sachchi chhoti kamzori + sudhaar ka kadam likho (Naukri STAR-P: specific weakness, situation, action, result, progress; examples public speaking, delegation, over-detail); free ChatGPT (help.openai.com 9275245) prompt 'kamzori -> example -> sudhaar -> ab kya badla'; re-hook asli trick: 'interviewer bankar jaancho, kahan bahana lagta hai' + sachcha number jodo (Naukri sample: 20-30 logon ke saamne present); Gemini Live mock 'tum HR ho' + follow-up sawaal (Naukri: follow-ups jaise improve karne ke liye kya kiya), roz 5 min. Sach: nakli kamzori nahi, AI galti, naukri guarantee nahi. Open loop: Part 3 kal 1 baje 'hum tumhe kyun rakhein'.",
+    "hook": "Tumhari kamzori kya hai? Tumhara jawab, 2 minute mein free",
+    "pillar": "tricks"
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "evening",
+    "topic": "Google Connected Apps India launch (Google India blog 22 Dec 2026 'Bringing Connected Apps to AI Mode in Search and the Gemini app in India'; FoneArena 22 Dec, The Mobile Indian 22 Dec, medianews4u): 8 apps - bigbasket, Swiggy Instamart, Zepto, Urban Company, Canva, Adobe, YouTube Music, Calm (Calm AI Mode mein, Gemini mein coming soon). Gemini app: Connected Apps settings mein connect ya chat mein @ / app ka naam; pehli baar Google Account Linking (ek baar = Search + Gemini dono). Kaagaz ki haath se likhi grocery list ki photo ya YouTube recipe link se cart, live local rupee pricing; follow-up mein dobara tag nahi (official example: 'Remove atta and milk ... add garam masala'). Checkout dabao = partner app/website khulta, wahi items/price/delivery review + payment partner ko. Sach: English mein shuru, Android + iOS rolling out (sabko abhi nahi), opt-in, myaccount.google.com/connections se disconnect, OTP/UPI PIN chat mein nahi. 'Free' claim nahi kiya (blog mein nahi). Profile trigger: 17/18 Dec Muse reels. Muse (Meta) se alag tool; 5 din baad.",
+    "hook": "Gemini se Zepto cart, but pehle ye dekho",
+    "pillar": "tech_news"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "morning",
+    "pillar": "ai_banao",
+    "topic": "Series Part 2 (23 Dec morning budget sheet reel ka follow-up): kal wali free Gemini budget Google Sheet se 2027 ka chhota bachat goal. Facts: Gemini file generation (Google blog 29 Apr 2026 'Generate files in Gemini': 'available to all Gemini app users globally', Docs/Sheets/Slides, .xlsx, .csv; Workspace Updates 29 Oct 2026: spreadsheet web pe, Open in Google Sheets). Steps: gemini.google.com pe kal wali chat kholo (nayi ho to kamai/kharch paste), goal ek line (example: agle Dec tak ₹12,000 ka phone = 12 mahine x ₹1,000 - sirf math), prompt 'meri sheet mein bachat goal ka naya tab jodo' + column mahina/dalna tha/dala/baaki + upar % pura; re-hook: bada goal chhoot jaata - 'mere kharch dekh kar batao har mahine kitna bachana aasan rahega', kal ke 3 kam kharch ka paisa goal mein, salary din pehle alag rakho; pehle vs ab; sach: AI hisaab galat kar sakta (calculator), OTP/password/khata no. nahi, ye savings hisaab hai investment advice/return guarantee nahi, free limit + sheet web pe. Comment: 2027 ka goal.",
+    "hook": "2027 mein ₹12,000 bachane hain? Sheet bata degi"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "noon",
+    "pillar": "tricks",
+    "topic": "Series Part 3 (22 Dec noon 'apne baare mein batao' -> 23 Dec noon 'kamzori' -> aaj): interview sawaal 'hum tumhe hi kyun rakhein' (why should we hire you) ka sachcha 1 minute jawab free AI se. Galat: 'hard worker' jaisa generic bina saboot (Naukri blog freshers + Robert Half: generic traits bina example ke mat bolo) aur 'main sabse achha candidate' (dono: arrogance). Steps: job description se 2-3 baar-baar wali zaroorat + har ek ka sachcha example (Naukri: JD padho, ~3 strengths match karo; formula Strength + Proof + Value for company); free ChatGPT (help.openai.com 9275245) prompt 'job post + examples se 1 minute jawab, kram taaqat -> saboot -> company ka fayda'; re-hook: 'HR bankar batao kaunsi baat khaali daawa lagti hai' + sachcha number (Naukri: interviewers believe facts more than claims; Robert Half: specific examples and numbers); fresher ke liye seekhne ka saboot (Naukri: enthusiasm for learning); Gemini Live mock 'tum HR ho, toko bhi'; length 45-60 sec (Naukri). Sach: jhootha daawa nahi (Robert Half: embellish mat karo), AI galti, naukri guarantee nahi. Series close; comment se agla sawaal.",
+    "hook": "Tumhe kyun rakhein? Free AI se 3 line, 2 minute"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "evening",
+    "pillar": "tech_news",
+    "topic": "New Year 2027 'singles party' invite / greeting link APK scam (Telangana Police warning - Telangana Today 21 Dec 2026 'Police warn of strangers party fraud'; The Hans India 24 Dec 2026, ACP Cybercrime Hyderabad RG Siva Maruthi: AI videos/messages se singles 25-40 ko New Year party invite, registration/entry fee, link dabane pe APK download -> phone hack, bank khaali; registration photo se honeytrap/blackmail; 1930/cybercrime.gov.in). Pichhle saal greeting scam (Gulf News 31 Dec 2025: Hyderabad Cyber Crime/TGCSB - 'Happy New Year' greeting/gift links se malware, trusted contacts ke hacked account se aate; messaging se aaye apps install mat karo; click ho gaya to internet off, app uninstall, bank ko batao). 2 Android setting: Play Store > profile icon > Play Protect > Settings > 'Scan apps with Play Protect' ON (Android Help 2812853); Settings > Apps > Special app access > Install unknown apps > app > 'Allow from this source' OFF (Pixel Help 7391672) - reel mein Settings search bola (brand menu alag). Re-hook: Play Protect har khatra nahi pakadta. Sach: Android-only settings; 2-step verification aur 1930 reels profile pe (14 Dec, 20 Dec). Koi guarantee claim nahi.",
+    "hook": "Stop! New Year party ka ye link mat kholo"
+  }
 ]
