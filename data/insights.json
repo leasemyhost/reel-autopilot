@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 48,
-    "media_count": 95,
+    "media_count": 96,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -761,6 +761,15 @@
       "posted_at": "2026-12-24T07:28:31.477627Z",
       "permalink": "https://www.instagram.com/reel/DhUqk1vB9EO/",
       "error": "GET https://graph.facebook.com/v22.0/18139950266503616/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-25-morning",
+      "title": "Purani photo nayi, free",
+      "hook": "Tumhari 30 saal purani photo, 2 minute mein nayi, free",
+      "topic": "Purani phati/peeli/black-and-white family photo ko free Gemini app (Nano Banana 3 - 8 Dec 2026 launch, free users bhi, limit lower aur number nahi batate, 18+, SynthID + C2PA) se theek + rangeen karna: phone camera se seedhi photo (din ki roshni, flash band), Gemini app > + > photo > prompt 'daag aur phate nishaan theek karo, chehra/kapde/log mat badlo'; re-hook: usi chat mein 'asli jaise rang bharo' + chehra milao (aankhen, naak, muskaan), badla to 'chehra pehli photo jaisa rakho'; download + family group; sach: rang andaaza (Android Authority: colors kabhi inaccurate), asli photo sambhalo, free limit 18+, chhupa watermark, ID photo edit nahi. Christmas chhutti, family ghar pe.",
+      "posted_at": "2026-12-25T03:28:40.580828Z",
+      "permalink": "https://www.instagram.com/reel/DhWz7bYqj9K/",
+      "error": "GET https://graph.facebook.com/v22.0/18206101438387803/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
