@@ -1,8 +1,8 @@
 {
   "account": {
     "id": "17841451212571971",
-    "followers_count": 48,
-    "media_count": 96,
+    "followers_count": 49,
+    "media_count": 97,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -770,6 +770,15 @@
       "posted_at": "2026-12-25T03:28:40.580828Z",
       "permalink": "https://www.instagram.com/reel/DhWz7bYqj9K/",
       "error": "GET https://graph.facebook.com/v22.0/18206101438387803/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-25-noon",
+      "title": "Anchoring script free Claude se - 3 backup line ke saath",
+      "hook": "Stage pe atak gaye? Free AI ki 3 backup line",
+      "topic": "Function/New Year party/school annual function/office party ki anchoring (host) script free Claude se, apne program ke kram aur naamon ke saath. Steps: kaagaz pe kram + kalakar/mehmaan naam; free Claude app ya claude.ai (claude.com/pricing: Free plan web, desktop, iOS, Android; voice mode included); prompt 'main host hoon, ye kram aur naam, har item se pehle 2-3 line aasan Hindi, shuru 30 sec, ant mein dhanyavaad'; re-hook: 3 backup/filler line agar item late ho (audience sawaal, chhota mazaak, taali line); cue cards 3 line; voice mode practice; naam ka uchcharan khud poochho. Sach: free limit har 5 ghante reset (support.claude.com 8602283; usage demand pe badalta hai), AI galti, ratta nahi.",
+      "posted_at": "2026-12-25T07:28:19.872100Z",
+      "permalink": "https://www.instagram.com/reel/DhXPWs-TBGN/",
+      "error": "GET https://graph.facebook.com/v22.0/17936337372424588/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
