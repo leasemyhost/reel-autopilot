@@ -1,0 +1,15 @@
+{
+  "title": "Anchoring script free Claude se - 3 backup line ke saath",
+  "topic": "Function/New Year party/school annual function/office party ki anchoring (host) script free Claude se, apne program ke kram aur naamon ke saath. Steps: kaagaz pe kram + kalakar/mehmaan naam; free Claude app ya claude.ai (claude.com/pricing: Free plan web, desktop, iOS, Android; voice mode included); prompt 'main host hoon, ye kram aur naam, har item se pehle 2-3 line aasan Hindi, shuru 30 sec, ant mein dhanyavaad'; re-hook: 3 backup/filler line agar item late ho (audience sawaal, chhota mazaak, taali line); cue cards 3 line; voice mode practice; naam ka uchcharan khud poochho. Sach: free limit har 5 ghante reset (support.claude.com 8602283; usage demand pe badalta hai), AI galti, ratta nahi.",
+  "hook": "Stage pe atak gaye? Free AI ki 3 backup line",
+  "slot": "noon",
+  "sources": [
+    "https://support.claude.com/en/articles/8602283-about-free-claude-usage",
+    "https://claude.com/pricing",
+    "https://gadgets.beebom.com/news/india-year-in-search-2026"
+  ],
+  "id": "2026-12-25-noon",
+  "duration": 93.6,
+  "built_at": "2026-12-25T04:10:59.761075Z",
+  "status": "ready"
+}
