@@ -1,0 +1,479 @@
+{
+  "id": "2026-12-25-noon",
+  "topic": "Function/New Year party/school annual function/office party ki anchoring (host) script free Claude se, apne program ke kram aur naamon ke saath. Steps: kaagaz pe kram + kalakar/mehmaan naam; free Claude app ya claude.ai (claude.com/pricing: Free plan web, desktop, iOS, Android; voice mode included); prompt 'main host hoon, ye kram aur naam, har item se pehle 2-3 line aasan Hindi, shuru 30 sec, ant mein dhanyavaad'; re-hook: 3 backup/filler line agar item late ho (audience sawaal, chhota mazaak, taali line); cue cards 3 line; voice mode practice; naam ka uchcharan khud poochho. Sach: free limit har 5 ghante reset (support.claude.com 8602283; usage demand pe badalta hai), AI galti, ratta nahi.",
+  "title": "Anchoring script free Claude se - 3 backup line ke saath",
+  "hook": "Stage pe atak gaye? Free AI ki 3 backup line",
+  "benefit": "Viewer apne New Year/school/office function ki poori anchoring script (apne kram aur naamon ke saath) free Claude se bana lega, plus 3 backup line jo item late hone ya mic rukne par stage pe sannata bachayein - bina kisi anchor ya script ke paise diye",
+  "trend": "Aaj (25 Dec) pichhle 72 ghante mein niche ka koi naya broad India trend nahi mila (searches: India tech news today, ChatGPT/Gemini new feature this week, viral AI trend Instagram India, WhatsApp new feature, Google Trends India). Seasonal: New Year 2027 party/function hafta. Context: Claude Google India Year in Search 2026 overall top 10 mein #10 (Beebom 9 Dec 2026). Morning ai_banao (Gemini photo restore) tha, noon tricks (Claude) - alag pillar/tool.",
+  "handle": "Jayant Ke Guides",
+  "slot": "noon",
+  "pillar": "tricks",
+  "cover": "Stage pe [ATKE] to?",
+  "cover_badge": "FREE CLAUDE TRICK",
+  "cover_sub": "Anchoring script + backup",
+  "seo_title": "Anchoring Script Kaise Banaye Free AI Se - Function Ke Liye",
+  "seo_desc": "New Year party, school ya office function ke host ho? Free Claude se apni anchoring script aur 3 backup line banao. Prompt, steps aur galtiyan Hindi mein.",
+  "sources": [
+    "https://support.claude.com/en/articles/8602283-about-free-claude-usage",
+    "https://claude.com/pricing",
+    "https://gadgets.beebom.com/news/india-year-in-search-2026"
+  ],
+  "lines": [
+    {
+      "hi": "स्टेज पे अटक गए? फ़्री एआई की तीन बैकअप लाइन।",
+      "cap": "Stage pe [Atak] gaye?"
+    },
+    {
+      "hi": "न्यू ईयर, स्कूल फ़ंक्शन या ऑफ़िस पार्टी, होस्ट तुम हो?",
+      "cap": "Host [Tum] ho?"
+    },
+    {
+      "hi": "आज पूरी एंकरिंग स्क्रिप्ट, फ़्री क्लॉड से बनाएँगे।",
+      "cap": "Poori [Script] free mein"
+    },
+    {
+      "hi": "ज़्यादातर लोग, इंटरनेट की कॉपी स्क्रिप्ट रट लेते हैं।",
+      "cap": "Copy script ka [Ratta]",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "उसमें न तुम्हारे मेहमानों के नाम, न प्रोग्राम का क्रम।",
+      "cap": "Naam aur kram [Gayab]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "और एक लाइन भूले, तो पूरी स्क्रिप्ट गई।",
+      "cap": "Ek line bhoole? [Gayi]",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "स्टेप एक: काग़ज़ पे प्रोग्राम का क्रम लिखो।",
+      "cap": "Step 1: [Kram] likho",
+      "v": {
+        "type": "check",
+        "items": [
+          "Swagat",
+          "Dance",
+          "Inaam",
+          "Dhanyavaad"
+        ],
+        "upto": 4
+      }
+    },
+    {
+      "hi": "हर आइटम के साथ, कलाकार और मेहमानों के नाम भी।",
+      "cap": "Kalakar ke [Naam]"
+    },
+    {
+      "hi": "स्टेप दो: फ़्री क्लॉड ऐप खोलो, या क्लॉड डॉट एआई।",
+      "cap": "Step 2: [Claude] kholo"
+    },
+    {
+      "hi": "ये लिखो: मैं इस फ़ंक्शन का होस्ट हूँ, ये रहा क्रम और नाम।",
+      "cap": "Main [Host] hoon",
+      "v": {
+        "type": "chat",
+        "title": "Claude",
+        "text": "Main is function ka host hoon. Ye raha kram aur naam"
+      }
+    },
+    {
+      "hi": "हर आइटम से पहले, दो-तीन लाइन की आसान हिंदी एंकरिंग लिखो।",
+      "cap": "2-3 line [Hindi] mein",
+      "v": {
+        "type": "chat",
+        "title": "Claude",
+        "text": "Har item se pehle 2-3 line ki aasan Hindi anchoring likho"
+      }
+    },
+    {
+      "hi": "शुरुआत तीस सेकंड की, और आख़िर में सबका धन्यवाद।",
+      "cap": "Ant mein [Dhanyavaad]",
+      "v": {
+        "type": "chat",
+        "title": "Claude",
+        "text": "Shuruaat 30 second ki, aakhir mein sabka dhanyavaad"
+      }
+    },
+    {
+      "hi": "पहले: रटी हुई, किसी और की स्क्रिप्ट।",
+      "cap": "Pehle: [Rati] hui",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "अब: तुम्हारे प्रोग्राम और तुम्हारे मेहमानों वाली।",
+      "cap": "Ab: [Tumhari] script"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है, वो तीन बैकअप लाइन।",
+      "cap": "Asli trick: [Backup]"
+    },
+    {
+      "hi": "लिखो: अगर अगला आइटम लेट हो, तो तीन फ़िलर लाइन दो।",
+      "cap": "Late ho to [Filler]",
+      "v": {
+        "type": "chat",
+        "title": "Claude",
+        "text": "Agar agla item late ho, to 3 filler line do"
+      }
+    },
+    {
+      "hi": "एक दर्शकों से सवाल, एक छोटा मज़ाक, और एक तालियों वाली लाइन।",
+      "cap": "Sawaal, mazaak, [Taali]",
+      "v": {
+        "type": "check",
+        "items": [
+          "Audience se sawaal",
+          "Chhota mazaak",
+          "Taali wali line"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "माइक रुके या कलाकार लेट हो, ये लाइनें बचा लेंगी।",
+      "cap": "Ye line [Bachayengi]"
+    },
+    {
+      "hi": "स्टेप तीन: स्क्रिप्ट को क्यू कार्ड में तोड़ो, हर कार्ड पे तीन लाइन।",
+      "cap": "Step 3: [Cue card]",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 3,
+        "label": "line har card"
+      }
+    },
+    {
+      "hi": "फ़ोन नहीं, छोटे कार्ड हाथ में रखो।",
+      "cap": "Haath mein [Card]"
+    },
+    {
+      "hi": "स्टेप चार: क्लॉड का वॉइस मोड खोलो, और बोलकर प्रैक्टिस करो।",
+      "cap": "Step 4: [Voice] mode"
+    },
+    {
+      "hi": "हर नाम सही बोलो, शक हो तो उसी इंसान से पूछ लो।",
+      "cap": "Har [Naam] sahi"
+    },
+    {
+      "hi": "कुछ सच भी सुनो।",
+      "cap": "Kuch [Sach] suno"
+    },
+    {
+      "hi": "फ़्री लिमिट हर पाँच घंटे में रीसेट होती है, एक ही चैट में सब माँगो।",
+      "cap": "Limit: [5 ghante]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "एआई गलती कर सकता है, हर नाम और लाइन ख़ुद जाँचो।",
+      "cap": "Khud [Jaancho]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "और रटो मत, अपने शब्दों में बोलोगे तो कम अटकोगे।",
+      "cap": "Ratta [Mat]",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "ये रील सेव करो, फ़ंक्शन वाले दिन काम आएगी।",
+      "cap": "Reel [Save] karo"
+    },
+    {
+      "hi": "तुम किस फ़ंक्शन के होस्ट हो? कमेंट करो, सबको रिप्लाई करूँगा।",
+      "cap": "Kaunsa function? [Comment]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Anchoring",
+        "title": "Host Tum Ho?",
+        "subtitle": "Poori script free",
+        "badge": "FREE AI",
+        "stat_label": "Backup line",
+        "stat_from": 0,
+        "stat_to": 3,
+        "stat_style": "plain",
+        "stat_at": "l2",
+        "stat_chip": "READY",
+        "checklist_title": "Script",
+        "items": [
+          "01  Kram",
+          "02  Anchoring",
+          "03  Backup"
+        ],
+        "check_at": "l1+0.3",
+        "phone": {
+          "title": "FUNCTION",
+          "subtitle": "HOST",
+          "cta": "Taiyaar ho",
+          "line": "Mic tumhare haath"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        5
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Galti",
+        "heading": "Ye mat karo",
+        "counter_fmt": "{n}/3 hataye",
+        "items": [
+          {
+            "name": "Copy script",
+            "from": "Ratta",
+            "to": "Hatao",
+            "flip_at": "l0+1.2"
+          },
+          {
+            "name": "Naam gayab",
+            "from": "Kisi aur ki",
+            "to": "Hatao",
+            "flip_at": "l1+1.2"
+          },
+          {
+            "name": "Ek line bhooli",
+            "from": "Atak gaye",
+            "to": "Bachao",
+            "flip_at": "l2+1.0"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        6,
+        8
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Taiyaari",
+        "items": [
+          {
+            "title": "Kram likho",
+            "sub": "Kaagaz pe",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Saare naam",
+            "sub": "Kalakar + mehmaan",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "Claude kholo",
+            "sub": "Free app",
+            "at": "l2+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        9,
+        11
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt",
+        "contact": "Claude",
+        "status": "online",
+        "phone": {
+          "title": "CLAUDE",
+          "subtitle": "CHAT",
+          "cta": "Bhejo",
+          "line": "Kram + naam"
+        },
+        "messages": [
+          {
+            "text": "Main is function ka host hoon. Ye raha kram aur naam",
+            "mine": true,
+            "at": "l0+0.3"
+          },
+          {
+            "text": "Har item se pehle 2-3 line aasan Hindi",
+            "mine": true,
+            "at": "l1+0.3"
+          },
+          {
+            "text": "Shuru 30 sec, ant mein dhanyavaad",
+            "mine": true,
+            "at": "l2+0.3"
+          }
+        ],
+        "stamp": "SCRIPT READY",
+        "stamp_at": "l2+2.0"
+      }
+    },
+    {
+      "lines": [
+        12,
+        13
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Rati hui",
+            "Kisi aur ki"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "Tumhara kram",
+            "Tumhare naam"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Free Claude se"
+      }
+    },
+    {
+      "lines": [
+        14,
+        17
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Asli trick",
+        "window": "Claude",
+        "prompts": [
+          {
+            "text": "> Item late? 3 filler do",
+            "at": "l1+0.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "Sawaal ✓",
+            "at": "l2+0.5"
+          },
+          {
+            "text": "Mazaak ✓",
+            "at": "l2+1.5"
+          },
+          {
+            "text": "Taali ✓",
+            "at": "l2+2.5"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Atak gaye",
+            "sub": "Sannata"
+          },
+          {
+            "chip": "✓",
+            "title": "Backup line",
+            "sub": "Show chalu",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        18,
+        21
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Cue card",
+        "from": 0,
+        "to": 3,
+        "style": "plain",
+        "sub": "line har card",
+        "chips": [
+          "Haath mein card",
+          "Voice practice",
+          "Naam sahi"
+        ]
+      }
+    },
+    {
+      "lines": [
+        22,
+        25
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Limit",
+            "sub": "5 ghante reset"
+          },
+          {
+            "title": "AI pe aankh band",
+            "sub": "Khud jaancho"
+          },
+          {
+            "title": "Ratta",
+            "sub": "Apne shabd"
+          }
+        ],
+        "cross_at": [
+          "l1+0.4",
+          "l2+0.4",
+          "l3+0.4"
+        ],
+        "final": {
+          "title": "Tum taiyaar",
+          "sub": "Mic tumhara",
+          "bar_label": "Ready",
+          "at": "l3+2.0"
+        }
+      }
+    },
+    {
+      "lines": [
+        26,
+        28
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "SAVE",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Kaunsa function?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Function mein anchoring karni hai? Free AI (Claude) se poori anchoring script, apne program ke hisaab se.\nNew Year party, school annual function ya office party, stage pe atakne ka dar khatam.\n\nGalti: internet ki copy script ratna. Usme na tumhare mehmanon ke naam hote hain, na program ka kram.\n\n4 step:\n1. Kaagaz pe program ka kram likho (swagat, dance, inaam, dhanyavaad) aur har item ke kalakar aur mehmanon ke naam.\n2. Free Claude app ya claude.ai kholo aur likho: \"Main is function ka host hoon. Ye raha kram aur naam. Har item se pehle 2-3 line ki aasan Hindi anchoring likho. Shuruaat 30 second ki, aakhir mein sabka dhanyavaad.\"\n3. Asli trick, backup lines: \"Agar agla item late ho, to 3 filler line do: audience se ek sawaal, ek chhota mazaak, ek taali wali line.\" Script ko cue cards mein todo, har card pe 3 line.\n4. Claude ka voice mode kholo aur bolkar practice karo. Har naam sahi bolo, shak ho to usi insaan se poochh lo.\n\nSach: free Claude ki limit har 5 ghante mein reset hoti hai, isliye ek hi chat mein sab maango. AI galti kar sakta hai, har naam aur line khud jaancho. Ratta mat maaro, apne shabdon mein bolo.\n\nReel save karo, function wale din kaam aayegi. Tum kis function ke host ho? Comment karo, sabko reply karunga.\n\n#aitools #claudeai #aihindi #anchoringscript #newyear2027",
+  "article": "Saal ke aakhri hafte mein har jagah function hote hain: New Year party, school ka annual function, office ki party, society ka program. Aur aksar kisi ek ko bol diya jaata hai, \"tum host kar lo, tum achha bolte ho.\" Mic haath mein aata hai, aur dimaag khaali. Is guide mein hum dekhenge ki free Claude AI se apne program ke hisaab se poori anchoring script kaise banayein, stage pe atakne par kaam aane wali 3 backup line kaise taiyaar rakhein, aur phone pe bolkar practice kaise karein.\n\n## Ye kiske kaam ka hai\n\nYe guide un sabke liye hai jinhe kisi chhote ya bade function ki anchoring (hosting) karni hai: school ke student ya teacher, office mein party sambhaalne wale, society ya family function ke host. Tumhe professional anchor hone ki zaroorat nahi. Bas tumhe pata hona chahiye ki program mein kya-kya hoga aur kaun-kaun aayega.\n\n## Zaroori cheezein\n\n1. Program ka kram (kaunsa item kis number pe hai).\n2. Har item ke kalakar ka naam, aur chief guest ya mehmanon ke naam.\n3. Free Claude: claude.ai website ya Claude app (Android aur iPhone dono pe). Claude ke pricing page ke hisaab se Free plan web, desktop aur mobile pe chalta hai, aur usme voice mode bhi hai.\n4. Kuch chhote kaagaz ke card (cue cards) aur pen.\n\n## Step-by-step\n\n**Step 1: Kram likho.** Ek kaagaz pe poora program likho, jaise: swagat, deep jalana, group dance, gaana, inaam, dhanyavaad. Har item ke aage kalakar ka naam likho. Mehmanon ke naam aur unka pad (jaise Principal, Manager) alag se likho.\n\n**Step 2: Claude kholo.** Claude app kholo ya browser mein claude.ai pe jao, login karo aur nayi chat shuru karo.\n\n**Step 3: Prompt bhejo.** Apna kram aur naam paste karke neeche wala prompt bhejo.\n\n**Step 4: Backup line maango.** Usi chat mein filler lines ka prompt bhejo (neeche diya hai).\n\n**Step 5: Cue cards banao.** Script ko chhote hisso mein todo. Har card pe sirf 3 line, bade akshar mein. Card pe item ka number likh do taaki kram na bigde.\n\n**Step 6: Bolkar practice.** Claude app mein voice mode kholo aur script bolkar practice karo. Usse kaho ki tumhari baat sunke bataye ki kaunsi line lambi ya mushkil lag rahi hai.\n\n## Copy karne layak prompt\n\nPehla prompt:\n\n\"Main is function ka host hoon. Function: [New Year party / school annual function]. Ye raha program ka kram aur naam: [yahan list paste karo]. Har item se pehle 2-3 line ki aasan Hindi anchoring likho. Shuruaat 30 second ki ho, aakhir mein sabka dhanyavaad. Bhaari shayari mat daalna, bolne mein aasan shabd rakho.\"\n\nDoosra prompt (backup line):\n\n\"Agar agla item late ho ya mic ruk jaaye, to 3 filler line do: audience se ek seedha sawaal, ek chhota saaf-suthra mazaak, aur ek taali bajwane wali line. Har ek 10-15 second ki ho.\"\n\nTeesra prompt (practice):\n\n\"Ab ye script cue cards mein todo, har card pe 3 line. Aur batao kaunsi line bolne mein sabse mushkil hai, uska aasan version do.\"\n\n## 3 aam galtiyan\n\n1. Internet ki copy script ratna. Usme tumhare mehmanon ke naam aur tumhara kram nahi hota, aur ek line bhoole to poori script atak jaati hai.\n2. Naam galat bolna. Chief guest ya kalakar ka naam galat bolna sabse zyada chubhta hai. Jis naam pe shak ho, function se pehle usi insaan se poochh lo.\n3. Phone se padhna. Stage pe phone scroll karna dhyan bhatkata hai aur screen band bhi ho sakti hai. Chhote cards haath mein rakho.\n\n## FAQ\n\n**Anchoring script kitni lambi honi chahiye?**\nHar item se pehle 2-3 line kaafi hain. Shuruaat lagbhag 30 second ki rakho. Lamba bologe to log bore honge aur program late hoga.\n\n**Kya Claude Hindi mein anchoring likh sakta hai?**\nHaan, prompt mein \"aasan Hindi\" likho. Agar tumhe Hinglish chahiye to wahi likh do. Jo shabd mushkil lage, uska aasan version maang lo.\n\n**Agar koi item cancel ho jaaye to?**\nUsi chat mein likho \"item 4 cancel ho gaya, item 3 se item 5 tak jodne wali 2 line do.\" Isliye function wale din bhi chat khuli rakho.\n\n## Limit aur sach\n\nFree Claude ki usage limit hai. Claude ki help page ke hisaab se free usage ki limit har 5 ghante mein reset hoti hai aur messages ki ginti demand ke hisaab se badalti hai, isliye saara kaam ek hi chat mein maango. AI galti kar sakta hai, khaaskar naam aur pad mein, isliye har line khud jaancho. Aur script ko ratna mat; dhancha yaad rakho aur apne shabdon mein bolo, tab kam atkoge. Achhi anchoring ki asli taiyaari tumhari practice hai, AI sirf pehla draft deta hai."
+}

@@ -596,5 +596,12 @@
     "pillar": "ai_banao",
     "topic": "Purani phati/peeli/black-and-white family photo ko free Gemini app (Nano Banana 3 - 8 Dec 2026 launch, free users bhi, limit lower aur number nahi batate, 18+, SynthID + C2PA) se theek + rangeen karna: phone camera se seedhi photo (din ki roshni, flash band), Gemini app > + > photo > prompt 'daag aur phate nishaan theek karo, chehra/kapde/log mat badlo'; re-hook: usi chat mein 'asli jaise rang bharo' + chehra milao (aankhen, naak, muskaan), badla to 'chehra pehli photo jaisa rakho'; download + family group; sach: rang andaaza (Android Authority: colors kabhi inaccurate), asli photo sambhalo, free limit 18+, chhupa watermark, ID photo edit nahi. Christmas chhutti, family ghar pe.",
     "hook": "Tumhari 30 saal purani photo, 2 minute mein nayi, free"
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "noon",
+    "pillar": "tricks",
+    "topic": "Function/New Year party/school annual function/office party ki anchoring (host) script free Claude se, apne program ke kram aur naamon ke saath. Steps: kaagaz pe kram + kalakar/mehmaan naam; free Claude app ya claude.ai (claude.com/pricing: Free plan web, desktop, iOS, Android; voice mode included); prompt 'main host hoon, ye kram aur naam, har item se pehle 2-3 line aasan Hindi, shuru 30 sec, ant mein dhanyavaad'; re-hook: 3 backup/filler line agar item late ho (audience sawaal, chhota mazaak, taali line); cue cards 3 line; voice mode practice; naam ka uchcharan khud poochho. Sach: free limit har 5 ghante reset (support.claude.com 8602283; usage demand pe badalta hai), AI galti, ratta nahi.",
+    "hook": "Stage pe atak gaye? Free AI ki 3 backup line"
   }
 ]
