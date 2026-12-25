@@ -603,5 +603,12 @@
     "pillar": "tricks",
     "topic": "Function/New Year party/school annual function/office party ki anchoring (host) script free Claude se, apne program ke kram aur naamon ke saath. Steps: kaagaz pe kram + kalakar/mehmaan naam; free Claude app ya claude.ai (claude.com/pricing: Free plan web, desktop, iOS, Android; voice mode included); prompt 'main host hoon, ye kram aur naam, har item se pehle 2-3 line aasan Hindi, shuru 30 sec, ant mein dhanyavaad'; re-hook: 3 backup/filler line agar item late ho (audience sawaal, chhota mazaak, taali line); cue cards 3 line; voice mode practice; naam ka uchcharan khud poochho. Sach: free limit har 5 ghante reset (support.claude.com 8602283; usage demand pe badalta hai), AI galti, ratta nahi.",
     "hook": "Stage pe atak gaye? Free AI ki 3 backup line"
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "evening",
+    "pillar": "tricks",
+    "topic": "ChatGPT Voice ki nayi English (India) awaaz se free roz 10 minute English speaking/interview practice. Trend: OpenAI India '2026 in ChatGPT' report (Inc42 23 Dec 2026; Storyboard18, T2 Online): India mein ChatGPT Voice pe time ~7x (2025 vs 2026), education voice baatcheet mein 60%+ preparation/practice (campus placement prep, language practice). OpenAI blog 18 Dec 2026 'Introducing GPT-Live-1.2': 15 nayi voices incl. English (India), 41 voices 11 languages, GPT-Live-1.2 Quip Free/Go ka default voice model (live video sirf paid). Steps (help.openai.com 8400625 Voice FAQ): app update, Settings > Voice > Voice se awaaz chuno; message bar ka Voice icon; prompt 'tum mere English teacher ho, aasan English, galti pe pehle Hindi mein samjhao phir sahi sentence bulwao', 'job interview ke 5 aasan sawaal'. Re-hook: voice khatam karne pe transcript chat mein aata (FAQ) - usi chat mein '5 sabse badi galtiyan + sahi sentence' + 'kal ke 5 naye sentence'. Math: 10 min x 30 din = 300 min. Sach: Free = limited voice access, rolling 24 ghante, limits change (FAQ); nayi voices gradually rollout (Gizbot 20 Dec); AI galti, OTP/personal mat bolo; ek din mein English nahi, guarantee nahi. Voice ka naam nahi bola (official page pe naam nahi).",
+    "hook": "ChatGPT ki Indian awaaz: free English teacher"
   }
 ]
