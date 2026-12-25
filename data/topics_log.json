@@ -589,5 +589,12 @@
     "pillar": "tech_news",
     "topic": "New Year 2027 'singles party' invite / greeting link APK scam (Telangana Police warning - Telangana Today 21 Dec 2026 'Police warn of strangers party fraud'; The Hans India 24 Dec 2026, ACP Cybercrime Hyderabad RG Siva Maruthi: AI videos/messages se singles 25-40 ko New Year party invite, registration/entry fee, link dabane pe APK download -> phone hack, bank khaali; registration photo se honeytrap/blackmail; 1930/cybercrime.gov.in). Pichhle saal greeting scam (Gulf News 31 Dec 2025: Hyderabad Cyber Crime/TGCSB - 'Happy New Year' greeting/gift links se malware, trusted contacts ke hacked account se aate; messaging se aaye apps install mat karo; click ho gaya to internet off, app uninstall, bank ko batao). 2 Android setting: Play Store > profile icon > Play Protect > Settings > 'Scan apps with Play Protect' ON (Android Help 2812853); Settings > Apps > Special app access > Install unknown apps > app > 'Allow from this source' OFF (Pixel Help 7391672) - reel mein Settings search bola (brand menu alag). Re-hook: Play Protect har khatra nahi pakadta. Sach: Android-only settings; 2-step verification aur 1930 reels profile pe (14 Dec, 20 Dec). Koi guarantee claim nahi.",
     "hook": "Stop! New Year party ka ye link mat kholo"
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "morning",
+    "pillar": "ai_banao",
+    "topic": "Purani phati/peeli/black-and-white family photo ko free Gemini app (Nano Banana 3 - 8 Dec 2026 launch, free users bhi, limit lower aur number nahi batate, 18+, SynthID + C2PA) se theek + rangeen karna: phone camera se seedhi photo (din ki roshni, flash band), Gemini app > + > photo > prompt 'daag aur phate nishaan theek karo, chehra/kapde/log mat badlo'; re-hook: usi chat mein 'asli jaise rang bharo' + chehra milao (aankhen, naak, muskaan), badla to 'chehra pehli photo jaisa rakho'; download + family group; sach: rang andaaza (Android Authority: colors kabhi inaccurate), asli photo sambhalo, free limit 18+, chhupa watermark, ID photo edit nahi. Christmas chhutti, family ghar pe.",
+    "hook": "Tumhari 30 saal purani photo, 2 minute mein nayi, free"
   }
 ]

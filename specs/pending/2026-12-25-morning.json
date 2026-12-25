@@ -1,0 +1,416 @@
+{
+ "id": "2026-12-25-morning",
+ "topic": "Purani phati/peeli/black-and-white family photo ko free Gemini app (Nano Banana 3 - 8 Dec 2026 launch, free users bhi, limit lower aur number nahi batate, 18+, SynthID + C2PA) se theek + rangeen karna: phone camera se seedhi photo (din ki roshni, flash band), Gemini app > + > photo > prompt 'daag aur phate nishaan theek karo, chehra/kapde/log mat badlo'; re-hook: usi chat mein 'asli jaise rang bharo' + chehra milao (aankhen, naak, muskaan), badla to 'chehra pehli photo jaisa rakho'; download + family group; sach: rang andaaza (Android Authority: colors kabhi inaccurate), asli photo sambhalo, free limit 18+, chhupa watermark, ID photo edit nahi. Christmas chhutti, family ghar pe.",
+ "title": "Purani photo nayi, free",
+ "hook": "Tumhari 30 saal purani photo, 2 minute mein nayi, free",
+ "benefit": "Viewer ghar ki purani phati, peeli ya black-and-white family photo ko studio ke bina, apne phone par free Gemini se 2 minute mein saaf aur rangeen bana payega, aur family group mein bhej payega",
+ "trend": "Evergreen ai_banao (Christmas 25 Dec chhutti, family ghar pe); Nano Banana 3 launch Google 8 Dec 2026 (javiersaezhurtado explainer 24 Dec 2026). Aaj ki searches mein (India trending, tech news, viral AI trend, WhatsApp/UPI rule, Gemini/ChatGPT feature) naya bada trend nahi mila jo pichhle 3 din mein cover na hua ho; 1 Jan rules checklist 29-31 Dec ke liye bacha hai",
+ "handle": "Jayant Ke Guides",
+ "slot": "morning",
+ "pillar": "ai_banao",
+ "cover": "Purani photo [NAYI]",
+ "cover_badge": "FREE AI TRICK",
+ "cover_sub": "Phati photo → rangeen yaad",
+ "seo_title": "Purani Photo Kaise Theek Kare Free AI Se - Gemini Se Rangeen Banaye",
+ "seo_desc": "Ghar ki purani phati ya black and white photo ko free Gemini app se mobile par 2 minute mein saaf aur rangeen banao. Ready prompt, steps aur sach Hindi mein.",
+ "sources": [
+  "https://javiersaezhurtado.com/en/articles/nano-banana-3-explained/",
+  "https://www.androidauthority.com/useful-ways-use-gemini-nano-banana-edit-images-3639004/",
+  "https://support.google.com/gemini/answer/14286560"
+ ],
+ "lines": [
+  {
+   "hi": "तीस साल पुरानी फ़ोटो? दो मिनट में नई, फ़्री।",
+   "cap": "30 saal purani photo? [Nayi]"
+  },
+  {
+   "hi": "दादी-नानी की वो फ़ोटो, जो फट रही है, पीली पड़ गई है।",
+   "cap": "Phati, [Peeli] photo",
+   "v": {
+    "type": "no",
+    "sym": "x"
+   }
+  },
+  {
+   "hi": "आज क्रिसमस की छुट्टी है, सब घर पर हैं, एल्बम निकालो।",
+   "cap": "Chhutti hai, [Album] nikalo"
+  },
+  {
+   "hi": "फ़्री जेमिनी के नैनो बनाना थ्री से, इसे नया जैसा बनाओ।",
+   "cap": "Gemini se [Free] mein"
+  },
+  {
+   "hi": "पहले: स्टूडियो जाओ, पैसे दो, और कई दिन इंतज़ार करो।",
+   "cap": "Pehle: [Studio] jao",
+   "v": {
+    "type": "no",
+    "sym": "!"
+   }
+  },
+  {
+   "hi": "अब: अपने फ़ोन से, दो मिनट में, घर बैठे।",
+   "cap": "Ab: apne [Phone] se"
+  },
+  {
+   "hi": "स्टेप एक: पुरानी फ़ोटो की, फ़ोन कैमरा से सीधी फ़ोटो लो।",
+   "cap": "Step 1: [Photo] khincho"
+  },
+  {
+   "hi": "दिन की रोशनी में, फ़्लैश बंद, ताकि चमक न आए।",
+   "cap": "Flash [Band] rakho",
+   "v": {
+    "type": "check",
+    "title": "Photo lo",
+    "items": [
+     "Din ki roshni",
+     "Flash band",
+     "Seedha upar se"
+    ],
+    "upto": 3
+   }
+  },
+  {
+   "hi": "स्टेप दो: जेमिनी ऐप खोलो, प्लस दबाओ, फ़ोटो डालो।",
+   "cap": "Step 2: photo [Daalo]"
+  },
+  {
+   "hi": "स्टेप तीन: लिखो, इस पुरानी फ़ोटो के दाग और फटे निशान ठीक करो।",
+   "cap": "Step 3: [Prompt] likho",
+   "v": {
+    "type": "chat",
+    "title": "Gemini",
+    "text": "Is purani photo ke daag aur phate nishaan theek karo"
+   }
+  },
+  {
+   "hi": "चेहरा, कपड़े और लोग, बिल्कुल मत बदलना।",
+   "cap": "Chehra [Mat] badlo",
+   "v": {
+    "type": "chat",
+    "title": "Gemini",
+    "text": "Chehra, kapde aur log bilkul mat badlo"
+   }
+  },
+  {
+   "hi": "कुछ ही सेकंड में, साफ़ फ़ोटो तैयार।",
+   "cap": "Saaf photo [Ready]"
+  },
+  {
+   "hi": "पर असली ट्रिक अब आती है।",
+   "cap": "Par asli [Trick] ab"
+  },
+  {
+   "hi": "उसी चैट में लिखो: अब इस ब्लैक एंड व्हाइट फ़ोटो में असली जैसे रंग भरो।",
+   "cap": "Ab [Rangeen] karo",
+   "v": {
+    "type": "chat",
+    "title": "Gemini",
+    "text": "Ab is black and white photo mein asli jaise rang bharo"
+   }
+  },
+  {
+   "hi": "फिर चेहरा मिलाओ: आँखें, नाक, मुस्कान, सब वैसी ही है?",
+   "cap": "Chehra [Milao]",
+   "v": {
+    "type": "check",
+    "title": "Milao",
+    "items": [
+     "Aankhen",
+     "Naak",
+     "Muskaan"
+    ],
+    "upto": 3
+   }
+  },
+  {
+   "hi": "कुछ बदला लगे, तो बोलो: चेहरा पहली फ़ोटो जैसा ही रखो।",
+   "cap": "Badla lage? [Phir] bolo"
+  },
+  {
+   "hi": "फिर डाउनलोड करो, और फ़ैमिली ग्रुप में भेजो।",
+   "cap": "Family group mein [Bhejo]"
+  },
+  {
+   "hi": "पहले: फटी, पीली फ़ोटो। अब: साफ़, रंगीन याद।",
+   "cap": "Ab: saaf, [Rangeen] yaad"
+  },
+  {
+   "hi": "सच भी जान लो।",
+   "cap": "Sach bhi [Jaan] lo"
+  },
+  {
+   "hi": "एआई रंग अंदाज़े से भरता है, असली रंग अलग हो सकते हैं।",
+   "cap": "Rang [Andaaza] hai",
+   "v": {
+    "type": "no",
+    "sym": "!"
+   }
+  },
+  {
+   "hi": "असली फ़ोटो सँभाल कर रखो, एआई वाली बस याद के लिए है।",
+   "cap": "Asli photo [Sambhalo]"
+  },
+  {
+   "hi": "फ़्री में रोज़ की लिमिट है, और ये अठारह साल से ऊपर वालों के लिए है।",
+   "cap": "Free mein [Limit] 18+",
+   "v": {
+    "type": "no",
+    "sym": "!"
+   }
+  },
+  {
+   "hi": "हर एडिट वाली फ़ोटो में, गूगल का छुपा वॉटरमार्क रहता है।",
+   "cap": "Chhupa [Watermark] rehta"
+  },
+  {
+   "hi": "और आधार या किसी आईडी की फ़ोटो, कभी एडिट मत करना।",
+   "cap": "ID photo [Edit] nahi",
+   "v": {
+    "type": "no",
+    "sym": "x"
+   }
+  },
+  {
+   "hi": "तुम्हारे घर की सबसे पुरानी फ़ोटो किसकी है? कमेंट में लिखो, सबको रिप्लाई करूँगा।",
+   "cap": "Sabse purani [Photo] kiski?"
+  }
+ ],
+ "sections": [
+  {
+   "lines": [
+    0,
+    3
+   ],
+   "card": "hero",
+   "params": {
+    "window": "Gemini · Nano Banana 3",
+    "title": "Photo Nayi",
+    "subtitle": "Purani yaad, saaf",
+    "badge": "FREE",
+    "stat_label": "Minute",
+    "stat_from": 0,
+    "stat_to": 2,
+    "stat_style": "plain",
+    "stat_at": "l2",
+    "stat_chip": "FREE",
+    "checklist_title": "Aaj kya",
+    "items": [
+     "01  Photo khincho",
+     "02  Prompt likho",
+     "03  Rangeen karo"
+    ],
+    "check_at": "l3+0.2",
+    "phone": {
+     "title": "PURANI",
+     "subtitle": "PHOTO",
+     "cta": "Nayi banao",
+     "line": "Ghar baithe"
+    }
+   }
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "card": "compare",
+   "params": {
+    "left": {
+     "title": "Pehle",
+     "lines": [
+      "Studio jao",
+      "Paise do",
+      "Din bhar ruko"
+     ]
+    },
+    "right": {
+     "title": "Ab",
+     "lines": [
+      "Apna phone",
+      "2 minute",
+      "Free"
+     ]
+    },
+    "right_at": "l1",
+    "verdict": "Ghar baithe"
+   }
+  },
+  {
+   "lines": [
+    6,
+    8
+   ],
+   "card": "steps",
+   "params": {
+    "window": "3 steps",
+    "items": [
+     {
+      "title": "Photo khincho",
+      "sub": "Camera se seedha",
+      "at": "l0+0.3"
+     },
+     {
+      "title": "Flash band",
+      "sub": "Din ki roshni",
+      "at": "l1+0.3"
+     },
+     {
+      "title": "Gemini mein daalo",
+      "sub": "+ dabao",
+      "at": "l2+0.3"
+     }
+    ]
+   }
+  },
+  {
+   "lines": [
+    9,
+    11
+   ],
+   "card": "terminal",
+   "params": {
+    "label": "Ye likho",
+    "window": "Gemini app",
+    "prompts": [
+     {
+      "text": "> Daag, phate nishaan theek karo",
+      "at": "l0+0.4"
+     },
+     {
+      "text": "> Chehra mat badlo",
+      "at": "l1"
+     }
+    ],
+    "results": [
+     {
+      "text": "Saaf photo ready ✓",
+      "at": "l2+0.3"
+     }
+    ],
+    "cards": [
+     {
+      "title": "Saaf likho",
+      "sub": "Kya theek karna"
+     },
+     {
+      "chip": "✓",
+      "title": "Chehra same",
+      "sub": "Bolna zaroori",
+      "green": true
+     }
+    ]
+   }
+  },
+  {
+   "lines": [
+    12,
+    15
+   ],
+   "card": "chat",
+   "params": {
+    "label": "Asli trick",
+    "contact": "Gemini",
+    "status": "online",
+    "phone": {
+     "title": "RANG",
+     "subtitle": "BHARO",
+     "cta": "Send",
+     "line": "Usi chat mein"
+    },
+    "messages": [
+     {
+      "text": "Ab is black and white photo mein asli jaise rang bharo",
+      "mine": true,
+      "at": "l1+0.6"
+     },
+     {
+      "text": "Ye rahi rangeen photo",
+      "at": "l1+2.2"
+     },
+     {
+      "text": "Chehra pehli photo jaisa hi rakho",
+      "mine": true,
+      "at": "l3+0.5"
+     }
+    ],
+    "stamp": "RANGEEN",
+    "stamp_at": "l3+2.0"
+   }
+  },
+  {
+   "lines": [
+    16,
+    17
+   ],
+   "card": "compare",
+   "params": {
+    "left": {
+     "title": "Pehle",
+     "lines": [
+      "Phati photo",
+      "Peeli photo"
+     ]
+    },
+    "right": {
+     "title": "Ab",
+     "lines": [
+      "Saaf photo",
+      "Rangeen yaad"
+     ]
+    },
+    "right_at": "l1",
+    "verdict": "Family group mein bhejo"
+   }
+  },
+  {
+   "lines": [
+    18,
+    23
+   ],
+   "card": "crosses",
+   "params": {
+    "items": [
+     {
+      "title": "Rang andaaza",
+      "sub": "Asli alag ho sakte"
+     },
+     {
+      "title": "Free limit",
+      "sub": "Sirf 18+"
+     },
+     {
+      "title": "ID photo",
+      "sub": "Kabhi edit nahi"
+     }
+    ],
+    "cross_at": [
+     "l1+0.3",
+     "l3+0.3",
+     "l5+0.3"
+    ],
+    "final": {
+     "title": "Asli photo rakho",
+     "sub": "AI wali bas yaad",
+     "bar_label": "Chhupa watermark",
+     "at": "l4"
+    }
+   }
+  },
+  {
+   "lines": [
+    24,
+    24
+   ],
+   "card": "cta",
+   "params": {
+    "keyword": "PHOTO",
+    "name": "Jayant Ke Guides",
+    "initials": "JK",
+    "dm_text": "Sabse purani photo?",
+    "dm_sub": "Comment karo, reply milega"
+   }
+  }
+ ],
+ "caption": "Tumhari 30 saal purani photo, 2 minute mein nayi. Free Gemini AI se purani photo theek karo, ghar baithe.\nOld photo restore, black and white photo rangeen, phati photo repair: studio ke bina.\n\n3 step:\n1. Purani photo ki phone camera se seedhi photo lo. Din ki roshni, flash band, taaki chamak na aaye\n2. Gemini app kholo, + dabao, photo daalo\n3. Likho: \"Is purani photo ke daag aur phate nishaan theek karo. Chehra, kapde aur log bilkul mat badlo.\"\n\nAsli trick: usi chat mein likho \"Ab is black and white photo mein asli jaise rang bharo.\" Phir chehra milao: aankhen, naak, muskaan. Kuch badla lage to bolo \"Chehra pehli photo jaisa hi rakho.\" Download karo aur family group mein bhejo.\n\nSach: AI rang andaaze se bharta hai, asli rang alag ho sakte hain. Asli photo sambhal ke rakho, AI wali bas yaad ke liye. Free mein roz ki limit hai aur ye 18+ ke liye hai. Har edit wali photo mein Google ka chhupa SynthID watermark rehta hai. Aadhaar ya kisi ID ki photo kabhi edit mat karna.\n\nTumhare ghar ki sabse purani photo kiski hai? Comment mein likho, sabko reply karunga.\n\n#aitools #geminihindi #aitoolsforfree #nanobanana #oldphotorestoration",
+ "article": "Har ghar mein ek purana album hota hai. Dadi-nani ki shaadi ki photo, papa ke school ki photo, ya koi black and white family photo jo ab peeli pad gayi hai, kinaron se phat rahi hai ya us par daag aa gaye hain. Pehle aisi photo theek karwane ke liye studio jaana padta tha, paise dene padte the aur kuch din intezaar karna padta tha. Ab ye kaam tum apne phone par free Gemini app se kar sakte ho. Ye guide un sabke liye hai jo apni family ki purani yaadein sambhalna chahte hain, bina koi editing app seekhe.\n\nYe kya hai aur kaise kaam karta hai\n\nGoogle ke Gemini app mein Nano Banana 3 naam ka image model hai, jo 8 December 2026 ko launch hua. Ye photo ko edit kar sakta hai: tum likh ke batate ho kya theek karna hai, aur baaki photo waisi hi rehne ki koshish karta hai. Ye personal Google account wale free users ke liye bhi hai, bas free mein roz ki limit kam hoti hai aur Google exact ginti nahi batata. Gemini Help ke hisaab se ye 18 saal se upar ke users ke liye hai.\n\nZaroori cheezein\n\n1. Ek smartphone jisme Gemini app ho (Android ya iPhone), ya computer par gemini.google.com.\n2. Ek Google account (18+).\n3. Purani photo khud, ya uski achhi digital copy.\n4. Thodi din ki roshni.\n\nStep-by-step tarika\n\nStep 1: Purani photo ki achhi copy banao. Photo ko ek saaf, seedhi jagah par rakho, jaise table par. Din ki roshni mein, khidki ke paas. Phone ka flash band rakho, warna photo par chamak aa jaati hai jo AI ko daag jaisi lagti hai. Phone ko photo ke theek upar seedha pakdo, tircha nahi. Agar photo frame mein hai aur sheesha chamak raha hai, to ho sake to frame se nikal lo.\n\nStep 2: Gemini app kholo. Neeche typing box ke paas + (plus) button dabao aur Gallery ya Photos se apni li hui photo chuno.\n\nStep 3: Saaf likho kya theek karna hai. Neeche wala prompt copy kar sakte ho.\n\nStep 4: Kuch second mein nayi photo aa jaayegi. Usse dhyan se dekho. Pasand na aaye to usi chat mein bolo kya badalna hai, nayi chat shuru mat karo.\n\nStep 5: Rangeen karna ho to usi chat mein agla prompt likho.\n\nStep 6: Photo par tap karke download karo aur family group mein bhejo.\n\nCopy karne layak prompts\n\nTheek karne ke liye: \"Is purani photo ke daag, kharonch aur phate nishaan theek karo. Chehra, kapde, log aur background bilkul mat badlo. Photo saaf aur thodi sharp karo.\"\n\nRangeen karne ke liye: \"Ab is black and white photo mein asli jaise, halke aur natural rang bharo. Chehra pehli photo jaisa hi rakho.\"\n\nAgar chehra badla lage: \"Chehra bilkul pehli photo jaisa rakho. Aankhen, naak aur muskaan mat badlo.\"\n\nPrompt Hindi mein bhi likh sakte ho. Jitna saaf likhoge, utna achha nateeja.\n\n3 aam galtiyan\n\n1. Flash on karke photo lena. Chamak AI ko daag lagti hai aur nateeja kharab aata hai. Din ki roshni lo.\n2. \"Chehra mat badlo\" na likhna. AI kabhi kabhi chehre ko thoda sundar ya alag bana deta hai. Isliye ye line hamesha likho aur nayi photo ko asli se milao: aankhen, naak, muskaan.\n3. Har sudhar ke liye nayi chat kholna. Usi chat mein bolo, taaki Gemini ko pata rahe kaunsi photo par kaam ho raha hai.\n\nFAQ\n\nKya ye sach mein free hai? Haan, free Gemini app mein photo edit hoti hai, lekin roz ki limit hai. Limit khatam ho to agle din try karo. Paid plan mein limit zyada hoti hai.\n\nKya AI bilkul asli rang laa dega? Nahi. Black and white photo mein asli rang ki jaankari hoti hi nahi, isliye AI andaaze se rang bharta hai. Saree ya deewar ka rang asli se alag ho sakta hai. Jo yaad ho, wo prompt mein likh do, jaise \"saree laal rang ki thi\".\n\nKya meri photo safe hai? Sirf wahi photo daalo jo tumhari ya tumhari family ki hai, aur jisme sabki marzi ho. Aadhaar, PAN ya kisi bhi ID ki photo kabhi edit mat karo. Har edit wali photo mein Google ka chhupa SynthID watermark rehta hai, jisse pata chal sakta hai ki photo AI se edit hui hai.\n\nLimit aur sach\n\nAI wali photo ek nayi tasveer hai, asli record nahi. Asli photo ko sambhal ke rakho, kisi lifafe ya album mein, dhoop aur nami se door. Bahut zyada phati photo mein AI kabhi kabhi gayab hissa apne andaaze se bana deta hai, isliye nateeja hamesha dhyan se dekho. Free limit Google kabhi bhi badal sakta hai. Is guide mein kisi paise ya kamai ka vaada nahi hai, ye sirf apni yaadein theek karne ka ek aasan, free tarika hai."
+}
