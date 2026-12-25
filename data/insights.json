@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 49,
-    "media_count": 97,
+    "media_count": 98,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -761,6 +761,15 @@
       "posted_at": "2026-12-24T07:28:31.477627Z",
       "permalink": "https://www.instagram.com/reel/DhUqk1vB9EO/",
       "error": "GET https://graph.facebook.com/v22.0/18139950266503616/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-25-evening",
+      "title": "ChatGPT ki Indian awaaz se free English practice - roz 10 minute",
+      "hook": "ChatGPT ki Indian awaaz: free English teacher",
+      "topic": "ChatGPT Voice ki nayi English (India) awaaz se free roz 10 minute English speaking/interview practice. Trend: OpenAI India '2026 in ChatGPT' report (Inc42 23 Dec 2026; Storyboard18, T2 Online): India mein ChatGPT Voice pe time ~7x (2025 vs 2026), education voice baatcheet mein 60%+ preparation/practice (campus placement prep, language practice). OpenAI blog 18 Dec 2026 'Introducing GPT-Live-1.2': 15 nayi voices incl. English (India), 41 voices 11 languages, GPT-Live-1.2 Quip Free/Go ka default voice model (live video sirf paid). Steps (help.openai.com 8400625 Voice FAQ): app update, Settings > Voice > Voice se awaaz chuno; message bar ka Voice icon; prompt 'tum mere English teacher ho, aasan English, galti pe pehle Hindi mein samjhao phir sahi sentence bulwao', 'job interview ke 5 aasan sawaal'. Re-hook: voice khatam karne pe transcript chat mein aata (FAQ) - usi chat mein '5 sabse badi galtiyan + sahi sentence' + 'kal ke 5 naye sentence'. Math: 10 min x 30 din = 300 min. Sach: Free = limited voice access, rolling 24 ghante, limits change (FAQ); nayi voices gradually rollout (Gizbot 20 Dec); AI galti, OTP/personal mat bolo; ek din mein English nahi, guarantee nahi. Voice ka naam nahi bola (official page pe naam nahi).",
+      "posted_at": "2026-12-25T10:56:04.002224Z",
+      "permalink": "https://www.instagram.com/reel/DhXnHqzS4N4/",
+      "error": "GET https://graph.facebook.com/v22.0/17956171521357304/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     },
     {
       "id": "2026-12-25-morning",
