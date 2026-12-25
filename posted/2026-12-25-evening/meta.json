@@ -1,0 +1,16 @@
+{
+  "title": "ChatGPT ki Indian awaaz se free English practice - roz 10 minute",
+  "topic": "ChatGPT Voice ki nayi English (India) awaaz se free roz 10 minute English speaking/interview practice. Trend: OpenAI India '2026 in ChatGPT' report (Inc42 23 Dec 2026; Storyboard18, T2 Online): India mein ChatGPT Voice pe time ~7x (2025 vs 2026), education voice baatcheet mein 60%+ preparation/practice (campus placement prep, language practice). OpenAI blog 18 Dec 2026 'Introducing GPT-Live-1.2': 15 nayi voices incl. English (India), 41 voices 11 languages, GPT-Live-1.2 Quip Free/Go ka default voice model (live video sirf paid). Steps (help.openai.com 8400625 Voice FAQ): app update, Settings > Voice > Voice se awaaz chuno; message bar ka Voice icon; prompt 'tum mere English teacher ho, aasan English, galti pe pehle Hindi mein samjhao phir sahi sentence bulwao', 'job interview ke 5 aasan sawaal'. Re-hook: voice khatam karne pe transcript chat mein aata (FAQ) - usi chat mein '5 sabse badi galtiyan + sahi sentence' + 'kal ke 5 naye sentence'. Math: 10 min x 30 din = 300 min. Sach: Free = limited voice access, rolling 24 ghante, limits change (FAQ); nayi voices gradually rollout (Gizbot 20 Dec); AI galti, OTP/personal mat bolo; ek din mein English nahi, guarantee nahi. Voice ka naam nahi bola (official page pe naam nahi).",
+  "hook": "ChatGPT ki Indian awaaz: free English teacher",
+  "slot": "evening",
+  "sources": [
+    "https://openai.com/index/introducing-gpt-live-1-2/",
+    "https://inc42.com/buzz/time-spent-on-chatgpt-voice-in-india-rises-nearly-7x-in-2026-openai/",
+    "https://help.openai.com/en/articles/8400625-voice-mode-faqs",
+    "https://www.gizbot.com/artificial-intelligence/chatgpt-voice-gpt-live-1-2-free-users-india-indian-english-voice-130517.html"
+  ],
+  "id": "2026-12-25-evening",
+  "duration": 91.6,
+  "built_at": "2026-12-25T10:08:24.136131Z",
+  "status": "ready"
+}
