@@ -1,0 +1,15 @@
+{
+  "title": "Purani photo nayi, free",
+  "topic": "Purani phati/peeli/black-and-white family photo ko free Gemini app (Nano Banana 3 - 8 Dec 2026 launch, free users bhi, limit lower aur number nahi batate, 18+, SynthID + C2PA) se theek + rangeen karna: phone camera se seedhi photo (din ki roshni, flash band), Gemini app > + > photo > prompt 'daag aur phate nishaan theek karo, chehra/kapde/log mat badlo'; re-hook: usi chat mein 'asli jaise rang bharo' + chehra milao (aankhen, naak, muskaan), badla to 'chehra pehli photo jaisa rakho'; download + family group; sach: rang andaaza (Android Authority: colors kabhi inaccurate), asli photo sambhalo, free limit 18+, chhupa watermark, ID photo edit nahi. Christmas chhutti, family ghar pe.",
+  "hook": "Tumhari 30 saal purani photo, 2 minute mein nayi, free",
+  "slot": "morning",
+  "sources": [
+    "https://javiersaezhurtado.com/en/articles/nano-banana-3-explained/",
+    "https://www.androidauthority.com/useful-ways-use-gemini-nano-banana-edit-images-3639004/",
+    "https://support.google.com/gemini/answer/14286560"
+  ],
+  "id": "2026-12-25-morning",
+  "duration": 96.2,
+  "built_at": "2026-12-25T00:28:01.670183Z",
+  "status": "ready"
+}
