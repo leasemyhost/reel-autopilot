@@ -1,0 +1,17 @@
+Phone storage full? Photo delete mat karo. Bina photo khoye free mein jagah banao, 3 jagah saaf karke.
+Android phone, WhatsApp aur Google Photos, naye saal ki photo ke liye jagah ready.
+
+Galti: sabse pehle apni photo delete karna, ya koi cleaner app download karna.
+
+4 step:
+1. Files by Google app kholo > Clean > Junk files card pe Clean > Clear. Ye apps ki temporary files hain, app ki settings nahi badalti.
+2. WhatsApp > Settings > Storage and data > Manage storage. "5 MB se badi" files dekho, purane forward video delete karo. Kisi group ke naam pe dabao, wahan bhi Manage storage milta hai.
+3. Asli trick: Files by Google > Clean > Duplicate files > Select files. Jis pe "Original" likha hai use rakho, baaki Bin mein.
+4. Google Photos > upar profile photo > Free up space. Backup wali photo phone se hatengi, Google Photos mein rahengi.
+
+Sach: Free up space se pehle backup poora hua ya nahi, zaroor dekho. Google ki free jagah 15 GB hai, Gmail aur Drive ke saath banti hui. Clear ki hui files wapas nahi aati, soch ke dabao.
+
+Part 2 kal dopahar 1 baje: 15 GB full ho to Gmail kaise saaf karein.
+Reel save karo. Tumhare phone mein kitni jagah bachi hai? Comment karo, sabko reply karunga.
+
+#aitools #phonetricks #storagefull #googlephotos #androidtips

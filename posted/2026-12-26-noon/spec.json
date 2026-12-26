@@ -1,0 +1,453 @@
+{
+  "id": "2026-12-26-noon",
+  "topic": "Phone storage full - bina photo khoye free mein jagah (free_tools, Android). Steps: (1) Files by Google > Clean > Junk files card > Clean > Clear (support.google.com/files 9713869: temporary app files, app settings affect nahi, permanently delete); (2) WhatsApp > Settings > Storage and data > Manage storage > 'Larger than 5 MB' + per-chat Manage storage (Croma Unboxed guide); (3) re-hook: Files > Clean > Duplicate files > Select files, 'Original' badge wali rakho, Move to Bin (support.google.com/files 9764075); (4) Google Photos > profile photo > Free up space - sirf backed-up device copies hatti hain, 30 din se nayi device pe reh sakti hain, gallery/offline mein nahi dikhengi (support.google.com/photos 6128843). Sach: pehle backup check, Google free storage 15 GB Gmail/Drive/Photos mein shared (googleone 9312312), junk clear permanent. Series Part 2 promise: Gmail saaf karna, 27 Dec noon.",
+  "title": "Phone storage full - bina photo khoye 3 jagah saaf karo",
+  "hook": "Storage full? Photo delete mat karo, pehle 3 jagah dekho",
+  "benefit": "Viewer apne Android phone mein bina ek bhi photo khoye aur bina koi cleaner app ya extra storage khareede free mein jagah bana lega (junk files, WhatsApp ki badi files, duplicate photos, backed-up photos) - naye saal ki photo/video ke liye",
+  "trend": "Aaj (26 Dec) pichhle 72 ghante mein niche ka naya broad India trend nahi mila (searches: India tech news today, ChatGPT/Gemini new feature this week, viral AI trend Instagram India, WhatsApp/UPI new rule Jan 2027 - SIM binding/1 Jan checklist 29-31 Dec ke liye rakha). Seasonal: New Year 2027 photo/video hafta - 'storage full'. Morning ai_banao (Gemini notes PDF) tha, noon free_tools (Google Files/Photos + WhatsApp) - alag pillar/tool.",
+  "handle": "Jayant Ke Guides",
+  "slot": "noon",
+  "pillar": "free_tools",
+  "cover": "Storage [FULL] hai?",
+  "cover_badge": "FREE PHONE TRICK",
+  "cover_sub": "Photo safe, jagah free",
+  "seo_title": "Phone Storage Full Kaise Khali Kare - Bina Photo Delete Kiye Free",
+  "seo_desc": "Phone storage full? Bina photo khoye Files by Google, WhatsApp Manage storage aur Google Photos se free jagah banao. Steps, galtiyan aur FAQ Hindi mein.",
+  "sources": [
+    "https://support.google.com/files/answer/9713869?hl=en",
+    "https://support.google.com/files/answer/9764075?hl=en-GB",
+    "https://support.google.com/photos/answer/6128843?hl=en",
+    "https://support.google.com/googleone/answer/9312312?hl=en-IN",
+    "https://www.croma.com/unboxed/how-to-clear-whatsapp-storage-on-android-iphone"
+  ],
+  "lines": [
+    {
+      "hi": "स्टोरेज फ़ुल? फ़ोटो डिलीट मत करो, पहले तीन जगह देखो।",
+      "cap": "Storage [Full] hai?"
+    },
+    {
+      "hi": "नए साल की फ़ोटो लेनी हैं, और फ़ोन कहता है, जगह नहीं।",
+      "cap": "Jagah [Nahi] hai?",
+      "v": {
+        "type": "icon",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "आज बिना कोई फ़ोटो खोए, फ़्री में जगह बनाएँगे।",
+      "cap": "Photo [Safe] rahegi"
+    },
+    {
+      "hi": "ज़्यादातर लोग, सबसे पहले अपनी फ़ोटो डिलीट करते हैं।",
+      "cap": "Photo [Delete] pehle",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "या कोई क्लीनर ऐप डाउनलोड कर लेते हैं।",
+      "cap": "Cleaner [App] mat lo",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "जबकि असली कचरा, तीन और जगह छिपा है।",
+      "cap": "Kachra [Kahin] aur"
+    },
+    {
+      "hi": "स्टेप एक: फ़ाइल्स बाय गूगल ऐप खोलो, और क्लीन दबाओ।",
+      "cap": "Step 1: [Clean] dabao",
+      "v": {
+        "type": "check",
+        "items": [
+          "Files by Google",
+          "Clean",
+          "Junk files"
+        ],
+        "upto": 2
+      }
+    },
+    {
+      "hi": "जंक फ़ाइल्स वाले कार्ड पे, क्लीन दबाओ, फिर क्लियर।",
+      "cap": "Junk files [Clear]",
+      "v": {
+        "type": "check",
+        "items": [
+          "Files by Google",
+          "Clean",
+          "Junk files"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "ये ऐप्स की टेम्पररी फ़ाइलें हैं, ऐप की सेटिंग नहीं बदलेगी।",
+      "cap": "Settings [Safe]"
+    },
+    {
+      "hi": "स्टेप दो: व्हाट्सऐप में सेटिंग्स, फिर स्टोरेज एंड डेटा।",
+      "cap": "Step 2: [WhatsApp] storage",
+      "v": {
+        "type": "terminal",
+        "rows": [
+          "Settings",
+          "Storage and data",
+          "Manage storage"
+        ]
+      }
+    },
+    {
+      "hi": "मैनेज स्टोरेज दबाओ, और पाँच एमबी से बड़ी फ़ाइलें देखो।",
+      "cap": "5 MB se [Badi]",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 5,
+        "label": "MB se badi files"
+      }
+    },
+    {
+      "hi": "पुराने फ़ॉरवर्ड वीडियो चुनो, और डिलीट करो।",
+      "cap": "Purane video [Delete]"
+    },
+    {
+      "hi": "ग्रुप के नाम पे दबाओ, वहाँ भी मैनेज स्टोरेज है।",
+      "cap": "Har [Group] ka hisaab"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है, डुप्लीकेट फ़ाइलें।",
+      "cap": "Asli trick: [Duplicate]"
+    },
+    {
+      "hi": "एक ही फ़ोटो, दो-तीन बार पड़ी है, अलग फ़ोल्डर में।",
+      "cap": "Ek photo, [3 baar]",
+      "v": {
+        "type": "count",
+        "from": 1,
+        "to": 3,
+        "label": "copy ek hi photo ki"
+      }
+    },
+    {
+      "hi": "स्टेप तीन: क्लीन में, डुप्लीकेट फ़ाइल्स, फिर सेलेक्ट फ़ाइल्स।",
+      "cap": "Step 3: [Duplicate] files",
+      "v": {
+        "type": "check",
+        "items": [
+          "Clean",
+          "Duplicate files",
+          "Select files"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "जिस पे ओरिजिनल लिखा है, उसे रखो, बाक़ी बिन में।",
+      "cap": "[Original] rakho"
+    },
+    {
+      "hi": "स्टेप चार: गूगल फ़ोटोज़ में, अपनी प्रोफ़ाइल फ़ोटो दबाओ।",
+      "cap": "Step 4: [Photos] app"
+    },
+    {
+      "hi": "फ़्री अप स्पेस दबाओ, बैकअप वाली फ़ोटो ऑनलाइन रहेंगी।",
+      "cap": "[Free up] space",
+      "v": {
+        "type": "check",
+        "items": [
+          "Profile photo",
+          "Free up space",
+          "Photos online safe"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "पहले: फ़ोटो डिलीट, यादें भी गईं।",
+      "cap": "Pehle: [Yaadein] gayi",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "अब: फ़ोटो भी बची, और फ़ोन में जगह भी।",
+      "cap": "Ab: [Dono] safe"
+    },
+    {
+      "hi": "कुछ सच भी सुनो।",
+      "cap": "Kuch [Sach] suno"
+    },
+    {
+      "hi": "फ़्री अप स्पेस से पहले देखो, बैकअप पूरा हुआ या नहीं।",
+      "cap": "Pehle [Backup] dekho",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "गूगल की फ़्री जगह पंद्रह जीबी है, जीमेल और ड्राइव के साथ बँटी हुई।",
+      "cap": "Google ki [Limit]",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 15,
+        "label": "GB free, sab mein bantaa"
+      }
+    },
+    {
+      "hi": "और क्लियर की हुई फ़ाइलें वापस नहीं आतीं, सोच कर दबाओ।",
+      "cap": "Wapas [Nahi] aati",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "पार्ट दो कल दोपहर एक बजे: पंद्रह जीबी फ़ुल हो, तो जीमेल कैसे साफ़ करें।",
+      "cap": "Part 2: [Gmail] kal"
+    },
+    {
+      "hi": "तुम्हारे फ़ोन में कितनी जगह बची है? कमेंट करो, सबको रिप्लाई करूँगा।",
+      "cap": "Kitni jagah? [Comment]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Storage",
+        "title": "Storage Full?",
+        "subtitle": "Photo safe, jagah free",
+        "badge": "FREE",
+        "stat_label": "Jagah",
+        "stat_from": 0,
+        "stat_to": 3,
+        "stat_style": "plain",
+        "stat_at": "l2",
+        "stat_chip": "SAAF",
+        "checklist_title": "Aaj",
+        "items": [
+          "01  Junk",
+          "02  WhatsApp",
+          "03  Duplicate"
+        ],
+        "check_at": "l1+0.3",
+        "phone": {
+          "title": "STORAGE",
+          "subtitle": "FULL",
+          "cta": "Saaf karo",
+          "line": "Photo mat khoo"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        5
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Galti",
+        "heading": "Ye mat karo",
+        "counter_fmt": "{n}/3 galti",
+        "items": [
+          {
+            "name": "Photo delete",
+            "from": "Yaadein",
+            "to": "Ruko",
+            "flip_at": "l0+1.2"
+          },
+          {
+            "name": "Cleaner app",
+            "from": "Download",
+            "to": "Mat lo",
+            "flip_at": "l1+1.0"
+          },
+          {
+            "name": "Asli kachra",
+            "from": "Chhupa",
+            "to": "Dhoondo",
+            "flip_at": "l2+1.0"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        6,
+        8
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Files by Google",
+        "items": [
+          {
+            "title": "Clean dabao",
+            "sub": "Files app",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Junk files",
+            "sub": "Clean > Clear",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "Settings safe",
+            "sub": "Temporary files",
+            "at": "l2+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        9,
+        12
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "WhatsApp",
+        "window": "Storage",
+        "prompts": [
+          {
+            "text": "> Manage storage",
+            "at": "l0+0.5"
+          }
+        ],
+        "results": [
+          {
+            "text": "5 MB se badi ✓",
+            "at": "l1+0.5"
+          },
+          {
+            "text": "Purane video ✓",
+            "at": "l2+0.5"
+          },
+          {
+            "text": "Group wise ✓",
+            "at": "l3+0.5"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Forward video",
+            "sub": "Jagah khaa rahe"
+          },
+          {
+            "chip": "✓",
+            "title": "Delete",
+            "sub": "Jagah wapas",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        13,
+        16
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Duplicate",
+        "from": 1,
+        "to": 3,
+        "style": "plain",
+        "sub": "copy ek hi photo ki",
+        "chips": [
+          "Clean tab",
+          "Select files",
+          "Original rakho"
+        ]
+      }
+    },
+    {
+      "lines": [
+        17,
+        20
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Photo delete",
+            "Yaadein gayi"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "Photo online",
+            "Phone mein jagah"
+          ]
+        },
+        "right_at": "l3",
+        "verdict": "Free up space"
+      }
+    },
+    {
+      "lines": [
+        21,
+        24
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Bina backup",
+            "sub": "Pehle check"
+          },
+          {
+            "title": "15 GB free",
+            "sub": "Sab mein bantaa"
+          },
+          {
+            "title": "Clear = gaya",
+            "sub": "Soch ke dabao"
+          }
+        ],
+        "cross_at": [
+          "l1+0.4",
+          "l2+0.4",
+          "l3+0.4"
+        ],
+        "final": {
+          "title": "Phone halka",
+          "sub": "Photo safe",
+          "bar_label": "Free",
+          "at": "l3+2.0"
+        }
+      }
+    },
+    {
+      "lines": [
+        25,
+        27
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "SAVE",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Kitni jagah bachi?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Phone storage full? Photo delete mat karo. Bina photo khoye free mein jagah banao, 3 jagah saaf karke.\nAndroid phone, WhatsApp aur Google Photos, naye saal ki photo ke liye jagah ready.\n\nGalti: sabse pehle apni photo delete karna, ya koi cleaner app download karna.\n\n4 step:\n1. Files by Google app kholo > Clean > Junk files card pe Clean > Clear. Ye apps ki temporary files hain, app ki settings nahi badalti.\n2. WhatsApp > Settings > Storage and data > Manage storage. \"5 MB se badi\" files dekho, purane forward video delete karo. Kisi group ke naam pe dabao, wahan bhi Manage storage milta hai.\n3. Asli trick: Files by Google > Clean > Duplicate files > Select files. Jis pe \"Original\" likha hai use rakho, baaki Bin mein.\n4. Google Photos > upar profile photo > Free up space. Backup wali photo phone se hatengi, Google Photos mein rahengi.\n\nSach: Free up space se pehle backup poora hua ya nahi, zaroor dekho. Google ki free jagah 15 GB hai, Gmail aur Drive ke saath banti hui. Clear ki hui files wapas nahi aati, soch ke dabao.\n\nPart 2 kal dopahar 1 baje: 15 GB full ho to Gmail kaise saaf karein.\nReel save karo. Tumhare phone mein kitni jagah bachi hai? Comment karo, sabko reply karunga.\n\n#aitools #phonetricks #storagefull #googlephotos #androidtips",
+  "article": "Naye saal ki photo lene ka time aaya aur phone ne bol diya \"Storage full\". Zyadatar log us waqt sabse pehle apni purani photo delete kar dete hain, ya Play Store se koi \"cleaner\" app utha lete hain. Dono hi galat shuruaat hain. Phone ki jagah ka bada hissa aksar photo nahi, balki apps ki temporary files, WhatsApp ke purane forward video aur ek hi photo ki do-teen copy kha rahi hoti hain. Ye guide batata hai ki Android phone par bina koi photo khoye, free mein, Google ke apne apps se jagah kaise banao. Ye har phone user ke kaam ka hai - student, office wale, ghar wale, sab.\n\n## Zaroori cheezein\n\n- Android phone\n- Files by Google app (bahut se phones mein pehle se hota hai, warna Play Store se free)\n- WhatsApp\n- Google Photos app aur Google account se login\n- Wi-Fi ya achha internet, taaki photo ka backup poora ho sake\n\n## Step 1: Junk files saaf karo\n\nFiles by Google app kholo. Menu mein Clean dabao. Wahan \"Junk files\" naam ka card dikhega, jis par likha hoga kitne MB saaf honge. \"Clean\" dabao, phir confirm karne ke liye \"Clear\" dabao. Google ke help page ke hisaab se ye wo temporary files hain jo kuch apps apne paas rakhte hain. Inhe hatane se app ki settings par asar nahi padta. Lekin dhyan rahe - jo Files by Google se clear ya delete hota hai, wo permanently chala jaata hai.\n\n## Step 2: WhatsApp ki badi files\n\nWhatsApp kholo, Settings mein jao, phir \"Storage and data\", phir \"Manage storage\". Yahan \"5 MB se badi\" (Larger than 5 MB) wali files ki list milti hai. Isme aksar purane forward video, lambe clip aur badi files hoti hain jo tumne kabhi dobara nahi dekhi. Jo nahi chahiye unhe select karo aur delete ka icon dabao.\n\nKisi ek group ne jagah bhar di hai? Us chat ko kholo, upar group ya contact ke naam par dabao, aur wahan bhi \"Manage storage\" milta hai. Files badi se chhoti ke kram mein dikhti hain, to sabse badi pehle hata sakte ho.\n\n## Step 3: Asli trick - duplicate files\n\nEk hi photo kai baar phone mein padi hoti hai - WhatsApp folder mein, Download mein, Screenshots mein. Files by Google mein Clean ke andar \"Duplicate files\" card par \"Select files\" dabao. Har group mein ek file par \"Original\" ka badge hota hai. Google ka help page bhi kehta hai ki original ko rakho. Baaki copies select karo aur \"Move to Bin\" dabao, phir confirm karo.\n\n## Step 4: Google Photos ka \"Free up space\"\n\nGoogle Photos app kholo, upar apni profile photo ya initial par dabao, aur \"Free up space\" wala option chuno. App batayega kitni jagah khali hogi. Confirm karne par sirf wo photo aur video phone se hatte hain jinka backup ho chuka hai. Wo Google Photos app mein aur photos.google.com par dikhte rahenge.\n\nIs step se pehle zaroor check karo ki backup poora hua ya nahi. Google ke hisaab se jo photo bina backup ke delete hui, wo Google Photos se wapas nahi aa sakti. Ye bhi dhyan rakho ki 30 din se nayi photo phone par reh sakti hain, aur hatne ke baad photo phone ki gallery mein ya bina internet ke nahi dikhengi.\n\n## 3 aam galtiyan\n\n1. **Pehle photo delete karna.** Asli kachra junk, WhatsApp media aur duplicate mein hota hai. Pehle wahan se shuru karo.\n2. **Bina backup ke \"Free up space\".** Pehle Google Photos mein dekho ki backup complete hai.\n3. **Bina dekhe sab select karke clear karna.** Clear ki hui files permanently jaati hain. Ek baar list dekh lo, koi zaroori document to nahi.\n\n## FAQ\n\n**Kya junk files clear karne se WhatsApp chat ya app data chala jaayega?**\nNahi. Junk files temporary files hoti hain aur Google ke mutabik app ki settings par asar nahi padta. WhatsApp ki media tum khud Manage storage se chunkar hatate ho.\n\n**Google Photos mein kitni jagah free milti hai?**\nHar Google account ko 15 GB tak free storage milta hai, aur ye Gmail, Google Drive aur Google Photos teeno mein bantaa hai. Ye bhar jaaye to backup ruk sakta hai.\n\n**Kya cleaner app download karna zaroori hai?**\nNahi. Files by Google, WhatsApp ka Manage storage aur Google Photos ka Free up space free hain aur upar ke saare kaam kar dete hain.\n\n## Limit aur sach\n\nKitni jagah khali hogi, ye har phone mein alag hai - kisi mein kuch MB, kisi mein kai GB. Koi fixed number ki guarantee nahi. Files by Google ke steps Android ke liye hain. Agar Google ka 15 GB bhi bhar gaya hai, to agle part mein dekhenge ki Gmail kaise saaf karein."
+}
