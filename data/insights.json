@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 48,
-    "media_count": 99,
+    "media_count": 100,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -797,6 +797,15 @@
       "posted_at": "2026-12-26T03:28:12.998934Z",
       "permalink": "https://www.instagram.com/reel/DhZYqrMO7q8/",
       "error": "GET https://graph.facebook.com/v22.0/18494192041117419/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-26-noon",
+      "title": "Phone storage full - bina photo khoye 3 jagah saaf karo",
+      "hook": "Storage full? Photo delete mat karo, pehle 3 jagah dekho",
+      "topic": "Phone storage full - bina photo khoye free mein jagah (free_tools, Android). Steps: (1) Files by Google > Clean > Junk files card > Clean > Clear (support.google.com/files 9713869: temporary app files, app settings affect nahi, permanently delete); (2) WhatsApp > Settings > Storage and data > Manage storage > 'Larger than 5 MB' + per-chat Manage storage (Croma Unboxed guide); (3) re-hook: Files > Clean > Duplicate files > Select files, 'Original' badge wali rakho, Move to Bin (support.google.com/files 9764075); (4) Google Photos > profile photo > Free up space - sirf backed-up device copies hatti hain, 30 din se nayi device pe reh sakti hain, gallery/offline mein nahi dikhengi (support.google.com/photos 6128843). Sach: pehle backup check, Google free storage 15 GB Gmail/Drive/Photos mein shared (googleone 9312312), junk clear permanent. Series Part 2 promise: Gmail saaf karna, 27 Dec noon.",
+      "posted_at": "2026-12-26T07:28:36.689234Z",
+      "permalink": "https://www.instagram.com/reel/DhZ0LLaSAcB/",
+      "error": "GET https://graph.facebook.com/v22.0/18137473870753242/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
