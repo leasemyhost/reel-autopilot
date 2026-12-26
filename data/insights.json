@@ -1,8 +1,8 @@
 {
   "account": {
     "id": "17841451212571971",
-    "followers_count": 49,
-    "media_count": 98,
+    "followers_count": 48,
+    "media_count": 99,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -788,6 +788,15 @@
       "posted_at": "2026-12-25T07:28:19.872100Z",
       "permalink": "https://www.instagram.com/reel/DhXPWs-TBGN/",
       "error": "GET https://graph.facebook.com/v22.0/17936337372424588/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-26-morning",
+      "title": "Notes se typed PDF, free",
+      "hook": "Tumhare 10 panne ke notes, 2 minute mein typed PDF, free",
+      "topic": "Haath ke likhe notes/hisaab/chitthi ke panno ki photo se free Gemini app mein typed PDF 2 minute mein. Facts: Gemini Apps help 14903178 - ek prompt mein 10 files tak, free accounts mein rolling upload limit; Google blog 29 Apr 2026 'Generate files in Gemini' + Workspace Updates 29 Oct 2026 (PDF preview/edit/download web + mobile); TechRadar 10 Nov 2026 handwritten notes -> PDF test (AI galti/apni taraf se jodna, proofread). Steps: seedhi photo din ki roshni, Gemini app + > 10 photo tak, prompt 'type karke saaf PDF, heading/point same, kuch mat jodo'; re-hook: 'jo shabd padh na sako ? lagao' -> sirf ? wale check; download. Sach: AI galti, free limit, Aadhaar/bank upload nahi. Hook mein CBSE board exam 16 Feb 2027 (newsonair 6-7 Nov 2026). Series Part 2 kal morning: revision sheet.",
+      "posted_at": "2026-12-26T03:28:12.998934Z",
+      "permalink": "https://www.instagram.com/reel/DhZYqrMO7q8/",
+      "error": "GET https://graph.facebook.com/v22.0/18494192041117419/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
