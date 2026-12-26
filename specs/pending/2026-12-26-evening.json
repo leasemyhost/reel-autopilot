@@ -1,0 +1,447 @@
+{
+  "id": "2026-12-26-evening",
+  "topic": "EMI pe liya phone - 1 January 2027 se RBI ke device lock niyam (tech_news, sabke phone/paise + deadline). Official: RBI (Commercial Banks - Responsible Business Conduct) Fourth Amendment Directions 2026 (RBI/2026-27/223, DOR.MCS.REC.No.193/01-01-032/2026-27, 6 Aug 2026, effective 1 Jan 2027, paras 454S-454U) + NBFC Third Amendment Directions 2026 (RBI/2026-27/230, DOR.MCS.REC.No.199/01-01-039/2026-27, paras 100S-100U) (+ LAB/RCB versions same din). Niyam: sirf usi device pe jo usi loan se finance hua + agreement mein saaf likha; 30 din past due + notice se pehle koi pabandi nahi, phir dheere-dheere; poori pabandi aur outgoing call band 60 din se pehle nahi; incoming call/SMS/SOS kabhi band nahi; kaam/rozgaar wala use nahi rok sakte; status dikhna chahiye; dues realise hone ke 1 ghante mein unlock; galat lock ya bank ki deri pe ₹250/ghanta, max disbursed loan amount; contacts/SMS/call log/photo/location access nahi. Commercial banks: dusre loan (personal) ki recovery ke liye device lock ban (Moneylife 10 Aug 2026). Shikayat: pehle bank/company ko likhit, 30 din mein jawab na ho ya santosh na ho to RBI CMS (cms.rbi.org.in) free. Sach: kist maaf nahi, 60 din baad poori pabandi ho sakti hai. Series Part 2 kal shaam: 1 Jan 2027 se baaki badlaav.",
+  "title": "EMI pe liya phone kab lock ho sakta hai - 1 January 2027 se RBI ka niyam",
+  "hook": "EMI late? Phone lock sirf 30 din baad",
+  "benefit": "Jisne phone EMI/loan pe liya hai wo jaan payega ki 1 Jan 2027 se bank/finance company kab aur kitna lock kar sakti hai, lock mein bhi kya chalu rahega, aur galat lock ya unlock mein deri pe ₹250 har ghanta muaavza + RBI CMS pe free shikayat kaise kare",
+  "trend": "1 January 2027 naye niyam coverage - ApzoMedia 26 Dec 2026 'EMI Phone Lock rules 2027', Geekman 22-23 Dec 2026 'New Rules From January 1, 2027: 7 Changes for Your Phone'; RBI directions 6 Aug 2026, effective 1 Jan 2027. Subah notes PDF, dopahar storage - alag topic. RBI fraud muaavza (19 Dec) alag niyam.",
+  "handle": "Jayant Ke Guides",
+  "slot": "evening",
+  "pillar": "tech_news",
+  "cover": "EMI phone [LOCK] niyam",
+  "cover_badge": "1 JAN 2027 RULE",
+  "cover_sub": "30 din, ₹250/ghanta haq",
+  "seo_title": "EMI Wala Phone Lock Kab Ho Sakta Hai - RBI Niyam 1 January 2027",
+  "seo_desc": "Phone EMI pe liya hai? RBI ke naye niyam 1 Jan 2027 se: 30/60 din ki shart, kya chalu rahega, 1 ghante mein unlock, ₹250 ghanta muaavza, shikayat Hindi mein.",
+  "sources": [
+    "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13665",
+    "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&amp=&Id=13672",
+    "https://www.moneylife.in/article/missed-loan-emi-banks-cannot-remotely-disable-your-phone-or-laptop-says-rbi/81303.html",
+    "https://www.apzomedia.com/emi-phone-lock-rbi-rules/",
+    "https://www.geekman.in/new-rules-january-1-2027-india/"
+  ],
+  "lines": [
+    {
+      "hi": "ईएमआई लेट? फ़ोन लॉक सिर्फ़ तीस दिन बाद।",
+      "cap": "EMI late? Phone [Lock] 30 din baad"
+    },
+    {
+      "hi": "एक जनवरी से, आरबीआई का नया नियम लागू।",
+      "cap": "1 January se RBI ka [Niyam]",
+      "v": {
+        "type": "icon",
+        "sym": "₹"
+      }
+    },
+    {
+      "hi": "फ़ोन ईएमआई पे लिया है, तो ये रील सेव करो।",
+      "cap": "Phone EMI pe? [Save] karo"
+    },
+    {
+      "hi": "छह अगस्त को आरबीआई ने बैंक और फ़ाइनेंस कंपनियों के लिए निर्देश दिए।",
+      "cap": "6 August: Bank + [NBFC]",
+      "v": {
+        "type": "check",
+        "items": [
+          "Bank",
+          "Finance company",
+          "1 Jan 2027"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "शर्त एक: लॉक सिर्फ़ उसी फ़ोन पे, जो उसी लोन से ख़रीदा।",
+      "cap": "Sirf [Usi] phone pe"
+    },
+    {
+      "hi": "और लोन एग्रीमेंट में ये साफ़ लिखा होना चाहिए।",
+      "cap": "Agreement mein [Likha] ho"
+    },
+    {
+      "hi": "पर्सनल लोन की किस्त छूटी, तो बैंक उस वजह से फ़ोन लॉक नहीं कर सकता।",
+      "cap": "Personal loan? Lock [Nahi]",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "अब टाइमलाइन समझो।",
+      "cap": "Ab [Timeline] samjho"
+    },
+    {
+      "hi": "तीस दिन तक: सिर्फ़ नोटिस, कोई पाबंदी नहीं।",
+      "cap": "30 din: sirf [Notice]",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 30,
+        "label": "din sirf notice"
+      }
+    },
+    {
+      "hi": "तीस दिन बाद, नोटिस देकर, धीरे धीरे पाबंदी।",
+      "cap": "30 ke baad: [Dheere] dheere"
+    },
+    {
+      "hi": "आउटगोइंग कॉल बंद, साठ दिन से पहले नहीं।",
+      "cap": "Outgoing call: [60] din",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 60,
+        "label": "din se pehle nahi"
+      }
+    },
+    {
+      "hi": "पर असली बात अब आती है।",
+      "cap": "Asli [Baat] ab"
+    },
+    {
+      "hi": "लॉक में भी इनकमिंग कॉल, एसएमएस और एसओएस चालू रहेंगे।",
+      "cap": "Incoming, SMS, [SOS] chalu",
+      "v": {
+        "type": "check",
+        "items": [
+          "Incoming call",
+          "SMS",
+          "SOS"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "काम से जुड़ा इस्तेमाल भी नहीं रोक सकते।",
+      "cap": "Kaam [Nahi] rukega"
+    },
+    {
+      "hi": "तुम्हारे कॉन्टैक्ट, फ़ोटो, मैसेज, लोकेशन, बैंक नहीं देख सकता।",
+      "cap": "Photo, contact: [Private]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "बकाया पैसे पहुँचे, तो एक घंटे के अंदर अनलॉक।",
+      "cap": "Paise pahunche? [Unlock] jaldi",
+      "v": {
+        "type": "check",
+        "items": [
+          "Paise pahunche",
+          "1 ghante mein unlock"
+        ],
+        "upto": 2
+      }
+    },
+    {
+      "hi": "देर हुई या गलत लॉक, तो हर घंटे ढाई सौ रुपये।",
+      "cap": "250 rupaye har [Ghanta]",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 250,
+        "label": "₹ har ghanta"
+      }
+    },
+    {
+      "hi": "कुल मुआवज़ा, लोन की रकम से ज़्यादा नहीं।",
+      "cap": "Max: [Loan] ki rakam"
+    },
+    {
+      "hi": "गलत लॉक हुआ, तो क्या करो?",
+      "cap": "Galat lock? [Kya] karo"
+    },
+    {
+      "hi": "स्टेप एक: लॉक का स्क्रीनशॉट और टाइम नोट करो।",
+      "cap": "Step 1: [Screenshot] lo"
+    },
+    {
+      "hi": "स्टेप दो: बैंक या कंपनी को लिखित शिकायत करो।",
+      "cap": "Step 2: [Likhit] shikayat"
+    },
+    {
+      "hi": "स्टेप तीन: तीस दिन में जवाब न मिले, तो आरबीआई की सीएमएस साइट पे फ़्री शिकायत।",
+      "cap": "Step 3: [RBI] CMS",
+      "v": {
+        "type": "terminal",
+        "rows": [
+          "> cms.rbi.org.in",
+          "Shikayat: FREE"
+        ]
+      }
+    },
+    {
+      "hi": "कुछ सच भी सुनो।",
+      "cap": "Kuch [Sach] suno"
+    },
+    {
+      "hi": "ये नियम किस्त माफ़ नहीं करता, किस्त टाइम पे भरो।",
+      "cap": "Kist [Maaf] nahi",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "साठ दिन बाद, एग्रीमेंट वाली पूरी पाबंदी लग सकती है।",
+      "cap": "60 din baad [Poori] pabandi",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "आज ही अपने लोन एग्रीमेंट में, फ़ोन लॉक वाली लाइन पढ़ो।",
+      "cap": "Agreement [Padho] aaj"
+    },
+    {
+      "hi": "एक जनवरी से और क्या बदल रहा है, पार्ट टू कल शाम सात बजे।",
+      "cap": "Part 2: kal [7 baje]"
+    },
+    {
+      "hi": "तुम्हारा फ़ोन ईएमआई पे है? हाँ या ना, कमेंट करो।",
+      "cap": "EMI pe phone? [Comment]"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "RBI niyam",
+        "title": "Phone EMI Lock",
+        "subtitle": "1 January 2027 se",
+        "badge": "NEW RULE",
+        "stat_label": "Lock se pehle",
+        "stat_from": 0,
+        "stat_to": 30,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "DIN",
+        "checklist_title": "Jaano",
+        "items": [
+          "01  Kab lock",
+          "02  Kya chalu",
+          "03  ₹250/ghanta"
+        ],
+        "check_at": "l1+0.3",
+        "phone": {
+          "title": "EMI",
+          "subtitle": "PHONE",
+          "cta": "Niyam dekho",
+          "line": "RBI 1 Jan 2027"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        6
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Shartein",
+        "heading": "Lock kab?",
+        "counter_fmt": "{n}/3 shart",
+        "items": [
+          {
+            "name": "Kaunsa phone",
+            "from": "Koi bhi",
+            "to": "Usi loan ka",
+            "flip_at": "l1+1.0"
+          },
+          {
+            "name": "Agreement",
+            "from": "Chupa",
+            "to": "Saaf likha",
+            "flip_at": "l2+0.8"
+          },
+          {
+            "name": "Personal loan",
+            "from": "Lock?",
+            "to": "Nahi",
+            "flip_at": "l3+1.2"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        7,
+        10
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Timeline",
+        "items": [
+          {
+            "title": "0-30 din",
+            "sub": "Sirf notice",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "30+ din",
+            "sub": "Notice, dheere pabandi",
+            "at": "l2+0.3"
+          },
+          {
+            "title": "Outgoing call",
+            "sub": "60 din tak chalu",
+            "at": "l3+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        11,
+        14
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Lock mein bhi",
+          "lines": [
+            "Incoming call",
+            "SMS + SOS",
+            "Kaam wala use"
+          ]
+        },
+        "right": {
+          "title": "Bank nahi dekhega",
+          "lines": [
+            "Contacts",
+            "Photo, SMS",
+            "Location"
+          ]
+        },
+        "right_at": "l3+0.3",
+        "verdict": "Tumhara data private"
+      }
+    },
+    {
+      "lines": [
+        15,
+        17
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Galat lock / deri",
+        "from": 0,
+        "to": 250,
+        "style": "inr",
+        "sub": "har ghanta muaavza",
+        "chips": [
+          "1 ghante mein unlock",
+          "Max = loan rakam"
+        ]
+      }
+    },
+    {
+      "lines": [
+        18,
+        21
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Galat lock?",
+        "window": "Shikayat",
+        "prompts": [
+          {
+            "text": "> Screenshot + time",
+            "at": "l1+0.3"
+          },
+          {
+            "text": "> Bank ko likhit",
+            "at": "l2+0.3"
+          },
+          {
+            "text": "> cms.rbi.org.in",
+            "at": "l3+1.0"
+          }
+        ],
+        "results": [
+          {
+            "text": "Saboot ✓",
+            "at": "l1+1.5"
+          },
+          {
+            "text": "30 din wait ✓",
+            "at": "l3+0.5"
+          },
+          {
+            "text": "RBI shikayat FREE ✓",
+            "at": "l3+2.0"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Chup raho",
+            "sub": "Nuksaan"
+          },
+          {
+            "chip": "✓",
+            "title": "Likhit shikayat",
+            "sub": "Haq maango",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        22,
+        25
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Kist maaf nahi",
+            "sub": "Time pe bharo"
+          },
+          {
+            "title": "Poori pabandi",
+            "sub": "60 din baad"
+          },
+          {
+            "title": "Agreement padho",
+            "sub": "Lock wali line"
+          }
+        ],
+        "cross_at": [
+          "l1+0.4",
+          "l2+0.4",
+          "l3+0.4"
+        ],
+        "final": {
+          "title": "Kist time pe",
+          "sub": "Haq bhi yaad",
+          "bar_label": "Ready",
+          "at": "l3+1.5"
+        }
+      }
+    },
+    {
+      "lines": [
+        26,
+        28
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "SAVE",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "EMI pe phone? Haan/Na",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "EMI pe liya phone kab lock ho sakta hai? 1 January 2027 se RBI ka naya niyam: phone lock 30 din se pehle nahi.\nPhone EMI lock, missed EMI aur finance company ke niyam, sab ek reel mein, Hindi mein.\n\nRBI ne 6 August 2026 ko bank aur finance companies (NBFC) ke liye directions jaari kiye, jo 1 January 2027 se lagu hain:\n1. Lock sirf usi phone pe jo usi loan se khareeda, aur loan agreement mein saaf likha ho.\n2. 30 din past due aur notice ke bina koi pabandi nahi. Uske baad dheere dheere.\n3. Outgoing call band 60 din se pehle nahi. Incoming call, SMS aur SOS kabhi band nahi.\n4. Bank tumhare contacts, photo, SMS, location nahi dekh sakta.\n5. Bakaya paise pahunchne ke 1 ghante mein unlock. Deri ya galat lock pe ₹250 har ghanta (max loan ki rakam tak).\n\nGalat lock hua? Screenshot + time note karo, bank ko likhit shikayat karo, 30 din mein jawab na mile to cms.rbi.org.in pe free shikayat.\n\nSach: ye niyam kist maaf nahi karta. 60 din baad agreement wali poori pabandi lag sakti hai. Kist time pe bharo. (Ye legal advice nahi, sirf RBI niyam ki jaankari.)\n\nPart 2 kal shaam 7 baje: 1 January se aur kya badal raha hai.\n\nTumhara phone EMI pe hai? Comment mein Haan ya Na likho.\n\n#rbi #emi #phonelock #technewshindi #newrules2027",
+  "article": "India mein bahut log naya smartphone EMI pe lete hain: dukaan pe hi finance company ka loan, ya bank ka consumer loan. Aise phones mein aksar ek lock wala app ya system hota hai, jisse kist na bharne pe lender phone pe pabandi laga sakta hai. Ab tak ye sawaal hamesha rehta tha ki ek kist late hui to kya phone turant band ho jaayega? Reserve Bank of India (RBI) ne iske liye saaf niyam bana diye hain, jo 1 January 2027 se lagu hain. Ye guide un sabke liye hai jinka phone, tablet ya laptop EMI pe hai, ya jo naya phone EMI pe lene wale hain.\n\nYe niyam kahan se aaye?\n\nRBI ne 6 August 2026 ko alag-alag lenders ke liye \"Responsible Business Conduct\" amendment directions jaari kiye. Commercial banks ke liye Fourth Amendment Directions 2026 (RBI/2026-27/223) aur NBFC yaani finance companies ke liye Third Amendment Directions 2026 (RBI/2026-27/230). Dono mein device lock ke liye ek jaise niyam hain, aur dono 1 January 2027 se lagu hain. Asli text rbi.org.in pe padh sakte ho.\n\nZaroori cheezein\n\n1. Tumhara loan agreement (kaagaz ya PDF jo EMI lete waqt mila).\n2. Loan account number aur EMI ki tareekh.\n3. Lender ka customer care number ya email.\n4. Phone mein screenshot lene ka tareeka (lock ka saboot rakhne ke liye).\n\nNiyam step-by-step\n\nStep 1: Lock kis phone pe ho sakta hai. Sirf usi device pe jo usi loan se khareeda gaya ho, aur loan agreement mein ye baat saaf-saaf likhi ho. Commercial banks ke liye RBI ne ye bhi kaha hai ki kisi aur loan (jaise personal loan) ki recovery ke liye phone lock ka istemaal nahi kar sakte.\n\nStep 2: 30 din ka niyam. Kist chhootne ke baad jab tak loan 30 din past due na ho aur tumhe notice na diye gaye hon, koi pabandi nahi lag sakti. Notice mein batana hota hai ki kaunsi pabandi kis kram mein lagegi.\n\nStep 3: Dheere-dheere pabandi. 30 din ke baad bhi lender ek jhatke mein phone band nahi karega, gradual tareeka apnana hoga. Poori pabandi 60 din past due ke baad hi lag sakti hai, aur outgoing call 60 din se pehle band nahi ho sakti.\n\nStep 4: Kya kabhi band nahi hoga. Incoming call, SMS aur emergency SOS kabhi restrict nahi ho sakte. Tumhare kaam ya rozgaar wala istemaal bhi nahi roka ja sakta. Aur tumhe kisi bhi waqt dikhna chahiye ki abhi kaunsi pabandi lagi hai.\n\nStep 5: Tumhara data. Lender ya uski lock wali company tumhare contacts, SMS, call log, photo ya location history ko recovery ya kisi bhi kaam ke liye access ya use nahi kar sakti.\n\nStep 6: Unlock aur muaavza. Bakaya paise lender ke paas pahunchne ke 1 ghante ke andar pabandi hatani hogi. Agar lender ki wajah se deri ho, ya galat pabandi lagi, to ₹250 har ghante ka muaavza milega. Kul muaavza utna hi ho sakta hai jitna loan diya gaya tha. Example: 10 ghante deri = ₹250 x 10 = ₹2,500.\n\nGalat lock hua to shikayat kaise karo\n\n1. Lock wali screen ka screenshot lo, aur paise bharne ka time aur receipt sambhal ke rakho.\n2. Bank ya finance company ko likhit shikayat bhejo (email ya unke app/website ke grievance section se). Kya hua, kab hua, aur kab paise bhare, sab likho.\n3. Agar 30 din mein jawab na mile, ya jawab se santosh na ho, to RBI ke Complaint Management System cms.rbi.org.in pe free shikayat kar sakte ho.\n\nCopy karne layak shikayat ka format\n\n\"Mera loan account number ___ hai. Maine ___ tareekh ko ___ baje bakaya ₹___ bhar diya, phir bhi mera phone ___ ghante tak lock raha. RBI ke 1 January 2027 se lagu device restriction niyam ke hisaab se 1 ghante mein unlock hona chahiye tha. Kripya turant unlock karein aur deri ka muaavza dein.\"\n\n3 aam galtiyan\n\n1. Agreement bina padhe sign karna. Lock wali shart wahi likhi hoti hai, EMI lene se pehle padho.\n2. Saboot na rakhna. Bina screenshot aur receipt ke shikayat kamzor hoti hai.\n3. Ye sochna ki niyam se kist maaf ho gayi. Niyam sirf tareeka tay karta hai, kist bharni hi padegi.\n\nFAQ\n\nKya ek kist late hone pe phone turant lock ho sakta hai? Nahi. 1 January 2027 se 30 din past due aur notice se pehle koi pabandi nahi lag sakti.\n\nKya lock mein call aayegi? Haan. Incoming call, SMS aur SOS kabhi band nahi ho sakte. Outgoing call 60 din se pehle band nahi ho sakti.\n\nKya ye niyam purane loan pe bhi lagu hai? RBI directions 1 January 2027 se lagu hain. Apne lender se poochho ki tumhare loan pe kaise lagu hoga, aur kuch galat lage to shikayat karo.\n\nLimit aur sach\n\nYe RBI niyam ki saral jaankari hai, legal ya financial advice nahi. Niyam kist maaf nahi karta aur 60 din baad agreement mein likhi poori pabandi lag sakti hai, isliye kist time pe bharna hi sabse achha hai. Muaavza tabhi jab deri ya galat lock lender ki wajah se ho. Har case alag ho sakta hai, isliye apna agreement aur RBI ka asli text zaroor dekho."
+}
