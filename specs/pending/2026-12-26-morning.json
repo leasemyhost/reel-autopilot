@@ -1,0 +1,404 @@
+{
+  "id": "2026-12-26-morning",
+  "topic": "Haath ke likhe notes/hisaab/chitthi ke panno ki photo se free Gemini app mein typed PDF 2 minute mein. Facts: Gemini Apps help 14903178 - ek prompt mein 10 files tak, free accounts mein rolling upload limit; Google blog 29 Apr 2026 'Generate files in Gemini' + Workspace Updates 29 Oct 2026 (PDF preview/edit/download web + mobile); TechRadar 10 Nov 2026 handwritten notes -> PDF test (AI galti/apni taraf se jodna, proofread). Steps: seedhi photo din ki roshni, Gemini app + > 10 photo tak, prompt 'type karke saaf PDF, heading/point same, kuch mat jodo'; re-hook: 'jo shabd padh na sako ? lagao' -> sirf ? wale check; download. Sach: AI galti, free limit, Aadhaar/bank upload nahi. Hook mein CBSE board exam 16 Feb 2027 (newsonair 6-7 Nov 2026). Series Part 2 kal morning: revision sheet.",
+  "title": "Notes se typed PDF, free",
+  "hook": "Tumhare 10 panne ke notes, 2 minute mein typed PDF, free",
+  "benefit": "Viewer apne haath ke likhe notes, hisaab ya chitthi ke panno ko bina typing ke, phone par free Gemini se 2 minute mein saaf typed PDF bana payega aur ghanton ki typing ya dukaan ke paise bachayega",
+  "trend": "Evergreen ai_banao (padhai cluster) + CBSE board exam 16 Feb 2027 (newsonair 6-7 Nov 2026, ~52 din baaki). Aaj ki searches (India trending, AI news, viral AI trend, WhatsApp/UPI 1 Jan rule) mein naya 24-72 ghante ka trend nahi mila; 80s AI photo trend Sep 2026 ka (purana); 1 Jan 2027 rules checklist 29-31 Dec ke liye bacha hai",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "ai_banao",
+  "cover": "Notes ki [PDF] banao",
+  "cover_badge": "FREE AI TRICK",
+  "cover_sub": "Photo lo → typed PDF",
+  "seo_title": "Notes Ki Photo Se PDF Kaise Banaye - Free Gemini Se Bina Typing",
+  "seo_desc": "Haath ke likhe notes ya hisaab ki photo se free Gemini app par 2 minute mein typed PDF banao, bina typing. Ready prompt, steps, galti check trick Hindi mein.",
+  "sources": [
+    "https://support.google.com/gemini/answer/14903178",
+    "https://techradar.com/ai-platforms-assistants/i-tried-geminis-new-feature-that-turns-handwritten-notes-into-polished-pdfs-and-its-made-me-rethink-how-useful-ai-can-be-for-everyday-tasks",
+    "https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini",
+    "https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html",
+    "https://newsonair.gov.in/cbse-releases-2027-board-exam-date-sheet-exams-begin-16th-february/"
+  ],
+  "lines": [
+    {
+      "hi": "दस पन्ने के नोट्स? दो मिनट में टाइप्ड पीडीएफ़, फ़्री।",
+      "cap": "10 panne ke notes? [PDF]"
+    },
+    {
+      "hi": "हाथ के लिखे नोट्स या हिसाब, दोबारा टाइप करने में घंटों लगते हैं।",
+      "cap": "Dobara typing? [Ghante] lagte",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "सीबीएसई बोर्ड एग्ज़ाम सोलह फ़रवरी से हैं, नोट्स अभी साफ़ कर लो।",
+      "cap": "[Board] exam 16 Feb se",
+      "v": {
+        "type": "icon",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "फ़्री जेमिनी ऐप, पन्नों की फ़ोटो से सीधी पीडीएफ़ बना देता है।",
+      "cap": "Gemini se [Free] mein"
+    },
+    {
+      "hi": "पहले: घंटों टाइपिंग, या दुकान पर पैसे देकर टाइप करवाओ।",
+      "cap": "Pehle: [Typing] ke ghante",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "अब: फ़ोटो खींचो, दो मिनट, घर बैठे।",
+      "cap": "Ab: bas [Photo] lo"
+    },
+    {
+      "hi": "स्टेप एक: हर पन्ने की सीधी फ़ोटो लो, दिन की रोशनी में।",
+      "cap": "Step 1: [Photo] lo"
+    },
+    {
+      "hi": "पन्ना पूरा दिखे, छाया न पड़े, और अक्षर साफ़ पढ़ें।",
+      "cap": "Poora panna, [Saaf] akshar",
+      "v": {
+        "type": "check",
+        "title": "Photo lo",
+        "items": [
+          "Poora panna",
+          "Chhaya nahi",
+          "Akshar saaf"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "स्टेप दो: जेमिनी ऐप खोलो, प्लस दबाओ, एक साथ दस फ़ोटो तक डालो।",
+      "cap": "Step 2: [Photo] daalo, 10 tak"
+    },
+    {
+      "hi": "स्टेप तीन: लिखो, इन पन्नों को टाइप करके एक साफ़ पीडीएफ़ बनाओ।",
+      "cap": "Step 3: [Prompt] likho",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "In panno ko type karke ek saaf PDF banao"
+      }
+    },
+    {
+      "hi": "हेडिंग और पॉइंट वैसे ही रखो, अपनी तरफ़ से कुछ मत जोड़ो।",
+      "cap": "Apni taraf se [Kuch] mat jodo",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Heading aur point waise hi rakho, apni taraf se kuch mat jodo"
+      }
+    },
+    {
+      "hi": "कुछ ही सेकंड में, पीडीएफ़ चैट में तैयार।",
+      "cap": "PDF chat mein [Ready]"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab"
+    },
+    {
+      "hi": "उसी चैट में लिखो: जो शब्द न पढ़ सको, वहाँ सवाल का निशान लगाओ।",
+      "cap": "Andaaza nahi, [Nishaan] lagao",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Jo shabd na padh sako, wahan ? lagao"
+      }
+    },
+    {
+      "hi": "अब पूरा नहीं, बस निशान वाले शब्द, अपने पन्ने से मिलाकर ठीक करो।",
+      "cap": "Sirf [Nishaan] wale theek karo"
+    },
+    {
+      "hi": "फिर डाउनलोड दबाओ, और पीडीएफ़ फ़ोन में सेव।",
+      "cap": "Download karo, [Save]"
+    },
+    {
+      "hi": "पहले: बिखरे पन्ने। अब: एक साफ़ पीडीएफ़, जो कभी नहीं खोएगी।",
+      "cap": "Ab: ek saaf [PDF]"
+    },
+    {
+      "hi": "सच भी जान लो।",
+      "cap": "Sach bhi [Jaan] lo"
+    },
+    {
+      "hi": "एआई कभी शब्द गलत पढ़ता है, या अपनी तरफ़ से जोड़ देता है।",
+      "cap": "AI [Galti] bhi karta",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "इसलिए प्रिंट करने या भेजने से पहले, एक बार ज़रूर पढ़ो।",
+      "cap": "Bhejne se pehle [Padho]"
+    },
+    {
+      "hi": "फ़्री में अपलोड की लिमिट है, थोड़ी देर बाद फिर मिलती है।",
+      "cap": "Free mein [Limit] hai",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "और आधार, बैंक या पासवर्ड वाले कागज़, कभी अपलोड मत करना।",
+      "cap": "Aadhaar, bank [Mat] daalo",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "कल सुबह नौ बजे: इन्हीं नोट्स से, एक पन्ने की रिवीज़न शीट।",
+      "cap": "Kal 9 baje: [Revision] sheet"
+    },
+    {
+      "hi": "तुम पहले कौन से पन्ने टाइप करोगे? कमेंट में लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Kaunse [Panne] pehle?"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        3
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Gemini app",
+        "title": "Notes → PDF",
+        "subtitle": "Haath ka likha, typed",
+        "badge": "FREE",
+        "stat_label": "Minute",
+        "stat_from": 0,
+        "stat_to": 2,
+        "stat_style": "plain",
+        "stat_at": "l0+0.5",
+        "stat_chip": "FREE",
+        "checklist_title": "Aaj kya",
+        "items": [
+          "01  Photo lo",
+          "02  Prompt likho",
+          "03  PDF save"
+        ],
+        "check_at": "l3+0.2",
+        "phone": {
+          "title": "NOTES",
+          "subtitle": "PDF",
+          "cta": "Download",
+          "line": "10 panne, 1 file"
+        }
+      }
+    },
+    {
+      "lines": [
+        4,
+        5
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Ghanton typing",
+            "Dukaan ke paise"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "Bas photo",
+            "2 minute",
+            "Free"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Ghar baithe"
+      }
+    },
+    {
+      "lines": [
+        6,
+        8
+      ],
+      "card": "steps",
+      "params": {
+        "window": "2 steps",
+        "items": [
+          {
+            "title": "Seedhi photo",
+            "sub": "Din ki roshni",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Poora panna",
+            "sub": "Chhaya nahi",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "+ dabao",
+            "sub": "10 photo tak",
+            "at": "l2+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        9,
+        11
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Ye likho",
+        "window": "Gemini app",
+        "prompts": [
+          {
+            "text": "> In panno ko typed PDF banao",
+            "at": "l0+0.4"
+          },
+          {
+            "text": "> Kuch mat jodo",
+            "at": "l1"
+          }
+        ],
+        "results": [
+          {
+            "text": "PDF ready ✓",
+            "at": "l2+0.3"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Heading same",
+            "sub": "Point same"
+          },
+          {
+            "chip": "✓",
+            "title": "Apna kuch nahi",
+            "sub": "Bolna zaroori",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        12,
+        14
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Asli trick",
+        "contact": "Gemini",
+        "status": "online",
+        "phone": {
+          "title": "?",
+          "subtitle": "NISHAAN",
+          "cta": "Send",
+          "line": "Usi chat mein"
+        },
+        "messages": [
+          {
+            "text": "Jo shabd padh na sako, andaaze se mat bharo, ? lagao",
+            "mine": true,
+            "at": "l1+0.6"
+          },
+          {
+            "text": "Theek hai, 4 jagah ? lagaya",
+            "at": "l1+2.4"
+          },
+          {
+            "text": "Sirf ? wale check karo",
+            "mine": true,
+            "at": "l2+0.5"
+          }
+        ],
+        "stamp": "CHECK",
+        "stamp_at": "l2+1.5"
+      }
+    },
+    {
+      "lines": [
+        15,
+        16
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Panne",
+        "from": 0,
+        "to": 10,
+        "style": "plain",
+        "sub": "1 saaf PDF",
+        "chips": [
+          "Download",
+          "Phone mein save"
+        ]
+      }
+    },
+    {
+      "lines": [
+        17,
+        21
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "AI galti",
+            "sub": "Shabd galat padhe"
+          },
+          {
+            "title": "Free limit",
+            "sub": "Baad mein phir"
+          },
+          {
+            "title": "Aadhaar/bank",
+            "sub": "Kabhi upload nahi"
+          }
+        ],
+        "cross_at": [
+          "l1+0.3",
+          "l3+0.3",
+          "l4+0.3"
+        ],
+        "final": {
+          "title": "Ek baar padho",
+          "sub": "Bhejne se pehle",
+          "bar_label": "Print se pehle",
+          "at": "l2"
+        }
+      }
+    },
+    {
+      "lines": [
+        22,
+        24
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "NOTES",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Kaunse panne pehle?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Tumhare 10 panne ke haath ke likhe notes, 2 minute mein typed PDF, free Gemini AI se.\nHandwritten notes to PDF, photo se PDF, notes typing free: bina typing, phone se.\n\n3 step:\n1. Har panne ki seedhi photo lo. Din ki roshni, poora panna dikhe, chhaya na pade\n2. Gemini app kholo, + dabao, ek saath 10 photo tak daalo\n3. Likho: \"In panno ko type karke ek saaf PDF banao. Heading aur point waise hi rakho, apni taraf se kuch mat jodo.\"\n\nAsli trick: usi chat mein likho \"Jo shabd padh na sako, andaaze se mat bharo, wahan ? lagao.\" Ab sirf ? wale shabd apne panne se milao. Phir download karo.\n\nSach: AI kabhi shabd galat padhta hai ya apni taraf se jod deta hai, isliye print ya bhejne se pehle ek baar padho. Free mein upload ki limit hai, thodi der baad phir milti hai. Aadhaar, bank ya password wale kaagaz kabhi upload mat karna.\n\nBoard exam (CBSE) 16 Feb se hain, notes abhi saaf kar lo. Kal subah 9 baje: inhi notes se 1 page ki revision sheet.\n\nTum pehle kaunse panne type karoge? Comment mein likho, sabko reply karunga.\n\n#aitools #geminihindi #aitoolsforfree #handwrittennotes #boardexam2027",
+  "article": "Haath se likhe notes, ghar ka hisaab, ya kisi chitthi ka draft - ye sab kaagaz par hota hai, aur jab inhe computer ya phone mein chahiye, to dobara type karne mein ghante lag jaate hain. Ye guide batata hai ki free Gemini app se in panno ki photo lekar seedha ek saaf, typed PDF kaise banao. Ye students (board exam ki taiyari), office wale (haath ka likha draft) aur ghar ke kaam (hisaab, recipe, list) - sabke kaam ka hai.\n\n## Ye kya hai aur kaise kaam karta hai\n\nGemini app mein tum photo, PDF jaise files upload kar sakte ho. Google ke Gemini help page ke hisaab se ek prompt mein 10 files tak daal sakte ho. Saath hi Gemini ab chat mein hi file bana deta hai - PDF, Docs, Word aur Excel jaisi. Matlab tum panno ki photo daalo, bolo \"isko typed PDF banao\", aur PDF chat mein ready milti hai, jise tum dekh sakte ho, badal sakte ho aur download kar sakte ho. TechRadar ne 10 November 2026 ko isi tarah haath ke likhe notes se PDF banakar test kiya tha.\n\n## Zaroori cheezein\n\n- Ek phone jisme Gemini app ho (Android ya iPhone), ya computer par gemini.google.com\n- Google account se login\n- Tumhare likhe hue panne\n- Achhi roshni - din ki roshni sabse achhi\n\n## Step by step\n\n**Step 1: Photo lo.** Har panne ki ek seedhi photo lo, upar se. Panna poora frame mein dikhe, kone na katein. Haath ya phone ki chhaya na pade. Flash se chamak aaye to flash band rakho. Akshar jitne saaf dikhenge, galti utni kam hogi.\n\n**Step 2: Gemini mein daalo.** Gemini app kholo. Neeche + (plus) dabao aur Gallery/Photos se panno ki photo chuno. Ek baar mein 10 tak photo daal sakte ho. Zyada panne hain to 10-10 karke alag message mein bhejo.\n\n**Step 3: Prompt likho.** Ye copy kar lo:\n\n\"In panno ko type karke ek saaf PDF banao. Heading aur point waise hi rakho, apni taraf se kuch mat jodo.\"\n\nKuch hi second mein PDF chat mein aa jaati hai.\n\n**Step 4: Asli trick - andaaza mat lagane do.** Usi chat mein likho:\n\n\"Jo shabd tum padh na sako, unhe andaaze se mat bharo, wahan ? (sawaal ka nishaan) lagao.\"\n\nAb tumhe poore notes dobara nahi padhne padenge. Bas jahan ? laga hai, wo shabd apne panne se milao aur Gemini ko bolo \"line 3 mein ? ki jagah 'prakash sanshleshan' likho\".\n\n**Step 5: Download.** PDF ke upar download ka option dabao aur phone mein save kar lo. Chaho to WhatsApp par bhej do ya print karwa lo.\n\n## Copy karne layak prompts\n\n1. \"In panno ko type karke ek saaf PDF banao. Heading aur point waise hi rakho, apni taraf se kuch mat jodo.\"\n2. \"Jo shabd padh na sako, andaaze se mat bharo, wahan ? lagao.\"\n3. \"Har panne ke upar uska number likho: Panna 1, Panna 2.\"\n4. Hisaab ke liye: \"Is panne ka hisaab ek table mein likho: tareekh, cheez, rakam. Koi number mat badlo.\"\n\n## 3 aam galtiyan\n\n1. **Tedhi ya andheri photo.** Kati hui ya chhaya wali photo mein AI shabd galat padhta hai. Seedhi, roshni wali photo lo.\n2. **Bina padhe bhej dena.** AI kabhi shabd galat padh leta hai ya apni taraf se line jod deta hai (TechRadar ke test mein bhi aisa hua). Print ya bhejne se pehle ek baar zaroor padho.\n3. **Private kaagaz upload karna.** Aadhaar, bank passbook, password ya koi bhi private document kisi bhi AI mein upload mat karo.\n\n## FAQ\n\n**Kya ye free hai?** Haan, Gemini app free hai aur photo upload karna free account mein bhi chalta hai. Par free account mein upload ki ek limit hai, jo thodi der baad reset hoti hai.\n\n**Kya Hindi mein likhe notes bhi chalenge?** Gemini Hindi samajhta hai, par haath ki likhawat jitni saaf hogi, result utna achha. Pehle 1-2 panne se try karo, phir baaki.\n\n**Ek baar mein kitne panne?** Ek prompt mein 10 files tak. Zyada panne ho to hisse mein bhejo, phir bolo \"sabko ek PDF mein jodo\".\n\n## Limit aur sach\n\nYe tool tumhara typing ka time bachata hai, par 100% sahi hone ki guarantee nahi hai. Har PDF ko ek baar apne panne se milao. Free mein upload ki limit hai. Original kaagaz sambhal kar rakho. Aur board exam (CBSE Class 10 aur 12, 16 February 2027 se) ke liye notes saaf karna achha hai, par padhna phir bhi tumhe hi hai - kal ki reel mein inhi notes se 1 page ki revision sheet banayenge."
+}

@@ -610,5 +610,12 @@
     "pillar": "tricks",
     "topic": "ChatGPT Voice ki nayi English (India) awaaz se free roz 10 minute English speaking/interview practice. Trend: OpenAI India '2026 in ChatGPT' report (Inc42 23 Dec 2026; Storyboard18, T2 Online): India mein ChatGPT Voice pe time ~7x (2025 vs 2026), education voice baatcheet mein 60%+ preparation/practice (campus placement prep, language practice). OpenAI blog 18 Dec 2026 'Introducing GPT-Live-1.2': 15 nayi voices incl. English (India), 41 voices 11 languages, GPT-Live-1.2 Quip Free/Go ka default voice model (live video sirf paid). Steps (help.openai.com 8400625 Voice FAQ): app update, Settings > Voice > Voice se awaaz chuno; message bar ka Voice icon; prompt 'tum mere English teacher ho, aasan English, galti pe pehle Hindi mein samjhao phir sahi sentence bulwao', 'job interview ke 5 aasan sawaal'. Re-hook: voice khatam karne pe transcript chat mein aata (FAQ) - usi chat mein '5 sabse badi galtiyan + sahi sentence' + 'kal ke 5 naye sentence'. Math: 10 min x 30 din = 300 min. Sach: Free = limited voice access, rolling 24 ghante, limits change (FAQ); nayi voices gradually rollout (Gizbot 20 Dec); AI galti, OTP/personal mat bolo; ek din mein English nahi, guarantee nahi. Voice ka naam nahi bola (official page pe naam nahi).",
     "hook": "ChatGPT ki Indian awaaz: free English teacher"
+  },
+  {
+    "date": "2026-12-26",
+    "slot": "morning",
+    "pillar": "ai_banao",
+    "topic": "Haath ke likhe notes/hisaab/chitthi ke panno ki photo se free Gemini app mein typed PDF 2 minute mein. Facts: Gemini Apps help 14903178 - ek prompt mein 10 files tak, free accounts mein rolling upload limit; Google blog 29 Apr 2026 'Generate files in Gemini' + Workspace Updates 29 Oct 2026 (PDF preview/edit/download web + mobile); TechRadar 10 Nov 2026 handwritten notes -> PDF test (AI galti/apni taraf se jodna, proofread). Steps: seedhi photo din ki roshni, Gemini app + > 10 photo tak, prompt 'type karke saaf PDF, heading/point same, kuch mat jodo'; re-hook: 'jo shabd padh na sako ? lagao' -> sirf ? wale check; download. Sach: AI galti, free limit, Aadhaar/bank upload nahi. Hook mein CBSE board exam 16 Feb 2027 (newsonair 6-7 Nov 2026). Series Part 2 kal morning: revision sheet.",
+    "hook": "Tumhare 10 panne ke notes, 2 minute mein typed PDF, free"
   }
 ]

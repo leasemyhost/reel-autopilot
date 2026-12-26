@@ -1,4 +1,12 @@
 {
   "note": "open series - agla part kab aur kya. Script run pehle yahan dekhe; jo due hai wahi banaye.",
-  "open": []
+  "open": [
+    {
+      "due": "2026-12-27",
+      "slot": "morning",
+      "from": "2026-12-26-morning",
+      "title": "Series Part 2: kal wali notes PDF (ya notes ki photo) se free Gemini mein 1 page ki revision sheet - sirf zaroori points, formula/date, 5 jaldi wale sawaal; board exam 16 Feb 2027; ratta/guarantee nahi",
+      "promised_in": "reel line 22 + caption + article"
+    }
+  ]
 }
