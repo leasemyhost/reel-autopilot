@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 49,
-    "media_count": 100,
+    "media_count": 101,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -788,6 +788,15 @@
       "posted_at": "2026-12-25T07:28:19.872100Z",
       "permalink": "https://www.instagram.com/reel/DhXPWs-TBGN/",
       "error": "GET https://graph.facebook.com/v22.0/17936337372424588/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-26-evening",
+      "title": "EMI pe liya phone kab lock ho sakta hai - 1 January 2027 se RBI ka niyam",
+      "hook": "EMI late? Phone lock sirf 30 din baad",
+      "topic": "EMI pe liya phone - 1 January 2027 se RBI ke device lock niyam (tech_news, sabke phone/paise + deadline). Official: RBI (Commercial Banks - Responsible Business Conduct) Fourth Amendment Directions 2026 (RBI/2026-27/223, DOR.MCS.REC.No.193/01-01-032/2026-27, 6 Aug 2026, effective 1 Jan 2027, paras 454S-454U) + NBFC Third Amendment Directions 2026 (RBI/2026-27/230, DOR.MCS.REC.No.199/01-01-039/2026-27, paras 100S-100U) (+ LAB/RCB versions same din). Niyam: sirf usi device pe jo usi loan se finance hua + agreement mein saaf likha; 30 din past due + notice se pehle koi pabandi nahi, phir dheere-dheere; poori pabandi aur outgoing call band 60 din se pehle nahi; incoming call/SMS/SOS kabhi band nahi; kaam/rozgaar wala use nahi rok sakte; status dikhna chahiye; dues realise hone ke 1 ghante mein unlock; galat lock ya bank ki deri pe ₹250/ghanta, max disbursed loan amount; contacts/SMS/call log/photo/location access nahi. Commercial banks: dusre loan (personal) ki recovery ke liye device lock ban (Moneylife 10 Aug 2026). Shikayat: pehle bank/company ko likhit, 30 din mein jawab na ho ya santosh na ho to RBI CMS (cms.rbi.org.in) free. Sach: kist maaf nahi, 60 din baad poori pabandi ho sakti hai. Series Part 2 kal shaam: 1 Jan 2027 se baaki badlaav.",
+      "posted_at": "2026-12-26T10:50:20.949278Z",
+      "permalink": "https://www.instagram.com/reel/DhaLQ_YNsyo/",
+      "error": "GET https://graph.facebook.com/v22.0/17874325029660541/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     },
     {
       "id": "2026-12-26-morning",
