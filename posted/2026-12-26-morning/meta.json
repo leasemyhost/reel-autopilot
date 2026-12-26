@@ -1,0 +1,17 @@
+{
+  "title": "Notes se typed PDF, free",
+  "topic": "Haath ke likhe notes/hisaab/chitthi ke panno ki photo se free Gemini app mein typed PDF 2 minute mein. Facts: Gemini Apps help 14903178 - ek prompt mein 10 files tak, free accounts mein rolling upload limit; Google blog 29 Apr 2026 'Generate files in Gemini' + Workspace Updates 29 Oct 2026 (PDF preview/edit/download web + mobile); TechRadar 10 Nov 2026 handwritten notes -> PDF test (AI galti/apni taraf se jodna, proofread). Steps: seedhi photo din ki roshni, Gemini app + > 10 photo tak, prompt 'type karke saaf PDF, heading/point same, kuch mat jodo'; re-hook: 'jo shabd padh na sako ? lagao' -> sirf ? wale check; download. Sach: AI galti, free limit, Aadhaar/bank upload nahi. Hook mein CBSE board exam 16 Feb 2027 (newsonair 6-7 Nov 2026). Series Part 2 kal morning: revision sheet.",
+  "hook": "Tumhare 10 panne ke notes, 2 minute mein typed PDF, free",
+  "slot": "morning",
+  "sources": [
+    "https://support.google.com/gemini/answer/14903178",
+    "https://techradar.com/ai-platforms-assistants/i-tried-geminis-new-feature-that-turns-handwritten-notes-into-polished-pdfs-and-its-made-me-rethink-how-useful-ai-can-be-for-everyday-tasks",
+    "https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini",
+    "https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html",
+    "https://newsonair.gov.in/cbse-releases-2027-board-exam-date-sheet-exams-begin-16th-february/"
+  ],
+  "id": "2026-12-26-morning",
+  "duration": 96.1,
+  "built_at": "2026-12-26T00:11:45.774833Z",
+  "status": "ready"
+}
