@@ -824,6 +824,15 @@
       "posted_at": "2026-12-27T03:28:46.688977Z",
       "permalink": "https://www.instagram.com/reel/Dhb9hFfJMUa/",
       "error": "GET https://graph.facebook.com/v22.0/17993311631880612/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-27-weekly",
+      "title": "Google AI Plus 1 saal free - college students",
+      "hook": "College student? ₹4,000+ ka Google AI free",
+      "topic": "Google AI Plus 1 saal free - India ke college students (Google India blog 20 Aug 2026 'Start the academic year with one year of Gemini, on us': 'Redeem until December 31, 2026', eligible college students, 'Valid form of payment required at sign-up', 'Not available on school-issued accounts', individual use; included Gemini Omni, 2x higher usage limits, 400 GB storage, study notebooks; after trial standard price unless cancelled; Beebom 20 Aug 2026: one.google.com/ai-student > Get student offer > SheerID verification, ₹399/mahina baad mein; Business Today 23 Sep 2026: 18+, redeem by 31 Dec 2026). Math ₹399 x 12 = ₹4,788 (sirf hisaab). Re-hook asli trick: saal baad auto charge - 11 mahine baad calendar reminder, Google One mein cancel. Share trigger: ghar mein college student ko bhejo. Sach: sirf 18+ college students, college email pe nahi, payment method zaroori, free Gemini bina plan bhi. Deadline 4 din. Weekly @jayantkeguides. Main account ke is hafte ke topics (Gmail/storage, Nano Banana, Santa voice, Connected Apps, anchoring, EMI lock) se alag.",
+      "posted_at": "2026-12-27T05:02:08.715945Z",
+      "permalink": "https://www.instagram.com/reel/DhcIM07PmLu/",
+      "error": "GET https://graph.facebook.com/v22.0/18203749924395809/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
