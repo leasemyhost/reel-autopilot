@@ -1,8 +1,8 @@
 {
   "account": {
     "id": "17841451212571971",
-    "followers_count": 49,
-    "media_count": 103,
+    "followers_count": 50,
+    "media_count": 104,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -815,6 +815,15 @@
       "posted_at": "2026-12-26T07:28:36.689234Z",
       "permalink": "https://www.instagram.com/reel/DhZ0LLaSAcB/",
       "error": "GET https://graph.facebook.com/v22.0/18137473870753242/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-27-evening",
+      "title": "1 January 2027 se 4 badlaav - WhatsApp SIM, bank SMS, Aadhaar email checklist",
+      "hook": "1 January se 4 badlaav, ek kaam free sirf 31 tak",
+      "topic": "Series Part 2 (26 Dec evening EMI lock reel ka follow-up): 1 January 2027 se 4 badlaav - phone/paise checklist (tech_news). (1) WhatsApp/Telegram/Signal SIM binding: DoT directions 28 Nov 2025, deadline 31 Dec 2026, 1 Jan se naya account sirf registered SIM wale phone mein; DoT letter 10 Dec 2026 - existing accounts 1 Jan ko band nahi, app khud SIM check, notice, phased restriction, adequate opportunity ke baad logout; WhatsApp Web chalu (Business Today 16 Dec, OneIndia 13 Dec, Pioneer 17 Dec). (2) RBI Responsible Business Conduct Third Amendment Directions 2026 (24 Jun 2026, e.g. LAB RBI/2026-27/170 para 16D/16E/17): EBT 1 Jan 2027 se, ₹500 se upar SMS zaroori, ₹500 tak bank ki internal policy, email registered ho to har EBT ka email alert, mandatory alert ka charge nahi; HDFC 1 Jan, ICICI 7 Jan, Axis 15 Jan (Business Today 22 Dec, IBTimes 20 Dec). Re-hook: bank + Aadhaar dono mein email. (3) Aadhaar App se email add/update free 1 Jul 2026 se 6 mahine = 31 Dec 2026 tak (UIDAI/PIB 3 Jul 2026); steps Services > Email Add/Update > email OTP > face auth > submit, URN (Gizbot 16 Dec); usual fee ₹75 (Gizbot/AngelOne) - reel mein number nahi bola. (4) EMI phone lock 1 line callback (kal ki reel). Sach: statement khud dekho, OTP share nahi, bank dates alag. TRAI outage rebate (PR 167/2026) aur ITR 31 Dec skip - compensation detail official PR mein verify nahi hua. Koi naya part promise nahi.",
+      "posted_at": "2026-12-27T10:37:26.346208Z",
+      "permalink": "https://www.instagram.com/reel/Dhculd2KO_P/",
+      "error": "GET https://graph.facebook.com/v22.0/18119245525866206/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     },
     {
       "id": "2026-12-27-morning",
