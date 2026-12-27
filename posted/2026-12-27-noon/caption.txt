@@ -1,0 +1,17 @@
+Gmail storage full? 15 GB khali karne ke liye paid plan se pehle ye 3 free Gmail search karo.
+Google ki free jagah Gmail, Drive aur Photos mein banti hai. Jagah bhari to naye mail aana band.
+
+Galti: seedha paise wala plan le lena, jabki jagah kuch bade purane mail kha rahe hain.
+
+Pehle check: one.google.com/storage pe dekho Gmail kitne GB le raha hai.
+1. Gmail search mein likho: has:attachment larger:10M. Jo kaam ke nahi, chuno aur Delete.
+2. Likho: older_than:2y has:attachment. Zaroori bill ya marksheet ho to pehle download karo.
+3. Asli trick: Menu > Trash > Empty trash now. Deleted mail 30 din Trash mein rehkar jagah leta hai. Spam bhi khali karo.
+4. Likho: category:promotions older_than:1y. Saal bhar purane offer wale mail hatao.
+
+Sach: Delete forever ke baad mail wapas nahi aata. Jagah update hone mein 2-3 din lag sakte hain. Aur 2 saal tak storage full raha to Google data delete kar sakta hai (Google help ke mutabik).
+
+Part 3 kal dopahar 1 baje: Google Drive ki badi files.
+Reel save karo. Tumhara Gmail kitne GB le raha hai? Comment karo, sabko reply karunga.
+
+#aitools #gmailtips #googlestorage #storagefull #phonetricks

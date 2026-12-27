@@ -1,0 +1,16 @@
+{
+  "title": "Gmail 15 GB full - 3 free search se jagah wapas",
+  "topic": "Series Part 2 (26 Dec noon 'phone storage full' ka follow-up): Google ka 15 GB full - Gmail free mein saaf karna (free_tools). Facts (Google help): 15 GB Gmail/Drive/Photos shared, Gmail mein Spam + Trash bhi count (googleone 9312312); storage full = mail send/receive band, bheje mail sender ko wapas; search has:attachment larger:10M, older_than:2y has:attachment; Trash/Spam permanently clear karne tak count; 48-72 ghante update; 2 saal over quota to content delete ho sakta hai (mail 6374270); operators larger:, older_than:, category:promotions (mail 7190); Trash 30 din baad permanent delete, Empty Trash now (mail 7401); check one.google.com/storage (9312312). Koi paid plan push nahi. Series Part 3 promise: Google Drive ki badi files, 28 Dec noon.",
+  "hook": "15 GB full? Pehle ye 3 free search karo",
+  "slot": "noon",
+  "sources": [
+    "https://support.google.com/mail/answer/6374270?hl=en",
+    "https://support.google.com/mail/answer/7190?hl=en",
+    "https://support.google.com/mail/answer/7401?hl=en",
+    "https://support.google.com/googleone/answer/9312312?hl=en"
+  ],
+  "id": "2026-12-27-noon",
+  "duration": 94.3,
+  "built_at": "2026-12-27T04:01:29.049062Z",
+  "status": "ready"
+}

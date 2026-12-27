@@ -1,0 +1,444 @@
+{
+  "id": "2026-12-27-noon",
+  "topic": "Series Part 2 (26 Dec noon 'phone storage full' ka follow-up): Google ka 15 GB full - Gmail free mein saaf karna (free_tools). Facts (Google help): 15 GB Gmail/Drive/Photos shared, Gmail mein Spam + Trash bhi count (googleone 9312312); storage full = mail send/receive band, bheje mail sender ko wapas; search has:attachment larger:10M, older_than:2y has:attachment; Trash/Spam permanently clear karne tak count; 48-72 ghante update; 2 saal over quota to content delete ho sakta hai (mail 6374270); operators larger:, older_than:, category:promotions (mail 7190); Trash 30 din baad permanent delete, Empty Trash now (mail 7401); check one.google.com/storage (9312312). Koi paid plan push nahi. Series Part 3 promise: Google Drive ki badi files, 28 Dec noon.",
+  "title": "Gmail 15 GB full - 3 free search se jagah wapas",
+  "hook": "15 GB full? Pehle ye 3 free search karo",
+  "benefit": "Viewer apna Gmail (Google ka 15 GB) bina paid plan khareede free mein saaf kar payega - bade attachment wale mail, purane attachment, Trash/Spam aur purane offer mail hata ke - taaki naye mail/OTP aana band na ho",
+  "trend": "Aaj (27 Dec) niche ka naya broad India trend nahi mila (searches: India tech news today, viral AI trend Instagram India - sirf year-ender lists). Series Part 2 due (data/series.json, 26 Dec noon reel line 25 mein promise). Seasonal: New Year photo/video hafta - Google storage full. Morning ai_banao (Gemini revision sheet) tha, noon free_tools (Gmail) - alag pillar/tool.",
+  "handle": "Jayant Ke Guides",
+  "slot": "noon",
+  "pillar": "free_tools",
+  "cover": "Gmail [FULL] hai?",
+  "cover_badge": "FREE GMAIL TRICK",
+  "cover_sub": "3 search, jagah wapas",
+  "seo_title": "Gmail Storage Full Kaise Khali Kare - 15 GB Free Mein Wapas",
+  "seo_desc": "Gmail storage full? Bina paid plan, 3 Gmail search (bade attachment, purane mail, offer mail) aur Trash khali karke free jagah banao. Steps aur FAQ Hindi mein.",
+  "sources": [
+    "https://support.google.com/mail/answer/6374270?hl=en",
+    "https://support.google.com/mail/answer/7190?hl=en",
+    "https://support.google.com/mail/answer/7401?hl=en",
+    "https://support.google.com/googleone/answer/9312312?hl=en"
+  ],
+  "lines": [
+    {
+      "hi": "पंद्रह जीबी फ़ुल? पहले ये तीन फ़्री सर्च करो।",
+      "cap": "15 GB [Full] hai?"
+    },
+    {
+      "hi": "गूगल की फ़्री जगह, जीमेल, ड्राइव और फ़ोटोज़ में बँटी है।",
+      "cap": "Gmail Drive Photos [Shared]",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 15,
+        "label": "GB free, teeno mein"
+      }
+    },
+    {
+      "hi": "जगह भरी, तो नए मेल आना बंद, भेजने वाले को वापस।",
+      "cap": "Naye mail [Band]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "कल फ़ोन साफ़ किया था, आज जीमेल की बारी।",
+      "cap": "Aaj [Gmail] ki baari"
+    },
+    {
+      "hi": "ज़्यादातर लोग, सीधा पैसे वाला प्लान ले लेते हैं।",
+      "cap": "Seedha [Plan] lena",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "जबकि जगह खा रहे हैं, कुछ बड़े पुराने मेल।",
+      "cap": "Asli wajah: [Bade] mail"
+    },
+    {
+      "hi": "पहले देखो: वन डॉट गूगल डॉट कॉम, स्लैश स्टोरेज खोलो।",
+      "cap": "Pehle [Check] karo",
+      "v": {
+        "type": "terminal",
+        "rows": [
+          "one.google.com/storage",
+          "Gmail: ? GB",
+          "Drive, Photos"
+        ]
+      }
+    },
+    {
+      "hi": "वहाँ दिखेगा, जीमेल कितने जीबी ले रहा है।",
+      "cap": "Gmail kitne [GB]"
+    },
+    {
+      "hi": "स्टेप एक: जीमेल सर्च में लिखो, हैज़ अटैचमेंट, लार्जर दस एम।",
+      "cap": "Step 1: [10 MB] se bade",
+      "v": {
+        "type": "chat",
+        "title": "Gmail search",
+        "text": "has:attachment larger:10M"
+      }
+    },
+    {
+      "hi": "दस एमबी से बड़े सारे मेल, एक साथ सामने।",
+      "cap": "Sab [Bade] mail saamne",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 10,
+        "label": "MB se bade mail"
+      }
+    },
+    {
+      "hi": "जो काम के नहीं, फ़ोटो पे टैप करके चुनो, और डिलीट।",
+      "cap": "Chuno aur [Delete]"
+    },
+    {
+      "hi": "स्टेप दो: लिखो, ओल्डर दैन टू वाई, हैज़ अटैचमेंट।",
+      "cap": "Step 2: [2 saal] purane",
+      "v": {
+        "type": "chat",
+        "title": "Gmail search",
+        "text": "older_than:2y has:attachment"
+      }
+    },
+    {
+      "hi": "ज़रूरी बिल या मार्कशीट हो, तो पहले डाउनलोड करो।",
+      "cap": "Zaroori [Download] pehle",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है, ट्रैश फ़ोल्डर।",
+      "cap": "Asli trick: [Trash]"
+    },
+    {
+      "hi": "डिलीट किया मेल, तीस दिन ट्रैश में रहता है, और जगह लेता है।",
+      "cap": "Trash bhi [Jagah] leta",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 30,
+        "label": "din Trash mein"
+      }
+    },
+    {
+      "hi": "स्टेप तीन: मेन्यू, ट्रैश, फिर एम्प्टी ट्रैश नाउ।",
+      "cap": "Step 3: [Empty] Trash",
+      "v": {
+        "type": "check",
+        "items": [
+          "Menu",
+          "Trash",
+          "Empty trash now"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "स्पैम फ़ोल्डर में भी यही करो, वो भी गिना जाता है।",
+      "cap": "[Spam] bhi khali"
+    },
+    {
+      "hi": "स्टेप चार: लिखो, कैटेगरी प्रोमोशन्स, ओल्डर दैन वन वाई।",
+      "cap": "Step 4: [Offer] wale mail",
+      "v": {
+        "type": "chat",
+        "title": "Gmail search",
+        "text": "category:promotions older_than:1y"
+      }
+    },
+    {
+      "hi": "साल भर पुराने ऑफ़र वाले मेल, अब किसी काम के नहीं।",
+      "cap": "Purane [Offer] bekaar"
+    },
+    {
+      "hi": "पहले: जगह फ़ुल, तो हर महीने पैसे।",
+      "cap": "Pehle: [Paise] har mahine",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "अब: वही फ़्री जगह, फिर से खाली।",
+      "cap": "Ab: [Free] jagah wapas",
+      "v": {
+        "type": "check",
+        "items": [
+          "Bade mail",
+          "Trash, Spam",
+          "Offer mail"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "कुछ सच भी सुनो।",
+      "cap": "Kuch [Sach] suno"
+    },
+    {
+      "hi": "डिलीट फ़ॉरएवर के बाद, मेल वापस नहीं आता।",
+      "cap": "Wapas [Nahi] aata",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "जगह दिखने में, दो-तीन दिन तक लग सकते हैं।",
+      "cap": "[2-3 din] lag sakte"
+    },
+    {
+      "hi": "और दो साल तक जगह फ़ुल रही, तो गूगल डेटा मिटा सकता है।",
+      "cap": "2 saal full = [Khatra]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "पार्ट तीन कल दोपहर एक बजे: ड्राइव की बड़ी फ़ाइलें।",
+      "cap": "Part 3: [Drive] kal"
+    },
+    {
+      "hi": "तुम्हारा जीमेल कितने जीबी ले रहा है? कमेंट करो, सबको रिप्लाई करूँगा।",
+      "cap": "Kitne GB? [Comment]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "card": "hero",
+      "params": {
+        "window": "Gmail",
+        "title": "15 GB Full?",
+        "subtitle": "3 free search",
+        "badge": "FREE",
+        "stat_label": "GB",
+        "stat_from": 0,
+        "stat_to": 15,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "SHARED",
+        "checklist_title": "Aaj",
+        "items": [
+          "01  Bade mail",
+          "02  Trash",
+          "03  Offer mail"
+        ],
+        "check_at": "l1+0.3",
+        "phone": {
+          "title": "GMAIL",
+          "subtitle": "FULL",
+          "cta": "Saaf karo",
+          "line": "Plan mat lo"
+        }
+      },
+      "lines": [
+        0,
+        2
+      ]
+    },
+    {
+      "card": "list_scan",
+      "params": {
+        "window": "Galti",
+        "heading": "Ye mat karo",
+        "counter_fmt": "{n}/3",
+        "items": [
+          {
+            "name": "Kal phone",
+            "from": "Saaf",
+            "to": "Aaj Gmail",
+            "flip_at": "l0+1.0"
+          },
+          {
+            "name": "Paid plan",
+            "from": "Seedha",
+            "to": "Ruko",
+            "flip_at": "l1+1.0"
+          },
+          {
+            "name": "Bade mail",
+            "from": "Chhupe",
+            "to": "Dhoondo",
+            "flip_at": "l2+1.0"
+          }
+        ]
+      },
+      "lines": [
+        3,
+        5
+      ]
+    },
+    {
+      "card": "terminal",
+      "params": {
+        "label": "Gmail",
+        "window": "Search",
+        "prompts": [
+          {
+            "text": "> has:attachment larger:10M",
+            "at": "l2+0.5"
+          }
+        ],
+        "results": [
+          {
+            "text": "Storage check ✓",
+            "at": "l0+0.8"
+          },
+          {
+            "text": "10 MB+ mail ✓",
+            "at": "l3+0.5"
+          },
+          {
+            "text": "Delete ✓",
+            "at": "l4+0.5"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Bade attachment",
+            "sub": "Jagah khaa rahe"
+          },
+          {
+            "chip": "✓",
+            "title": "Delete",
+            "sub": "Jagah wapas",
+            "green": true
+          }
+        ]
+      },
+      "lines": [
+        6,
+        10
+      ]
+    },
+    {
+      "card": "steps",
+      "params": {
+        "window": "Step 2",
+        "items": [
+          {
+            "title": "2 saal purane",
+            "sub": "older_than:2y",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Zaroori file",
+            "sub": "Pehle download",
+            "at": "l1+0.3"
+          }
+        ]
+      },
+      "lines": [
+        11,
+        12
+      ]
+    },
+    {
+      "card": "big_number",
+      "params": {
+        "label": "Trash",
+        "from": 0,
+        "to": 30,
+        "style": "plain",
+        "sub": "din tak jagah leta",
+        "chips": [
+          "Menu",
+          "Trash",
+          "Empty now"
+        ]
+      },
+      "lines": [
+        13,
+        16
+      ]
+    },
+    {
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Jagah full",
+            "Paid plan"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "Purane mail gaye",
+            "Free jagah"
+          ]
+        },
+        "right_at": "l3",
+        "verdict": "₹0 mein saaf"
+      },
+      "lines": [
+        17,
+        20
+      ]
+    },
+    {
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Delete forever",
+            "sub": "Wapas nahi"
+          },
+          {
+            "title": "2-3 din",
+            "sub": "Update hone mein"
+          },
+          {
+            "title": "2 saal full",
+            "sub": "Data khatre mein"
+          }
+        ],
+        "cross_at": [
+          "l1+0.4",
+          "l2+0.4",
+          "l3+0.4"
+        ],
+        "final": {
+          "title": "Gmail halka",
+          "sub": "Mail aate rahenge",
+          "bar_label": "Free",
+          "at": "l3+2.0"
+        }
+      },
+      "lines": [
+        21,
+        24
+      ]
+    },
+    {
+      "card": "cta",
+      "params": {
+        "keyword": "SAVE",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Kitne GB bhara?",
+        "dm_sub": "Comment karo, reply milega"
+      },
+      "lines": [
+        25,
+        27
+      ]
+    }
+  ],
+  "caption": "Gmail storage full? 15 GB khali karne ke liye paid plan se pehle ye 3 free Gmail search karo.\nGoogle ki free jagah Gmail, Drive aur Photos mein banti hai. Jagah bhari to naye mail aana band.\n\nGalti: seedha paise wala plan le lena, jabki jagah kuch bade purane mail kha rahe hain.\n\nPehle check: one.google.com/storage pe dekho Gmail kitne GB le raha hai.\n1. Gmail search mein likho: has:attachment larger:10M. Jo kaam ke nahi, chuno aur Delete.\n2. Likho: older_than:2y has:attachment. Zaroori bill ya marksheet ho to pehle download karo.\n3. Asli trick: Menu > Trash > Empty trash now. Deleted mail 30 din Trash mein rehkar jagah leta hai. Spam bhi khali karo.\n4. Likho: category:promotions older_than:1y. Saal bhar purane offer wale mail hatao.\n\nSach: Delete forever ke baad mail wapas nahi aata. Jagah update hone mein 2-3 din lag sakte hain. Aur 2 saal tak storage full raha to Google data delete kar sakta hai (Google help ke mutabik).\n\nPart 3 kal dopahar 1 baje: Google Drive ki badi files.\nReel save karo. Tumhara Gmail kitne GB le raha hai? Comment karo, sabko reply karunga.\n\n#aitools #gmailtips #googlestorage #storagefull #phonetricks",
+  "article": "Gmail storage full ka matlab kya hai, aur ye kiske kaam ka hai\n\nHar Google account ko 15 GB free jagah milti hai. Ye jagah sirf Gmail ki nahi hai - Gmail, Google Drive aur Google Photos teeno isi 15 GB mein se lete hain. Gmail mein har mail aur uske attachment (PDF, photo, video) jagah lete hain, aur Spam aur Trash folder ke mail bhi isi mein gine jaate hain. Jab ye jagah bhar jaati hai, to Google ke hisaab se tum naye mail bhej ya le nahi paoge, aur jo tumhe mail bhejega uske paas mail wapas chala jayega. Bank ka OTP, naukri ka call letter, college ka notice - sab atak sakta hai. Ye guide har us insaan ke kaam ki hai jiska Gmail ya Google storage \"full\" dikha raha hai aur jo paid plan lene se pehle free tareeka try karna chahta hai.\n\nKya chahiye\n\n1. Phone mein Gmail app (ya computer/phone browser mein gmail.com).\n2. Apna Google account login.\n3. 5-10 minute aur thoda dhyaan - kyunki permanently delete kiya mail wapas nahi aata.\n\nStep 0: pehle dekho jagah kaun kha raha hai\n\nBrowser mein one.google.com/storage kholo (Google ka storage manager). Wahan dikhega ki Gmail, Drive aur Photos alag-alag kitne GB le rahe hain. Agar Gmail sirf 1-2 GB le raha hai aur Photos 12 GB, to asli kaam Photos mein hai - kal wali reel (phone storage, Google Photos Free up space) dekho. Agar Gmail zyada le raha hai, to neeche ke steps karo.\n\nStep 1: 10 MB se bade mail dhoondo\n\nGmail app kholo, upar search bar pe tap karo aur bilkul aise likho:\n\nhas:attachment larger:10M\n\nSearch dabao. Ab saamne wo saare mail aa jayenge jinke attachment 10 MB se bade hain. Ye Google ka official search tareeka hai (Gmail Help: \"Refine searches in Gmail\"). Har mail ki left wali photo/gol icon pe tap karke mail chuno, aur upar Delete (dabba) icon dabao. Google khud kehta hai ki bahut bade attachment wale ek-do mail hatane se hi kaafi jagah ban sakti hai. Chaaho to 5M likh ke 5 MB se bade bhi dekh sakte ho.\n\nStep 2: 2 saal purane attachment\n\nSearch bar mein likho:\n\nolder_than:2y has:attachment\n\nYe 2 saal se purane attachment wale mail dikhayega. Dhyaan: inme tumhara bill, marksheet, offer letter, ticket ho sakta hai. Jo zaroori hai use pehle download karke phone ya pen drive mein rakh lo, phir delete karo.\n\nStep 3: asli trick - Trash aur Spam khali karo\n\nDelete kiya mail turant gayab nahi hota. Wo 30 din Trash folder mein rehta hai, aur tab tak jagah leta rehta hai. Gmail app mein upar left wala Menu (teen line) dabao, Trash kholo, aur upar \"Empty trash now\" dabao. Phir Menu > Spam mein bhi yahi karo. Google ke mutabik Spam aur Trash bhi storage mein gine jaate hain jab tak tum unhe permanently clear nahi karte.\n\nStep 4: purane offer wale mail\n\nSearch bar mein likho:\n\ncategory:promotions older_than:1y\n\nYe saal bhar purane Promotions (offer, sale, newsletter) wale mail dikhayega. Inme se zyadatar kisi kaam ke nahi. Phone pe ek-ek chun ke delete karna lamba lage, to computer ya phone browser mein gmail.com kholo, wahi search karo, upar wala Select box dabao aur \"Select all conversations that match this search\" chuno, phir Delete. Iske baad Trash phir se khali karna mat bhoolna.\n\nCopy karne layak search\n\nhas:attachment larger:10M\nfilename:pdf larger:5M\nolder_than:2y has:attachment\ncategory:promotions older_than:1y\n\n3 aam galtiyan\n\n1. Seedha paid plan le lena. Pehle ye free steps karo - bahut baar jagah purane bade mail ne hi gheri hoti hai.\n2. Delete karke Trash khali na karna. Jab tak Trash khali nahi, jagah wapas nahi milti (warna 30 din baad apne aap).\n3. Bina dekhe sab delete kar dena. Bank statement, marksheet, ID wale mail pehle download karo. \"Delete forever\" ke baad mail wapas nahi aata.\n\nFAQ\n\nSawaal: Delete karne ke baad bhi storage full kyun dikh raha hai?\nJawab: Google ke hisaab se ek saath bahut saari files delete karne par storage update hone mein 48-72 ghante (2-3 din) lag sakte hain. Trash aur Spam khali kiya ya nahi, ye bhi check karo.\n\nSawaal: Kya Gmail full hone par mera data delete ho jayega?\nJawab: Turant nahi. Lekin Google ki help ke mutabik agar tum 2 saal tak storage limit se upar rahe, to Google tumhara Gmail, Drive aur Photos ka content delete kar sakta hai. Isliye full storage ko lamba mat chhodo.\n\nSawaal: Kya Trash se mail wapas aa sakta hai?\nJawab: Haan, delete karne ke 30 din tak Trash se mail wapas la sakte ho. Trash khali karne ya 30 din ke baad wo hamesha ke liye chala jaata hai.\n\nLimit aur sach\n\nYe sab steps free hain, koi app ya paid plan nahi chahiye. Lekin kitni jagah bachegi ye tumhare mail par depend karta hai - kisi ko 200 MB milega, kisi ko kai GB. Koi fixed number ki guarantee nahi. Gmail app ka menu thoda alag dikh sakta hai version ke hisaab se. Agla hissa (Part 3): Google Drive ki badi files kaise dhoondo aur hatao."
+}
