@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 49,
-    "media_count": 101,
+    "media_count": 102,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -815,6 +815,15 @@
       "posted_at": "2026-12-26T07:28:36.689234Z",
       "permalink": "https://www.instagram.com/reel/DhZ0LLaSAcB/",
       "error": "GET https://graph.facebook.com/v22.0/18137473870753242/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-27-morning",
+      "title": "Notes se 1 page revision sheet, free",
+      "hook": "Tumhara poora chapter 1 page mein, 2 minute, free",
+      "topic": "Series Part 2 (26 Dec morning 'notes se typed PDF' ka follow-up): kal wali notes PDF/photo se free Gemini app mein ek chapter ki 1 page revision sheet (10 zaroori point, formula/tareekh table, 5 chhote sawaal) - prompt 'sirf in notes se, bahar ka mat jodo'; re-hook asli trick: usi chat mein 'mujhse ek-ek sawaal poocho, galat ho to wahi hissa aasaan bhasha mein samjhao' (Gemini help 16275879: quiz/study guide, Add files as source; Google blog Apr 2026 'study for finals with Gemini': test yourself, study guides from notes). Hook mein CBSE board exam 16 Feb 2027 (newsonair 6-7 Nov 2026), 51 din baaki. Sach: AI point chhode/formula galat - kitaab se milao, padhai ki jagah nahi, number guarantee nahi, free upload limit. Koi naya part promise nahi; profile-visit trigger (kal wali reel).",
+      "posted_at": "2026-12-27T03:28:46.688977Z",
+      "permalink": "https://www.instagram.com/reel/Dhb9hFfJMUa/",
+      "error": "GET https://graph.facebook.com/v22.0/17993311631880612/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
