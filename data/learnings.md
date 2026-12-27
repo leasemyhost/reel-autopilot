@@ -293,3 +293,73 @@ Autopilot total (main): ~3,650 views / 10 reels (22-mor, 22-noon purane page pe,
 3. ai_banao: **Interview ka "apne baare mein batao" jawab, free AI se, 60 second** - naukri broad audience, resume (1.1K) family; prompt + bolne ki practice. Sach: ratta nahi, apni baat.
 4. ai_banao: **Shaadi/function ka WhatsApp video invite, free** - shaadi card (807) ka follow-up, sardi shaadi season; tool + free limit verify.
 5. free_tools: **Google Lens se English form/notice ka Hindi matlab, bina typing** - har phone user; bank/sarkari form example (medical parcha nahi), concrete output = samjha hua form.
+
+## Weekly review - 27 Dec 2026 (week 6: 21 - 27 Dec)
+
+**Data source:** Graph API per-reel insights abhi bhi blocked (`(#10) Application does not have permission`, 94/94 reels) - 6 hafte se. Views = public play counts (vidIQ `ig_profile_reels`, 27 Dec ~21:15 IST, 10 credit; balance 75 -> 65, reset 24 Jan). Reach, avg watch time, shares, saves **nahi mile**. 27 Dec ki 3 reels sirf kuch ghante purani.
+
+**Followers:** 45 (20 Dec) -> **50** (27 Dec, Graph API) = **+5** (pichhle hafte +4, +2, +8, +13). Media count 104.
+**Posts:** 21/21 slot + 1 weekly (2nd account @jayantkeguides, Google AI Plus students) = 22, koi miss nahi, errors.log khaali. Jayant ka manual LMH Market Saarthi billing promo (24 Dec, 145s) 93 views.
+**Views main (21 reels):** **2,223 total, avg ~106/reel.** 6 Dec hafte ka avg ~375 tha (5 reels 1.1K+). **Is hafte ek bhi reel 150 paar nahi** - sab 33-148 ki band mein. Matlab reels sirf pehle test pool (followers + thode non-followers) tak ja rahi hain, explore/reels feed mein push nahi mil raha.
+
+| Reel | Pillar | Hook | Len | Views |
+|---|---|---|---|---|
+| 27 noon Gmail 15 GB full (series P2) | free_tools | "15 GB full? Pehle ye 3 free search karo" | 94s | **148** (kuch ghante) |
+| 23 noon Interview: kamzori kya hai | tricks | "Tumhari kamzori kya hai? Tumhara jawab, 2 minute mein free" | 97s | **139** |
+| 26 eve EMI phone lock 30 din (RBI) | tech_news | "EMI late? Phone lock sirf 30 din baad" | 104s | **135** |
+| 21 mor Holiday homework time table P2 | ai_banao | "Aakhri 2 din ka rona band..." | 82s | 128 |
+| 22 noon Interview: apne baare mein | ai_banao | "Apne baare mein batao? ..." | 80s | 128 |
+| 22 eve ChatGPT Santa voice | tricks | "Christmas pe bachche ki Santa se baat, free" | 80s | 123 |
+| 21 noon English form Hindi mein | free_tools | "Bank ka English form? 10 second mein Hindi" | 80s | 122 |
+| 25 eve ChatGPT Indian English teacher | tricks | "ChatGPT ki Indian awaaz: free English teacher" | 92s | 120 |
+| 27 mor Chapter 1 page revision | ai_banao | "Tumhara poora chapter 1 page mein..." | 102s | 120 (kuch ghante) |
+| 22 mor Website client P2 (rate) | ai_kamai | "Free demo ke baad ₹2,000 aise maango" | 102s | 119 |
+| 23 mor Budget sheet | ai_banao | "Salary 20 tareekh tak khatam?..." | 86s | 116 |
+| 24 noon Interview: kyun rakhein | tricks | "Tumhe kyun rakhein? ..." | 104s | 116 |
+| 26 noon Phone storage full (series P1) | free_tools | "Storage full? Photo delete mat karo..." | 101s | 116 |
+| 24 eve New Year party link scam | tech_news | "Stop! New Year party ka ye link mat kholo" | 83s | 115 |
+| 27 eve 1 January se 4 badlaav | tech_news | "1 January se 4 badlaav, ek kaam free sirf 31 tak" | 95s | 115 (kuch ghante) |
+| 26 mor Haath ke notes -> PDF | ai_banao | "Tumhare 10 panne ke notes, 2 minute mein typed PDF" | 96s | 110 |
+| 21 eve New Year AI photo trend | ai_banao | "Stop! 2027 trend ke liye app mat khareedo" | 93s | **80** |
+| 25 mor Purani photo nayi | ai_banao | "Tumhari 30 saal purani photo, 2 minute mein nayi" | 96s | **59** |
+| 23 eve Gemini Connected Apps Zepto cart | tech_news | "Gemini se Zepto cart, but pehle ye dekho" | 88s | **45** |
+| 24 mor Bachat goal tab (budget P2) | ai_banao | "2027 mein ₹12,000 bachane hain? Sheet bata degi" | 106s | **36** |
+| 25 noon Anchoring script backup line | tricks | "Stage pe atak gaye? Free AI ki 3 backup line" | 94s | **33** |
+
+Pillar avg: free_tools 129 (3), ai_kamai 119 (1), tricks 106 (5), tech_news 103 (4), ai_banao **97 (8)**.
+
+### Top 3 vs bottom 3
+- **Top:** Gmail/phone storage (har phone user ka roz ka dard, "paid plan se pehle free" angle), interview sawaal series (naukri, broad, ek concrete jawab), EMI phone lock (official RBI niyam, paise + phone). Teeno mein dard pehle 3 shabd mein ("15 GB full?", "kamzori kya hai?", "EMI late?") aur sawaal-wala hook.
+- **Bottom:** anchoring script (sirf jinko stage pe bolna hai - narrow occasion), bachat goal (budget sheet ka Part 2 - "kal wali sheet" pe depend, akele mein adhoora lagta hai), Zepto cart (Connected Apps = feature announcement + sirf metro quick-commerce users), purani photo (bahut creators kar chuke, naya kuch nahi), New Year AI photo trend (80 - trend late/saturated).
+- **Card types koi farak nahi bata rahe:** har reel mein wahi hero/compare/crosses/steps/terminal/cta (+ big_number/list_scan/chat). Top aur bottom dono mein same set. Format sab reels ka ek jaisa hai - ye khud ek suspect hai (neeche).
+- **Length:** top 3 = 94-104s, bottom 3 = 88-106s. Length se farak nahi dikha; lekin 6 Dec ke 1.1K hits 72-88s the aur is hafte avg ~94s hai (14 mein se 9 reels 93s+).
+
+### Kya badla / kyun sab flat
+- Ye **plateau** hai, kisi ek pillar ka flop nahi: 21 mein se 16 reels 110-148 ke beech. Koi pillar "lagaatar flop" ki definition (baaki se saaf neeche, 2+ hafte) poori nahi karta - ai_banao ka avg sabse kam hai par uske 3 bottom reels topic ki wajah se (sequel/saturated/trend late), pillar ki wajah se nahi. **PLAYBOOK pillars unchanged.**
+- Suspects (data nahi, isliye test karna): (1) **hook template thakaan** - "___, 2 minute mein, free" is hafte **8 baar** (13 Dec se niyam: koi bhi opening max 2/hafta); (2) har reel ek hi visual template + ek hi awaaz/music, 3 reel roz - IG same-looking content ko kam push karta hai; (3) Part 2 reels jo Part 1 pe depend karti hain; (4) length creep ~94s.
+
+### Double down
+1. **Storage series** (phone -> Gmail -> Drive -> WhatsApp backup) - sabka dard, free fix, official Google help source. Har part apne aap mein poora.
+2. **Interview sawaal series** - har hafte 1-2 (salary expectation, notice period, "koi sawaal hai?"), ek hi sawaal = ek reel.
+3. **Sabke paise/phone wala official niyam** with date (EMI lock type) - max 2/hafta.
+4. Hook = **dard wala sawaal 3-4 shabd mein** ("EMI late?", "15 GB full?") - top 3 ka common pattern.
+
+### Band / kam karo
+- **"2 minute mein, free" hook max 2/hafta** (is hafte 8). Alternate: sawaal-dard, galti ("Photo delete mat karo"), number ("15 GB").
+- **Sequel jo pichhli reel pe depend kare** band ("kal wali sheet") - Part 2 bhi bina Part 1 dekhe samajh aaye.
+- Narrow occasion (anchoring, sirf metro quick-commerce) aur saturated topic (purani photo restore, viral AI photo trend 2+ din late) - skip.
+- Feature-announcement news (Connected Apps) - pehle se niyam hai, phir toota.
+
+### Test agle hafte (plateau todne ke liye)
+- **3 reels 60-75s** (baaki 80-95s) - same pillar mein compare.
+- Hook pehle 1 sec mein bada on-screen sawaal + seedha result dikhao (pehle "after", phir steps).
+
+### Fix (Jayant ke liye) - 6 hafte se pending
+- Meta token mein `instagram_manage_insights` + Page `read_insights` add karke regenerate karo. Bina watch time/reach ke plateau ki asli wajah (hook drop vs share na hona) pata nahi chal sakti. vidIQ 65 credit bache (24 Jan reset) - sirf weekly review ke liye.
+
+### Agle hafte ke 5 topic ideas (post se pehle facts official source se verify)
+1. free_tools: **Storage series P3 - Google Drive ki sabse badi files 1 click mein dhundho** (28 Dec noon pe promise kiya hua; drive.google.com storage view, Google help source).
+2. free_tools: **Storage P4 - WhatsApp backup Google storage kha raha hai? Video backup off karo** (WhatsApp/Google official help se verify ki backup ab 15 GB mein count hota hai ya nahi).
+3. tricks: **Interview: "salary kitni chahiye?" ka jawab, free ChatGPT se** - range kaise bolo, sach (koi guarantee nahi), series ka next part.
+4. ai_banao: **Naye saal pe resume update - pichhle saal ka kaam 3 line mein, free AI** - January hiring season, resume (1.1K) family; hook "2 minute free" nahi.
+5. tech_news: **1 January ke baad: ye 2 cheez abhi check karo** (sirf jo niyam official notification se sach mein lagu hue - SIM binding / EMI lock follow-up; afwaah nahi). Agar koi naya official niyam na ho to skip karke trending AI angle lo.
