@@ -1,0 +1,444 @@
+{
+  "id": "2026-12-27-evening",
+  "topic": "Series Part 2 (26 Dec evening EMI lock reel ka follow-up): 1 January 2027 se 4 badlaav - phone/paise checklist (tech_news). (1) WhatsApp/Telegram/Signal SIM binding: DoT directions 28 Nov 2025, deadline 31 Dec 2026, 1 Jan se naya account sirf registered SIM wale phone mein; DoT letter 10 Dec 2026 - existing accounts 1 Jan ko band nahi, app khud SIM check, notice, phased restriction, adequate opportunity ke baad logout; WhatsApp Web chalu (Business Today 16 Dec, OneIndia 13 Dec, Pioneer 17 Dec). (2) RBI Responsible Business Conduct Third Amendment Directions 2026 (24 Jun 2026, e.g. LAB RBI/2026-27/170 para 16D/16E/17): EBT 1 Jan 2027 se, ₹500 se upar SMS zaroori, ₹500 tak bank ki internal policy, email registered ho to har EBT ka email alert, mandatory alert ka charge nahi; HDFC 1 Jan, ICICI 7 Jan, Axis 15 Jan (Business Today 22 Dec, IBTimes 20 Dec). Re-hook: bank + Aadhaar dono mein email. (3) Aadhaar App se email add/update free 1 Jul 2026 se 6 mahine = 31 Dec 2026 tak (UIDAI/PIB 3 Jul 2026); steps Services > Email Add/Update > email OTP > face auth > submit, URN (Gizbot 16 Dec); usual fee ₹75 (Gizbot/AngelOne) - reel mein number nahi bola. (4) EMI phone lock 1 line callback (kal ki reel). Sach: statement khud dekho, OTP share nahi, bank dates alag. TRAI outage rebate (PR 167/2026) aur ITR 31 Dec skip - compensation detail official PR mein verify nahi hua. Koi naya part promise nahi.",
+  "title": "1 January 2027 se 4 badlaav - WhatsApp SIM, bank SMS, Aadhaar email checklist",
+  "hook": "1 January se 4 badlaav, ek kaam free sirf 31 tak",
+  "benefit": "Viewer jaan payega ki 1 Jan 2027 se WhatsApp naya account, ₹500 tak bank SMS aur EMI phone lock mein kya badla, aur 31 Dec se pehle Aadhaar App mein email free mein jod ke + bank mein email daal ke har payment ka alert pakka kar payega (fees + fraud ka khatra bachega)",
+  "trend": "1 January 2027 naye niyam coverage - IBTimes 20 Dec 2026, Pioneer 17 Dec 2026, Business Today 22 Dec 2026 (₹500 SMS), Business Today 16 Dec 2026 (SIM binding), TheWeek 21 Dec 2026 (Aadhaar email free 31 Dec). Series Part 2 promised in 26 Dec evening reel. Subah revision sheet, dopahar Gmail storage - alag topic.",
+  "handle": "Jayant Ke Guides",
+  "slot": "evening",
+  "pillar": "tech_news",
+  "cover": "1 Jan se [4] badlaav",
+  "cover_badge": "NEW RULES 2027",
+  "cover_sub": "31 Dec tak ek kaam free",
+  "seo_title": "1 January 2027 Se Naye Niyam - WhatsApp SIM, Bank SMS, Aadhaar Email",
+  "seo_desc": "1 January 2027 se kya badla? WhatsApp SIM binding, ₹500 tak bank SMS ka niyam, Aadhaar email update free 31 Dec tak aur EMI phone lock. Aasan checklist Hindi mein.",
+  "sources": [
+    "https://www.businesstoday.in/technology/photo/new-whatsapp-accounts-need-the-sim-in-the-phone-from-january-1-2027-the-rules-13-month-journey-573767-2026-12-16",
+    "https://www.oneindia.com/india/whatsapp-telegram-sim-binding-what-changes-for-users-from-january-2027-8287729.html",
+    "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13546",
+    "https://www.businesstoday.in/india/story/making-small-upi-payments-your-bank-may-stop-sending-sms-alerts-from-january-heres-why-574883-2026-12-22",
+    "https://www.uidai.gov.in/images/UIDAI_Enables_Free_Email_Update_in_Aadhaar.pdf",
+    "https://www.gizbot.com/how-to/tips-tricks/aadhaar-email-update-free-till-december-31-how-to-add-email-aadhaar-app-steps-130391.html",
+    "https://www.ibtimes.co.in/5-major-changes-january-1-2027-bank-sms-alerts-sim-binding-new-itr-fees-more-909298",
+    "https://dailypioneer.com/business-and-finance/new-rules-from-january-1-2027-bank-sms-alerts-sim-binding-used-car-sales-and-more"
+  ],
+  "lines": [
+    {
+      "hi": "एक जनवरी से चार बदलाव, एक काम फ़्री सिर्फ़ इकतीस तक।",
+      "cap": "1 January se 4 [Badlaav]",
+      "v": {
+        "type": "icon",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "व्हाट्सऐप, बैंक एसएमएस, ईएमआई फ़ोन और आधार।",
+      "cap": "WhatsApp, SMS, EMI, [Aadhaar]",
+      "v": {
+        "type": "check",
+        "items": [
+          "WhatsApp SIM",
+          "Bank SMS",
+          "EMI phone",
+          "Aadhaar email"
+        ],
+        "upto": 4
+      }
+    },
+    {
+      "hi": "ये रील सेव करो, और घर वालों को भेजो।",
+      "cap": "[Save] karo, ghar bhejo"
+    },
+    {
+      "hi": "पहला: व्हाट्सऐप और टेलीग्राम का सिम नियम।",
+      "cap": "1: WhatsApp [SIM] niyam"
+    },
+    {
+      "hi": "एक जनवरी से नया अकाउंट, सिर्फ़ उसी सिम वाले फ़ोन में बनेगा।",
+      "cap": "Naya account: [SIM] phone mein"
+    },
+    {
+      "hi": "पुराना अकाउंट एक जनवरी को अचानक बंद नहीं होगा।",
+      "cap": "Purana account: [Band] nahi"
+    },
+    {
+      "hi": "ऐप ख़ुद सिम चेक करेगा, नोटिस आए तो वो सिम उसी फ़ोन में डालो।",
+      "cap": "Notice aaye? [SIM] daalo"
+    },
+    {
+      "hi": "दूसरा: पाँच सौ रुपये तक के पेमेंट का एसएमएस।",
+      "cap": "2: 500 tak [SMS]",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 500,
+        "label": "₹ tak SMS"
+      }
+    },
+    {
+      "hi": "पाँच सौ तक एसएमएस भेजना, अब बैंक की मर्ज़ी।",
+      "cap": "500 tak: bank ki [Marzi]"
+    },
+    {
+      "hi": "एचडीएफसी एक जनवरी, आईसीआईसीआई सात, और एक्सिस पंद्रह जनवरी से बदल रहे हैं।",
+      "cap": "HDFC, ICICI, [Axis]",
+      "v": {
+        "type": "check",
+        "items": [
+          "HDFC: 1 Jan",
+          "ICICI: 7 Jan",
+          "Axis: 15 Jan"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "पाँच सौ से ऊपर, एसएमएस अब भी ज़रूरी।",
+      "cap": "500 se upar: SMS [Zaroori]"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "बैंक में ईमेल दिया है, तो हर पेमेंट का ईमेल अलर्ट ज़रूरी है।",
+      "cap": "Email alert: [Har] payment",
+      "v": {
+        "type": "check",
+        "items": [
+          "₹10 ka payment",
+          "₹5,000 ka payment",
+          "Email alert ✓"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "स्टेप एक: बैंक ऐप में अपना ईमेल चेक करो, न हो तो जोड़ो।",
+      "cap": "Step 1: Bank mein [Email]"
+    },
+    {
+      "hi": "स्टेप दो: यूपीआई और बैंक ऐप की नोटिफ़िकेशन चालू रखो।",
+      "cap": "Step 2: [Notification] on"
+    },
+    {
+      "hi": "तीसरा: आधार में ईमेल जोड़ना, सिर्फ़ इकतीस दिसंबर तक फ़्री।",
+      "cap": "3: Aadhaar email [Free]",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 31,
+        "label": "December tak free"
+      }
+    },
+    {
+      "hi": "आधार ऐप में सर्विसेज़, फिर ईमेल ऐड या अपडेट चुनो।",
+      "cap": "Services > [Email] update",
+      "v": {
+        "type": "terminal",
+        "rows": [
+          "> Aadhaar App",
+          "> Services",
+          "> Email Add/Update"
+        ]
+      }
+    },
+    {
+      "hi": "ईमेल पे आया ओटीपी डालो, फ़ेस ऑथेंटिकेशन करो, सबमिट।",
+      "cap": "OTP + [Face] scan"
+    },
+    {
+      "hi": "चौथा: ईएमआई वाला फ़ोन, आरबीआई का लॉक नियम।",
+      "cap": "4: EMI phone [Lock]"
+    },
+    {
+      "hi": "तीस दिन से पहले कोई पाबंदी नहीं, पूरी डिटेल कल वाली रील में।",
+      "cap": "30 din: [Pabandi] nahi",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 30,
+        "label": "din sirf notice"
+      }
+    },
+    {
+      "hi": "कुछ सच भी सुनो।",
+      "cap": "Kuch [Sach] suno"
+    },
+    {
+      "hi": "एसएमएस कम आएँगे, तो बैंक स्टेटमेंट ख़ुद देखते रहो।",
+      "cap": "Statement [Khud] dekho",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "आधार या बैंक का ओटीपी, किसी को मत बताओ।",
+      "cap": "OTP kisi ko [Mat] do",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "हर बैंक की तारीख़ अलग है, अपने बैंक का मैसेज पढ़ो।",
+      "cap": "Apne bank ka [Message]"
+    },
+    {
+      "hi": "आज ही दो काम: बैंक में ईमेल, आधार में ईमेल।",
+      "cap": "Aaj: 2 [Email] kaam",
+      "v": {
+        "type": "check",
+        "items": [
+          "Bank mein email",
+          "Aadhaar mein email"
+        ],
+        "upto": 2
+      }
+    },
+    {
+      "hi": "तुम्हारे बैंक में ईमेल जुड़ा है? हाँ या ना, कमेंट करो।",
+      "cap": "Email juda? [Comment]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "1 Jan 2027",
+        "title": "4 Badlaav",
+        "subtitle": "Phone + paise checklist",
+        "badge": "NEW RULES",
+        "stat_label": "Free kaam",
+        "stat_from": 0,
+        "stat_to": 31,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "DEC TAK",
+        "checklist_title": "Checklist",
+        "items": [
+          "01  WhatsApp SIM",
+          "02  ₹500 SMS",
+          "03  Aadhaar email"
+        ],
+        "check_at": "l1+0.3",
+        "phone": {
+          "title": "1 JAN",
+          "subtitle": "2027",
+          "cta": "Checklist dekho",
+          "line": "4 badlaav"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        6
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "WhatsApp SIM",
+        "heading": "Kya badla?",
+        "counter_fmt": "{n}/3",
+        "items": [
+          {
+            "name": "Naya account",
+            "from": "Koi bhi phone",
+            "to": "SIM wala phone",
+            "flip_at": "l1+1.0"
+          },
+          {
+            "name": "Purana account",
+            "from": "Band?",
+            "to": "Chalu",
+            "flip_at": "l2+0.8"
+          },
+          {
+            "name": "Notice aaye",
+            "from": "Ignore",
+            "to": "SIM daalo",
+            "flip_at": "l3+1.0"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        7,
+        10
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "Is rakam tak SMS",
+        "from": 0,
+        "to": 500,
+        "style": "inr",
+        "sub": "bank ki marzi",
+        "chips": [
+          "HDFC 1 Jan",
+          "ICICI 7 Jan",
+          "Axis 15 Jan"
+        ]
+      }
+    },
+    {
+      "lines": [
+        11,
+        14
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Asli trick",
+        "items": [
+          {
+            "title": "Email alert",
+            "sub": "Har payment ka",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "Bank app",
+            "sub": "Email check/jodo",
+            "at": "l2+0.3"
+          },
+          {
+            "title": "Notification",
+            "sub": "UPI app mein on",
+            "at": "l3+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        15,
+        17
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Aadhaar email",
+        "window": "Aadhaar App",
+        "prompts": [
+          {
+            "text": "> Services",
+            "at": "l1+0.3"
+          },
+          {
+            "text": "> Email Add/Update",
+            "at": "l1+1.5"
+          },
+          {
+            "text": "> OTP + Face scan",
+            "at": "l2+0.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "FREE: 31 Dec tak ✓",
+            "at": "l0+1.5"
+          },
+          {
+            "text": "Submit ✓",
+            "at": "l2+2.0"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Baad mein",
+            "sub": "Fees lagegi"
+          },
+          {
+            "chip": "✓",
+            "title": "Abhi karo",
+            "sub": "Free",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        18,
+        19
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "30 din tak",
+          "lines": [
+            "Sirf notice",
+            "Koi pabandi nahi"
+          ]
+        },
+        "right": {
+          "title": "Lock mein bhi",
+          "lines": [
+            "Incoming call",
+            "SMS + SOS"
+          ]
+        },
+        "right_at": "l1+0.3",
+        "verdict": "Detail: kal wali reel"
+      }
+    },
+    {
+      "lines": [
+        20,
+        23
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "SMS pe bharosa",
+            "sub": "Statement dekho"
+          },
+          {
+            "title": "OTP share",
+            "sub": "Kabhi nahi"
+          },
+          {
+            "title": "Ek hi date",
+            "sub": "Bank alag-alag"
+          }
+        ],
+        "cross_at": [
+          "l1+0.4",
+          "l2+0.4",
+          "l3+0.4"
+        ],
+        "final": {
+          "title": "Email + app alert",
+          "sub": "Har payment dikhe",
+          "bar_label": "Ready",
+          "at": "l3+1.5"
+        }
+      }
+    },
+    {
+      "lines": [
+        24,
+        26
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "SAVE",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Bank mein email? Haan/Na",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "1 January 2027 se 4 badlaav, aur ek kaam free sirf 31 December tak.\nNaye niyam 2027: WhatsApp SIM binding, ₹500 tak bank SMS, Aadhaar email update aur EMI phone lock, Hindi mein checklist.\n\n1. WhatsApp/Telegram: 1 January se naya account sirf usi phone mein banega jismein wo SIM lagi ho. Purana account 1 January ko achanak band nahi hoga. App khud SIM check karega, notice aaye to wo SIM usi phone mein daalo.\n2. Bank SMS: ₹500 tak ke payment ka SMS ab bank ki marzi. ₹500 se upar SMS zaroori. HDFC 1 Jan, ICICI 7 Jan, Axis 15 Jan se badal rahe hain (news reports).\n3. Asli trick: bank mein email registered hai to har payment ka email alert zaroori hai (RBI). Bank app mein email check karo, UPI app ki notification on rakho.\n4. Aadhaar App > Services > Email Add/Update: free sirf 31 December 2026 tak. Email pe OTP, face scan, submit.\n5. EMI wala phone: 30 din se pehle koi pabandi nahi. Poori detail kal wali reel mein.\n\nSach: SMS kam aayenge to statement khud dekhte raho. OTP kisi ko mat batao. Har bank ki date alag hai, apne bank ka message padho.\n\nTumhare bank mein email juda hai? Comment mein Haan ya Na likho. Save karo, ghar walon ko bhejo.\n\n#newrules2027 #whatsappsimbinding #aadhaarupdate #technewshindi #upi",
+  "article": "Naya saal sirf calendar nahi badalta. 1 January 2027 se kuch aise niyam lagu ho rahe hain jo har phone user aur har bank customer ko chhoote hain: WhatsApp ka naya SIM niyam, chhote UPI payment ke SMS alert, EMI pe liye phone ka lock niyam, aur Aadhaar mein email jodne ki free suvidha jo 31 December 2026 ko khatam ho rahi hai. Ye guide un sabke liye hai jo phone pe WhatsApp chalate hain, UPI se payment karte hain ya phone EMI pe liya hai.\n\n## Kya chahiye\n\nPhone mein WhatsApp aur bank/UPI app, ek chalu email ID, aur Aadhaar se juda mobile number.\n\n## Badlaav 1: WhatsApp aur Telegram ka SIM binding niyam\n\nDepartment of Telecommunications (DoT) ne 28 November 2025 ko messaging apps ke liye SIM binding ke directions diye the, jinki deadline 31 December 2026 hai. Iska matlab: 1 January 2027 se WhatsApp, Telegram ya Signal ka naya account sirf usi phone mein banega jismein us number ki SIM lagi ho.\n\nPurane users ke liye achhi khabar: news reports ke mutabik DoT ke 10 December 2026 ke letter mein kaha gaya hai ki jo account 31 December tak bane hain, wo 1 January ko achanak band nahi honge. App khud background mein check karega ki registered SIM phone mein hai ya nahi. SIM na mile to pehle notice aur madad milegi, phir dheere-dheere pabandi, aur kaafi mauka dene ke baad hi logout. WhatsApp Web laptop pe chalta rahega.\n\nTumhe kya karna hai: agar app mein SIM wala notice aaye to usi number ki SIM usi phone mein daalo. Naya phone lo ya naya account banao to SIM pehle lagao.\n\n## Badlaav 2: ₹500 tak ke payment ka SMS\n\nRBI ne 24 June 2026 ko Responsible Business Conduct (Third Amendment) Directions jaari kiye. 1 January 2027 se hone wale electronic transactions pe: ₹500 se upar ke har transaction ka turant SMS alert zaroori hai. ₹500 ya usse kam ke transaction ka SMS bhejna hai ya nahi, ye bank apni policy se tay karega. Zaroori alert ka bank paisa nahi le sakta.\n\nNews reports ke mutabik HDFC Bank 1 January se, ICICI Bank 7 January se aur Axis Bank 15 January se chhote UPI payment ke SMS band kar rahe hain. Baaki bank bhi apni policy badal rahe hain, isliye apne bank ka message padho.\n\n## Asli trick: email alert\n\nIsi RBI niyam mein ek line bahut kaam ki hai: agar tumne bank mein email ID di hai to har electronic transaction ka email alert bhejna zaroori hai, chahe rakam kitni bhi chhoti ho. Yaani SMS na aaye tab bhi email aayega.\n\nStep 1: Apne bank ki app ya net banking mein profile kholo aur dekho email ID judi hai ya nahi. Na ho to bank ke official tarike se jodo (app, net banking ya branch).\n\nStep 2: UPI app aur bank app ki notification chalu rakho, taaki har payment phone pe dikhe.\n\n## Badlaav 3: Aadhaar mein email - free sirf 31 December tak\n\nUIDAI ne 1 July 2026 se chhe mahine ke liye Aadhaar App se email jodna ya badalna free kiya tha (PIB, 3 July 2026). Ye free suvidha 31 December 2026 ko khatam ho rahi hai, aur ye sirf Aadhaar App mein hai.\n\nSteps: Aadhaar App kholo (Aadhaar se jude mobile number aur OTP se setup). Services mein jao, Email Add/Update chuno. Email ID daalo, us email pe aaya OTP daalo. Front camera se face authentication karo, details dekho aur submit karo. Update Request Number (URN) note kar lo.\n\n## Badlaav 4: EMI wala phone\n\nRBI ke naye niyam ke hisaab se 1 January 2027 se loan pe liye phone pe 30 din past due aur notice se pehle koi pabandi nahi lag sakti, aur lock mein bhi incoming call, SMS aur SOS chalu rehte hain. Iski poori detail humari pichhli reel aur guide mein hai.\n\n## Copy karne layak checklist\n\n- Bank app mein email ID check karo\n- UPI app notification on\n- Aadhaar App > Services > Email Add/Update (31 Dec tak)\n- WhatsApp ka SIM wala notice aaye to SIM usi phone mein\n\n## 3 aam galtiyan\n\n1. SMS nahi aaya to maan lena ki paisa nahi kata. Statement ya app history khud dekho.\n2. Aadhaar email update ke liye kisi anjaan link ya agent ko OTP dena. Sirf official Aadhaar App use karo, OTP kisi ko mat batao.\n3. Ye sochna ki purana WhatsApp 1 January ko band ho jayega aur ghabra ke naya account banana. Pehle notice ka intezaar karo.\n\n## FAQ\n\nKya 1 January se mera purana WhatsApp band ho jayega? Nahi. Reports ke mutabik purane accounts ke liye app pehle SIM check karega aur notice dega, achanak band nahi hoga.\n\nKya ab ₹500 tak ke UPI payment ka koi alert nahi aayega? SMS bank ki policy pe hai. Email registered hai to email alert zaroori hai, aur app notification bhi milti hai.\n\nAadhaar email 31 December ke baad free nahi hai? UIDAI ne free suvidha 1 July 2026 se chhe mahine ke liye di thi. Uske baad fees lag sakti hai, isliye 31 December se pehle kar lo.\n\n## Sach aur limit\n\nYe jaankari official RBI, UIDAI/PIB aur DoT ke directions aur badi news reports pe based hai. Bank-wise dates bank khud badal sakte hain, isliye apne bank ka official message ya website dekho. Ye legal ya financial advice nahi, sirf niyam ki jaankari hai."
+}
