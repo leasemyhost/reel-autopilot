@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 49,
-    "media_count": 102,
+    "media_count": 103,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -824,6 +824,15 @@
       "posted_at": "2026-12-27T03:28:46.688977Z",
       "permalink": "https://www.instagram.com/reel/Dhb9hFfJMUa/",
       "error": "GET https://graph.facebook.com/v22.0/17993311631880612/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-27-noon",
+      "title": "Gmail 15 GB full - 3 free search se jagah wapas",
+      "hook": "15 GB full? Pehle ye 3 free search karo",
+      "topic": "Series Part 2 (26 Dec noon 'phone storage full' ka follow-up): Google ka 15 GB full - Gmail free mein saaf karna (free_tools). Facts (Google help): 15 GB Gmail/Drive/Photos shared, Gmail mein Spam + Trash bhi count (googleone 9312312); storage full = mail send/receive band, bheje mail sender ko wapas; search has:attachment larger:10M, older_than:2y has:attachment; Trash/Spam permanently clear karne tak count; 48-72 ghante update; 2 saal over quota to content delete ho sakta hai (mail 6374270); operators larger:, older_than:, category:promotions (mail 7190); Trash 30 din baad permanent delete, Empty Trash now (mail 7401); check one.google.com/storage (9312312). Koi paid plan push nahi. Series Part 3 promise: Google Drive ki badi files, 28 Dec noon.",
+      "posted_at": "2026-12-27T07:28:10.498664Z",
+      "permalink": "https://www.instagram.com/reel/DhcY7EPqqag/",
+      "error": "GET https://graph.facebook.com/v22.0/17943445512405257/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     },
     {
       "id": "2026-12-27-weekly",
