@@ -1,0 +1,20 @@
+{
+  "title": "1 January 2027 se 4 badlaav - WhatsApp SIM, bank SMS, Aadhaar email checklist",
+  "topic": "Series Part 2 (26 Dec evening EMI lock reel ka follow-up): 1 January 2027 se 4 badlaav - phone/paise checklist (tech_news). (1) WhatsApp/Telegram/Signal SIM binding: DoT directions 28 Nov 2025, deadline 31 Dec 2026, 1 Jan se naya account sirf registered SIM wale phone mein; DoT letter 10 Dec 2026 - existing accounts 1 Jan ko band nahi, app khud SIM check, notice, phased restriction, adequate opportunity ke baad logout; WhatsApp Web chalu (Business Today 16 Dec, OneIndia 13 Dec, Pioneer 17 Dec). (2) RBI Responsible Business Conduct Third Amendment Directions 2026 (24 Jun 2026, e.g. LAB RBI/2026-27/170 para 16D/16E/17): EBT 1 Jan 2027 se, ₹500 se upar SMS zaroori, ₹500 tak bank ki internal policy, email registered ho to har EBT ka email alert, mandatory alert ka charge nahi; HDFC 1 Jan, ICICI 7 Jan, Axis 15 Jan (Business Today 22 Dec, IBTimes 20 Dec). Re-hook: bank + Aadhaar dono mein email. (3) Aadhaar App se email add/update free 1 Jul 2026 se 6 mahine = 31 Dec 2026 tak (UIDAI/PIB 3 Jul 2026); steps Services > Email Add/Update > email OTP > face auth > submit, URN (Gizbot 16 Dec); usual fee ₹75 (Gizbot/AngelOne) - reel mein number nahi bola. (4) EMI phone lock 1 line callback (kal ki reel). Sach: statement khud dekho, OTP share nahi, bank dates alag. TRAI outage rebate (PR 167/2026) aur ITR 31 Dec skip - compensation detail official PR mein verify nahi hua. Koi naya part promise nahi.",
+  "hook": "1 January se 4 badlaav, ek kaam free sirf 31 tak",
+  "slot": "evening",
+  "sources": [
+    "https://www.businesstoday.in/technology/photo/new-whatsapp-accounts-need-the-sim-in-the-phone-from-january-1-2027-the-rules-13-month-journey-573767-2026-12-16",
+    "https://www.oneindia.com/india/whatsapp-telegram-sim-binding-what-changes-for-users-from-january-2027-8287729.html",
+    "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13546",
+    "https://www.businesstoday.in/india/story/making-small-upi-payments-your-bank-may-stop-sending-sms-alerts-from-january-heres-why-574883-2026-12-22",
+    "https://www.uidai.gov.in/images/UIDAI_Enables_Free_Email_Update_in_Aadhaar.pdf",
+    "https://www.gizbot.com/how-to/tips-tricks/aadhaar-email-update-free-till-december-31-how-to-add-email-aadhaar-app-steps-130391.html",
+    "https://www.ibtimes.co.in/5-major-changes-january-1-2027-bank-sms-alerts-sim-binding-new-itr-fees-more-909298",
+    "https://dailypioneer.com/business-and-finance/new-rules-from-january-1-2027-bank-sms-alerts-sim-binding-used-car-sales-and-more"
+  ],
+  "id": "2026-12-27-evening",
+  "duration": 94.9,
+  "built_at": "2026-12-27T10:02:51.705626Z",
+  "status": "ready"
+}
