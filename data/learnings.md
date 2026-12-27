@@ -332,7 +332,7 @@ Pillar avg: free_tools 129 (3), ai_kamai 119 (1), tricks 106 (5), tech_news 103 
 - **Top:** Gmail/phone storage (har phone user ka roz ka dard, "paid plan se pehle free" angle), interview sawaal series (naukri, broad, ek concrete jawab), EMI phone lock (official RBI niyam, paise + phone). Teeno mein dard pehle 3 shabd mein ("15 GB full?", "kamzori kya hai?", "EMI late?") aur sawaal-wala hook.
 - **Bottom:** anchoring script (sirf jinko stage pe bolna hai - narrow occasion), bachat goal (budget sheet ka Part 2 - "kal wali sheet" pe depend, akele mein adhoora lagta hai), Zepto cart (Connected Apps = feature announcement + sirf metro quick-commerce users), purani photo (bahut creators kar chuke, naya kuch nahi), New Year AI photo trend (80 - trend late/saturated).
 - **Card types koi farak nahi bata rahe:** har reel mein wahi hero/compare/crosses/steps/terminal/cta (+ big_number/list_scan/chat). Top aur bottom dono mein same set. Format sab reels ka ek jaisa hai - ye khud ek suspect hai (neeche).
-- **Length:** top 3 = 94-104s, bottom 3 = 88-106s. Length se farak nahi dikha; lekin 6 Dec ke 1.1K hits 72-88s the aur is hafte avg ~94s hai (14 mein se 9 reels 93s+).
+- **Length:** top 3 = 94-104s, bottom 3 = 88-106s. Length se farak nahi dikha; lekin 6 Dec ke 1.1K hits 72-88s the aur is hafte avg ~94s hai (21 mein se 12 reels 93s+).
 
 ### Kya badla / kyun sab flat
 - Ye **plateau** hai, kisi ek pillar ka flop nahi: 21 mein se 16 reels 110-148 ke beech. Koi pillar "lagaatar flop" ki definition (baaki se saaf neeche, 2+ hafte) poori nahi karta - ai_banao ka avg sabse kam hai par uske 3 bottom reels topic ki wajah se (sequel/saturated/trend late), pillar ki wajah se nahi. **PLAYBOOK pillars unchanged.**
