@@ -1,0 +1,16 @@
+{
+  "title": "Notes se 1 page revision sheet, free",
+  "topic": "Series Part 2 (26 Dec morning 'notes se typed PDF' ka follow-up): kal wali notes PDF/photo se free Gemini app mein ek chapter ki 1 page revision sheet (10 zaroori point, formula/tareekh table, 5 chhote sawaal) - prompt 'sirf in notes se, bahar ka mat jodo'; re-hook asli trick: usi chat mein 'mujhse ek-ek sawaal poocho, galat ho to wahi hissa aasaan bhasha mein samjhao' (Gemini help 16275879: quiz/study guide, Add files as source; Google blog Apr 2026 'study for finals with Gemini': test yourself, study guides from notes). Hook mein CBSE board exam 16 Feb 2027 (newsonair 6-7 Nov 2026), 51 din baaki. Sach: AI point chhode/formula galat - kitaab se milao, padhai ki jagah nahi, number guarantee nahi, free upload limit. Koi naya part promise nahi; profile-visit trigger (kal wali reel).",
+  "hook": "Tumhara poora chapter 1 page mein, 2 minute, free",
+  "slot": "morning",
+  "sources": [
+    "https://support.google.com/gemini/answer/16275879",
+    "https://blog.google/products-and-platforms/products/education/gemini-finals-study-tips/",
+    "https://newsonair.gov.in/cbse-releases-2027-board-exam-date-sheet-exams-begin-16th-february/",
+    "https://www.businesstoday.in/education/exams/story/cbse-class-10-12-board-exam-2027-dates-announced-exams-to-begin-on-february-16-566282-2026-11-06"
+  ],
+  "id": "2026-12-27-morning",
+  "duration": 101.8,
+  "built_at": "2026-12-27T00:11:54.299935Z",
+  "status": "ready"
+}
