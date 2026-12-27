@@ -631,5 +631,12 @@
     "pillar": "tech_news",
     "topic": "EMI pe liya phone - 1 January 2027 se RBI ke device lock niyam (tech_news, sabke phone/paise + deadline). Official: RBI (Commercial Banks - Responsible Business Conduct) Fourth Amendment Directions 2026 (RBI/2026-27/223, DOR.MCS.REC.No.193/01-01-032/2026-27, 6 Aug 2026, effective 1 Jan 2027, paras 454S-454U) + NBFC Third Amendment Directions 2026 (RBI/2026-27/230, DOR.MCS.REC.No.199/01-01-039/2026-27, paras 100S-100U) (+ LAB/RCB versions same din). Niyam: sirf usi device pe jo usi loan se finance hua + agreement mein saaf likha; 30 din past due + notice se pehle koi pabandi nahi, phir dheere-dheere; poori pabandi aur outgoing call band 60 din se pehle nahi; incoming call/SMS/SOS kabhi band nahi; kaam/rozgaar wala use nahi rok sakte; status dikhna chahiye; dues realise hone ke 1 ghante mein unlock; galat lock ya bank ki deri pe ₹250/ghanta, max disbursed loan amount; contacts/SMS/call log/photo/location access nahi. Commercial banks: dusre loan (personal) ki recovery ke liye device lock ban (Moneylife 10 Aug 2026). Shikayat: pehle bank/company ko likhit, 30 din mein jawab na ho ya santosh na ho to RBI CMS (cms.rbi.org.in) free. Sach: kist maaf nahi, 60 din baad poori pabandi ho sakti hai. Series Part 2 kal shaam: 1 Jan 2027 se baaki badlaav.",
     "hook": "EMI late? Phone lock sirf 30 din baad"
+  },
+  {
+    "date": "2026-12-27",
+    "slot": "morning",
+    "topic": "Series Part 2 (26 Dec morning 'notes se typed PDF' ka follow-up): kal wali notes PDF/photo se free Gemini app mein ek chapter ki 1 page revision sheet (10 zaroori point, formula/tareekh table, 5 chhote sawaal) - prompt 'sirf in notes se, bahar ka mat jodo'; re-hook asli trick: usi chat mein 'mujhse ek-ek sawaal poocho, galat ho to wahi hissa aasaan bhasha mein samjhao' (Gemini help 16275879: quiz/study guide, Add files as source; Google blog Apr 2026 'study for finals with Gemini': test yourself, study guides from notes). Hook mein CBSE board exam 16 Feb 2027 (newsonair 6-7 Nov 2026), 51 din baaki. Sach: AI point chhode/formula galat - kitaab se milao, padhai ki jagah nahi, number guarantee nahi, free upload limit. Koi naya part promise nahi; profile-visit trigger (kal wali reel).",
+    "hook": "Tumhara poora chapter 1 page mein, 2 minute, free",
+    "pillar": "ai_banao"
   }
 ]

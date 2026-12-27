@@ -1,0 +1,435 @@
+{
+  "id": "2026-12-27-morning",
+  "topic": "Series Part 2 (26 Dec morning 'notes se typed PDF' ka follow-up): kal wali notes PDF/photo se free Gemini app mein ek chapter ki 1 page revision sheet (10 zaroori point, formula/tareekh table, 5 chhote sawaal) - prompt 'sirf in notes se, bahar ka mat jodo'; re-hook asli trick: usi chat mein 'mujhse ek-ek sawaal poocho, galat ho to wahi hissa aasaan bhasha mein samjhao' (Gemini help 16275879: quiz/study guide, Add files as source; Google blog Apr 2026 'study for finals with Gemini': test yourself, study guides from notes). Hook mein CBSE board exam 16 Feb 2027 (newsonair 6-7 Nov 2026), 51 din baaki. Sach: AI point chhode/formula galat - kitaab se milao, padhai ki jagah nahi, number guarantee nahi, free upload limit. Koi naya part promise nahi; profile-visit trigger (kal wali reel).",
+  "title": "Notes se 1 page revision sheet, free",
+  "hook": "Tumhara poora chapter 1 page mein, 2 minute, free",
+  "benefit": "Viewer apne hi notes se free Gemini app mein har chapter ki 1 page revision sheet bana payega aur usi chat mein khud ka test le kar kamzor hissa pakad payega - board se pehle ghanton ka dobara padhna bachega",
+  "trend": "Series Part 2 due (data/series.json) + CBSE board exam 16 Feb 2027 (newsonair 6-7 Nov 2026, 51 din baaki). Aaj ki searches (India trending, AI news Dec 2026, viral AI trend Instagram) mein koi naya 24-72 ghante ka AI/phone trend nahi mila (80s photo trend Sep 2026 ka, purana)",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "ai_banao",
+  "cover": "Chapter ek [PAGE] mein",
+  "cover_badge": "FREE AI TRICK",
+  "cover_sub": "Notes → revision sheet",
+  "seo_title": "Revision Notes Kaise Banaye Free AI Se - 1 Page Sheet Gemini Se",
+  "seo_desc": "Apne notes ki PDF ya photo se free Gemini app mein har chapter ki 1 page revision sheet banao, phir khud ka test lo. Ready prompt, steps, galtiyan Hindi mein.",
+  "sources": [
+    "https://support.google.com/gemini/answer/16275879",
+    "https://blog.google/products-and-platforms/products/education/gemini-finals-study-tips/",
+    "https://newsonair.gov.in/cbse-releases-2027-board-exam-date-sheet-exams-begin-16th-february/",
+    "https://www.businesstoday.in/education/exams/story/cbse-class-10-12-board-exam-2027-dates-announced-exams-to-begin-on-february-16-566282-2026-11-06"
+  ],
+  "lines": [
+    {
+      "hi": "तुम्हारा पूरा चैप्टर, एक पेज में, फ़्री।",
+      "cap": "Chapter ek [Page] mein"
+    },
+    {
+      "hi": "बोर्ड से पहले पचास पन्ने दोबारा पढ़ना? इतना समय ही नहीं बचता।",
+      "cap": "50 panne? [Time] nahi",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "सीबीएसई बोर्ड एग्ज़ाम सोलह फ़रवरी से हैं, यानी इक्यावन दिन बचे।",
+      "cap": "Board exam: [51] din",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 51,
+        "label": "din baaki"
+      }
+    },
+    {
+      "hi": "कल हमने नोट्स की पीडीएफ़ बनाई थी, आज उसी से रिवीज़न शीट।",
+      "cap": "Kal PDF, aaj [Revision] sheet"
+    },
+    {
+      "hi": "पहले: रात भर पूरी कॉपी पलटो, फिर भी कुछ याद नहीं।",
+      "cap": "Pehle: poori [Copy] palto",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "अब: एक पन्ना, सारी ज़रूरी बातें, पाँच मिनट में दोहराओ।",
+      "cap": "Ab: bas [Ek] panna"
+    },
+    {
+      "hi": "स्टेप एक: जेमिनी ऐप खोलो, प्लस दबाओ, नोट्स की पीडीएफ़ या फ़ोटो डालो।",
+      "cap": "Step 1: [PDF] daalo"
+    },
+    {
+      "hi": "एक बार में एक ही चैप्टर डालो, सब मिलाओगे तो गड़बड़ होगी।",
+      "cap": "Ek baar [Ek] chapter",
+      "v": {
+        "type": "check",
+        "title": "Upload",
+        "items": [
+          "Ek chapter",
+          "PDF ya photo",
+          "Saaf panne"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "स्टेप दो: लिखो, सिर्फ़ इन नोट्स से एक पेज की रिवीज़न शीट बनाओ।",
+      "cap": "Step 2: [Prompt] likho",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Sirf in notes se 1 page ki revision sheet banao"
+      }
+    },
+    {
+      "hi": "उसमें दस ज़रूरी पॉइंट, सारे फ़ॉर्मूले और तारीखें, और पाँच छोटे सवाल।",
+      "cap": "10 point aur [Formula]",
+      "v": {
+        "type": "check",
+        "title": "Sheet mein",
+        "items": [
+          "10 point",
+          "Formula, date",
+          "5 sawaal"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "कुछ ही सेकंड में, शीट तैयार।",
+      "cap": "Sheet [Ready]"
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Par asli [Trick] ab"
+    },
+    {
+      "hi": "उसी चैट में लिखो: मुझसे एक-एक सवाल पूछो, जवाब मैं दूँगा।",
+      "cap": "Ek-ek [Sawaal] poocho",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Mujhse ek-ek sawaal poocho, jawab main dunga"
+      }
+    },
+    {
+      "hi": "जवाब ग़लत हो, तो बस वही हिस्सा आसान भाषा में समझाओ।",
+      "cap": "Galat? [Wahi] samjhao",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Galat ho to bas wahi hissa aasaan bhasha mein samjhao"
+      }
+    },
+    {
+      "hi": "खुद जवाब दोगे, तो तुरंत पता चलेगा कि कहाँ कमज़ोर हो।",
+      "cap": "Kamzori [Turant] pata"
+    },
+    {
+      "hi": "स्टेप तीन: शीट डाउनलोड करो, या प्रिंट करके दीवार पर लगाओ।",
+      "cap": "Step 3: [Download] karo"
+    },
+    {
+      "hi": "हर चैप्टर की एक शीट, और पूरी किताब कुछ ही पन्नों में।",
+      "cap": "Har chapter ki [Sheet]"
+    },
+    {
+      "hi": "सच भी जान लो।",
+      "cap": "Sach bhi [Jaan] lo"
+    },
+    {
+      "hi": "एआई कभी कोई पॉइंट छोड़ देता है, या फ़ॉर्मूला गलत लिख देता है।",
+      "cap": "AI [Galti] bhi karta",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "इसलिए हर फ़ॉर्मूला, अपनी किताब से एक बार मिलाओ।",
+      "cap": "Formula [Kitaab] se milao"
+    },
+    {
+      "hi": "ये शीट दोहराने के लिए है, पढ़ाई की जगह नहीं, और नंबर की गारंटी नहीं।",
+      "cap": "Padhai ki [Jagah] nahi",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "फ़्री में अपलोड की लिमिट है, थोड़ी देर बाद फिर मिलती है।",
+      "cap": "Free mein [Limit] hai",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "नोट्स की पीडीएफ़ अभी नहीं बनी? कल वाली रील प्रोफ़ाइल पर है।",
+      "cap": "PDF nahi bani? [Profile] dekho"
+    },
+    {
+      "hi": "तुम पहले किस विषय की शीट बनाओगे? कमेंट में लिखो, सबको रिप्लाई करूँगा।",
+      "cap": "Kaunsa [Subject] pehle?"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        3
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Gemini app",
+        "title": "Notes → 1 Page",
+        "subtitle": "Revision sheet",
+        "badge": "FREE",
+        "stat_label": "Din baaki",
+        "stat_from": 0,
+        "stat_to": 51,
+        "stat_style": "plain",
+        "stat_at": "l2",
+        "stat_chip": "16 FEB",
+        "checklist_title": "Aaj kya",
+        "items": [
+          "01  PDF daalo",
+          "02  Prompt likho",
+          "03  Quiz lo"
+        ],
+        "check_at": "l3+0.2",
+        "phone": {
+          "title": "REVISION",
+          "subtitle": "SHEET",
+          "cta": "Download",
+          "line": "1 chapter, 1 page"
+        }
+      }
+    },
+    {
+      "lines": [
+        4,
+        5
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Poori copy",
+            "Raat bhar"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "Ek panna",
+            "5 minute",
+            "Free"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Jaldi revision"
+      }
+    },
+    {
+      "lines": [
+        6,
+        7
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Step 1",
+        "items": [
+          {
+            "title": "+ dabao",
+            "sub": "Gemini app",
+            "at": "l0+0.4"
+          },
+          {
+            "title": "PDF ya photo",
+            "sub": "Kal wale notes",
+            "at": "l0+2.0"
+          },
+          {
+            "title": "Ek chapter",
+            "sub": "Ek baar mein",
+            "at": "l1+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        8,
+        10
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Ye likho",
+        "window": "Gemini app",
+        "prompts": [
+          {
+            "text": "> 1 page revision sheet",
+            "at": "l0+0.4"
+          },
+          {
+            "text": "> 10 point, formula, 5 sawaal",
+            "at": "l1"
+          }
+        ],
+        "results": [
+          {
+            "text": "Sheet ready ✓",
+            "at": "l2+0.2"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Sirf notes se",
+            "sub": "Bahar ka nahi"
+          },
+          {
+            "chip": "✓",
+            "title": "1 page",
+            "sub": "5 min revision",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        11,
+        14
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Asli trick",
+        "contact": "Gemini",
+        "status": "online",
+        "phone": {
+          "title": "?",
+          "subtitle": "QUIZ",
+          "cta": "Send",
+          "line": "Usi chat mein"
+        },
+        "messages": [
+          {
+            "text": "Mujhse ek-ek sawaal poocho, jawab main dunga",
+            "mine": true,
+            "at": "l1+0.6"
+          },
+          {
+            "text": "Sawaal 1: ...",
+            "at": "l1+2.6"
+          },
+          {
+            "text": "Galat ho to wahi hissa aasaan bhasha mein",
+            "mine": true,
+            "at": "l2+0.5"
+          }
+        ],
+        "stamp": "TEST",
+        "stamp_at": "l3+0.3"
+      }
+    },
+    {
+      "lines": [
+        15,
+        16
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Meri sheets",
+        "heading": "Har chapter, 1 sheet",
+        "items": [
+          {
+            "name": "Science",
+            "from": "50 panne",
+            "to": "1 page",
+            "flip_at": "l0+0.8"
+          },
+          {
+            "name": "Maths",
+            "from": "40 panne",
+            "to": "1 page",
+            "flip_at": "l0+1.8"
+          },
+          {
+            "name": "SST",
+            "from": "60 panne",
+            "to": "1 page",
+            "flip_at": "l1+0.3"
+          },
+          {
+            "name": "English",
+            "from": "30 panne",
+            "to": "1 page",
+            "flip_at": "l1+1.3"
+          }
+        ],
+        "counter_fmt": "{n}/4 ready"
+      }
+    },
+    {
+      "lines": [
+        17,
+        21
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "AI galti",
+            "sub": "Point chhoote"
+          },
+          {
+            "title": "Padhai ki jagah",
+            "sub": "Nahi"
+          },
+          {
+            "title": "Free limit",
+            "sub": "Baad mein phir"
+          }
+        ],
+        "cross_at": [
+          "l1+0.3",
+          "l3+0.3",
+          "l4+0.3"
+        ],
+        "final": {
+          "title": "Kitaab se milao",
+          "sub": "Har formula",
+          "bar_label": "Pehle check",
+          "at": "l2"
+        }
+      }
+    },
+    {
+      "lines": [
+        22,
+        24
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "SHEET",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Kaunsa subject pehle?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Tumhara poora chapter 1 page mein: free Gemini AI se revision sheet, 2 minute mein.\nRevision notes kaise banaye, board exam 2027 revision, notes summary AI: bas notes ki PDF ya photo chahiye.\n\n3 step:\n1. Gemini app kholo, + dabao, ek chapter ke notes ki PDF ya photo daalo\n2. Likho: \"Sirf in notes se 1 page ki revision sheet banao. Usmein 10 zaroori point, saare formula aur tareekhein, aur 5 chhote sawaal.\"\n3. Sheet download karo ya print karke deewar pe lagao\n\nAsli trick: usi chat mein likho \"Mujhse ek-ek sawaal poocho, jawab main dunga. Galat ho to bas wahi hissa aasaan bhasha mein samjhao.\" Khud jawab doge to turant pata chalega kahan kamzor ho.\n\nSach: AI kabhi point chhod deta hai ya formula galat likh deta hai, isliye har formula apni kitaab se milao. Ye sheet dohrane ke liye hai, padhai ki jagah nahi, number ki guarantee nahi. Free mein upload ki limit hai.\n\nCBSE board exam 16 Feb 2027 se hain, 51 din bache. Notes ki PDF abhi nahi bani? Kal wali reel profile pe hai.\n\nTum pehle kis subject ki sheet banaoge? Comment mein likho, sabko reply karunga.\n\n#aitools #geminihindi #aitoolsforfree #boardexam2027 #revisionnotes",
+  "article": "Board exam se pehle sabse bada dard ye hota hai ki notes bahut zyada hain aur time kam. Ek chapter ke 40-50 panne dobara padhne mein ghante lagte hain, aur exam se pehli raat poori copy palatna kaam nahi aata. Ye guide batata hai ki free Gemini app se apne hi notes se ek chapter ki 1 page revision sheet kaise banao, aur phir usi chat mein AI se apna chhota test kaise lo. Ye class 10-12 ke students, college students aur competitive exam ki taiyari karne walon ke kaam ka hai. CBSE ne 2027 ke class 10 aur 12 board exam 16 February 2027 se shuru hone ki date sheet jaari ki hai, isliye revision ka plan abhi banana sahi rahega.\n\n## Ye kya hai aur kaise kaam karta hai\n\nGemini app mein tum apni files (PDF ya photo) daal kar unke baare mein sawaal pooch sakte ho. Matlab AI tumhare hi notes padh kar unka chhota roop bana sakta hai. Google ke Gemini help page (\"Create quizzes, flashcards, practice tests & more in Gemini Apps\") ke hisaab se Gemini se study guide, quiz aur flashcards banwaye ja sakte hain, aur source ke liye apni files bhi add ki ja sakti hain. Is guide mein hum sabse seedha tareeka use kar rahe hain: ek prompt se revision sheet, aur doosre prompt se ek-ek sawaal wala test.\n\nAgar tumhare notes abhi haath ke likhe hain, to pehle unki typed PDF bana lo (iska tareeka humari pichhli reel aur guide mein hai). Typed PDF se AI kam galti karta hai. Seedhi, saaf photo bhi chal jaati hai.\n\n## Zaroori cheezein\n\n- Phone mein Gemini app (Android ya iPhone), ya computer par gemini.google.com\n- Google account se login\n- Ek chapter ke notes, PDF ya saaf photo ke roop mein\n- Apni textbook, formula aur tareekhein milane ke liye\n\n## Step by step\n\n**Step 1: Notes daalo.** Gemini app kholo. Neeche + (plus) dabao aur apne notes ki PDF ya photo chuno. Ek baar mein ek hi chapter daalo. Teen chapter ek saath daaloge to sheet mein sab mil jaayega aur zaroori cheezein chhoot jaayengi.\n\n**Step 2: Prompt likho.** Neeche wala prompt copy karke bhejo. Ismein saaf likha hai ki sirf tumhare notes se banana hai, bahar ki baatein nahi jodni.\n\n**Step 3: Sheet check karo.** Kuch second mein sheet chat mein aa jaati hai. Ek baar upar se neeche padho. Har formula, har tareekh aur har naam apni kitaab se milao.\n\n**Step 4: Test lo (asli trick).** Usi chat mein doosra prompt bhejo. Ab Gemini tumse ek-ek sawaal poochega. Jawab apne shabdon mein likho ya bolo. Galat hua to wahi hissa aasaan bhasha mein samjhega. Isse tumhe turant pata chalta hai ki chapter ka kaunsa hissa kamzor hai, aur bas wahi dobara padhna hai.\n\n**Step 5: Save karo.** Sheet ko copy karke Google Docs mein daalo, ya PDF/doc banane ko bolo aur download karo. Chaaho to print karke padhai ki jagah deewar par laga do. Har chapter ke liye yahi karo, to exam se pehle poori kitaab kuch hi panno mein aa jaayegi.\n\n## Copy karne layak prompt\n\nRevision sheet ke liye:\n\n\"Sirf in notes se ek page ki revision sheet banao. Usmein 10 sabse zaroori point, saare formula aur tareekhein ek alag table mein, aur aakhir mein 5 chhote sawaal. Notes ke bahar ki koi baat mat jodo. Bhasha simple Hindi/Hinglish rakho.\"\n\nTest ke liye:\n\n\"Ab is chapter se mujhse ek-ek sawaal poocho. Jawab main dunga. Mera jawab galat ho to bas wahi hissa aasaan bhasha mein samjhao, phir agla sawaal poocho.\"\n\n## 3 aam galtiyan\n\n1. **Poori kitaab ek saath daal dena.** Ek baar mein ek chapter. Warna sheet bahut lambi ya adhoori banegi.\n2. **Sheet bina milaye ratt lena.** AI kabhi point chhod deta hai ya formula galat likh deta hai. Har formula kitaab se milao.\n3. **Sirf sheet padhna, test na lena.** Sheet padhne se zyada fayda tab hai jab tum khud jawab do. Test wala prompt zaroor chalao.\n\n## FAQ\n\n**Kya ye free hai?** Gemini app free Google account se chalta hai. Free mein file upload ki limit hai; limit khatam ho to thodi der baad phir milti hai.\n\n**Kya Hindi notes se bhi banegi?** Haan, prompt mein likh do ki sheet Hindi mein chahiye. Phir bhi har shabd ek baar padh lo.\n\n**Kya isse number pakke badhenge?** Nahi. Ye sheet dohrane mein madad karti hai, padhai ki jagah nahi leti. Number tumhari mehnat par hain, koi guarantee nahi.\n\n## Limit aur sach\n\nAI galti kar sakta hai, isliye print ya padhne se pehle sheet kitaab se milao. Free mein upload ki limit hai. Apne notes hi daalo; Aadhaar, bank ya password wale kaagaz kabhi upload mat karo. Ye tareeka revision ke liye hai: pehle chapter samjho, phir sheet aur test se dohrao.\n"
+}
