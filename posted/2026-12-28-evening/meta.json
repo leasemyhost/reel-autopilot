@@ -1,0 +1,15 @@
+{
+  "title": "Resume 2026 update - 3 number wali line, free AI se",
+  "topic": "Naye saal se pehle resume update: 2026 ka kaam 3 number wali line mein, free ChatGPT/Gemini se (ai_banao, naukri broad - learnings 27 Dec idea #4, resume 1.1K family). Trend/hook: ManpowerGroup Employment Outlook Survey Q1 2027 (Free Press Journal 8 Dec 2026): ~71% Indian employers Jan-Mar 2027 mein staffing badhane ki planning, India Net Employment Outlook 62% (42 deshon mein sabse upar), 9% kami, 19% no change. Steps: (1) phone notes mein 2026 ke 5 kaam - kya kiya, kitna, kisko fayda (Hindi bhi chalega); (2) free ChatGPT/Gemini prompt 'har kaam ki resume ki ek line, action word se shuru, aakhir mein number'; pehle vs baad example ('customer call li' -> 'roz 40+ customer calls sambhali', sirf misaal); re-hook asli trick: prompt mein 'sirf mere diye number, apni taraf se kuch mat jodo' - warna AI bade number bana deta, interview mein wahi poochhe ja sakte; (3) top 3 line latest kaam ke neeche + job app profile update. Naukri.com career guidance: achievements quantify karo (number/scale/%), strong action verbs, STAR, vague/unverifiable claims se bacho. Sach: jo nahi kiya mat likho, har line khud padh ke badlo, naukri ki guarantee nahi. Morning (interview salary) se alag topic; profile trigger interview reels. Koi naya part promise nahi.",
+  "hook": "71% companies hire karengi: Resume purana?",
+  "slot": "evening",
+  "sources": [
+    "https://www.freepressjournal.in/jobs/indian-job-market-set-for-strong-growth-in-early-2027-as-71-employers-plan-fresh-hiring-reveals-report",
+    "https://naukri.com/campus/career-guidance/how-to-write-achievements-in-cv",
+    "https://www.naukri.com/career-advice/action-verbs-for-your-resume"
+  ],
+  "id": "2026-12-28-evening",
+  "duration": 98.9,
+  "built_at": "2026-12-28T10:03:47.659510Z",
+  "status": "ready"
+}
