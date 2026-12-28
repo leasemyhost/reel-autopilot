@@ -1,0 +1,465 @@
+{
+  "id": "2026-12-28-morning",
+  "topic": "Interview sawaal 'kitni salary chahiye / expected salary' ka jawab free ChatGPT se (tricks, interview series ka standalone part - learnings 27 Dec idea #3). Steps: (1) AmbitionBox pe job profile search - logon ki report ki hui salary range dikhti hai (jaise journalist page 'based on 719 latest salaries', overall range bina login, company detail ke liye login), senior/dost se confirm; (2) free ChatGPT prompt: fresher + job + shehar + market range -> 3 line vinamra range wala jawab; (3) ChatGPT ko HR bana ke molbhav practice 3 baar. Galat: bahut kam / bahut zyada / 'jo aap de do'. Asli trick: range ka neecha number = jisme kharch chale, jawab ke baad role ka budget poochho, in-hand vs CTC saaf poochho (Naukri blog: range do, neecha hissa thoda upar rakho, recruiter se unka estimate poochho). Sach: AI ka number khud jaancho, purani salary pe jhooth nahi (salary slip maang sakti hai), offer ki guarantee nahi. Koi naya part promise nahi.",
+  "title": "Salary kitni chahiye? Number nahi, range bolo",
+  "hook": "Stop! HR ko salary ka number mat batana",
+  "benefit": "Viewer interview mein 'kitni salary chahiye' pe atke bina, market range dekh ke free ChatGPT se 3 line ka saaf jawab bana payega aur practice kar payega - taaki galat number bol ke kam offer ya rejection ka risk kam ho",
+  "trend": "Aaj (28 Dec) niche ka naya broad India trend nahi mila (searches: India tech news today, ChatGPT/Gemini new feature this week, UPI/WhatsApp new rule Jan 2027 - SIM binding + UPI SMS alert 27 Dec evening reel mein already cover, viral AI trend Instagram India - sirf year-ender lists). Evergreen: January hiring season + interview series (learnings: double down, top performer). Noon slot storage P3 (free_tools) due hai - alag pillar.",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "tricks",
+  "cover": "Salary [RANGE] bolo",
+  "cover_badge": "INTERVIEW TRICK",
+  "cover_sub": "Number nahi, free AI se",
+  "seo_title": "Expected Salary Kaise Bataye Interview Mein - Free AI Se Jawab",
+  "seo_desc": "Interview mein 'kitni salary chahiye' pe atakte ho? Market range dekho, free ChatGPT se 3 line ka jawab banao, in-hand vs CTC samjho. Prompt aur FAQ Hindi mein.",
+  "sources": [
+    "https://www.naukri.com/blog/how-to-answer-how-much-salary-do-you-expect-for-freshers/",
+    "https://www.ambitionbox.com/profile/journalist-salary"
+  ],
+  "lines": [
+    {
+      "hi": "स्टॉप! एचआर को सैलरी का एक नंबर मत बताना।",
+      "cap": "HR ko ek [Number] mat batao"
+    },
+    {
+      "hi": "इंटरव्यू का सबसे अटकाने वाला सवाल: कितनी सैलरी चाहिए?",
+      "cap": "Kitni [Salary] chahiye"
+    },
+    {
+      "hi": "बहुत कम बोला, तो उतना ही मिल सकता है।",
+      "cap": "Kam bola? [Kam] milega",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "बहुत ज़्यादा बोला, तो बात वहीं ख़त्म हो सकती है।",
+      "cap": "Zyada bola? [Baat] khatam",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "और ये भी मत बोलो: सर, जो आप दे दो।",
+      "cap": "Jo aap de do? [Galat]",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "स्टेप एक: पहले अपनी नौकरी का बाज़ार रेट देखो।",
+      "cap": "Step 1: [Market] rate"
+    },
+    {
+      "hi": "एम्बिशनबॉक्स पर, अपनी जॉब का नाम सर्च करो।",
+      "cap": "[AmbitionBox] pe search",
+      "v": {
+        "type": "chat",
+        "title": "AmbitionBox",
+        "text": "Sales executive salary"
+      }
+    },
+    {
+      "hi": "वहाँ लोगों की बताई सैलरी से, एक रेंज दिखती है।",
+      "cap": "Logon ki [Range] dikhegi",
+      "v": {
+        "type": "check",
+        "items": [
+          "Job ka naam",
+          "Experience",
+          "Salary range"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "उस रेंज को, किसी सीनियर या दोस्त से भी पूछ लो।",
+      "cap": "Senior se [Confirm] karo"
+    },
+    {
+      "hi": "स्टेप दो: फ़्री चैटजीपीटी खोलो, और ये लिखो।",
+      "cap": "Step 2: [ChatGPT] kholo"
+    },
+    {
+      "hi": "मैं फ़्रेशर हूँ, ये जॉब है, ये शहर है, ये बाज़ार रेंज है।",
+      "cap": "Job, shehar, [Range] likho",
+      "v": {
+        "type": "chat",
+        "title": "ChatGPT",
+        "text": "Main fresher hoon. Job: ___, Shehar: ___, Market range: ___"
+      }
+    },
+    {
+      "hi": "एचआर सैलरी पूछे, तो तीन लाइन का विनम्र जवाब बनाओ।",
+      "cap": "3 line ka [Jawab]",
+      "v": {
+        "type": "chat",
+        "title": "ChatGPT",
+        "text": "HR salary poochhe to 3 line ka vinamra jawab banao"
+      }
+    },
+    {
+      "hi": "पहले: सर, जो आप ठीक समझें।",
+      "cap": "Pehle: [Kamzor] jawab",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "अब: इस रोल के लिए, मेरी उम्मीद इतने से इतने के बीच है।",
+      "cap": "Ab: ek [Range] bolo"
+    },
+    {
+      "hi": "पर असली ट्रिक, अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "रेंज का नीचे वाला नंबर, वो रखो जिसमें तुम्हारा ख़र्च चल जाए।",
+      "cap": "Neeche wala [Number] socho"
+    },
+    {
+      "hi": "और जवाब के बाद पूछो: इस रोल का बजट क्या है?",
+      "cap": "Unka [Budget] poochho",
+      "v": {
+        "type": "chat",
+        "title": "Tum",
+        "text": "Is role ka budget kya hai?"
+      }
+    },
+    {
+      "hi": "सीटीसी और हाथ में आने वाली सैलरी, अलग होती है।",
+      "cap": "CTC vs [In-hand]"
+    },
+    {
+      "hi": "इसलिए साफ़ पूछो: ये इन-हैंड है, या सीटीसी?",
+      "cap": "In-hand ya [CTC] poochho"
+    },
+    {
+      "hi": "स्टेप तीन: चैटजीपीटी से कहो, एचआर बनकर मुझसे मोलभाव करो।",
+      "cap": "Step 3: [Practice] karo",
+      "v": {
+        "type": "chat",
+        "title": "ChatGPT",
+        "text": "Tum HR bano, mujhse salary pe molbhav karo"
+      }
+    },
+    {
+      "hi": "तीन बार बोलकर अभ्यास करो, ताकि आवाज़ में घबराहट न रहे।",
+      "cap": "Bina [Ghabrahat] bolo",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 3,
+        "label": "baar practice"
+      }
+    },
+    {
+      "hi": "कुछ सच भी: एआई का बताया नंबर, ख़ुद जाँचो।",
+      "cap": "AI ka number [Jaancho]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "पुरानी सैलरी पर झूठ मत बोलो, कंपनी सैलरी स्लिप माँग सकती है।",
+      "cap": "Jhooth [Mat] bolo",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "और सही जवाब से भी ऑफ़र की गारंटी नहीं, बस बात मज़बूत होती है।",
+      "cap": "Guarantee [Nahi]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "ये रील सेव कर लो, इंटरव्यू से पहले एक बार देख लेना।",
+      "cap": "Reel [Save] karo"
+    },
+    {
+      "hi": "तुम्हारी जॉब कौन सी है? कमेंट करो, सबको रिप्लाई करूँगा।",
+      "cap": "Kaunsi job? [Comment] karo"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        1
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Interview",
+        "title": "Salary Kitni?",
+        "subtitle": "Number nahi, range",
+        "badge": "FREE AI",
+        "stat_label": "Line",
+        "stat_from": 0,
+        "stat_to": 3,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "JAWAB",
+        "checklist_title": "Aaj",
+        "items": [
+          "01  Market rate",
+          "02  Range jawab",
+          "03  Practice"
+        ],
+        "check_at": "l1+0.3",
+        "phone": {
+          "title": "INTERVIEW",
+          "subtitle": "SALARY",
+          "cta": "Taiyaar ho",
+          "line": "Kitni salary chahiye?"
+        }
+      }
+    },
+    {
+      "lines": [
+        2,
+        4
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Galat jawab",
+        "heading": "Ye mat bolo",
+        "counter_fmt": "{n}/3 hataye",
+        "items": [
+          {
+            "name": "Bahut kam",
+            "from": "Nuksaan",
+            "to": "Hatao",
+            "flip_at": "l0+1.0"
+          },
+          {
+            "name": "Bahut zyada",
+            "from": "Baat khatam",
+            "to": "Hatao",
+            "flip_at": "l1+1.0"
+          },
+          {
+            "name": "Jo aap de do",
+            "from": "Kamzor",
+            "to": "Mat bolo",
+            "flip_at": "l2+1.0"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        5,
+        8
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Step 1",
+        "items": [
+          {
+            "title": "Market rate",
+            "sub": "Pehle dekho",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "AmbitionBox",
+            "sub": "Job naam search",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "Salary range",
+            "sub": "Logon ki batayi",
+            "at": "l2+0.3"
+          },
+          {
+            "title": "Senior se pucho",
+            "sub": "Confirm karo",
+            "at": "l3+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        9,
+        11
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Prompt",
+        "contact": "ChatGPT",
+        "status": "online",
+        "phone": {
+          "title": "CHATGPT",
+          "subtitle": "FREE",
+          "cta": "Bhejo",
+          "line": "Job + shehar + range"
+        },
+        "messages": [
+          {
+            "text": "Main fresher hoon. Job, shehar, market range ye hai",
+            "mine": true,
+            "at": "l1+0.3"
+          },
+          {
+            "text": "HR salary poochhe to 3 line ka vinamra jawab banao",
+            "mine": true,
+            "at": "l2+0.3"
+          }
+        ],
+        "stamp": "JAWAB READY",
+        "stamp_at": "l2+2.0"
+      }
+    },
+    {
+      "lines": [
+        12,
+        13
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Jo aap samjhein",
+            "Koi number nahi"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "Market range",
+            "Saaf umeed"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Free ChatGPT se"
+      }
+    },
+    {
+      "lines": [
+        14,
+        18
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Asli trick",
+        "window": "Salary",
+        "prompts": [
+          {
+            "text": "> Neeche wala number?",
+            "at": "l1+0.3"
+          },
+          {
+            "text": "> Is role ka budget?",
+            "at": "l2+0.3"
+          }
+        ],
+        "results": [
+          {
+            "text": "Kharch chale ✓",
+            "at": "l1+1.5"
+          },
+          {
+            "text": "In-hand ya CTC ✓",
+            "at": "l4+0.5"
+          }
+        ],
+        "cards": [
+          {
+            "title": "CTC",
+            "sub": "Kul package"
+          },
+          {
+            "chip": "✓",
+            "title": "In-hand",
+            "sub": "Haath mein",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        19,
+        20
+      ],
+      "card": "big_number",
+      "params": {
+        "label": "ChatGPT HR practice",
+        "from": 0,
+        "to": 3,
+        "style": "plain",
+        "sub": "baar bolkar",
+        "chips": [
+          "Tum HR bano",
+          "Molbhav karo",
+          "Apne shabd"
+        ]
+      }
+    },
+    {
+      "lines": [
+        21,
+        23
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "AI ka number",
+            "sub": "Khud jaancho"
+          },
+          {
+            "title": "Jhoothi salary",
+            "sub": "Slip maang sakte"
+          },
+          {
+            "title": "Guarantee",
+            "sub": "Koi nahi"
+          }
+        ],
+        "cross_at": [
+          "l0+0.4",
+          "l1+0.4",
+          "l2+0.4"
+        ],
+        "final": {
+          "title": "Sachcha jawab",
+          "sub": "Range ke saath",
+          "bar_label": "Taiyaar",
+          "at": "l2+2.0"
+        }
+      }
+    },
+    {
+      "lines": [
+        24,
+        26
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "SAVE",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Tumhari job kaunsi?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "Salary kitni chahiye? Interview mein ek fixed number mat batao, market range ke saath jawab do.\nExpected salary ka jawab Hindi mein, free ChatGPT se, fresher ke liye bhi.\n\nYe mat bolo: bahut kam number, bahut zyada number, ya \"sir, jo aap de do\".\n\n3 step:\n1. AmbitionBox pe apni job ka naam search karo. Wahan logon ki batayi salary se ek range dikhti hai. Kisi senior ya dost se bhi confirm karo.\n2. Free ChatGPT mein likho: \"Main fresher hoon. Job: ___, shehar: ___, market range: ___. HR salary poochhe to 3 line ka vinamra jawab banao.\"\n3. ChatGPT se kaho: \"Tum HR bano, mujhse salary pe molbhav karo.\" 3 baar bolkar practice karo.\n\nAsli trick: range ka neeche wala number wo rakho jisme tumhara kharch chal jaye. Jawab ke baad poochho: is role ka budget kya hai? Aur saaf poochho: ye in-hand hai ya CTC?\n\nSach: AI ka bataya number khud jaancho. Purani salary pe jhooth mat bolo, company salary slip maang sakti hai. Sahi jawab se bhi offer ki guarantee nahi.\n\nReel save karo. Tumhari job kaunsi hai? Comment karo, sabko reply karunga.\n\n#aitools #chatgpthindi #interviewtips #aitoolsforfree #salary",
+  "article": "\"Kitni salary chahiye?\" - ye sawaal kya hai aur kiske kaam ka hai\n\nInterview ke aakhir mein HR aksar poochta hai: \"Aapko kitni salary chahiye?\" ya \"What is your expected salary?\" Bahut log yahan atak jaate hain. Kuch log ghabra ke bahut kam number bol dete hain, kuch log bahut zyada, aur kuch log bas itna kehte hain \"sir, jo aap theek samjhein\". Teeno se nuksaan ho sakta hai. Kam bola to company aksar usi ke aas-paas offer degi. Bahut zyada bola to baat wahin ruk sakti hai. Aur \"jo aap de do\" se lagta hai ki tumne taiyaari nahi ki.\n\nYe guide freshers ke liye hai, aur unke liye bhi jinke paas 1-2 saal ka experience hai aur jo January mein naukri badalne ki soch rahe hain. Isme hum free tools se ek saaf, vinamra jawab banayenge jo ek fixed number nahi, ek range bolta hai.\n\nKya chahiye\n\n1. Jis job ke liye interview hai, uska naam (jaise Sales Executive, Data Entry Operator, Accountant).\n2. Shehar jahan naukri hai, kyunki har shehar ka kharch alag hai.\n3. Apna mahine ka zaroori kharch - kiraya, khana, aana-jaana, ghar bhejna.\n4. Phone ya laptop par free ChatGPT (chatgpt.com ya app).\n\nStep 1: Apni job ka market rate dekho\n\nAmbitionBox website ya app kholo aur search mein apni job ka naam likho. Profile page par us job ki salary ki ek range dikhti hai, jo logon ki khud batayi hui salaries se banti hai. Page par ye bhi likha hota hai ki range kitni salaries par based hai. Kuch company-wise detail dekhne ke liye login maanga ja sakta hai, lekin overall range aam taur par bina login dikh jaati hai.\n\nDhyan rahe: ye log khud batate hain, isliye ye andaza hai, pakka rate nahi. Isliye ek baar kisi senior, dost ya rishtedaar se bhi poochh lo jo usi field mein kaam karta hai. Do jagah se milta-julta number aaye to us par zyada bharosa karo.\n\nStep 2: Free ChatGPT se jawab banao\n\nChatGPT kholo aur ye prompt copy karke apni detail bharo:\n\n\"Main fresher hoon. Job: ___. Shehar: ___. Is job ki market salary range: ___ se ___ per month. Mera zaroori kharch: ___. Interview mein HR poochhe 'kitni salary chahiye', to 3 line ka vinamra jawab banao jo ek range bole, aur aakhir mein HR se role ka budget poochhne wali ek line ho. Simple Hindi-English mix mein.\"\n\nJawab aane ke baad usse apne shabdon mein badlo. Jaise: \"Sir, is role aur shehar ke hisaab se maine jo dekha hai, uske mutabik meri umeed ___ se ___ ke beech hai. Lekin main seekhne aur role ko zyada maanta hoon. Kya aap bata sakte hain is role ka budget kya hai?\"\n\nAsli trick: range kaise chuno\n\nRange ka neeche wala number bahut soch ke rakho. Wo itna ho ki usme tumhara mahine ka kharch aaram se chal jaye, kyunki company aksar range ke neeche wale hisse ke paas hi offer karti hai. Naukri ke career blog par bhi yahi salah hai ki ek range do aur uska neecha hissa thoda soch ke rakho.\n\nDoosri baat: CTC aur in-hand alag hote hain. CTC company ka kul kharch hai, jisme PF jaise hisse bhi ho sakte hain. In-hand wo hai jo har mahine bank mein aata hai. Isliye jab HR number bole, to saaf poochho: \"Ye in-hand hai ya CTC?\" Apni range bhi batate waqt bata do ki tum in-hand ki baat kar rahe ho ya CTC ki.\n\nStep 3: Bolne ki practice\n\nChatGPT mein likho: \"Tum HR bano. Mujhse salary pe molbhav karo. Main jawab dunga, tum counter offer do.\" Apna jawab kam se kam 3 baar bolkar practice karo, taaki interview mein awaaz mein ghabrahat na rahe. Mobile par voice mode ho to bolkar bhi practice kar sakte ho.\n\n3 aam galtiyan\n\n1. Ek hi fixed number bolna, jisse molbhav ki jagah nahi bachti.\n2. Purani salary badha-chadha ke batana. Kai companies salary slip ya bank statement maang sakti hain, aur jhooth pakda gaya to offer ja sakta hai.\n3. AI ke bataye number ko bina jaanche maan lena. ChatGPT market rate guess kar sakta hai, galat bhi ho sakta hai. Number hamesha AmbitionBox jaisi site aur kisi asli insaan se confirm karo.\n\nFAQ\n\nFresher ko expected salary mein kya bolna chahiye?\nEk range bolo jo market rate aur tumhare kharch dono ke hisaab se ho, aur saath mein kaho ki tum seekhne ko bhi ahmiyat dete ho. Phir role ka budget poochho.\n\nKya pehle HR se unka budget poochh sakte hain?\nHaan, vinamra tareeke se poochh sakte ho: \"Kya aap is role ki range bata sakte hain?\" Kai baar HR khud bata deta hai, jisse tumhe andaza ho jaata hai.\n\nCTC aur in-hand salary mein kya farak hai?\nCTC company ka tum par kul kharch hai. In-hand wo paisa hai jo kat-kata ke har mahine haath mein aata hai. Offer letter mein dono ka breakup zaroor dekho.\n\nLimit aur sach\n\nYe guide tumhari baat ko saaf aur mazboot banati hai, lekin kisi bhi offer ya salary ki guarantee nahi deti. Final faisla company ka hota hai. AmbitionBox ki range logon ki batayi salaries par hai, isliye andaza hai. ChatGPT ka free plan bhi kabhi-kabhi limit laga sakta hai. Sabse zaroori: sach bolo, taiyaari karo, aur jawab apne shabdon mein do."
+}

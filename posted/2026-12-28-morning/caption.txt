@@ -1,0 +1,17 @@
+Salary kitni chahiye? Interview mein ek fixed number mat batao, market range ke saath jawab do.
+Expected salary ka jawab Hindi mein, free ChatGPT se, fresher ke liye bhi.
+
+Ye mat bolo: bahut kam number, bahut zyada number, ya "sir, jo aap de do".
+
+3 step:
+1. AmbitionBox pe apni job ka naam search karo. Wahan logon ki batayi salary se ek range dikhti hai. Kisi senior ya dost se bhi confirm karo.
+2. Free ChatGPT mein likho: "Main fresher hoon. Job: ___, shehar: ___, market range: ___. HR salary poochhe to 3 line ka vinamra jawab banao."
+3. ChatGPT se kaho: "Tum HR bano, mujhse salary pe molbhav karo." 3 baar bolkar practice karo.
+
+Asli trick: range ka neeche wala number wo rakho jisme tumhara kharch chal jaye. Jawab ke baad poochho: is role ka budget kya hai? Aur saaf poochho: ye in-hand hai ya CTC?
+
+Sach: AI ka bataya number khud jaancho. Purani salary pe jhooth mat bolo, company salary slip maang sakti hai. Sahi jawab se bhi offer ki guarantee nahi.
+
+Reel save karo. Tumhari job kaunsi hai? Comment karo, sabko reply karunga.
+
+#aitools #chatgpthindi #interviewtips #aitoolsforfree #salary
