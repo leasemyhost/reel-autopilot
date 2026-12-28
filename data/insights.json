@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 51,
-    "media_count": 106,
+    "media_count": 107,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -851,6 +851,15 @@
       "posted_at": "2026-12-27T05:02:08.715945Z",
       "permalink": "https://www.instagram.com/reel/DhcIM07PmLu/",
       "error": "GET https://graph.facebook.com/v22.0/18203749924395809/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-28-evening",
+      "title": "Resume 2026 update - 3 number wali line, free AI se",
+      "hook": "71% companies hire karengi: Resume purana?",
+      "topic": "Naye saal se pehle resume update: 2026 ka kaam 3 number wali line mein, free ChatGPT/Gemini se (ai_banao, naukri broad - learnings 27 Dec idea #4, resume 1.1K family). Trend/hook: ManpowerGroup Employment Outlook Survey Q1 2027 (Free Press Journal 8 Dec 2026): ~71% Indian employers Jan-Mar 2027 mein staffing badhane ki planning, India Net Employment Outlook 62% (42 deshon mein sabse upar), 9% kami, 19% no change. Steps: (1) phone notes mein 2026 ke 5 kaam - kya kiya, kitna, kisko fayda (Hindi bhi chalega); (2) free ChatGPT/Gemini prompt 'har kaam ki resume ki ek line, action word se shuru, aakhir mein number'; pehle vs baad example ('customer call li' -> 'roz 40+ customer calls sambhali', sirf misaal); re-hook asli trick: prompt mein 'sirf mere diye number, apni taraf se kuch mat jodo' - warna AI bade number bana deta, interview mein wahi poochhe ja sakte; (3) top 3 line latest kaam ke neeche + job app profile update. Naukri.com career guidance: achievements quantify karo (number/scale/%), strong action verbs, STAR, vague/unverifiable claims se bacho. Sach: jo nahi kiya mat likho, har line khud padh ke badlo, naukri ki guarantee nahi. Morning (interview salary) se alag topic; profile trigger interview reels. Koi naya part promise nahi.",
+      "posted_at": "2026-12-28T12:03:37.147422Z",
+      "permalink": "https://www.instagram.com/reel/DhfdNcCPrVK/",
+      "error": "GET https://graph.facebook.com/v22.0/18141978346862224/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     },
     {
       "id": "2026-12-28-morning",
