@@ -1,0 +1,474 @@
+{
+ "id": "2026-12-29-morning",
+ "topic": "1 January 2027 se e-commerce ka naya niyam: discount ke saath 'prior price' (pichhle 30 din ka sabse kam daam) dikhana zaroori - fake discount pakdo + shikayat (tech_news, sabke paise + deadline). Official: PIB 10 Sep 2026 (Ministry of Consumer Affairs) Consumer Protection (E-Commerce) (Amendment) Rules 2026, effective 1 Jan 2027: reduced price + prior price ('lowest price ... during the 30 days preceding the announcement'), sponsored listings clear disclosure, importer details + country of origin, best-before/return/refund disclosure, complainant ko shikayat ki copy, NCH convergence mandatory. Example ₹5,000 -> ₹3,500 vs 30 din low ₹4,000 = asli bachat ₹500 (sirf misaal). Shikayat: app grievance, free ChatGPT se shikayat draft, NCH 1915 / 1800-11-4000, WhatsApp/SMS 8800001915, 8 AM-8 PM, 17 bhasha (consumerhelpline.gov.in contact + PIB 4 Feb 2025). 48 ghante acknowledgement (law firm summary) reel mein nahi bola. Sach: sirf online, label design alag, guarantee nahi, OTP mat do. Koi naya part promise nahi.",
+ "title": "Fake discount pakdo: 1 January se pichhla daam dikhega",
+ "hook": "Sale ka 70% off nakli? 1 January se pakdo",
+ "benefit": "Viewer 1 January se shopping app pe discount ke saath pichhle 30 din ka sabse kam daam dekh ke asli bachat nikal payega, sponsored product pehchan payega aur dhokha lage to free ChatGPT se shikayat likh ke 1915 pe complaint kar payega - nakli 'bhaari chhoot' pe paise nahi udenge",
+ "trend": "E-commerce prior price niyam 1 Jan 2027 se - Lapaas Voice 26 Dec 2026, Geekman 23 Dec 2026 ('7 changes from Jan 1'); official PIB 10 Sep 2026. New Year sale season.",
+ "handle": "Jayant Ke Guides",
+ "slot": "morning",
+ "pillar": "tech_news",
+ "cover": "Discount [ASLI] hai?",
+ "cover_badge": "1 JAN SE NIYAM",
+ "cover_sub": "30 din ka daam dekho",
+ "seo_title": "Fake Discount Kaise Pakde - 1 January 2027 Se Online Shopping Ka Naya Niyam",
+ "seo_desc": "1 January 2027 se shopping apps ko discount ke saath pichhle 30 din ka sabse kam daam dikhana hoga. Asli bachat kaise nikalo, sponsored tag aur shikayat 1915 Hindi mein.",
+ "sources": [
+  "https://www.livelaw.in/pdf_upload/2026/09/15/press-release-press-information-bureau-700276.pdf",
+  "https://consumerhelpline.gov.in/public/contact",
+  "https://pib.gov.in/PressReleasePage.aspx?PRID=2099667",
+  "https://lapaasvoice.com/new-e-commerce-rules-from-january-1-platforms-must-show-previous-30-day-lowest-prices",
+  "https://www.geekman.in/new-rules-january-1-2027-india/"
+ ],
+ "lines": [
+  {
+   "hi": "सेल का सत्तर प्रतिशत ऑफ़ नकली? एक जनवरी से पकड़ो।",
+   "cap": "Sale ka 70% off [Nakli]"
+  },
+  {
+   "hi": "शॉपिंग ऐप्स के लिए, सरकार का नया नियम आ रहा है।",
+   "cap": "1 January se [Naya] niyam"
+  },
+  {
+   "hi": "अब तक कई बार, ऊँचा दाम लिखकर, भारी छूट दिखती थी।",
+   "cap": "Ooncha daam, [Bhaari] chhoot",
+   "v": {
+    "type": "no",
+    "sym": "!"
+   }
+  },
+  {
+   "hi": "मिसाल: पाँच हज़ार लिखा, तीस प्रतिशत ऑफ़, साढ़े तीन हज़ार।",
+   "cap": "Rs 5,000 pe [30%] off",
+   "v": {
+    "type": "no",
+    "sym": "x"
+   }
+  },
+  {
+   "hi": "उपभोक्ता मामले विभाग ने, ई-कॉमर्स के नियम बदले हैं।",
+   "cap": "Sarkar ka [Niyam] badla"
+  },
+  {
+   "hi": "एक जनवरी से, छूट के साथ एक और दाम दिखाना होगा।",
+   "cap": "Ek aur [Daam] dikhega"
+  },
+  {
+   "hi": "पिछले तीस दिन में, उस सामान का सबसे कम दाम।",
+   "cap": "30 din ka [Sabse] kam",
+   "v": {
+    "type": "count",
+    "from": 0,
+    "to": 30,
+    "label": "din ka sabse kam daam"
+   }
+  },
+  {
+   "hi": "स्टेप वन: छूट देखते ही, ये पिछला दाम ढूँढो।",
+   "cap": "Step 1: [Pichhla] daam"
+  },
+  {
+   "hi": "मान लो, पिछले महीने ये चार हज़ार में ही मिल रहा था।",
+   "cap": "Pichhle mahine [4,000] mein"
+  },
+  {
+   "hi": "तो असली बचत सिर्फ़ पाँच सौ रुपये है, पंद्रह सौ नहीं।",
+   "cap": "Asli bachat [500] rupaye"
+  },
+  {
+   "hi": "स्टेप टू: स्पॉन्सर्ड लिखा हो, तो वो पैसे देकर ऊपर है।",
+   "cap": "Step 2: [Sponsored] dekho"
+  },
+  {
+   "hi": "वो सबसे अच्छा हो, ये ज़रूरी नहीं।",
+   "cap": "Best ho [Zaroori] nahi",
+   "v": {
+    "type": "no",
+    "sym": "!"
+   }
+  },
+  {
+   "hi": "स्टेप थ्री: बाहर से आए सामान पर, देश का नाम भी दिखेगा।",
+   "cap": "Step 3: [Desh] ka naam",
+   "v": {
+    "type": "check",
+    "items": [
+     "Pichhla daam",
+     "Sponsored tag",
+     "Desh ka naam"
+    ],
+    "upto": 3
+   }
+  },
+  {
+   "hi": "पर असली ट्रिक अब आती है: धोखा लगे तो क्या करो?",
+   "cap": "Asli [Trick] ab"
+  },
+  {
+   "hi": "पहले उसी ऐप में शिकायत करो।",
+   "cap": "App mein [Shikayat]"
+  },
+  {
+   "hi": "नए नियम में, कंपनी को शिकायत की कॉपी तुम्हें देनी होगी।",
+   "cap": "Shikayat ki [Copy] milegi"
+  },
+  {
+   "hi": "शिकायत लिखना मुश्किल लगे, तो फ़्री चैटजीपीटी खोलो।",
+   "cap": "[ChatGPT] se likhwao"
+  },
+  {
+   "hi": "लिखो: ऑर्डर नंबर ये है, छूट झूठी लगी, आसान शिकायत लिखो।",
+   "cap": "Order no. + [Galti] likho",
+   "v": {
+    "type": "chat",
+    "title": "ChatGPT",
+    "text": "Order no. ___. Discount jhootha laga. Aasaan shikayat likho"
+   }
+  },
+  {
+   "hi": "बात न बने, तो नेशनल कंज़्यूमर हेल्पलाइन, उन्नीस सौ पंद्रह।",
+   "cap": "Helpline [1915]",
+   "v": {
+    "type": "count",
+    "from": 0,
+    "to": 1915,
+    "label": "National Consumer Helpline"
+   }
+  },
+  {
+   "hi": "व्हाट्सऐप भी है: अट्ठासी हज़ार, शून्य, उन्नीस पंद्रह।",
+   "cap": "WhatsApp [8800001915]",
+   "v": {
+    "type": "chat",
+    "title": "WhatsApp",
+    "text": "8800001915"
+   }
+  },
+  {
+   "hi": "सुबह आठ से रात आठ बजे तक, हिंदी में भी।",
+   "cap": "Subah 8 se [Raat] 8"
+  },
+  {
+   "hi": "कुछ सच भी: ये नियम ऑनलाइन ऐप्स और साइट्स के लिए है।",
+   "cap": "Sirf [Online] apps",
+   "v": {
+    "type": "no",
+    "sym": "!"
+   }
+  },
+  {
+   "hi": "हर ऐप इसे कैसे दिखाएगा, ये अलग हो सकता है।",
+   "cap": "Dikhna [Alag] ho sakta",
+   "v": {
+    "type": "no",
+    "sym": "!"
+   }
+  },
+  {
+   "hi": "शिकायत से पैसे वापस मिलें, इसकी गारंटी नहीं।",
+   "cap": "Guarantee [Nahi]",
+   "v": {
+    "type": "no",
+    "sym": "x"
+   }
+  },
+  {
+   "hi": "और ऑफ़र के नाम पर, ओटीपी कभी मत देना।",
+   "cap": "OTP [Mat] do",
+   "v": {
+    "type": "no",
+    "sym": "x"
+   }
+  },
+  {
+   "hi": "ये रील सेव करो, अगली सेल से पहले काम आएगी।",
+   "cap": "Reel [Save] karo"
+  },
+  {
+   "hi": "तुम सबसे ज़्यादा किस ऐप से ख़रीदते हो? कमेंट करो, सबको रिप्लाई करूँगा।",
+   "cap": "Kaunsa app? [Comment] karo"
+  },
+  {
+   "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+   "cap": "Aise tricks ke liye [Follow] karo"
+  }
+ ],
+ "sections": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "card": "hero",
+   "params": {
+    "window": "Shopping app",
+    "title": "70% OFF?",
+    "subtitle": "1 Jan se sach dikhega",
+    "badge": "NAYA NIYAM",
+    "stat_label": "Din",
+    "stat_from": 0,
+    "stat_to": 30,
+    "stat_style": "plain",
+    "stat_at": "l1",
+    "stat_chip": "PRICE CHECK",
+    "checklist_title": "Aaj",
+    "items": [
+     "01  Pichhla daam",
+     "02  Sponsored tag",
+     "03  Shikayat"
+    ],
+    "check_at": "l1+0.3",
+    "phone": {
+     "title": "SALE",
+     "subtitle": "70% OFF",
+     "cta": "Pehle check karo",
+     "line": "Asli ya nakli?"
+    }
+   }
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "card": "list_scan",
+   "params": {
+    "window": "Purana khel",
+    "heading": "Sale ka hisaab",
+    "counter_fmt": "{n}/3 dekha",
+    "items": [
+     {
+      "name": "Likha daam",
+      "from": "₹5,000",
+      "to": "Ooncha",
+      "flip_at": "l0+1.0"
+     },
+     {
+      "name": "Chhoot",
+      "from": "30% off",
+      "to": "Bhaari",
+      "flip_at": "l1+0.6"
+     },
+     {
+      "name": "Ab daam",
+      "from": "₹3,500",
+      "to": "Asli?",
+      "flip_at": "l1+1.6"
+     }
+    ]
+   }
+  },
+  {
+   "lines": [
+    4,
+    6
+   ],
+   "card": "big_number",
+   "params": {
+    "label": "1 Jan 2027 se",
+    "from": 0,
+    "to": 30,
+    "style": "plain",
+    "sub": "din ka sabse kam daam",
+    "chips": [
+     "Chhoot ke saath",
+     "Pichhla daam",
+     "Online apps"
+    ]
+   }
+  },
+  {
+   "lines": [
+    7,
+    9
+   ],
+   "card": "compare",
+   "params": {
+    "left": {
+     "title": "Dikhaya",
+     "lines": [
+      "₹5,000 → ₹3,500",
+      "₹1,500 bachat"
+     ]
+    },
+    "right": {
+     "title": "Asli",
+     "lines": [
+      "30 din: ₹4,000",
+      "₹500 bachat"
+     ]
+    },
+    "right_at": "l1",
+    "verdict": "Pichhla daam dekho"
+   }
+  },
+  {
+   "lines": [
+    10,
+    12
+   ],
+   "card": "steps",
+   "params": {
+    "window": "Check karo",
+    "items": [
+     {
+      "title": "Sponsored tag",
+      "sub": "Paise dekar upar",
+      "at": "l0+0.3"
+     },
+     {
+      "title": "Best? Zaroori nahi",
+      "sub": "Reviews bhi dekho",
+      "at": "l1+0.3"
+     },
+     {
+      "title": "Desh ka naam",
+      "sub": "Bahar ka saaman",
+      "at": "l2+0.3"
+     }
+    ]
+   }
+  },
+  {
+   "lines": [
+    13,
+    15
+   ],
+   "card": "terminal",
+   "params": {
+    "label": "Asli trick",
+    "window": "Shikayat",
+    "prompts": [
+     {
+      "text": "> Dhokha laga?",
+      "at": "l0+0.8"
+     },
+     {
+      "text": "> App mein shikayat",
+      "at": "l1+0.3"
+     }
+    ],
+    "results": [
+     {
+      "text": "Shikayat ki copy ✓",
+      "at": "l2+0.8"
+     }
+    ],
+    "cards": [
+     {
+      "title": "Pehle",
+      "sub": "App ka help"
+     },
+     {
+      "chip": "✓",
+      "title": "Copy",
+      "sub": "Tumhe milegi",
+      "green": true
+     }
+    ]
+   }
+  },
+  {
+   "lines": [
+    16,
+    17
+   ],
+   "card": "chat",
+   "params": {
+    "label": "Free ChatGPT",
+    "contact": "ChatGPT",
+    "status": "online",
+    "phone": {
+     "title": "CHATGPT",
+     "subtitle": "FREE",
+     "cta": "Bhejo",
+     "line": "Shikayat likho"
+    },
+    "messages": [
+     {
+      "text": "Order no. ___. Discount jhootha laga",
+      "mine": true,
+      "at": "l1+0.3"
+     },
+     {
+      "text": "Aasaan shikayat likho",
+      "mine": true,
+      "at": "l1+1.6"
+     }
+    ],
+    "stamp": "SHIKAYAT READY",
+    "stamp_at": "l1+2.6"
+   }
+  },
+  {
+   "lines": [
+    18,
+    20
+   ],
+   "card": "stats",
+   "params": {
+    "window": "National Consumer Helpline",
+    "label": "Helpline",
+    "start_value": 0,
+    "end_value": 1915,
+    "style": "plain",
+    "grow_at": "l0+0.3",
+    "bars": 3,
+    "bar_label_fmt": "{n}",
+    "footer": "WhatsApp 8800001915",
+    "chip": "8 AM - 8 PM",
+    "chip_at": "l2+0.2"
+   }
+  },
+  {
+   "lines": [
+    21,
+    24
+   ],
+   "card": "crosses",
+   "params": {
+    "items": [
+     {
+      "title": "Dukaan",
+      "sub": "Sirf online"
+     },
+     {
+      "title": "Guarantee",
+      "sub": "Koi nahi"
+     },
+     {
+      "title": "OTP",
+      "sub": "Kabhi mat do"
+     }
+    ],
+    "cross_at": [
+     "l0+0.4",
+     "l2+0.4",
+     "l3+0.4"
+    ],
+    "final": {
+     "title": "Samajhdaar shopping",
+     "sub": "Pichhla daam dekho",
+     "bar_label": "Taiyaar",
+     "at": "l3+1.8"
+    }
+   }
+  },
+  {
+   "lines": [
+    25,
+    27
+   ],
+   "card": "cta",
+   "params": {
+    "keyword": "SAVE",
+    "name": "Jayant Ke Guides",
+    "initials": "JK",
+    "dm_text": "Kaunsa app?",
+    "dm_sub": "Comment karo, reply milega"
+   }
+  }
+ ],
+ "caption": "Sale ka 70% off asli ya nakli? Fake discount ka naya niyam, 1 January 2027 se.\nOnline shopping apps pe discount ke saath pichhle 30 din ka sabse kam daam dikhana hoga. Pura tarika Hindi mein.\n\n3 cheez dekho:\n1. Pichhla daam: chhoot ke saath pichhle 30 din ka sabse kam daam. Misaal: ₹5,000 likha, ₹3,500 mein sale, par pichhle mahine ₹4,000 tha, to asli bachat ₹500.\n2. Sponsored tag: wo product paise dekar upar hai, sabse achha ho zaroori nahi.\n3. Bahar se aaye saaman pe desh ka naam.\n\nDhokha lage to: pehle app mein shikayat (naye niyam mein shikayat ki copy milegi). Free ChatGPT se likhwao: order no. + kya galat laga. Baat na bane to National Consumer Helpline 1915 ya WhatsApp 8800001915 (subah 8 se raat 8).\n\nSach: niyam online apps/sites ke liye hai, har app alag dikha sakta hai, paise wapas milne ki guarantee nahi. Offer ke naam pe OTP kabhi mat do.\n\nReel save karo. Tum sabse zyada kis app se khareedte ho? Comment karo, sabko reply karunga.\n\n#onlineshopping #consumerrights #newrules2027 #aitools #chatgpthindi",
+ "article": "Ye niyam kya hai aur kiske kaam ka hai\n\nSale ke dino mein shopping apps par \"70% off\", \"60% off\" jaise bade tag dikhte hain. Kai baar product ka likha hua daam pehle se ooncha hota hai, aur us oonche daam par chhoot dikha kar lagta hai ki bahut bachat ho rahi hai. Is par roak ke liye Department of Consumer Affairs (upbhokta maamle vibhag) ne Consumer Protection (E-Commerce) (Amendment) Rules, 2026 notify kiye hain. PIB ki 10 September 2026 ki press release ke mutabik ye niyam 1 January 2027 se lagu honge.\n\nSabse kaam ki baat: jab koi app ya seller daam kam karne ka elaan kare, to ghata hua daam aur \"prior price\" dono dikhane honge. Prior price ka matlab hai pichhle 30 din mein us saaman ka sabse kam daam. Ye guide har us insaan ke kaam ki hai jo phone se kapde, mobile, ghar ka saaman ya kuch bhi online khareedta hai.\n\nKya chahiye\n\n1. Shopping app ya website jahan se tum khareedte ho.\n2. Thoda dhyaan: discount ke aas-paas likha \"pichhla daam\" ya \"prior price\" padhna.\n3. Shikayat ke liye order number aur screenshot.\n4. Free ChatGPT (chatgpt.com ya app) - sirf shikayat ka message likhwane ke liye.\n\nStep 1: Discount ke saath pichhla daam dekho\n\n1 January ke baad jab koi product sale mein dikhe, to sirf bada percent mat dekho. Uske saath pichhle 30 din ka sabse kam daam dekho. Ek misaal (sirf samjhane ke liye): product par ₹5,000 likha hai, sale mein ₹3,500, yaani dikhne mein ₹1,500 ki bachat. Lekin agar pichhle 30 din mein wahi product ₹4,000 mein mil chuka tha, to asli bachat sirf ₹500 hai. Yahi number tumhe batayega ki abhi kharidna hai ya ruk sakte ho.\n\nHar app ye daam alag tarah dikha sakta hai - kisi pe \"prior price\", kisi pe \"lowest price in last 30 days\" jaisa label ho sakta hai. Niyam batata hai kya dikhana hai, label ka design har app ka apna ho sakta hai.\n\nStep 2: \"Sponsored\" tag pehchano\n\nSearch results mein kuch products ke saath \"Sponsored\" ya \"Ad\" likha hota hai. Naye niyam mein sponsored listings ko saaf aur prominent tareeke se batana zaroori hai. Iska matlab hai seller ne us product ko upar dikhane ke liye paise diye hain. Wo product bura nahi hota, par sabse achha ya sabse sasta ho, ye zaroori nahi. Do-teen aur products ka daam aur reviews milao.\n\nStep 3: Bahar se aaye saaman pe desh ka naam\n\nImported saaman ke liye importer ki details aur country of origin (kis desh ka bana) dikhana zaroori hai. Saath hi return/refund policy, warranty, delivery aur best-before date jaisi zaroori jaankari bhi dikhani hogi. Kharidne se pehle ye ek baar zaroor padho.\n\nDhokha lage to kya karo\n\nPehle usi app ke help ya grievance section mein shikayat karo. PIB release ke hisaab se naye niyam mein company ko tumhe tumhari shikayat ki copy deni hogi, jaisi unke grievance officer ne record ki.\n\nShikayat likhna mushkil lage to free ChatGPT mein ye prompt copy karo:\n\n\"Mera order number ___ hai. App ne ___ (product) par ___% off dikhaya tha, lekin mujhe laga discount sahi nahi tha kyunki ___. Ek chhoti, vinamra shikayat likho jisme order number, tareekh, kya galat laga aur main kya chahta hoon (refund/sahi jaankari) ho. Aasaan Hindi aur English dono mein.\"\n\nChatGPT ka likha message khud padho, apni sahi details bharo, phir bhejo.\n\nAgar app se baat na bane, to National Consumer Helpline (NCH) se madad lo: toll-free 1915 ya 1800-11-4000, WhatsApp/SMS 8800001915, NCH app, UMANG app ya consumerhelpline.gov.in. Helpline subah 8 se raat 8 baje tak chalti hai (rashtriya chhutti chhod ke) aur Hindi samet 17 bhashaon mein baat hoti hai (PIB, Feb 2025). Naye niyam ke baad har e-commerce company ko NCH ke convergence program se judna zaroori hai.\n\n3 aam galtiyan\n\n1. Sirf bada percent dekh ke turant khareedna. Pichhla daam dekhe bina \"70% off\" ka koi matlab nahi.\n2. Sponsored product ko \"sabse best\" maan lena. Wo paise deke upar hai.\n3. Shikayat bina order number aur screenshot ke karna. Saboot ke bina baat kamzor hoti hai.\n\nFAQ\n\nKya ye niyam dukaan (offline) par bhi lagu hai?\nNahi, ye Consumer Protection (E-Commerce) Rules ka badlav hai, isliye online apps aur websites ke liye hai.\n\nPrior price kya hota hai?\nPIB ke mutabik, daam ghataane ke elaan se pehle ke 30 din mein us saaman ka sabse kam daam.\n\nShikayat ke liye number kya hai?\nNational Consumer Helpline 1915 (toll-free) ya 1800-11-4000, WhatsApp/SMS 8800001915, website consumerhelpline.gov.in.\n\nLimit aur sach\n\nYe niyam 1 January 2027 se lagu hai; shuru ke dino mein har app ise alag tarah ya dheere-dheere dikha sakta hai. Shikayat karne se paise wapas milne ki guarantee nahi hai - ye tumhare case par depend karta hai. Aur sabse zaroori: kisi bhi offer, refund ya cashback ke naam par OTP, UPI PIN ya card details kabhi mat do. Asli company ye kabhi nahi maangti.\n\nYe legal salah nahi, sirf official jaankari ka aasaan roop hai. Bade maamle mein consumer helpline ya vakeel se baat karo."
+}
