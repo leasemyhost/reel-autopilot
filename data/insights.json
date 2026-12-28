@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 51,
-    "media_count": 105,
+    "media_count": 106,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -860,6 +860,15 @@
       "posted_at": "2026-12-28T03:28:20.824159Z",
       "permalink": "https://www.instagram.com/reel/DheiRVzxAtC/",
       "error": "GET https://graph.facebook.com/v22.0/17954880099361851/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-28-noon",
+      "title": "Google Drive full - sabse badi files 1 list mein, free",
+      "hook": "Drive full? Paid plan mat lena",
+      "topic": "Series Part 3 (27 Dec noon Gmail reel ka follow-up, apne aap mein poora): Google Drive storage full - sabse badi files ek list mein, Bin khali, WhatsApp backup (free_tools). Facts (Google help): 15 GB Gmail/Drive/Photos shared, Drive Trash items aur 'WhatsApp backups on Android' quota mein count, 'Shared with me' owner ke storage mein, 2 saal over quota pe content remove ho sakta (3 mahine pehle notice) (drive 9312312); Move to bin, Bin files count until permanently deleted, 30 din baad forever delete, Bin > Empty bin > Delete forever, owner permanently delete kare to shared logon ka access bhi jaata (drive 2375102); drive.google.com left menu Storage = largest first, Storage used se order, drive.google.com/drive/quota (Technobezz guide; Drive phone app mein size sort nahi); Google One app > Storage > Free up account storage > Clean up other items > WhatsApp > Delete backup, delete se future backup band nahi, 48-72 ghante update (googleone 9776477); WhatsApp Settings > Chats > Chat backup > Include videos off sirf naye backup pe (TechPP 18 Nov 2025; WhatsApp FAQ 28000019 menu path). WhatsApp 2GB free backup beta (Ubergizmo 18 Nov 2026) jaanbujh ke nahi bola - sirf beta, India confirm nahi. Koi paid plan push nahi. Series close, koi naya part promise nahi; profile trigger (26/27 Dec storage reels).",
+      "posted_at": "2026-12-28T07:28:14.000690Z",
+      "permalink": "https://www.instagram.com/reel/Dhe9uG_x9hJ/",
+      "error": "GET https://graph.facebook.com/v22.0/18134343313840999/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
