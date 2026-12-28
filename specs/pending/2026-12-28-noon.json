@@ -1,0 +1,451 @@
+{
+  "id": "2026-12-28-noon",
+  "topic": "Series Part 3 (27 Dec noon Gmail reel ka follow-up, apne aap mein poora): Google Drive storage full - sabse badi files ek list mein, Bin khali, WhatsApp backup (free_tools). Facts (Google help): 15 GB Gmail/Drive/Photos shared, Drive Trash items aur 'WhatsApp backups on Android' quota mein count, 'Shared with me' owner ke storage mein, 2 saal over quota pe content remove ho sakta (3 mahine pehle notice) (drive 9312312); Move to bin, Bin files count until permanently deleted, 30 din baad forever delete, Bin > Empty bin > Delete forever, owner permanently delete kare to shared logon ka access bhi jaata (drive 2375102); drive.google.com left menu Storage = largest first, Storage used se order, drive.google.com/drive/quota (Technobezz guide; Drive phone app mein size sort nahi); Google One app > Storage > Free up account storage > Clean up other items > WhatsApp > Delete backup, delete se future backup band nahi, 48-72 ghante update (googleone 9776477); WhatsApp Settings > Chats > Chat backup > Include videos off sirf naye backup pe (TechPP 18 Nov 2025; WhatsApp FAQ 28000019 menu path). WhatsApp 2GB free backup beta (Ubergizmo 18 Nov 2026) jaanbujh ke nahi bola - sirf beta, India confirm nahi. Koi paid plan push nahi. Series close, koi naya part promise nahi; profile trigger (26/27 Dec storage reels).",
+  "title": "Google Drive full - sabse badi files 1 list mein, free",
+  "hook": "Drive full? Paid plan mat lena",
+  "benefit": "Viewer apni Google Drive ki sabse badi files ek list mein dekh ke, Bin khali karke aur WhatsApp backup halka karke bina paid plan free mein Google ka 15 GB wapas pa sakega",
+  "trend": "Aaj (28 Dec) niche ka naya broad India trend nahi mila (India tech news today - sirf 2026 year-ender lists). Series Part 3 due (data/series.json, 27 Dec noon reel line 26 + caption mein promise). Seasonal: New Year photo/video hafta - Google storage full. Morning tricks (interview salary) tha, noon free_tools (Drive) - alag pillar/topic.",
+  "handle": "Jayant Ke Guides",
+  "slot": "noon",
+  "pillar": "free_tools",
+  "cover": "Drive [FULL] hai?",
+  "cover_badge": "FREE DRIVE TRICK",
+  "cover_sub": "1 list, jagah wapas",
+  "seo_title": "Google Drive Storage Full Kaise Khali Kare - Free Mein Badi Files Hatao",
+  "seo_desc": "Google Drive storage full? Bina paid plan, Storage list se sabse badi files dhoondo, Bin khali karo aur WhatsApp backup halka karo. Steps aur FAQ Hindi mein.",
+  "sources": [
+    "https://support.google.com/drive/answer/9312312?hl=en",
+    "https://support.google.com/drive/answer/2375102?hl=en-AU",
+    "https://support.google.com/googleone/answer/9776477",
+    "https://www.technobezz.com/how-to-sort-google-drive-files-by-size",
+    "https://techpp.com/2025/11/18/trim-down-whatsapp-backup-file-size/",
+    "https://whatsapp.com/faq/en/android/28000019"
+  ],
+  "lines": [
+    {
+      "hi": "ड्राइव फ़ुल? पेड प्लान मत लेना।",
+      "cap": "Drive full? [Plan] mat lena"
+    },
+    {
+      "hi": "पहले देखो, जगह असल में कौन खा रहा है।",
+      "cap": "Pehle dekho [Kaun] kha raha"
+    },
+    {
+      "hi": "गूगल के पंद्रह जीबी, जीमेल, ड्राइव और फ़ोटोज़ में बँटे हैं।",
+      "cap": "15 GB teeno mein [Shared]",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 15,
+        "label": "GB free, teeno mein"
+      }
+    },
+    {
+      "hi": "ज़्यादातर लोग, एक-एक फ़ोल्डर खोलकर ढूँढते हैं।",
+      "cap": "Ek-ek [Folder] kholna",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "जबकि गूगल, बड़ी फ़ाइलें ख़ुद लाइन से दिखाता है।",
+      "cap": "Google khud [List] deta"
+    },
+    {
+      "hi": "स्टेप एक: कंप्यूटर पे, ड्राइव डॉट गूगल डॉट कॉम खोलो।",
+      "cap": "Step 1: [Drive] website kholo",
+      "v": {
+        "type": "terminal",
+        "rows": [
+          "drive.google.com",
+          "Left menu: Storage",
+          "Sabse badi upar"
+        ]
+      }
+    },
+    {
+      "hi": "बाईं तरफ़, स्टोरेज पे क्लिक करो।",
+      "cap": "Left mein [Storage] dabao"
+    },
+    {
+      "hi": "सबसे बड़ी फ़ाइल, सबसे ऊपर, साइज़ के साथ।",
+      "cap": "Sabse [Badi] upar",
+      "v": {
+        "type": "check",
+        "items": [
+          "Purana video",
+          "Zip file",
+          "Scan PDF"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "पुराने वीडियो और ज़िप फ़ाइलें, अक्सर यहीं छुपी होती हैं।",
+      "cap": "Purane [Video] yahin"
+    },
+    {
+      "hi": "शेयर्ड विद मी वाली फ़ाइलें, तुम्हारी जगह नहीं लेतीं।",
+      "cap": "Shared files [Free] hain"
+    },
+    {
+      "hi": "स्टेप दो: फ़ाइल पे राइट क्लिक, मूव टू बिन।",
+      "cap": "Step 2: [Bin] mein daalo"
+    },
+    {
+      "hi": "पर बिन में पड़ी फ़ाइल भी, जगह लेती रहती है।",
+      "cap": "Bin bhi [Jagah] leta",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "स्टेप तीन: बिन खोलो, एम्प्टी बिन, फिर डिलीट फ़ॉरएवर।",
+      "cap": "Step 3: [Empty] bin",
+      "v": {
+        "type": "check",
+        "items": [
+          "Bin",
+          "Empty bin",
+          "Delete forever"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "वरना फ़ाइल, तीस दिन बाद ही अपने आप हटती है।",
+      "cap": "[30 din] baad khud",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 30,
+        "label": "din Bin mein"
+      }
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है, व्हाट्सऐप बैकअप।",
+      "cap": "Asli trick: WhatsApp ka [Backup]"
+    },
+    {
+      "hi": "एंड्रॉयड पे व्हाट्सऐप का बैकअप, इसी पंद्रह जीबी में गिना जाता है।",
+      "cap": "Backup bhi [15 GB] mein"
+    },
+    {
+      "hi": "गूगल वन ऐप खोलो, स्टोरेज, फिर फ़्री अप अकाउंट स्टोरेज।",
+      "cap": "[Google One] app kholo",
+      "v": {
+        "type": "check",
+        "items": [
+          "Storage",
+          "Free up account storage",
+          "WhatsApp"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "वहाँ व्हाट्सऐप दबाओ, पुराना बैकअप वहीं दिखेगा।",
+      "cap": "Purana [Backup] dekho"
+    },
+    {
+      "hi": "स्टेप चार: व्हाट्सऐप में, सेटिंग्स, चैट्स, चैट बैकअप।",
+      "cap": "Step 4: [Chat backup] kholo",
+      "v": {
+        "type": "chat",
+        "title": "WhatsApp",
+        "text": "Settings > Chats > Chat backup"
+      }
+    },
+    {
+      "hi": "इनक्लूड वीडियोज़ बंद करो, आगे का बैकअप हल्का बनेगा।",
+      "cap": "Videos [Off] karo"
+    },
+    {
+      "hi": "पहले: फ़ोल्डर-फ़ोल्डर ढूँढना, फिर हर महीने पैसे।",
+      "cap": "Pehle: [Paise] har mahine",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "अब: एक लिस्ट, और फ़्री जगह वापस।",
+      "cap": "Ab: [Free] jagah wapas",
+      "v": {
+        "type": "check",
+        "items": [
+          "Badi files",
+          "Bin khali",
+          "Videos off"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "कुछ सच भी सुनो।",
+      "cap": "Kuch [Sach] suno"
+    },
+    {
+      "hi": "डिलीट फ़ॉरएवर के बाद, फ़ाइल वापस नहीं आती।",
+      "cap": "Wapas [Nahi] aati",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "जिसके साथ शेयर की थी, उसके पास से भी हट जाएगी।",
+      "cap": "Shared bhi [Gayab]",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "और जगह अपडेट होने में, दो-तीन दिन लग सकते हैं।",
+      "cap": "[2-3 din] lag sakte"
+    },
+    {
+      "hi": "फ़ोन और जीमेल साफ़ करने वाली रील, प्रोफ़ाइल पे है।",
+      "cap": "Phone, Gmail: [Profile] pe"
+    },
+    {
+      "hi": "तुम्हारी सबसे बड़ी फ़ाइल कौन सी निकली? कमेंट करो, सबको रिप्लाई करूँगा।",
+      "cap": "Sabse badi file? [Comment]"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "card": "hero",
+      "params": {
+        "window": "Google Drive",
+        "title": "Drive Full?",
+        "subtitle": "Plan se pehle",
+        "badge": "FREE",
+        "stat_label": "GB",
+        "stat_from": 0,
+        "stat_to": 15,
+        "stat_style": "plain",
+        "stat_at": "l2",
+        "stat_chip": "SHARED",
+        "checklist_title": "Aaj",
+        "items": [
+          "01  Badi files",
+          "02  Bin",
+          "03  WhatsApp"
+        ],
+        "check_at": "l1+0.3",
+        "phone": {
+          "title": "DRIVE",
+          "subtitle": "FULL",
+          "cta": "Saaf karo",
+          "line": "Plan mat lo"
+        }
+      },
+      "lines": [
+        0,
+        2
+      ]
+    },
+    {
+      "card": "list_scan",
+      "params": {
+        "window": "Galti",
+        "heading": "Ye mat karo",
+        "counter_fmt": "{n}/2",
+        "items": [
+          {
+            "name": "Har folder",
+            "from": "Kholna",
+            "to": "Ruko",
+            "flip_at": "l0+1.0"
+          },
+          {
+            "name": "Badi files",
+            "from": "Chhupi",
+            "to": "List mein",
+            "flip_at": "l1+1.0"
+          }
+        ]
+      },
+      "lines": [
+        3,
+        4
+      ]
+    },
+    {
+      "card": "terminal",
+      "params": {
+        "label": "Drive",
+        "window": "Storage",
+        "prompts": [
+          {
+            "text": "> drive.google.com",
+            "at": "l0+0.5"
+          }
+        ],
+        "results": [
+          {
+            "text": "Storage ✓",
+            "at": "l1+0.5"
+          },
+          {
+            "text": "Badi file upar ✓",
+            "at": "l2+0.5"
+          },
+          {
+            "text": "Shared = free ✓",
+            "at": "l4+0.5"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Purane video",
+            "sub": "Jagah kha rahe"
+          },
+          {
+            "chip": "✓",
+            "title": "Shared files",
+            "sub": "Tumhari jagah nahi",
+            "green": true
+          }
+        ]
+      },
+      "lines": [
+        5,
+        9
+      ]
+    },
+    {
+      "card": "big_number",
+      "params": {
+        "label": "Bin",
+        "from": 0,
+        "to": 30,
+        "style": "plain",
+        "sub": "din tak jagah leta",
+        "chips": [
+          "Bin",
+          "Empty bin",
+          "Delete forever"
+        ]
+      },
+      "lines": [
+        10,
+        13
+      ]
+    },
+    {
+      "card": "chat",
+      "params": {
+        "label": "WhatsApp backup",
+        "contact": "Google One",
+        "status": "Storage",
+        "messages": [
+          {
+            "text": "WhatsApp backup bhi 15 GB mein",
+            "mine": false,
+            "at": "l1+0.3"
+          },
+          {
+            "text": "Free up account storage > WhatsApp",
+            "mine": true,
+            "at": "l2+0.3"
+          },
+          {
+            "text": "Include videos: OFF",
+            "mine": true,
+            "at": "l5+0.3"
+          }
+        ],
+        "stamp": "Backup halka",
+        "stamp_at": "l5+1.5"
+      },
+      "lines": [
+        14,
+        19
+      ]
+    },
+    {
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Folder-folder",
+            "Paid plan"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "Ek list",
+            "Free jagah"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "₹0 mein saaf"
+      },
+      "lines": [
+        20,
+        21
+      ]
+    },
+    {
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Delete forever",
+            "sub": "Wapas nahi"
+          },
+          {
+            "title": "Shared file",
+            "sub": "Unke paas bhi gayab"
+          },
+          {
+            "title": "2-3 din",
+            "sub": "Update hone mein"
+          }
+        ],
+        "cross_at": [
+          "l1+0.4",
+          "l2+0.4",
+          "l3+0.4"
+        ],
+        "final": {
+          "title": "Drive halka",
+          "sub": "Backup chalta rahe",
+          "bar_label": "Free",
+          "at": "l3+2.0"
+        }
+      },
+      "lines": [
+        22,
+        25
+      ]
+    },
+    {
+      "card": "cta",
+      "params": {
+        "keyword": "SAVE",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Sabse badi file?",
+        "dm_sub": "Comment karo, reply milega"
+      },
+      "lines": [
+        26,
+        28
+      ]
+    }
+  ],
+  "caption": "Google Drive storage full? Paid plan lene se pehle Drive ki ye free list kholo - sabse badi files khud saamne aa jaati hain.\nGoogle ke 15 GB free Gmail, Drive aur Photos mein bante hain. Android pe WhatsApp backup bhi isi mein ginta hai.\n\nGalti: ek-ek folder khol ke dhoondna.\n\n1. Computer pe drive.google.com kholo, left mein Storage dabao. Sabse badi file sabse upar, size ke saath.\n2. Kaam ki nahi? Right click > Move to bin. (Shared with me wali files tumhari jagah nahi letin.)\n3. Bin > Empty bin > Delete forever. Bin ki file bhi jagah leti hai, warna 30 din baad hi hat-ti hai.\n4. Asli trick: Google One app > Storage > Free up account storage > WhatsApp - purana backup yahin dikhta hai.\n5. WhatsApp > Settings > Chats > Chat backup > Include videos OFF. Aage ka backup halka.\n\nSach: Delete forever ke baad file wapas nahi aati. Jiske saath share ki thi, uske paas se bhi hat jaati hai. Jagah update hone mein 2-3 din lag sakte hain (Google help ke mutabik).\n\nPhone aur Gmail saaf karne wali reels profile pe hain.\nReel save karo. Tumhari sabse badi file kaun si nikli? Comment karo, sabko reply karunga.\n\n#aitools #googledrive #googlestorage #storagefull #whatsappbackup",
+  "article": "Google Drive storage full ka matlab kya hai, aur ye guide kiske kaam ki hai\n\nHar Google account ko 15 GB free jagah milti hai, aur ye jagah Gmail, Google Drive aur Google Photos teeno mein banti hai. Drive mein rakhi PDF, photo, video, zip file - sab isi 15 GB mein se lete hain. Google ki help ke mutabik Android phone ka WhatsApp backup bhi ab isi Google storage mein gina jaata hai, aur Drive ke Bin mein padi files bhi tab tak jagah leti hain jab tak tum unhe hamesha ke liye delete nahi karte. Jab jagah bhar jaati hai to naye mail aana, photo backup aur WhatsApp backup atak sakte hain. Ye guide har us insaan ke liye hai jiska Google storage \"full\" dikha raha hai aur jo paid plan lene se pehle free tareeka try karna chahta hai.\n\nKya chahiye\n\n1. Computer ya laptop (sabse aasaan), ya phone pe Google One app.\n2. Apna Google account login.\n3. 10 minute aur dhyaan - kyunki \"Delete forever\" ki hui file wapas nahi aati.\n\nStep 1: sabse badi files ek list mein dekho\n\nComputer ke browser mein drive.google.com kholo. Left side ke menu mein \"Storage\" pe click karo. Ab tumhari Drive ki saari files size ke hisaab se line mein aa jayengi - sabse badi file sabse upar, uske size ke saath. \"Storage used\" pe click karke order ulta bhi kar sakte ho. Seedha link bhi kaam karta hai: drive.google.com/drive/quota. Aksar purane video, zip file aur bade scan PDF sabse upar milte hain. Drive ke phone app mein size se sort ka seedha option nahi hai, isliye ye step computer pe karna best hai.\n\nEk achhi baat: \"Shared with me\" wali files (jo kisi aur ne tumhe share ki) tumhari jagah nahi letin - wo file owner ke storage mein gini jaati hain. Haan, agar tum unki copy bana lo to copy tumhari jagah legi.\n\nStep 2: bekaar file Bin mein daalo\n\nJo file kaam ki nahi, us par right click karo aur \"Move to bin\" dabao. Agar file tumhari nahi hai (kisi ne share ki hai) to wahan \"Remove\" dikhega - usse sirf tumhari list se hatti hai.\n\nStep 3: Bin khali karo\n\nBin mein daali file turant jagah nahi chhodti. Google ke hisaab se Bin ki files storage mein gini jaati hain jab tak wo permanently delete na ho jaayen, aur Bin wali files 30 din baad apne aap hamesha ke liye delete hoti hain. Jaldi jagah chahiye to left menu mein \"Bin\" kholo, dekh lo koi zaroori cheez to nahi, phir upar right mein \"Empty bin\" aur phir \"Delete forever\" dabao.\n\nStep 4: asli trick - WhatsApp backup\n\nAndroid pe WhatsApp ka Google backup isi 15 GB mein ginta hai, aur ye Drive ki normal file list mein files ki tarah nahi dikhta. Phone pe Google One app kholo, \"Storage\" dabao, phir \"Free up account storage\". Neeche \"Clean up other items\" mein \"WhatsApp\" dabao - wahan tumhara backup dikhega aur \"Delete backup\" ka option bhi. Dhyaan: backup delete karne se aage ke backup band nahi hote, aur agar phone kho gaya to purani chat isi backup se wapas aati hai - isliye bina soche delete mat karo.\n\nBehtar tareeka: WhatsApp kholo, teen dot > Settings > Chats > Chat backup, aur \"Include videos\" band kar do. Isse aage ke backup mein video nahi jayenge aur backup halka banega. Ye purane backup ko turant chhota nahi karta, sirf naye backup pe lagta hai.\n\nCopy karne layak checklist\n\ndrive.google.com > Storage (sabse badi upar)\nRight click > Move to bin\nBin > Empty bin > Delete forever\nGoogle One app > Storage > Free up account storage > WhatsApp\nWhatsApp > Settings > Chats > Chat backup > Include videos OFF\n\n3 aam galtiyan\n\n1. Seedha paid plan le lena. Pehle Storage list dekho - bahut baar 2-3 badi files hi jagah gher rahi hoti hain.\n2. Bin khali na karna. Jab tak Bin khali nahi, jagah wapas nahi milti (warna 30 din baad apne aap).\n3. Shared file bina soche delete karna. Agar file tumhari hai aur tum use permanently delete karte ho, to jin logon ke saath share ki thi unka access bhi chala jaata hai.\n\nFAQ\n\nSawaal: Delete karne ke baad bhi storage full kyun dikh raha hai?\nJawab: Google ke mutabik bahut saari files ek saath delete karne par storage update hone mein 48-72 ghante (2-3 din) lag sakte hain. Bin khali kiya ya nahi, ye bhi check karo.\n\nSawaal: Kya \"Shared with me\" wali files meri jagah leti hain?\nJawab: Nahi. Wo file owner ke storage mein gini jaati hain. Lekin agar tum unki copy banate ho ya kisi shared folder mein apni file daalte ho, to wo tumhari jagah legi.\n\nSawaal: Storage bahut din full raha to kya hoga?\nJawab: Google ki help ke mutabik agar tum 2 saal ya usse zyada storage limit se upar rahe, to tumhare Google account ka content hataya ja sakta hai. Google pehle kam se kam 3 mahine pehle batata hai. Isliye full storage ko lamba mat chhodo.\n\nLimit aur sach\n\nYe sab steps free hain, koi naya app ya paid plan nahi chahiye. Kitni jagah bachegi ye tumhari files par depend karta hai - koi fixed number ki guarantee nahi. \"Delete forever\" ke baad file wapas nahi aati, isliye zaroori photo, document ya marksheet pehle download karke rakh lo. App aur menu ke naam version ke hisaab se thode alag dikh sakte hain. Phone storage aur Gmail saaf karne wali guides bhi isi site aur profile pe hain."
+}

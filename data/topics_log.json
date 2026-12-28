@@ -666,5 +666,12 @@
   "pillar": "tricks",
   "topic": "Interview sawaal 'kitni salary chahiye / expected salary' ka jawab free ChatGPT se (tricks, interview series ka standalone part - learnings 27 Dec idea #3). Steps: (1) AmbitionBox pe job profile search - logon ki report ki hui salary range dikhti hai (jaise journalist page 'based on 719 latest salaries', overall range bina login, company detail ke liye login), senior/dost se confirm; (2) free ChatGPT prompt: fresher + job + shehar + market range -> 3 line vinamra range wala jawab; (3) ChatGPT ko HR bana ke molbhav practice 3 baar. Galat: bahut kam / bahut zyada / 'jo aap de do'. Asli trick: range ka neecha number = jisme kharch chale, jawab ke baad role ka budget poochho, in-hand vs CTC saaf poochho (Naukri blog: range do, neecha hissa thoda upar rakho, recruiter se unka estimate poochho). Sach: AI ka number khud jaancho, purani salary pe jhooth nahi (salary slip maang sakti hai), offer ki guarantee nahi. Koi naya part promise nahi.",
   "hook": "Stop! HR ko salary ka number mat batana"
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "noon",
+  "pillar": "free_tools",
+  "topic": "Series Part 3 (27 Dec noon Gmail reel ka follow-up, apne aap mein poora): Google Drive storage full - sabse badi files ek list mein, Bin khali, WhatsApp backup (free_tools). Facts (Google help): 15 GB Gmail/Drive/Photos shared, Drive Trash items aur 'WhatsApp backups on Android' quota mein count, 'Shared with me' owner ke storage mein, 2 saal over quota pe content remove ho sakta (3 mahine pehle notice) (drive 9312312); Move to bin, Bin files count until permanently deleted, 30 din baad forever delete, Bin > Empty bin > Delete forever, owner permanently delete kare to shared logon ka access bhi jaata (drive 2375102); drive.google.com left menu Storage = largest first, Storage used se order, drive.google.com/drive/quota (Technobezz guide; Drive phone app mein size sort nahi); Google One app > Storage > Free up account storage > Clean up other items > WhatsApp > Delete backup, delete se future backup band nahi, 48-72 ghante update (googleone 9776477); WhatsApp Settings > Chats > Chat backup > Include videos off sirf naye backup pe (TechPP 18 Nov 2025; WhatsApp FAQ 28000019 menu path). WhatsApp 2GB free backup beta (Ubergizmo 18 Nov 2026) jaanbujh ke nahi bola - sirf beta, India confirm nahi. Koi paid plan push nahi. Series close, koi naya part promise nahi; profile trigger (26/27 Dec storage reels).",
+  "hook": "Drive full? Paid plan mat lena"
  }
 ]
