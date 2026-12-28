@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 51,
-    "media_count": 104,
+    "media_count": 105,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -851,6 +851,15 @@
       "posted_at": "2026-12-27T05:02:08.715945Z",
       "permalink": "https://www.instagram.com/reel/DhcIM07PmLu/",
       "error": "GET https://graph.facebook.com/v22.0/18203749924395809/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-28-morning",
+      "title": "Salary kitni chahiye? Number nahi, range bolo",
+      "hook": "Stop! HR ko salary ka number mat batana",
+      "topic": "Interview sawaal 'kitni salary chahiye / expected salary' ka jawab free ChatGPT se (tricks, interview series ka standalone part - learnings 27 Dec idea #3). Steps: (1) AmbitionBox pe job profile search - logon ki report ki hui salary range dikhti hai (jaise journalist page 'based on 719 latest salaries', overall range bina login, company detail ke liye login), senior/dost se confirm; (2) free ChatGPT prompt: fresher + job + shehar + market range -> 3 line vinamra range wala jawab; (3) ChatGPT ko HR bana ke molbhav practice 3 baar. Galat: bahut kam / bahut zyada / 'jo aap de do'. Asli trick: range ka neecha number = jisme kharch chale, jawab ke baad role ka budget poochho, in-hand vs CTC saaf poochho (Naukri blog: range do, neecha hissa thoda upar rakho, recruiter se unka estimate poochho). Sach: AI ka number khud jaancho, purani salary pe jhooth nahi (salary slip maang sakti hai), offer ki guarantee nahi. Koi naya part promise nahi.",
+      "posted_at": "2026-12-28T03:28:20.824159Z",
+      "permalink": "https://www.instagram.com/reel/DheiRVzxAtC/",
+      "error": "GET https://graph.facebook.com/v22.0/17954880099361851/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
