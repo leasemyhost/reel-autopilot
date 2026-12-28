@@ -1,0 +1,18 @@
+{
+  "title": "Google Drive full - sabse badi files 1 list mein, free",
+  "topic": "Series Part 3 (27 Dec noon Gmail reel ka follow-up, apne aap mein poora): Google Drive storage full - sabse badi files ek list mein, Bin khali, WhatsApp backup (free_tools). Facts (Google help): 15 GB Gmail/Drive/Photos shared, Drive Trash items aur 'WhatsApp backups on Android' quota mein count, 'Shared with me' owner ke storage mein, 2 saal over quota pe content remove ho sakta (3 mahine pehle notice) (drive 9312312); Move to bin, Bin files count until permanently deleted, 30 din baad forever delete, Bin > Empty bin > Delete forever, owner permanently delete kare to shared logon ka access bhi jaata (drive 2375102); drive.google.com left menu Storage = largest first, Storage used se order, drive.google.com/drive/quota (Technobezz guide; Drive phone app mein size sort nahi); Google One app > Storage > Free up account storage > Clean up other items > WhatsApp > Delete backup, delete se future backup band nahi, 48-72 ghante update (googleone 9776477); WhatsApp Settings > Chats > Chat backup > Include videos off sirf naye backup pe (TechPP 18 Nov 2025; WhatsApp FAQ 28000019 menu path). WhatsApp 2GB free backup beta (Ubergizmo 18 Nov 2026) jaanbujh ke nahi bola - sirf beta, India confirm nahi. Koi paid plan push nahi. Series close, koi naya part promise nahi; profile trigger (26/27 Dec storage reels).",
+  "hook": "Drive full? Paid plan mat lena",
+  "slot": "noon",
+  "sources": [
+    "https://support.google.com/drive/answer/9312312?hl=en",
+    "https://support.google.com/drive/answer/2375102?hl=en-AU",
+    "https://support.google.com/googleone/answer/9776477",
+    "https://www.technobezz.com/how-to-sort-google-drive-files-by-size",
+    "https://techpp.com/2025/11/18/trim-down-whatsapp-backup-file-size/",
+    "https://whatsapp.com/faq/en/android/28000019"
+  ],
+  "id": "2026-12-28-noon",
+  "duration": 105.6,
+  "built_at": "2026-12-28T04:03:16.327438Z",
+  "status": "ready"
+}

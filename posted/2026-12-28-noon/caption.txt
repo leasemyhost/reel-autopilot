@@ -1,0 +1,17 @@
+Google Drive storage full? Paid plan lene se pehle Drive ki ye free list kholo - sabse badi files khud saamne aa jaati hain.
+Google ke 15 GB free Gmail, Drive aur Photos mein bante hain. Android pe WhatsApp backup bhi isi mein ginta hai.
+
+Galti: ek-ek folder khol ke dhoondna.
+
+1. Computer pe drive.google.com kholo, left mein Storage dabao. Sabse badi file sabse upar, size ke saath.
+2. Kaam ki nahi? Right click > Move to bin. (Shared with me wali files tumhari jagah nahi letin.)
+3. Bin > Empty bin > Delete forever. Bin ki file bhi jagah leti hai, warna 30 din baad hi hat-ti hai.
+4. Asli trick: Google One app > Storage > Free up account storage > WhatsApp - purana backup yahin dikhta hai.
+5. WhatsApp > Settings > Chats > Chat backup > Include videos OFF. Aage ka backup halka.
+
+Sach: Delete forever ke baad file wapas nahi aati. Jiske saath share ki thi, uske paas se bhi hat jaati hai. Jagah update hone mein 2-3 din lag sakte hain (Google help ke mutabik).
+
+Phone aur Gmail saaf karne wali reels profile pe hain.
+Reel save karo. Tumhari sabse badi file kaun si nikli? Comment karo, sabko reply karunga.
+
+#aitools #googledrive #googlestorage #storagefull #whatsappbackup
