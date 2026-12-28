@@ -1,0 +1,436 @@
+{
+ "id": "2026-12-28-evening",
+ "topic": "Naye saal se pehle resume update: 2026 ka kaam 3 number wali line mein, free ChatGPT/Gemini se (ai_banao, naukri broad - learnings 27 Dec idea #4, resume 1.1K family). Trend/hook: ManpowerGroup Employment Outlook Survey Q1 2027 (Free Press Journal 8 Dec 2026): ~71% Indian employers Jan-Mar 2027 mein staffing badhane ki planning, India Net Employment Outlook 62% (42 deshon mein sabse upar), 9% kami, 19% no change. Steps: (1) phone notes mein 2026 ke 5 kaam - kya kiya, kitna, kisko fayda (Hindi bhi chalega); (2) free ChatGPT/Gemini prompt 'har kaam ki resume ki ek line, action word se shuru, aakhir mein number'; pehle vs baad example ('customer call li' -> 'roz 40+ customer calls sambhali', sirf misaal); re-hook asli trick: prompt mein 'sirf mere diye number, apni taraf se kuch mat jodo' - warna AI bade number bana deta, interview mein wahi poochhe ja sakte; (3) top 3 line latest kaam ke neeche + job app profile update. Naukri.com career guidance: achievements quantify karo (number/scale/%), strong action verbs, STAR, vague/unverifiable claims se bacho. Sach: jo nahi kiya mat likho, har line khud padh ke badlo, naukri ki guarantee nahi. Morning (interview salary) se alag topic; profile trigger interview reels. Koi naya part promise nahi.",
+ "title": "Resume 2026 update - 3 number wali line, free AI se",
+ "hook": "71% companies hire karengi: Resume purana?",
+ "benefit": "Viewer apne 2026 ke kaam ko free ChatGPT/Gemini se 3 number wali, sachchi resume lines mein badal ke January-March hiring se pehle resume aur job profile update kar payega",
+ "trend": "Aaj (28 Dec) niche ka naya 24-72h India trend nahi mila (Google Trends India 28 Dec: cricket, gold rate, F1; tech news sirf year-ender; 1 Jan niyam kal shaam ho chuke, New Year AI photo 21 Dec flop/saturated, Google Photos Recap pehle ho chuka). Isliye seasonal New Year week + hiring news: ManpowerGroup Employment Outlook Q1 2027 - 71% employers hiring plan (Free Press Journal 8 Dec 2026).",
+ "handle": "Jayant Ke Guides",
+ "slot": "evening",
+ "pillar": "ai_banao",
+ "cover": "Resume [2026] update",
+ "cover_badge": "FREE AI RESUME",
+ "cover_sub": "3 line, number ke saath",
+ "seo_title": "Resume Update Kaise Kare 2027 - Free AI Se Achievements Number Mein Likho",
+ "seo_desc": "Naye saal se pehle resume update karo. Free ChatGPT ya Gemini se apne kaam ko number wali achievement lines mein badlo. Ready prompt, steps aur galtiyan Hindi mein.",
+ "sources": [
+  "https://www.freepressjournal.in/jobs/indian-job-market-set-for-strong-growth-in-early-2027-as-71-employers-plan-fresh-hiring-reveals-report",
+  "https://naukri.com/campus/career-guidance/how-to-write-achievements-in-cv",
+  "https://www.naukri.com/career-advice/action-verbs-for-your-resume"
+ ],
+ "lines": [
+  {
+   "hi": "इकहत्तर प्रतिशत कंपनियाँ, भर्ती की तैयारी में। रिज़्यूमे पुराना है?",
+   "cap": "71% companies hire karengi: [Resume] purana?"
+  },
+  {
+   "hi": "जनवरी से मार्च के लिए, मैनपावर ग्रुप का सर्वे यही कहता है।",
+   "cap": "Jan-March ka [Survey]",
+   "v": {
+    "type": "count",
+    "from": 0,
+    "to": 71,
+    "label": "% companies staff badhayengi"
+   }
+  },
+  {
+   "hi": "पर ज़्यादातर रिज़्यूमे में, बस लिखा होता है, काम किया।",
+   "cap": "Sirf [Kaam] [kiya] likha",
+   "v": {
+    "type": "no",
+    "sym": "x"
+   }
+  },
+  {
+   "hi": "आज, तुम्हारा पूरा साल, तीन दमदार लाइनों में।",
+   "cap": "Poora saal, [3] [Line] mein"
+  },
+  {
+   "hi": "स्टेप एक: फ़ोन के नोट्स में, इस साल के पाँच काम लिखो।",
+   "cap": "Step 1: [5 Kaam] likho",
+   "v": {
+    "type": "check",
+    "items": [
+     "Kya kiya",
+     "Kitna kiya",
+     "Kisko fayda"
+    ],
+    "upto": 3
+   }
+  },
+  {
+   "hi": "क्या किया, कितना किया, किसको फ़ायदा हुआ। हिंदी भी चलेगी।",
+   "cap": "Kya, kitna, [Fayda]"
+  },
+  {
+   "hi": "स्टेप दो: फ़्री चैटजीपीटी या जेमिनी खोलो।",
+   "cap": "Step 2: [Free] AI kholo"
+  },
+  {
+   "hi": "लिखो: ये मेरे काम हैं, हर काम की, रिज़्यूमे की एक लाइन बनाओ।",
+   "cap": "Har kaam ki [1] [Line]",
+   "v": {
+    "type": "chat",
+    "title": "ChatGPT",
+    "text": "Ye mere kaam hain. Har kaam ki resume ki 1 line banao"
+   }
+  },
+  {
+   "hi": "शुरुआत काम वाले शब्द से, और आख़िर में नंबर।",
+   "cap": "Kaam ka shabd + [Number]"
+  },
+  {
+   "hi": "पहले: कस्टमर की कॉल ली।",
+   "cap": "Pehle: [Call] li",
+   "v": {
+    "type": "no",
+    "sym": "x"
+   }
+  },
+  {
+   "hi": "अब, जैसे: रोज़ चालीस से ज़्यादा कस्टमर कॉल संभालीं।",
+   "cap": "Ab: roz [40+] calls",
+   "v": {
+    "type": "count",
+    "from": 0,
+    "to": 40,
+    "label": "+ calls roz (misaal)"
+   }
+  },
+  {
+   "hi": "पर असली ट्रिक अब आती है।",
+   "cap": "Asli [Trick] ab"
+  },
+  {
+   "hi": "प्रॉम्प्ट के आख़िर में जोड़ो: सिर्फ़ मेरे दिए नंबर लो, अपनी तरफ़ से कुछ मत जोड़ो।",
+   "cap": "Apni taraf se [Mat] jodo",
+   "v": {
+    "type": "terminal",
+    "rows": [
+     "Sirf mere diye number lo",
+     "Apni taraf se kuch mat jodo"
+    ]
+   }
+  },
+  {
+   "hi": "वरना एआई, ख़ुद से बड़े नंबर बना सकता है।",
+   "cap": "AI [Number] bana deta",
+   "v": {
+    "type": "no",
+    "sym": "!"
+   }
+  },
+  {
+   "hi": "और इंटरव्यू में, वही नंबर पूछे जा सकते हैं।",
+   "cap": "Interview mein [Sawaal]"
+  },
+  {
+   "hi": "स्टेप तीन: सबसे दमदार तीन लाइनें, ताज़ा काम के नीचे, सबसे ऊपर।",
+   "cap": "Step 3: [Top] [3] upar",
+   "v": {
+    "type": "check",
+    "items": [
+     "Line 1",
+     "Line 2",
+     "Line 3"
+    ],
+    "upto": 3
+   }
+  },
+  {
+   "hi": "नौकरी वाले ऐप की प्रोफ़ाइल में भी, यही लाइनें डालो।",
+   "cap": "Profile bhi [Update]"
+  },
+  {
+   "hi": "कुछ सच भी सुनो।",
+   "cap": "Kuch [Sach] suno"
+  },
+  {
+   "hi": "जो काम नहीं किया, वो मत लिखो, चाहे एआई लिख दे।",
+   "cap": "Jhooth [Mat] likho",
+   "v": {
+    "type": "no",
+    "sym": "x"
+   }
+  },
+  {
+   "hi": "एआई की हर लाइन, ख़ुद पढ़कर बदलो।",
+   "cap": "Har line [Check] karo"
+  },
+  {
+   "hi": "और रिज़्यूमे से नौकरी की गारंटी नहीं, ये बस पहला कदम है।",
+   "cap": "Naukri ki [Guarantee] nahi",
+   "v": {
+    "type": "no",
+    "sym": "!"
+   }
+  },
+  {
+   "hi": "इंटरव्यू के सवालों वाली रील्स, प्रोफ़ाइल पे हैं।",
+   "cap": "Interview reels [Profile] pe"
+  },
+  {
+   "hi": "तुम्हारा इस साल का सबसे बड़ा काम क्या था? कमेंट करो, सबको रिप्लाई करूँगा।",
+   "cap": "Saal ka bada kaam? [Comment]"
+  },
+  {
+   "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+   "cap": "Aise tricks ke liye [Follow] karo"
+  }
+ ],
+ "sections": [
+  {
+   "card": "hero",
+   "params": {
+    "window": "Resume 2026",
+    "title": "Resume purana?",
+    "subtitle": "Jan-March hiring",
+    "badge": "FREE AI",
+    "stat_label": "% companies",
+    "stat_from": 0,
+    "stat_to": 71,
+    "stat_style": "plain",
+    "stat_at": "l1",
+    "stat_chip": "HIRING",
+    "checklist_title": "Aaj",
+    "items": [
+     "01  5 kaam",
+     "02  AI line",
+     "03  Top 3"
+    ],
+    "check_at": "l1+0.3",
+    "phone": {
+     "title": "RESUME",
+     "subtitle": "2026",
+     "cta": "Update karo",
+     "line": "3 line + number"
+    }
+   },
+   "lines": [
+    0,
+    1
+   ]
+  },
+  {
+   "card": "list_scan",
+   "params": {
+    "window": "Galti",
+    "heading": "Aisi line mat likho",
+    "counter_fmt": "{n}/2",
+    "items": [
+     {
+      "name": "Kaam kiya",
+      "from": "Khaali",
+      "to": "Number do",
+      "flip_at": "l0+1.0"
+     },
+     {
+      "name": "HR ki nazar",
+      "from": "Skip",
+      "to": "Ruke",
+      "flip_at": "l1+0.5"
+     }
+    ]
+   },
+   "lines": [
+    2,
+    3
+   ]
+  },
+  {
+   "card": "steps",
+   "params": {
+    "window": "Step 1",
+    "items": [
+     {
+      "title": "5 kaam",
+      "sub": "Phone notes mein",
+      "at": "l0+0.3"
+     },
+     {
+      "title": "Kya, kitna",
+      "sub": "Kisko fayda",
+      "at": "l1+0.3"
+     },
+     {
+      "title": "Free AI",
+      "sub": "ChatGPT / Gemini",
+      "at": "l2+0.3"
+     }
+    ]
+   },
+   "lines": [
+    4,
+    6
+   ]
+  },
+  {
+   "card": "chat",
+   "params": {
+    "label": "Prompt",
+    "contact": "ChatGPT",
+    "status": "online",
+    "phone": {
+     "title": "CHATGPT",
+     "subtitle": "FREE",
+     "cta": "Bhejo",
+     "line": "5 kaam paste karo"
+    },
+    "messages": [
+     {
+      "text": "Ye mere 2026 ke kaam hain",
+      "mine": true,
+      "at": "l0+0.3"
+     },
+     {
+      "text": "Har kaam ki resume line: kaam ka shabd + number",
+      "mine": true,
+      "at": "l1+0.3"
+     }
+    ],
+    "stamp": "LINES READY",
+    "stamp_at": "l1+2.0"
+   },
+   "lines": [
+    7,
+    8
+   ]
+  },
+  {
+   "card": "compare",
+   "params": {
+    "left": {
+     "title": "Pehle",
+     "lines": [
+      "Call li",
+      "Koi number nahi"
+     ]
+    },
+    "right": {
+     "title": "Ab",
+     "lines": [
+      "Roz 40+ calls",
+      "Saaf kaam"
+     ]
+    },
+    "right_at": "l1",
+    "verdict": "Sirf misaal"
+   },
+   "lines": [
+    9,
+    10
+   ]
+  },
+  {
+   "card": "terminal",
+   "params": {
+    "label": "Asli trick",
+    "window": "Prompt ka end",
+    "prompts": [
+     {
+      "text": "> Sirf mere diye number lo",
+      "at": "l1+0.3"
+     }
+    ],
+    "results": [
+     {
+      "text": "Apni taraf se kuch nahi ✓",
+      "at": "l1+2.0"
+     },
+     {
+      "text": "Bade jhoothe number ✗",
+      "at": "l2+0.5"
+     },
+     {
+      "text": "Interview safe ✓",
+      "at": "l3+0.5"
+     }
+    ],
+    "cards": [
+     {
+      "title": "AI number",
+      "sub": "Bana sakta hai"
+     },
+     {
+      "chip": "✓",
+      "title": "Tumhare number",
+      "sub": "Sachche",
+      "green": true
+     }
+    ]
+   },
+   "lines": [
+    11,
+    14
+   ]
+  },
+  {
+   "card": "big_number",
+   "params": {
+    "label": "Step 3",
+    "from": 0,
+    "to": 3,
+    "style": "plain",
+    "sub": "dumdaar line, sabse upar",
+    "chips": [
+     "Resume",
+     "Job app profile"
+    ]
+   },
+   "lines": [
+    15,
+    16
+   ]
+  },
+  {
+   "card": "crosses",
+   "params": {
+    "items": [
+     {
+      "title": "Jhoothi line",
+      "sub": "Mat likho"
+     },
+     {
+      "title": "AI ki line",
+      "sub": "Khud check"
+     },
+     {
+      "title": "Guarantee",
+      "sub": "Koi nahi"
+     }
+    ],
+    "cross_at": [
+     "l1+0.4",
+     "l2+0.4",
+     "l3+0.4"
+    ],
+    "final": {
+     "title": "Sachcha resume",
+     "sub": "Number ke saath",
+     "bar_label": "Ready",
+     "at": "l3+2.0"
+    }
+   },
+   "lines": [
+    17,
+    20
+   ]
+  },
+  {
+   "card": "cta",
+   "params": {
+    "keyword": "SAVE",
+    "name": "Jayant Ke Guides",
+    "initials": "JK",
+    "dm_text": "Saal ka bada kaam?",
+    "dm_sub": "Comment karo, reply milega"
+   },
+   "lines": [
+    21,
+    23
+   ]
+  }
+ ],
+ "caption": "Resume update 2027: apna poora saal free AI se 3 number wali lines mein likho.\nManpowerGroup survey ke mutabik ~71% Indian companies Jan-March 2027 mein staff badhane ki planning mein hain. Resume mein sirf \"kaam kiya\" likha hai to HR aage badh jaata hai.\n\n1. Phone notes mein is saal ke 5 kaam likho: kya kiya, kitna kiya, kisko fayda. Hindi bhi chalega.\n2. Free ChatGPT ya Gemini: \"Ye mere kaam hain. Har kaam ki resume ki 1 line banao, kaam ke shabd se shuru, aakhir mein number.\"\n3. Asli trick: prompt ke end mein likho \"Sirf mere diye number lo, apni taraf se kuch mat jodo.\" Warna AI bade number bana sakta hai, aur interview mein wahi poochhe ja sakte hain.\n4. Sabse dumdaar 3 lines latest kaam ke neeche sabse upar. Job app profile mein bhi update.\n\nMisaal: \"Customer call li\" se \"Roz 40+ customer calls sambhali\" (number tumhara asli ho).\n\nSach: Jo kaam nahi kiya wo mat likho. AI ki har line khud padh ke badlo. Resume se naukri ki guarantee nahi, ye bas pehla kadam hai.\n\nInterview sawaal wali reels profile pe hain.\nTumhara is saal ka sabse bada kaam kya tha? Comment karo, sabko reply karunga.\n\n#aitools #chatgpthindi #resumetips #naukri #resume2027",
+ "article": "Resume update ka matlab kya hai, aur ye guide kiske kaam ki hai\n\nSaal khatam ho raha hai, aur bahut logon ka resume abhi bhi pichhle saal jaisa hi hai. Naye kaam, nayi zimmedari, naya hunar - kuch bhi usme nahi juda. ManpowerGroup ke Employment Outlook Survey (Free Press Journal, 8 December 2026) ke mutabik lagbhag 71% Indian employers January se March 2027 ke beech apna staff badhane ki planning mein hain. Matlab naye saal ki shuruaat mein naukri ke mauke dhoondhne wale bahut honge, aur resume wahi pehli cheez hai jo HR dekhta hai.\n\nYe guide un sab ke liye hai jo naukri kar rahe hain aur badalna chahte hain, jinki pehli naukri chal rahi hai, ya jo freelance/chhota kaam karte hain aur ek saaf resume chahte hain. Isme hum free ChatGPT ya Gemini ki madad se tumhare is saal ke kaam ko 3 aisi lines mein badlenge jinme number ho, aur jo sach ho.\n\nKya chahiye\n\nEk phone, tumhara purana resume (Word, PDF ya Google Docs mein), aur free ChatGPT ya Gemini app. Koi paid plan nahi chahiye. Sabse zaroori: is saal tumne kya kaam kiya, uski seedhi yaad - aur jahan ho sake, asli number.\n\nStep 1: Is saal ke 5 kaam likho\n\nPhone ke notes app mein 5 kaam likho jo tumne is saal kiye. Har kaam ke saath teen sawaal ka jawab do: kya kiya, kitna kiya, aur kisko fayda hua. Hindi mein likhna bilkul theek hai. Jaise: \"roz customer ke phone uthata tha, lagbhag 40 call\", \"naye ladkon ko software sikhaya, 3 log\", \"dukaan ka stock register Excel mein shift kiya\". Number yaad na ho to andaaza mat lagao - scale likho (kitne log, kitne din, kitni baar).\n\nStep 2: Free AI se resume line banao\n\nChatGPT ya Gemini kholo aur ye prompt copy karo, phir neeche apne 5 kaam paste karo:\n\n\"Ye mere 2026 ke kaam hain. Har kaam ki resume ki ek line banao. Line kaam batane wale shabd se shuru ho (jaise sambhala, banaya, sikhaya, badhaya) aur aakhir mein number ho. Sirf mere diye number lo, apni taraf se koi number ya kaam mat jodo. English aur Hindi dono mein do.\"\n\nAakhri do line sabse zaroori hain. Naukri.com ki career guidance bhi yahi kehti hai ki achievement ko number, scale ya percentage se likho, strong action word se shuru karo, aur aisi baat mat likho jo verify na ho sake.\n\nPehle vs baad ka misaal\n\nPehle: \"Customer ki call li.\"\nBaad: \"Roz 40+ customer calls sambhali aur unki shikayat usi din aage badhayi.\"\n\nYe sirf ek misaal hai - tumhari line mein tumhara asli number hona chahiye.\n\nStep 3: Sabse dumdaar 3 line upar daalo\n\nAI 5 line dega. Unme se 3 sabse dumdaar chuno - jinme bada number ya saaf fayda dikhe. Inhe resume mein tumhare latest kaam ke theek neeche, sabse upar rakho. Resume ke upar likha saal/date bhi update karo. Phir jis job app pe tumhari profile hai, wahan bhi yahi lines daal do, taaki dono jagah ek hi baat ho.\n\nAsli trick: AI ko number banane mat do\n\nAI ka kaam line ko sundar banana hai, kahani gadhna nahi. Agar tum \"apni taraf se mat jodo\" nahi likhoge, to AI kabhi-kabhi \"50% growth\" ya \"100+ clients\" jaisi line khud bana deta hai. Resume pe achhi lagti hai, lekin interview mein poochha gaya \"ye 50% kaise napa?\" to jawab nahi hoga. Isliye har number tumhara hona chahiye.\n\n3 aam galtiyan\n\n1. Sirf zimmedari likhna, result nahi: \"Billing ka kaam\" ki jagah \"Roz 60+ bill bina galti banaye\" jaisa (agar sach ho).\n2. AI ki line bina padhe copy karna: kai baar AI aise shabd daal deta hai jo tumhare kaam se match nahi karte. Har line khud padho aur badlo.\n3. Bahut lambi line: ek line ek kaam. Do line se zyada ho jaye to chhota karo.\n\nFAQ\n\nKya free ChatGPT ya Gemini se resume banana theek hai?\nHaan, line likhne ki madad ke liye theek hai. Lekin jo kaam tumne nahi kiya wo mat likho, aur apna phone number, address ya ID number AI ko dene ki zaroorat nahi - sirf kaam ki baat do.\n\nAgar mere paas koi number nahi hai to?\nScale likho: kitne logon ke saath kaam kiya, kitne mahine, kitne project. \"Teen naye logon ko training di\" bhi number hai.\n\nFresher hoon, kaam ka experience nahi hai, kya karun?\nCollege project, internship, ghar ka business, volunteering - in sab ko bhi isi tareeke se likh sakte ho. Naukri.com freshers ko kul 6-8 achievements rakhne ki salah deta hai.\n\nLimit aur sach\n\nAI ki likhi line ek draft hai, final nahi. Har line padh ke apne shabdon mein theek karo. Free plan mein roz ki limit ho sakti hai, isliye saare kaam ek hi message mein do. Aur sabse zaroori: resume se naukri ki guarantee nahi milti - ye bas HR tak pahunchne ka pehla kadam hai. Interview ki taiyaari alag se karo."
+}
