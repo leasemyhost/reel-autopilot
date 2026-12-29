@@ -1,0 +1,15 @@
+{
+  "title": "Interview mein 'Koi sawaal hai?' - free AI se 3 sawaal",
+  "topic": "Interview ka aakhri sawaal 'Kya aapke koi sawaal hain?' (Do you have any questions for us) - 'Nahi sir' ki jagah free ChatGPT/Gemini se job post ke hisaab se 3 sawaal (tricks, interview series ka standalone part - learnings 27 Dec double down #2). Steps: job post copy -> prompt '3 achhe sawaal do, kaam/team/next steps' -> example: roz ka kaam, pehle 90 din ki ummeed, aage ka selection process -> asli trick: jo website pe pehle se hai ya interview mein bata diya, wo sawaal hatao -> apni bhasha mein likho. Facts: Internshala blog ('never say no', kam se kam 1 sawaal, salary HR/final stage pe, generic website wale sawaal avoid, bahut zyada sawaal nahi, next steps sawaal), Naukri campus guide ('no questions' = disengaged, 90 din wala sawaal, salary/promotion/flexible timing avoid). ChatGPT aur Gemini app free plan. Sach: guarantee nahi, ratna mat, 1-2 sawaal. Koi naya part promise nahi; profile trigger (22/23/24/28 Dec interview reels).",
+  "hook": "Koi sawaal hai? Tumhare 3 sawaal, free AI se",
+  "slot": "noon",
+  "sources": [
+    "https://internshala.com/blog/do-you-have-any-questions-for-me/",
+    "https://naukri.com/campus/career-guidance/how-to-reply-to-do-you-have-any-questions",
+    "https://www.peoplematters.in/amp/news/workforce-planning/71percent-of-indian-employers-plan-to-hire-in-q1-2027-as-hiring-outlook-hits-62percent-53831"
+  ],
+  "id": "2026-12-29-noon",
+  "duration": 91.2,
+  "built_at": "2026-12-29T04:00:36.169035Z",
+  "status": "ready"
+}
