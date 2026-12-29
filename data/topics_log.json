@@ -700,5 +700,12 @@
   "pillar": "tech_news",
   "topic": "PIB Fact Check (28 Dec 2026, X) ne WhatsApp pe viral 'PM ka ₹2,500 New Year cash benefit har nagrik ko, link pe click karke claim karo' message ko fake bataya (tech_news, sabke phone/paise, trending). Facts: Digit 29 Dec (PIB: 'This claim is fake!', 'Never share OTPs or banking details', auto media download off tip), Amar Ujala 29 Dec (sarkar ne aisi koi yojana announce nahi ki; link nakli portal, bank detail/OTP maangta), Outlook Money 29 Dec (link juyd.hduhb.xyz, 'Do not click on suspicious links', forward mat karo), Maharashtra Cyber advisory (FPJ 18 Dec: New Year greeting/gift links, 1930). 3 check: link ka naam (.xyz), jaldbaazi = scam, factcheck.pib.gov.in. Re-hook: PIB portal pe shak wala message bhejo (pib.gov.in Fact Check Unit page: portal + Factcheck@pib.gov.in), Sanchar Saathi Chakshu pe report (sancharsaathi.gov.in: Citizen Centric Services > Chakshu, medium WhatsApp, OTP verify; paise gaye ho to Chakshu nahi, 1930/cybercrime.gov.in), WhatsApp Storage and data > Media auto-download off. 24 Dec party link reel se alag scam (sarkari paise ka jhootha vaada). Koi naya part promise nahi.",
   "hook": "Stop! ₹2,500 New Year message fake hai"
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "morning",
+  "pillar": "ai_banao",
+  "topic": "English application (chhutti/leave, bank, school, office) Hindi mein bol ke free Gemini app se 1 minute mein (ai_banao, broad: students, parents, office, bank). Steps: Gemini app > Microphone button > Hindi mein bolo (mic 70+ languages, Hindi-English mix - Android Authority; Gemini India 9 Indian languages incl. Hindi, type/talk - Google India blog 18 Jun 2024, upd 14 Aug 2025; mic steps Microphone > bolo > Send - Gemini Apps Help 14554984), prompt 'Principal sir ko 2 din ki chhutti, bukhaar hai. Iski English application banao'; parts To/Date/Subject/Reason/Name (Naukri leave application guide); re-hook: 'iska Hindi matlab bhi batao'; naam/class/date khud milao; copy > WhatsApp/email, kaagaz pe haath se. Sach: AI galti kar sakta, jhoothi wajah nahi, manzoori boss/sir ki, guarantee nahi. Evergreen (koi strong 24-72h niche trend nahi mila; UPI SMS/WhatsApp SIM/e-commerce 1 Jan pehle cover). Hook 'Stop!' format, '2 minute free' template nahi. Koi naya part promise nahi.",
+  "hook": "Stop! English application kisi se mat likhwao"
  }
 ]

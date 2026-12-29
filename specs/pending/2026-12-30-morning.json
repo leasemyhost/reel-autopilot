@@ -1,0 +1,372 @@
+{
+  "id": "2026-12-30-morning",
+  "topic": "English application (chhutti/leave, bank, school, office) Hindi mein bol ke free Gemini app se 1 minute mein (ai_banao, broad: students, parents, office, bank). Steps: Gemini app > Microphone button > Hindi mein bolo (mic 70+ languages, Hindi-English mix - Android Authority; Gemini India 9 Indian languages incl. Hindi, type/talk - Google India blog 18 Jun 2024, upd 14 Aug 2025; mic steps Microphone > bolo > Send - Gemini Apps Help 14554984), prompt 'Principal sir ko 2 din ki chhutti, bukhaar hai. Iski English application banao'; parts To/Date/Subject/Reason/Name (Naukri leave application guide); re-hook: 'iska Hindi matlab bhi batao'; naam/class/date khud milao; copy > WhatsApp/email, kaagaz pe haath se. Sach: AI galti kar sakta, jhoothi wajah nahi, manzoori boss/sir ki, guarantee nahi. Evergreen (koi strong 24-72h niche trend nahi mila; UPI SMS/WhatsApp SIM/e-commerce 1 Jan pehle cover). Hook 'Stop!' format, '2 minute free' template nahi. Koi naya part promise nahi.",
+  "title": "English application Hindi mein bol ke banao, free Gemini se",
+  "hook": "Stop! English application kisi se mat likhwao",
+  "benefit": "Viewer bina English jaane, Hindi mein bol ke free Gemini app se chhutti/bank/school/office ki saaf English application 1 minute mein bana payega, uska Hindi matlab samajh payega aur bhejne se pehle galti pakad payega - kisi se likhwane ka intezaar aur nirbharta khatam",
+  "trend": "Evergreen ai_banao (30 Dec 2026: niche mein 72 ghante ka naya official/viral trend nahi mila jo pehle cover na ho). Search keyword 'leave application in English' saal bhar top.",
+  "handle": "Jayant Ke Guides",
+  "slot": "morning",
+  "pillar": "ai_banao",
+  "cover": "English [APPLICATION] ready",
+  "cover_badge": "FREE GEMINI TRICK",
+  "cover_sub": "Hindi bolo → English ready",
+  "seo_title": "English Application Kaise Likhe - Hindi Bolo, Free Gemini AI Se",
+  "seo_desc": "English nahi aati? Free Gemini app mein Hindi bol ke chhutti, bank ya school ki English application 1 minute mein banao. Ready prompt, steps aur galtiyan Hindi mein.",
+  "sources": [
+    "https://support.google.com/gemini/answer/14554984?hl=en",
+    "https://blog.google/intl/en-in/company-news/technology/gemini-in-india-now-on-mobile-multilingual-and-more-powerful-for-your-everyday-tasks/",
+    "https://androidauthority.com/gemini-app-mic-voice-input-new-languages-3678300",
+    "https://www.naukri.com/career-advice/leave-application"
+  ],
+  "lines": [
+    {
+      "hi": "रुको! इंग्लिश एप्लीकेशन, किसी से मत लिखवाओ।",
+      "cap": "English application [Mat] likhwao"
+    },
+    {
+      "hi": "बस हिंदी में बोलो, फ़्री एआई इंग्लिश में लिख देगा।",
+      "cap": "Hindi bolo, [English] milega"
+    },
+    {
+      "hi": "छुट्टी, बैंक, स्कूल, ऑफ़िस, हर एप्लीकेशन ऐसे बनेगी।",
+      "cap": "Chhutti, bank, [School] sab"
+    },
+    {
+      "hi": "पहले: किसी से लिखवाओ, फिर उसके ख़ाली होने का इंतज़ार।",
+      "cap": "Pehle: dusron ka [Intezaar]",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "स्टेप वन: फ़ोन में फ़्री जेमिनी ऐप खोलो।",
+      "cap": "Step 1: [Gemini] app kholo"
+    },
+    {
+      "hi": "माइक बटन दबाओ, और हिंदी में बोलो।",
+      "cap": "[Mic] dabao, Hindi bolo"
+    },
+    {
+      "hi": "बोलो: प्रिंसिपल सर को, दो दिन की छुट्टी चाहिए, बुखार है।",
+      "cap": "Principal ko [2 din] chhutti",
+      "v": {
+        "type": "chat",
+        "title": "Gemini",
+        "text": "Principal sir ko 2 din ki chhutti, bukhaar hai"
+      }
+    },
+    {
+      "hi": "आख़िर में बोलो: इसकी इंग्लिश एप्लीकेशन बनाओ। फिर सेंड।",
+      "cap": "English [Application] banao"
+    },
+    {
+      "hi": "कुछ सेकंड में, पूरी एप्लीकेशन तैयार।",
+      "cap": "Application [Ready]"
+    },
+    {
+      "hi": "टू, तारीख़, सब्जेक्ट, वजह, और नीचे नाम, सब कुछ।",
+      "cap": "Subject se [Naam] tak",
+      "v": {
+        "type": "check",
+        "items": [
+          "To + Date",
+          "Subject",
+          "Wajah + Naam"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "पर असली ट्रिक अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "अगली बार बोलो: इसका हिंदी मतलब भी बताओ।",
+      "cap": "Hindi [Matlab] bhi poochho"
+    },
+    {
+      "hi": "ताकि तुम्हें पता हो, तुम क्या दे रहे हो।",
+      "cap": "Samajh ke [Do]"
+    },
+    {
+      "hi": "स्टेप टू: नाम, क्लास और तारीख़, ख़ुद मिलाओ।",
+      "cap": "Step 2: [Naam] khud milao"
+    },
+    {
+      "hi": "एआई ग़लत तारीख़ या नाम लिख सकता है।",
+      "cap": "AI ki [Galti] mumkin",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "स्टेप थ्री: कॉपी करो, और व्हाट्सऐप या ईमेल पे भेजो।",
+      "cap": "Step 3: [Copy] karke bhejo"
+    },
+    {
+      "hi": "काग़ज़ पे चाहिए, तो अपने हाथ से साफ़ उतार लो।",
+      "cap": "Kaagaz pe [Khud] likho"
+    },
+    {
+      "hi": "कुछ सच भी: झूठी वजह कभी मत लिखवाना।",
+      "cap": "Jhoothi [Wajah] nahi",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "और छुट्टी देना, सर या बॉस के हाथ में है।",
+      "cap": "Manzoori [Boss] ki",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "रील सेव करो, अगली एप्लीकेशन में काम आएगी।",
+      "cap": "Reel [Save] karo"
+    },
+    {
+      "hi": "तुम्हें किस चीज़ की एप्लीकेशन चाहिए? कमेंट करो, सबको रिप्लाई करूँगा।",
+      "cap": "Kaunsi application? [Comment] karo"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "lines": [
+        0,
+        2
+      ],
+      "card": "hero",
+      "params": {
+        "window": "Gemini app",
+        "title": "English Application",
+        "subtitle": "Hindi bolo, ready",
+        "badge": "FREE AI",
+        "stat_label": "Minute",
+        "stat_from": 0,
+        "stat_to": 1,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "HINDI → ENGLISH",
+        "checklist_title": "Har kaam",
+        "items": [
+          "01  Chhutti",
+          "02  Bank",
+          "03  School/Office"
+        ],
+        "check_at": "l2+0.3",
+        "phone": {
+          "title": "GEMINI",
+          "subtitle": "MIC",
+          "cta": "Hindi bolo",
+          "line": "Application ready"
+        }
+      }
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Kisi se likhwao",
+            "Intezaar karo"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "Hindi bolo",
+            "English ready"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Khud banao"
+      }
+    },
+    {
+      "lines": [
+        5,
+        7
+      ],
+      "card": "chat",
+      "params": {
+        "label": "Free Gemini",
+        "contact": "Gemini",
+        "status": "online",
+        "phone": {
+          "title": "GEMINI",
+          "subtitle": "FREE",
+          "cta": "Bhejo",
+          "line": "Mic dabao"
+        },
+        "messages": [
+          {
+            "text": "Principal sir ko 2 din ki chhutti, bukhaar hai",
+            "mine": true,
+            "at": "l1+0.3"
+          },
+          {
+            "text": "Iski English application banao",
+            "mine": true,
+            "at": "l2+0.3"
+          }
+        ],
+        "stamp": "SEND",
+        "stamp_at": "l2+2.0"
+      }
+    },
+    {
+      "lines": [
+        8,
+        9
+      ],
+      "card": "list_scan",
+      "params": {
+        "window": "Application",
+        "heading": "Sab kuch ready",
+        "counter_fmt": "{n}/3 ready",
+        "items": [
+          {
+            "name": "To + Date",
+            "from": "Khaali",
+            "to": "Ready",
+            "flip_at": "l0+0.8"
+          },
+          {
+            "name": "Subject",
+            "from": "Khaali",
+            "to": "Ready",
+            "flip_at": "l1+0.8"
+          },
+          {
+            "name": "Wajah + Naam",
+            "from": "Khaali",
+            "to": "Ready",
+            "flip_at": "l1+2.0"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        10,
+        12
+      ],
+      "card": "terminal",
+      "params": {
+        "label": "Asli trick",
+        "window": "Gemini",
+        "prompts": [
+          {
+            "text": "> Iska Hindi matlab bhi batao",
+            "at": "l1+0.5"
+          }
+        ],
+        "results": [
+          {
+            "text": "Samajh ke do ✓",
+            "at": "l2+0.6"
+          }
+        ],
+        "cards": [
+          {
+            "title": "English",
+            "sub": "Application"
+          },
+          {
+            "chip": "✓",
+            "title": "Hindi",
+            "sub": "Matlab",
+            "green": true
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        13,
+        16
+      ],
+      "card": "steps",
+      "params": {
+        "window": "Bhejne se pehle",
+        "items": [
+          {
+            "title": "Naam, date milao",
+            "sub": "Khud check",
+            "at": "l0+0.3"
+          },
+          {
+            "title": "Copy karo",
+            "sub": "WhatsApp / email",
+            "at": "l2+0.3"
+          },
+          {
+            "title": "Kaagaz pe?",
+            "sub": "Haath se likho",
+            "at": "l3+0.3"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        17,
+        18
+      ],
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "Jhoothi wajah",
+            "sub": "Kabhi nahi"
+          },
+          {
+            "title": "Pakki chhutti",
+            "sub": "Guarantee nahi"
+          }
+        ],
+        "cross_at": [
+          "l0+0.4",
+          "l1+0.4"
+        ],
+        "final": {
+          "title": "Saaf application",
+          "sub": "Sach likho",
+          "bar_label": "Taiyaar",
+          "at": "l1+1.8"
+        }
+      }
+    },
+    {
+      "lines": [
+        19,
+        21
+      ],
+      "card": "cta",
+      "params": {
+        "keyword": "SAVE",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Kaunsi application?",
+        "dm_sub": "Comment karo, reply milega"
+      }
+    }
+  ],
+  "caption": "English application nahi aati? Leave application, bank application Hindi mein bolo, free Gemini AI English mein likh dega.\nChhutti, bank, school, office: koi bhi application 1 minute mein, phone se.\n\nTarika:\n1. Phone mein free Gemini app kholo, Mic button dabao.\n2. Hindi mein bolo: \"Principal sir ko 2 din ki chhutti chahiye, bukhaar hai. Iski English application banao.\" Send.\n3. To, date, subject, wajah aur naam ke saath application ready.\n4. Asli trick: poochho \"iska Hindi matlab bhi batao\", taaki pata ho kya de rahe ho.\n5. Naam, class aur date khud milao (AI galti kar sakta hai), phir copy karke WhatsApp/email pe bhejo. Kaagaz chahiye to haath se saaf utaar lo.\n\nSach: jhoothi wajah mat likhwao. Chhutti dena sir ya boss ke haath mein hai, application se guarantee nahi.\n\nReel save karo. Tumhe kis cheez ki application chahiye? Comment karo, sabko reply karunga.\n\n#aitools #geminihindi #leaveapplication #aitoolsforfree #chatgpthindi",
+  "article": "Ye tarika kya hai aur kiske kaam ka hai\n\nSchool mein chhutti chahiye, bank mein address badalna hai, office mein ek din ki leave leni hai - har jagah ek \"application\" maangi jaati hai, aur zyada tar jagah English mein. Bahut log English bol ya likh nahi paate, isliye kisi padosi, dost ya dukaan wale se likhwate hain, aur unke khaali hone ka intezaar karte hain. Is guide mein tum seekhoge ki apne phone ke free Gemini app mein sirf Hindi mein bol ke ek saaf, seedhi English application kaise banwao, uska Hindi matlab kaise samjho, aur bhejne se pehle kya check karo.\n\nYe tarika students, unke parents (bachche ki school leave), office mein kaam karne wale, aur bank ya kisi daftar mein application dene wale - sabke kaam ka hai.\n\nZaroori cheezein\n\n1. Ek smartphone jismein Gemini app ho (Android par Google Play Store se, iPhone par App Store se). Google account se sign in.\n2. Internet.\n3. Application ki asli jaankari: kisko likhni hai (Principal, Manager, Branch Manager), kis tareekh se kis tareekh tak, wajah kya hai, aur tumhara naam, class ya employee ID, account number ki jagah sirf aakhri 4 ank agar zaroori ho.\n\nGoogle ke mutabik Gemini app Hindi samet 9 Bharatiya bhashaon mein chalta hai aur tum usse type karke ya bol ke baat kar sakte ho. Mic se Hindi aur English mila ke bhi bol sakte ho.\n\nStep-by-step tarika\n\nStep 1: Phone mein Gemini app kholo. Neeche likhne wale box ke paas Microphone ka button dikhega.\n\nStep 2: Microphone button dabao aur aaram se Hindi mein bolo. Google Help ke hisaab se mic 5 minute tak khula reh sakta hai, ruk ke soch bhi sakte ho. Stop dabane par ruk jaata hai.\n\nStep 3: Poori baat bolo, misaal: \"Principal sir ko application. Main class 8 ka Rohan hoon. Mujhe bukhaar hai, isliye 2 aur 3 January ki chhutti chahiye. Iski English application banao.\" Phir Send dabao.\n\nStep 4: Kuch second mein Gemini poori application likh dega - upar \"To\", tareekh, Subject line, salutation (Respected Sir/Madam), wajah, tareekhein aur neeche naam.\n\nStep 5 (asli trick): Agla sawaal poochho - \"Iska Hindi matlab bhi batao.\" Ab tumhe pata hoga ki har line mein kya likha hai. Jo cheez samajh na aaye ya sach na ho, bolo \"ye line hatao\" ya \"isse aur chhota karo\".\n\nStep 6: Naam, class, tareekh, employee ID khud milao. Phir text ko lamba dabake copy karo aur WhatsApp, email ya school app mein paste karke bhejo. Agar kaagaz par chahiye, to apne haath se saaf utaar lo ya print karwa lo.\n\nCopy karne layak prompts\n\nChhutti (school): \"Principal sir ko application. Main [class] ka [naam] hoon. [wajah] ki wajah se [tareekh] se [tareekh] tak chhutti chahiye. Iski chhoti, vinamra English application banao.\"\n\nOffice leave: \"Mere manager [naam] ko leave application. [tareekh] ko [wajah] ki wajah se ek din ki chhutti chahiye. Mera kaam [saathi ka naam] dekhega. Seedhi English mein email likho.\"\n\nBank: \"Branch Manager ko application. Mera naya mobile number account mein update karna hai. Iski English application banao, account number ki jagah khaali chhodo.\"\n\nSamajhne ke liye: \"Iska Hindi matlab line by line batao.\"\n\n3 aam galtiyan\n\n1. Bina padhe bhej dena. AI galat tareekh, galat naam ya galat class likh sakta hai. Har baar khud milao.\n2. Poori jaankari na dena. Agar tum tareekh ya wajah nahi bologe, AI khud kuch bhar sakta hai. Jo sach hai wahi bolo, baaki khaali rakhne ko kaho.\n3. Zaroorat se zyada lambi application. Sir ya manager ko 5-6 line kaafi hain. Lambi lage to bolo \"isse 5 line ka karo\".\n\nFAQ\n\nKya Gemini app free hai?\nHaan, Gemini app ka basic version free hai, sirf Google account chahiye. Kuch advanced features paid plan mein aate hain, par simple application ke liye free version kaafi hai.\n\nKya main Hindi mein type karke bhi kar sakta hoon?\nHaan. Bolna mushkil ho (shor wali jagah), to Hindi ya Hinglish mein type karo, nateeja waisa hi milega.\n\nKya ChatGPT se bhi ye ho sakta hai?\nHaan, ChatGPT ke free version mein bhi mic hai aur wo bhi Hindi se English application likh sakta hai. Tarika wahi hai: poori jaankari bolo, phir khud check karo.\n\nKuch sach aur limit\n\nAI ek madadgaar hai, guarantee nahi. Wo galti kar sakta hai, isliye har application bhejne se pehle khud padho. Jhoothi wajah kabhi mat likhwao - pakde jaane par nuksaan tumhara hai. Aur chhutti ya kaam manzoor karna sir, principal ya bank ke haath mein hai; achhi application sirf baat saaf rakhti hai. Bank ki application mein poora account number, OTP ya password kabhi kisi AI app mein mat daalo - wo jagah form par khud bharo."
+}
