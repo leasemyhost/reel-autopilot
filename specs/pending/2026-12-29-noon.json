@@ -1,0 +1,381 @@
+{
+ "id": "2026-12-29-noon",
+ "topic": "Interview ka aakhri sawaal 'Kya aapke koi sawaal hain?' (Do you have any questions for us) - 'Nahi sir' ki jagah free ChatGPT/Gemini se job post ke hisaab se 3 sawaal (tricks, interview series ka standalone part - learnings 27 Dec double down #2). Steps: job post copy -> prompt '3 achhe sawaal do, kaam/team/next steps' -> example: roz ka kaam, pehle 90 din ki ummeed, aage ka selection process -> asli trick: jo website pe pehle se hai ya interview mein bata diya, wo sawaal hatao -> apni bhasha mein likho. Facts: Internshala blog ('never say no', kam se kam 1 sawaal, salary HR/final stage pe, generic website wale sawaal avoid, bahut zyada sawaal nahi, next steps sawaal), Naukri campus guide ('no questions' = disengaged, 90 din wala sawaal, salary/promotion/flexible timing avoid). ChatGPT aur Gemini app free plan. Sach: guarantee nahi, ratna mat, 1-2 sawaal. Koi naya part promise nahi; profile trigger (22/23/24/28 Dec interview reels).",
+ "title": "Interview mein 'Koi sawaal hai?' - free AI se 3 sawaal",
+ "hook": "Koi sawaal hai? Tumhare 3 sawaal, free AI se",
+ "benefit": "Viewer interview ke aakhri sawaal 'koi sawaal hai?' pe 'nahi sir' ki jagah apni job post ke hisaab se 1-2 samajhdaar sawaal free ChatGPT/Gemini se 5 minute mein taiyaar kar payega aur salary/chhutti wali galti se bachega",
+ "trend": "Aaj (29 Dec) niche ka naya broad India trend nahi mila (tech news India today / ChatGPT-Gemini feature / viral AI trend searches - sirf 2026 year-ender lists). Seasonal: January hiring (Taggd-CII Q1 2027 report, Dec 2026). Morning tech_news (e-commerce prior price) tha, noon tricks (interview) - alag pillar/topic. Hook 'Koi sawaal hai?' = dard wala sawaal 3 shabd mein (learnings 27 Dec).",
+ "handle": "Jayant Ke Guides",
+ "slot": "noon",
+ "pillar": "tricks",
+ "cover": "Koi sawaal? [NAHI] mat bolo",
+ "cover_badge": "INTERVIEW TRICK",
+ "cover_sub": "Free AI se 3 sawaal",
+ "seo_title": "Interview Mein Koi Sawaal Hai Ka Jawab - Free AI Se Kaise Banaye",
+ "seo_desc": "Interview ke end mein 'koi sawaal hai?' pe nahi mat bolo. Free ChatGPT ya Gemini se job post ke hisaab se sahi sawaal banao. Prompt aur FAQ Hindi mein.",
+ "sources": [
+  "https://internshala.com/blog/do-you-have-any-questions-for-me/",
+  "https://naukri.com/campus/career-guidance/how-to-reply-to-do-you-have-any-questions",
+  "https://www.peoplematters.in/amp/news/workforce-planning/71percent-of-indian-employers-plan-to-hire-in-q1-2027-as-hiring-outlook-hits-62percent-53831"
+ ],
+ "lines": [
+  {
+   "hi": "कोई सवाल है? तुम्हारे तीन सवाल, फ़्री एआई से।",
+   "cap": "Koi sawaal? [Nahi] mat bolo"
+  },
+  {
+   "hi": "इंटरव्यू के आख़िर में, ये सवाल पक्का आता है।",
+   "cap": "Aakhir mein [Pakka] aata"
+  },
+  {
+   "hi": "ज़्यादातर लोग बोल देते हैं: नहीं सर, कुछ नहीं।",
+   "cap": "Nahi sir? [Galti] hai",
+   "v": {
+    "type": "no",
+    "sym": "x"
+   }
+  },
+  {
+   "hi": "इससे लगता है, तुम्हें इस नौकरी में दिलचस्पी नहीं।",
+   "cap": "[Dilchaspi] nahi lagti"
+  },
+  {
+   "hi": "और सैलरी या छुट्टी का सवाल, पहले राउंड में मत पूछो।",
+   "cap": "Salary, chhutti? [Abhi] nahi",
+   "v": {
+    "type": "no",
+    "sym": "!"
+   }
+  },
+  {
+   "hi": "स्टेप एक: जिस जॉब पोस्ट पे अप्लाई किया, उसे कॉपी करो।",
+   "cap": "Step 1: [Job post] copy"
+  },
+  {
+   "hi": "स्टेप दो: फ़्री चैटजीपीटी या जेमिनी खोलो, और ये लिखो।",
+   "cap": "Step 2: [ChatGPT] kholo"
+  },
+  {
+   "hi": "ये जॉब पोस्ट है। इंटरव्यू लेने वाले से पूछने के, तीन अच्छे सवाल दो।",
+   "cap": "Prompt: [3 Sawaal] do",
+   "v": {
+    "type": "chat",
+    "title": "ChatGPT",
+    "text": "Ye job post hai. Interviewer se poochhne ke 3 achhe sawaal do"
+   }
+  },
+  {
+   "hi": "काम, टीम, और आगे के स्टेप्स पर।",
+   "cap": "Kaam, team, [Next] step",
+   "v": {
+    "type": "check",
+    "items": [
+     "Kaam",
+     "Team",
+     "Next steps"
+    ],
+    "upto": 3
+   }
+  },
+  {
+   "hi": "पहला: इस रोल में, रोज़ का काम क्या होगा?",
+   "cap": "1: [Roz] ka kaam?"
+  },
+  {
+   "hi": "दूसरा: पहले नब्बे दिन में, आप मुझसे क्या चाहेंगे?",
+   "cap": "Pehle [90 din] ki ummeed"
+  },
+  {
+   "hi": "तीसरा: आगे का सिलेक्शन प्रोसेस क्या है?",
+   "cap": "3: [Next] step kya?"
+  },
+  {
+   "hi": "पर असली ट्रिक, अब आती है।",
+   "cap": "Asli [Trick] ab"
+  },
+  {
+   "hi": "चैटजीपीटी से पूछो: इनमें से किसका जवाब, कंपनी की वेबसाइट पे पहले से है?",
+   "cap": "Website pe [Pehle se] hai"
+  },
+  {
+   "hi": "ऐसा सवाल हटा दो, वरना लगेगा तुमने कुछ पढ़ा ही नहीं।",
+   "cap": "Wo sawaal [Hatao]",
+   "v": {
+    "type": "no",
+    "sym": "x"
+   }
+  },
+  {
+   "hi": "और जो बात इंटरव्यू में बता दी गई, वो दोबारा मत पूछो।",
+   "cap": "Bata diya? [Dobara] nahi"
+  },
+  {
+   "hi": "स्टेप तीन: बचे हुए सवाल, अपनी भाषा में, कागज़ पे लिखो।",
+   "cap": "Step 3: [Apni] bhasha"
+  },
+  {
+   "hi": "पहले: नहीं सर, कुछ नहीं।",
+   "cap": "Pehle: [Nahi] sir",
+   "v": {
+    "type": "no",
+    "sym": "x"
+   }
+  },
+  {
+   "hi": "अब: सर, पहले नब्बे दिन में, आप मुझसे क्या उम्मीद करेंगे?",
+   "cap": "Ab: [Smart] sawaal"
+  },
+  {
+   "hi": "कुछ सच भी: अच्छे सवाल से, नौकरी की गारंटी नहीं।",
+   "cap": "Guarantee [Nahi]"
+  },
+  {
+   "hi": "एआई के सवाल रटो मत, समझ के पूछो।",
+   "cap": "Ratna [Mat]"
+  },
+  {
+   "hi": "और एक-दो सवाल काफ़ी हैं, लंबी लिस्ट नहीं।",
+   "cap": "Bas [1-2] sawaal"
+  },
+  {
+   "hi": "इंटरव्यू सीरीज़ की बाक़ी रीलें, प्रोफ़ाइल पे हैं।",
+   "cap": "Baaki series [Profile] pe"
+  },
+  {
+   "hi": "तुम्हारा अगला इंटरव्यू किस जॉब का है? कमेंट करो, सबको रिप्लाई करूँगा।",
+   "cap": "Kaunsi job? [Comment] karo"
+  },
+  {
+   "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+   "cap": "Aise tricks ke liye [Follow] karo"
+  }
+ ],
+ "sections": [
+  {
+   "card": "hero",
+   "params": {
+    "window": "Interview",
+    "title": "Koi sawaal?",
+    "subtitle": "Aakhri round",
+    "badge": "FREE",
+    "stat_label": "sawaal",
+    "stat_from": 0,
+    "stat_to": 3,
+    "stat_style": "plain",
+    "stat_at": "l1",
+    "stat_chip": "READY",
+    "checklist_title": "Aaj",
+    "items": [
+     "01  Nahi mat bolo",
+     "02  3 sawaal",
+     "03  Practice"
+    ],
+    "check_at": "l1+0.3",
+    "phone": {
+     "title": "KOI",
+     "subtitle": "SAWAAL?",
+     "cta": "Haan sir",
+     "line": "3 sawaal ready"
+    }
+   },
+   "lines": [
+    0,
+    1
+   ]
+  },
+  {
+   "card": "crosses",
+   "params": {
+    "items": [
+     {
+      "title": "Nahi sir",
+      "sub": "Dilchaspi nahi lagti"
+     },
+     {
+      "title": "Salary pehle",
+      "sub": "Pehle round mein nahi"
+     },
+     {
+      "title": "Chhutti",
+      "sub": "Abhi mat poochho"
+     }
+    ],
+    "cross_at": [
+     "l0+0.6",
+     "l1+0.6",
+     "l2+0.6"
+    ],
+    "final": {
+     "title": "Sahi sawaal",
+     "sub": "Kaam ke baare mein",
+     "bar_label": "Ready",
+     "at": "l2+2.2"
+    }
+   },
+   "lines": [
+    2,
+    4
+   ]
+  },
+  {
+   "card": "terminal",
+   "params": {
+    "label": "ChatGPT",
+    "window": "Free ChatGPT",
+    "prompts": [
+     {
+      "text": "> Job post paste",
+      "at": "l0+0.5"
+     },
+     {
+      "text": "> 3 achhe sawaal do",
+      "at": "l2+0.5"
+     }
+    ],
+    "results": [
+     {
+      "text": "Kaam ✓",
+      "at": "l3+0.3"
+     },
+     {
+      "text": "Team ✓",
+      "at": "l3+0.9"
+     },
+     {
+      "text": "Next steps ✓",
+      "at": "l3+1.5"
+     }
+    ],
+    "cards": [
+     {
+      "title": "Job post",
+      "sub": "Copy karo"
+     },
+     {
+      "chip": "✓",
+      "title": "3 sawaal",
+      "sub": "Free mein",
+      "green": true
+     }
+    ]
+   },
+   "lines": [
+    5,
+    8
+   ]
+  },
+  {
+   "card": "steps",
+   "params": {
+    "window": "3 Sawaal",
+    "items": [
+     {
+      "title": "Roz ka kaam?",
+      "sub": "Is role mein",
+      "at": "l0+0.3"
+     },
+     {
+      "title": "Pehle 90 din?",
+      "sub": "Aapki ummeed",
+      "at": "l1+0.3"
+     },
+     {
+      "title": "Next step?",
+      "sub": "Selection process",
+      "at": "l2+0.3"
+     }
+    ]
+   },
+   "lines": [
+    9,
+    11
+   ]
+  },
+  {
+   "card": "list_scan",
+   "params": {
+    "window": "Asli trick",
+    "heading": "Filter karo",
+    "counter_fmt": "{n}/2",
+    "items": [
+     {
+      "name": "Website pe hai",
+      "from": "Poochho",
+      "to": "Hatao",
+      "flip_at": "l1+1.0"
+     },
+     {
+      "name": "Bata diya",
+      "from": "Dobara",
+      "to": "Skip",
+      "flip_at": "l3+1.0"
+     }
+    ]
+   },
+   "lines": [
+    12,
+    15
+   ]
+  },
+  {
+   "card": "compare",
+   "params": {
+    "left": {
+     "title": "Pehle",
+     "lines": [
+      "Nahi sir",
+      "Kuch nahi"
+     ]
+    },
+    "right": {
+     "title": "Ab",
+     "lines": [
+      "Pehle 90 din?",
+      "Apni bhasha"
+     ]
+    },
+    "right_at": "l2",
+    "verdict": "Dilchaspi dikhegi"
+   },
+   "lines": [
+    16,
+    18
+   ]
+  },
+  {
+   "card": "big_number",
+   "params": {
+    "label": "Sawaal kaafi",
+    "from": 0,
+    "to": 2,
+    "style": "plain",
+    "sub": "lambi list nahi",
+    "chips": [
+     "Guarantee nahi",
+     "Ratna mat",
+     "Samajh ke poochho"
+    ]
+   },
+   "lines": [
+    19,
+    21
+   ]
+  },
+  {
+   "card": "cta",
+   "params": {
+    "keyword": "SAVE",
+    "name": "Jayant Ke Guides",
+    "initials": "JK",
+    "dm_text": "Kaunsi job?",
+    "dm_sub": "Comment karo, reply milega"
+   },
+   "lines": [
+    22,
+    24
+   ]
+  }
+ ],
+ "caption": "Interview ke end mein \"Koi sawaal hai?\" - \"Nahi sir\" mat bolna. Free ChatGPT ya Gemini se apni job ke 3 achhe sawaal bana lo.\nJob interview tips Hindi mein: aakhri sawaal pe \"nahi\" bolne se lagta hai tumhe naukri mein dilchaspi nahi.\n\nGalti: pehle round mein salary ya chhutti poochhna.\n\n1. Jis job post pe apply kiya, uska description copy karo.\n2. Free ChatGPT/Gemini: \"Ye job post hai. Interviewer se poochhne ke 3 achhe sawaal do - kaam, team aur next steps par.\"\n3. Asli trick: AI se poochho kis sawaal ka jawab company website pe pehle se hai - wo hata do.\n4. Jo baat interview mein bata di gayi, wo dobara mat poochho.\n5. Bache sawaal apni bhasha mein kagaz pe likho. 1-2 sawaal kaafi hain.\n\nExample: \"Sir, pehle 90 din mein aap mujhse kya ummeed karenge?\"\n\nSach: achhe sawaal se naukri ki guarantee nahi. AI ke sawaal ratna mat, samajh ke poochhna.\n\nInterview series ki baaki reels (salary, kamzori, apne baare mein) profile pe hain.\nReel save karo. Tumhara agla interview kis job ka hai? Comment karo, sabko reply karunga.\n\n#aitools #chatgpthindi #interviewtips #jobinterview #naukri",
+ "article": "Interview lagbhag khatam ho chuka hai. Tum thoda relax ho rahe ho, aur tabhi interviewer poochhta hai: \"Kya aapke koi sawaal hain?\" Ya English mein, \"Do you have any questions for us?\" Zyadatar log jaldi se bol dete hain, \"Nahi sir, kuch nahi.\" Ye jawab chhota lagta hai, par iska asar ulta pad sakta hai. Internshala aur Naukri, dono ke career guide yahi kehte hain ki is sawaal pe \"nahi\" bolna ek chhoota hua mauka hai. Isse lag sakta hai ki tumhe is naukri mein zyada dilchaspi nahi hai.\n\nYe guide un sabke kaam ki hai jo kisi bhi job ka interview dene ja rahe hain: fresher, pehli naukri dhoondhne wale, ya job badalne wale. Isme hum free ChatGPT ya Gemini se tumhari apni job post ke hisaab se 1-2 achhe sawaal banayenge, unhe filter karenge, aur apni bhasha mein taiyaar karenge.\n\n## Kya chahiye\n\n1. Jis job pe apply kiya hai, uska job post ya job description (Naukri, LinkedIn, company website, ya WhatsApp pe aaya message).\n\n2. Phone ya computer pe free ChatGPT ya Gemini app. Dono ka free plan is kaam ke liye kaafi hai.\n\n3. Ek kagaz aur pen, ya phone ka notes app.\n\n4. 10-15 minute.\n\n## Step by step tarika\n\nStep 1: Job post copy karo. Jahan se apply kiya, wahan se poora description select karke copy karo. Isme role, kaam aur zaroori skills likhi hoti hain. Agar post nahi mil rahi, to apne shabdon mein 3-4 line likh lo: company kya karti hai, tumhara role kya hai, shehar kaun sa hai.\n\nStep 2: ChatGPT ya Gemini kholo, naya chat shuru karo, aur job post paste karke neeche wala prompt likho. AI tumhe kuch sawaal dega, jaise: \"Is role mein roz ka kaam kya hoga?\", \"Pehle 90 din mein aap mujhse kya ummeed karenge?\", \"Aage ka selection process kya hai?\" Naukri ka guide bhi pehle 90 din wala sawaal suggest karta hai, aur Internshala next steps wala.\n\nStep 3: Asli trick - filter karo. Usi chat mein AI se poochho ki in sawaalon mein se kis ka jawab company ki website ya job post mein pehle se hai. Aise sawaal hata do. Internshala ka guide saaf kehta hai ki jo cheez website pe likhi hai, wo poochhna generic lagta hai, jaise tumne kuch padha hi nahi.\n\nStep 4: Interview ke dauran dhyaan do. Agar interviewer ne pehle hi bata diya ki roz ka kaam kya hoga, to wo sawaal dobara mat poochho. Isliye 3 sawaal taiyaar rakho, taaki ek-do bach jaayein.\n\nStep 5: Apni bhasha mein likho. AI ki English ko apne bolne ke tareeke mein badlo. Kagaz pe likho aur 2-3 baar bol ke practice karo. Interview mein 1-2 sawaal kaafi hain.\n\n## Copy karne wale prompt\n\nPrompt 1: \"Ye job post hai: [yahan paste karo]. Main is job ka interview dene ja raha hoon. Interviewer jab poochhe 'koi sawaal hai?', tab poochhne ke liye 3 achhe sawaal do - kaam, team aur aage ke steps par. Simple English mein, har sawaal ek line ka.\"\n\nPrompt 2: \"In 3 sawaalon mein se kis ka jawab is job post ya company website par aam taur par pehle se likha hota hai? Wo hata do aur uski jagah ek naya sawaal do.\"\n\nPrompt 3: \"Ab tum interviewer bano. Main apna sawaal poochhunga, tum chhota jawab do, phir batao mera sawaal kaisa laga aur kaise behtar ho sakta hai.\"\n\n## 3 aam galtiyan\n\n1. \"Nahi sir, kuch nahi\" bolna. Kam se kam ek sawaal poochho.\n\n2. Pehle round mein salary, chhutti, appraisal ya flexible timing poochhna. Internshala ke mutabik salary ki baat HR se ya final stage pe behtar hai. Naukri ka guide bhi salary, promotion aur flexible timing wale sawaal avoid karne ko kehta hai.\n\n3. AI ke sawaal rat lena. Agar interviewer jawab ke baad aage kuch poochh le aur tumhe apna hi sawaal samajh na aaye, to ulta asar hota hai. Sawaal samajh ke, apne shabdon mein poochho.\n\n## FAQ\n\nSawaal: Agar sach mein koi sawaal na ho to kya bolein?\n\nJawab: Phir bhi \"nahi\" se behtar hai ek seedha sawaal, jaise \"Aage ka selection process kya hai?\" Ye har interview mein poochha ja sakta hai.\n\nSawaal: Kitne sawaal poochhne chahiye?\n\nJawab: Aam taur par 1-2 kaafi hain. Bahut lambi list se interviewer ka time zyada lagta hai. Agar unhone pehle hi sab bata diya ho, to ek sawaal bhi theek hai.\n\nSawaal: Kya salary ke baare mein poochh sakte hain?\n\nJawab: Pehle round mein nahi. Salary ki baat aam taur par HR round ya final stage pe hoti hai. Expected salary ka jawab kaise dena hai, uski alag reel profile pe hai.\n\n## Limit aur sach\n\nAchhe sawaal se interview mein tumhari dilchaspi dikhti hai, par isse naukri ki koi guarantee nahi milti. Selection tumhari skill, jawab aur company ki zaroorat pe depend karta hai. AI galti kar sakta hai, isliye jo sawaal de, use ek baar khud padho ki tumhari job se match karta hai ya nahi. Job post mein company ki private ya galat jaankari na daalo, sirf jo public post mein likha hai wahi paste karo."
+}

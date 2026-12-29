@@ -686,5 +686,12 @@
   "slot": "morning",
   "topic": "1 January 2027 se e-commerce ka naya niyam: discount ke saath 'prior price' (pichhle 30 din ka sabse kam daam) dikhana zaroori - fake discount pakdo + shikayat (tech_news, sabke paise + deadline). Official: PIB 10 Sep 2026 (Ministry of Consumer Affairs) Consumer Protection (E-Commerce) (Amendment) Rules 2026, effective 1 Jan 2027: reduced price + prior price ('lowest price ... during the 30 days preceding the announcement'), sponsored listings clear disclosure, importer details + country of origin, best-before/return/refund disclosure, complainant ko shikayat ki copy, NCH convergence mandatory. Example ₹5,000 -> ₹3,500 vs 30 din low ₹4,000 = asli bachat ₹500 (sirf misaal). Shikayat: app grievance, free ChatGPT se shikayat draft, NCH 1915 / 1800-11-4000, WhatsApp/SMS 8800001915, 8 AM-8 PM, 17 bhasha (consumerhelpline.gov.in contact + PIB 4 Feb 2025). 48 ghante acknowledgement (law firm summary) reel mein nahi bola. Sach: sirf online, label design alag, guarantee nahi, OTP mat do. Koi naya part promise nahi.",
   "hook": "Sale ka 70% off nakli? 1 January se pakdo"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "noon",
+  "topic": "Interview ka aakhri sawaal 'Kya aapke koi sawaal hain?' (Do you have any questions for us) - 'Nahi sir' ki jagah free ChatGPT/Gemini se job post ke hisaab se 3 sawaal (tricks, interview series ka standalone part - learnings 27 Dec double down #2). Steps: job post copy -> prompt '3 achhe sawaal do, kaam/team/next steps' -> example: roz ka kaam, pehle 90 din ki ummeed, aage ka selection process -> asli trick: jo website pe pehle se hai ya interview mein bata diya, wo sawaal hatao -> apni bhasha mein likho. Facts: Internshala blog ('never say no', kam se kam 1 sawaal, salary HR/final stage pe, generic website wale sawaal avoid, bahut zyada sawaal nahi, next steps sawaal), Naukri campus guide ('no questions' = disengaged, 90 din wala sawaal, salary/promotion/flexible timing avoid). ChatGPT aur Gemini app free plan. Sach: guarantee nahi, ratna mat, 1-2 sawaal. Koi naya part promise nahi; profile trigger (22/23/24/28 Dec interview reels).",
+  "hook": "Koi sawaal hai? Tumhare 3 sawaal, free AI se",
+  "pillar": "tricks"
  }
 ]
