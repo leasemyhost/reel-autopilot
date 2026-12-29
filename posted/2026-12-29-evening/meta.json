@@ -1,0 +1,19 @@
+{
+  "title": "₹2,500 New Year gift WhatsApp message fake - PIB Fact Check",
+  "topic": "PIB Fact Check (28 Dec 2026, X) ne WhatsApp pe viral 'PM ka ₹2,500 New Year cash benefit har nagrik ko, link pe click karke claim karo' message ko fake bataya (tech_news, sabke phone/paise, trending). Facts: Digit 29 Dec (PIB: 'This claim is fake!', 'Never share OTPs or banking details', auto media download off tip), Amar Ujala 29 Dec (sarkar ne aisi koi yojana announce nahi ki; link nakli portal, bank detail/OTP maangta), Outlook Money 29 Dec (link juyd.hduhb.xyz, 'Do not click on suspicious links', forward mat karo), Maharashtra Cyber advisory (FPJ 18 Dec: New Year greeting/gift links, 1930). 3 check: link ka naam (.xyz), jaldbaazi = scam, factcheck.pib.gov.in. Re-hook: PIB portal pe shak wala message bhejo (pib.gov.in Fact Check Unit page: portal + Factcheck@pib.gov.in), Sanchar Saathi Chakshu pe report (sancharsaathi.gov.in: Citizen Centric Services > Chakshu, medium WhatsApp, OTP verify; paise gaye ho to Chakshu nahi, 1930/cybercrime.gov.in), WhatsApp Storage and data > Media auto-download off. 24 Dec party link reel se alag scam (sarkari paise ka jhootha vaada). Koi naya part promise nahi.",
+  "hook": "Stop! ₹2,500 New Year message fake hai",
+  "slot": "evening",
+  "sources": [
+    "https://www.digit.in/news/general/new-year-2027-whatsapp-scam-alert-govt-warns-against-fake-message-promising-rs-2500-to-every-indian-how-to-stay-safe.html",
+    "https://www.outlookmoney.com/news/whatsapp-message-promises-rs-2500-for-new-year-heres-what-pib-said",
+    "https://amarujala.com/technology/tech-diary/whatsapp-new-year-gift-scam-fake-rs-2500-message-alert-2026-12-29",
+    "https://www.freepressjournal.in/mumbai/beware-of-cyber-traps-hidden-in-new-year-greetings-maharashtra-cyber-issues-advisory-against-fake-gift-links",
+    "https://pib.gov.in/aboutfactchecke.aspx?lang=1&reg=3",
+    "https://www.sancharsaathi.gov.in/",
+    "https://faq.whatsapp.com/366146522333492/?cms_platform=android"
+  ],
+  "id": "2026-12-29-evening",
+  "duration": 101.3,
+  "built_at": "2026-12-29T10:04:37.293828Z",
+  "status": "ready"
+}
