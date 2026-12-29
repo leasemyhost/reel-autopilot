@@ -1,0 +1,17 @@
+{
+  "title": "Fake discount pakdo: 1 January se pichhla daam dikhega",
+  "topic": "1 January 2027 se e-commerce ka naya niyam: discount ke saath 'prior price' (pichhle 30 din ka sabse kam daam) dikhana zaroori - fake discount pakdo + shikayat (tech_news, sabke paise + deadline). Official: PIB 10 Sep 2026 (Ministry of Consumer Affairs) Consumer Protection (E-Commerce) (Amendment) Rules 2026, effective 1 Jan 2027: reduced price + prior price ('lowest price ... during the 30 days preceding the announcement'), sponsored listings clear disclosure, importer details + country of origin, best-before/return/refund disclosure, complainant ko shikayat ki copy, NCH convergence mandatory. Example ₹5,000 -> ₹3,500 vs 30 din low ₹4,000 = asli bachat ₹500 (sirf misaal). Shikayat: app grievance, free ChatGPT se shikayat draft, NCH 1915 / 1800-11-4000, WhatsApp/SMS 8800001915, 8 AM-8 PM, 17 bhasha (consumerhelpline.gov.in contact + PIB 4 Feb 2025). 48 ghante acknowledgement (law firm summary) reel mein nahi bola. Sach: sirf online, label design alag, guarantee nahi, OTP mat do. Koi naya part promise nahi.",
+  "hook": "Sale ka 70% off nakli? 1 January se pakdo",
+  "slot": "morning",
+  "sources": [
+    "https://www.livelaw.in/pdf_upload/2026/09/15/press-release-press-information-bureau-700276.pdf",
+    "https://consumerhelpline.gov.in/public/contact",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2099667",
+    "https://lapaasvoice.com/new-e-commerce-rules-from-january-1-platforms-must-show-previous-30-day-lowest-prices",
+    "https://www.geekman.in/new-rules-january-1-2027-india/"
+  ],
+  "id": "2026-12-29-morning",
+  "duration": 95.6,
+  "built_at": "2026-12-29T00:06:11.157364Z",
+  "status": "ready"
+}
