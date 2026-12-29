@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 51,
-    "media_count": 108,
+    "media_count": 109,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -887,6 +887,15 @@
       "posted_at": "2026-12-29T03:29:30.999889Z",
       "permalink": "https://www.instagram.com/reel/DhhHNTahNgX/",
       "error": "GET https://graph.facebook.com/v22.0/18137322802771890/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-29-noon",
+      "title": "Interview mein 'Koi sawaal hai?' - free AI se 3 sawaal",
+      "hook": "Koi sawaal hai? Tumhare 3 sawaal, free AI se",
+      "topic": "Interview ka aakhri sawaal 'Kya aapke koi sawaal hain?' (Do you have any questions for us) - 'Nahi sir' ki jagah free ChatGPT/Gemini se job post ke hisaab se 3 sawaal (tricks, interview series ka standalone part - learnings 27 Dec double down #2). Steps: job post copy -> prompt '3 achhe sawaal do, kaam/team/next steps' -> example: roz ka kaam, pehle 90 din ki ummeed, aage ka selection process -> asli trick: jo website pe pehle se hai ya interview mein bata diya, wo sawaal hatao -> apni bhasha mein likho. Facts: Internshala blog ('never say no', kam se kam 1 sawaal, salary HR/final stage pe, generic website wale sawaal avoid, bahut zyada sawaal nahi, next steps sawaal), Naukri campus guide ('no questions' = disengaged, 90 din wala sawaal, salary/promotion/flexible timing avoid). ChatGPT aur Gemini app free plan. Sach: guarantee nahi, ratna mat, 1-2 sawaal. Koi naya part promise nahi; profile trigger (22/23/24/28 Dec interview reels).",
+      "posted_at": "2026-12-29T07:28:49.614793Z",
+      "permalink": "https://www.instagram.com/reel/DhhiljMpA5H/",
+      "error": "GET https://graph.facebook.com/v22.0/18121139000469674/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
