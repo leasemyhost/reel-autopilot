@@ -693,5 +693,12 @@
   "topic": "Interview ka aakhri sawaal 'Kya aapke koi sawaal hain?' (Do you have any questions for us) - 'Nahi sir' ki jagah free ChatGPT/Gemini se job post ke hisaab se 3 sawaal (tricks, interview series ka standalone part - learnings 27 Dec double down #2). Steps: job post copy -> prompt '3 achhe sawaal do, kaam/team/next steps' -> example: roz ka kaam, pehle 90 din ki ummeed, aage ka selection process -> asli trick: jo website pe pehle se hai ya interview mein bata diya, wo sawaal hatao -> apni bhasha mein likho. Facts: Internshala blog ('never say no', kam se kam 1 sawaal, salary HR/final stage pe, generic website wale sawaal avoid, bahut zyada sawaal nahi, next steps sawaal), Naukri campus guide ('no questions' = disengaged, 90 din wala sawaal, salary/promotion/flexible timing avoid). ChatGPT aur Gemini app free plan. Sach: guarantee nahi, ratna mat, 1-2 sawaal. Koi naya part promise nahi; profile trigger (22/23/24/28 Dec interview reels).",
   "hook": "Koi sawaal hai? Tumhare 3 sawaal, free AI se",
   "pillar": "tricks"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "evening",
+  "pillar": "tech_news",
+  "topic": "PIB Fact Check (28 Dec 2026, X) ne WhatsApp pe viral 'PM ka ₹2,500 New Year cash benefit har nagrik ko, link pe click karke claim karo' message ko fake bataya (tech_news, sabke phone/paise, trending). Facts: Digit 29 Dec (PIB: 'This claim is fake!', 'Never share OTPs or banking details', auto media download off tip), Amar Ujala 29 Dec (sarkar ne aisi koi yojana announce nahi ki; link nakli portal, bank detail/OTP maangta), Outlook Money 29 Dec (link juyd.hduhb.xyz, 'Do not click on suspicious links', forward mat karo), Maharashtra Cyber advisory (FPJ 18 Dec: New Year greeting/gift links, 1930). 3 check: link ka naam (.xyz), jaldbaazi = scam, factcheck.pib.gov.in. Re-hook: PIB portal pe shak wala message bhejo (pib.gov.in Fact Check Unit page: portal + Factcheck@pib.gov.in), Sanchar Saathi Chakshu pe report (sancharsaathi.gov.in: Citizen Centric Services > Chakshu, medium WhatsApp, OTP verify; paise gaye ho to Chakshu nahi, 1930/cybercrime.gov.in), WhatsApp Storage and data > Media auto-download off. 24 Dec party link reel se alag scam (sarkari paise ka jhootha vaada). Koi naya part promise nahi.",
+  "hook": "Stop! ₹2,500 New Year message fake hai"
  }
 ]

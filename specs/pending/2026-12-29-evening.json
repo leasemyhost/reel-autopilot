@@ -1,0 +1,393 @@
+{
+  "id": "2026-12-29-evening",
+  "topic": "PIB Fact Check (28 Dec 2026, X) ne WhatsApp pe viral 'PM ka ₹2,500 New Year cash benefit har nagrik ko, link pe click karke claim karo' message ko fake bataya (tech_news, sabke phone/paise, trending). Facts: Digit 29 Dec (PIB: 'This claim is fake!', 'Never share OTPs or banking details', auto media download off tip), Amar Ujala 29 Dec (sarkar ne aisi koi yojana announce nahi ki; link nakli portal, bank detail/OTP maangta), Outlook Money 29 Dec (link juyd.hduhb.xyz, 'Do not click on suspicious links', forward mat karo), Maharashtra Cyber advisory (FPJ 18 Dec: New Year greeting/gift links, 1930). 3 check: link ka naam (.xyz), jaldbaazi = scam, factcheck.pib.gov.in. Re-hook: PIB portal pe shak wala message bhejo (pib.gov.in Fact Check Unit page: portal + Factcheck@pib.gov.in), Sanchar Saathi Chakshu pe report (sancharsaathi.gov.in: Citizen Centric Services > Chakshu, medium WhatsApp, OTP verify; paise gaye ho to Chakshu nahi, 1930/cybercrime.gov.in), WhatsApp Storage and data > Media auto-download off. 24 Dec party link reel se alag scam (sarkari paise ka jhootha vaada). Koi naya part promise nahi.",
+  "title": "₹2,500 New Year gift WhatsApp message fake - PIB Fact Check",
+  "hook": "Stop! ₹2,500 New Year message fake hai",
+  "benefit": "Viewer WhatsApp pe aaye ₹2,500 New Year gift jaise kisi bhi 'sarkari paise' wale message ko 3 check se fake pehchaan payega, link khol ke OTP/bank detail dene se apna khata bachayega, aur Chakshu/1930 pe sahi jagah report kar payega",
+  "trend": "PIB Fact Check 28 Dec 2026 (X): WhatsApp '₹2,500 New Year cash benefit' fake - Digit 29 Dec, Outlook Money 29 Dec, Amar Ujala 29 Dec",
+  "handle": "Jayant Ke Guides",
+  "slot": "evening",
+  "pillar": "tech_news",
+  "cover": "₹2,500 gift? [FAKE] hai",
+  "cover_badge": "PIB FACT CHECK",
+  "cover_sub": "Link kholne se pehle dekho",
+  "seo_title": "₹2500 New Year Gift WhatsApp Message Fake Hai - Kaise Pehchane",
+  "seo_desc": "PM ke naam pe ₹2500 New Year gift wala WhatsApp message fake hai, PIB ne bataya. 3 check se fake message pehchano, Chakshu pe report aur 1930 Hindi mein.",
+  "sources": [
+    "https://www.digit.in/news/general/new-year-2027-whatsapp-scam-alert-govt-warns-against-fake-message-promising-rs-2500-to-every-indian-how-to-stay-safe.html",
+    "https://www.outlookmoney.com/news/whatsapp-message-promises-rs-2500-for-new-year-heres-what-pib-said",
+    "https://amarujala.com/technology/tech-diary/whatsapp-new-year-gift-scam-fake-rs-2500-message-alert-2026-12-29",
+    "https://www.freepressjournal.in/mumbai/beware-of-cyber-traps-hidden-in-new-year-greetings-maharashtra-cyber-issues-advisory-against-fake-gift-links",
+    "https://pib.gov.in/aboutfactchecke.aspx?lang=1&reg=3",
+    "https://www.sancharsaathi.gov.in/",
+    "https://faq.whatsapp.com/366146522333492/?cms_platform=android"
+  ],
+  "lines": [
+    {
+      "hi": "रुको! ढाई हज़ार रुपये वाला न्यू ईयर मैसेज, फ़ेक है।",
+      "cap": "Stop! Rs 2,500 [Fake] hai"
+    },
+    {
+      "hi": "व्हाट्सएप पे आ रहा है: पीएम दे रहे हैं, हर भारतीय को ढाई हज़ार।",
+      "cap": "PM ka [2,500] gift?"
+    },
+    {
+      "hi": "बस लिंक पे क्लिक करो, पैसा तुरंत मिलेगा।",
+      "cap": "Link pe [Click] karo?"
+    },
+    {
+      "hi": "सरकार की पीआईबी फ़ैक्ट चेक ने, अट्ठाईस दिसंबर को बताया: ये दावा फ़र्ज़ी है।",
+      "cap": "PIB bola: [Fake] hai",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "हर नागरिक को ढाई हज़ार देने वाली, कोई योजना नहीं है।",
+      "cap": "Koi [Yojana] nahi"
+    },
+    {
+      "hi": "लिंक खोला, तो नकली सरकारी पेज खुल सकता है।",
+      "cap": "Nakli [Page] khulega"
+    },
+    {
+      "hi": "वहाँ बैंक डिटेल या ओटीपी माँगा जाता है।",
+      "cap": "Bank detail, [OTP] maange",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "और यहीं से, खाता खाली हो सकता है।",
+      "cap": "Khata [Khaali]",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "तो पैसे वाला कोई भी मैसेज आए, तीन चीज़ें देखो।",
+      "cap": "[3 Check] karo"
+    },
+    {
+      "hi": "स्टेप एक: लिंक का नाम देखो। इस मैसेज का लिंक, डॉट एक्स वाई ज़ेड पे ख़त्म होता है।",
+      "cap": "Step 1: [Link] dekho"
+    },
+    {
+      "hi": "अजीब नाम वाला लिंक, यानी ख़तरा।",
+      "cap": "Ajeeb naam? [Khatra]"
+    },
+    {
+      "hi": "स्टेप दो: अभी क्लेम करो, तुरंत पैसा, ये जल्दबाज़ी स्कैम की निशानी है।",
+      "cap": "Step 2: [Jaldi] = scam"
+    },
+    {
+      "hi": "स्टेप तीन: फ़ैक्ट चेक डॉट पीआईबी डॉट जीओवी डॉट इन, सर्च करके ख़बर देखो।",
+      "cap": "Step 3: [PIB] pe check",
+      "v": {
+        "type": "chat",
+        "title": "Browser",
+        "text": "factcheck.pib.gov.in"
+      }
+    },
+    {
+      "hi": "पर असली ट्रिक, अब आती है।",
+      "cap": "Asli [Trick] ab"
+    },
+    {
+      "hi": "शक वाला मैसेज, उसी पोर्टल पे पीआईबी को भेज दो, वो जाँच करते हैं।",
+      "cap": "PIB ko [Bhejo]"
+    },
+    {
+      "hi": "और संचार साथी के चक्षु पे, ऐसे मैसेज की शिकायत करो।",
+      "cap": "[Chakshu] pe report"
+    },
+    {
+      "hi": "वेबसाइट पे सिटिज़न सेंट्रिक सर्विसेज़, फिर चक्षु, मीडियम में व्हाट्सएप चुनो।",
+      "cap": "[WhatsApp] chuno",
+      "v": {
+        "type": "check",
+        "items": [
+          "Citizen Services",
+          "Chakshu",
+          "WhatsApp"
+        ],
+        "upto": 3
+      }
+    },
+    {
+      "hi": "एक सेटिंग भी बदलो: व्हाट्सएप में स्टोरेज एंड डेटा, मीडिया ऑटो डाउनलोड बंद।",
+      "cap": "Auto [Download] band"
+    },
+    {
+      "hi": "पहले: लिंक खोला, ओटीपी दिया, पैसे गए।",
+      "cap": "Pehle: [OTP] diya",
+      "v": {
+        "type": "no",
+        "sym": "x"
+      }
+    },
+    {
+      "hi": "अब: लिंक नहीं खोला, रिपोर्ट किया, पैसे बचे।",
+      "cap": "Ab: [Paise] bache"
+    },
+    {
+      "hi": "कुछ सच भी: पैसे चले गए, तो चक्षु नहीं।",
+      "cap": "Paise gaye? [Chakshu] nahi",
+      "v": {
+        "type": "no",
+        "sym": "!"
+      }
+    },
+    {
+      "hi": "तुरंत एक नौ तीन शून्य पे कॉल करो, या साइबरक्राइम डॉट जीओवी डॉट इन पे शिकायत।",
+      "cap": "Turant [1930] call",
+      "v": {
+        "type": "count",
+        "from": 0,
+        "to": 1930,
+        "label": "Cyber helpline"
+      }
+    },
+    {
+      "hi": "और ये मैसेज, आगे फ़ॉरवर्ड मत करना।",
+      "cap": "Forward [Mat] karo"
+    },
+    {
+      "hi": "ये रील घर के फ़ैमिली ग्रुप में भेजो, ताकि कोई क्लिक न करे।",
+      "cap": "Family group mein [Bhejo]"
+    },
+    {
+      "hi": "तुम्हें ऐसा कौन सा मैसेज आया? कमेंट करो, सबको रिप्लाई करूँगा।",
+      "cap": "Kaunsa message? [Comment] karo"
+    },
+    {
+      "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+      "cap": "Aise tricks ke liye [Follow] karo"
+    }
+  ],
+  "sections": [
+    {
+      "card": "hero",
+      "params": {
+        "window": "WhatsApp",
+        "title": "₹2,500 gift?",
+        "subtitle": "New Year message",
+        "badge": "FAKE",
+        "stat_label": "rupaye",
+        "stat_from": 0,
+        "stat_to": 2500,
+        "stat_style": "plain",
+        "stat_at": "l1",
+        "stat_chip": "FAKE",
+        "checklist_title": "Aaj",
+        "items": [
+          "01  Fake pehchano",
+          "02  3 check",
+          "03  Report karo"
+        ],
+        "check_at": "l1+0.3",
+        "phone": {
+          "title": "₹2,500",
+          "subtitle": "GIFT?",
+          "cta": "Claim now",
+          "line": "PIB: Fake"
+        }
+      },
+      "lines": [
+        0,
+        2
+      ]
+    },
+    {
+      "card": "crosses",
+      "params": {
+        "items": [
+          {
+            "title": "₹2,500 yojana",
+            "sub": "Koi scheme nahi"
+          },
+          {
+            "title": "Nakli page",
+            "sub": "Sarkari jaisa"
+          },
+          {
+            "title": "OTP maange",
+            "sub": "Khata khaali"
+          }
+        ],
+        "cross_at": [
+          "l0+0.6",
+          "l2+0.5",
+          "l3+0.5"
+        ],
+        "final": {
+          "title": "PIB: Fake",
+          "sub": "28 Dec fact check",
+          "bar_label": "Alert",
+          "at": "l4+0.8"
+        }
+      },
+      "lines": [
+        3,
+        7
+      ]
+    },
+    {
+      "card": "steps",
+      "params": {
+        "window": "3 Check",
+        "items": [
+          {
+            "title": "Link ka naam",
+            "sub": ".xyz = khatra",
+            "at": "l1+0.3"
+          },
+          {
+            "title": "Jaldi karo?",
+            "sub": "Scam ki nishani",
+            "at": "l3+0.3"
+          },
+          {
+            "title": "PIB check",
+            "sub": "factcheck.pib.gov.in",
+            "at": "l4+0.3"
+          }
+        ]
+      },
+      "lines": [
+        8,
+        12
+      ]
+    },
+    {
+      "card": "terminal",
+      "params": {
+        "label": "Report",
+        "window": "Sanchar Saathi",
+        "prompts": [
+          {
+            "text": "> PIB ko bhejo",
+            "at": "l1+0.4"
+          },
+          {
+            "text": "> Chakshu kholo",
+            "at": "l2+0.4"
+          }
+        ],
+        "results": [
+          {
+            "text": "Citizen Services ✓",
+            "at": "l3+0.2"
+          },
+          {
+            "text": "Chakshu ✓",
+            "at": "l3+0.9"
+          },
+          {
+            "text": "WhatsApp ✓",
+            "at": "l3+1.6"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Shak hua",
+            "sub": "Report karo"
+          },
+          {
+            "chip": "✓",
+            "title": "Report",
+            "sub": "Free",
+            "green": true
+          }
+        ]
+      },
+      "lines": [
+        13,
+        16
+      ]
+    },
+    {
+      "card": "list_scan",
+      "params": {
+        "window": "WhatsApp setting",
+        "heading": "Badlo",
+        "counter_fmt": "{n}/1",
+        "items": [
+          {
+            "name": "Auto download",
+            "from": "On",
+            "to": "Off",
+            "flip_at": "l0+1.5"
+          }
+        ]
+      },
+      "lines": [
+        17,
+        17
+      ]
+    },
+    {
+      "card": "compare",
+      "params": {
+        "left": {
+          "title": "Pehle",
+          "lines": [
+            "Link khola",
+            "OTP diya"
+          ]
+        },
+        "right": {
+          "title": "Ab",
+          "lines": [
+            "Link nahi",
+            "Report kiya"
+          ]
+        },
+        "right_at": "l1",
+        "verdict": "Paise bache"
+      },
+      "lines": [
+        18,
+        19
+      ]
+    },
+    {
+      "card": "big_number",
+      "params": {
+        "label": "Paise gaye? Call",
+        "from": 0,
+        "to": 1930,
+        "style": "plain",
+        "sub": "ya cybercrime.gov.in",
+        "chips": [
+          "Turant",
+          "Forward mat",
+          "Chakshu nahi"
+        ]
+      },
+      "lines": [
+        20,
+        22
+      ]
+    },
+    {
+      "card": "cta",
+      "params": {
+        "keyword": "SHARE",
+        "name": "Jayant Ke Guides",
+        "initials": "JK",
+        "dm_text": "Kaunsa message?",
+        "dm_sub": "Comment karo, reply milega"
+      },
+      "lines": [
+        23,
+        25
+      ]
+    }
+  ],
+  "caption": "WhatsApp pe \"PM ka ₹2,500 New Year gift\" wala message aaya? Ye fake hai - link mat kholna, khata bachao.\nPIB Fact Check ne 28 December ko bataya: har nagrik ko ₹2,500 dene wali koi yojana nahi hai. Ye WhatsApp scam hai.\n\nLink kholne par nakli sarkari jaisa page khul sakta hai jo bank detail ya OTP maangta hai.\n\nPaise wala koi bhi message aaye, 3 check:\n1. Link ka naam dekho - is message ka link .xyz pe khatam hota hai. Ajeeb naam = khatra.\n2. \"Abhi claim karo, turant paisa\" - ye jaldbaazi scam ki nishani hai.\n3. factcheck.pib.gov.in pe khabar check karo. Shak ho to wahi message PIB ko bhej do.\n\nReport: sancharsaathi.gov.in > Citizen Centric Services > Chakshu > medium WhatsApp.\nSafety setting: WhatsApp > Settings > Storage and data > Media auto-download band.\n\nSach: paise chale gaye to Chakshu nahi - turant 1930 pe call ya cybercrime.gov.in pe shikayat. Message aage forward mat karo.\n\nYe reel family group mein bhejo. Tumhe kaunsa fake message aaya? Comment karo, sabko reply karunga.\n\n#cybersafety #whatsappscam #pibfactcheck #newyearscam #techhindi",
+  "article": "New Year se pehle WhatsApp par ek message bahut tezi se ghoom raha hai. Usme likha hota hai ki Prime Minister ne har Indian nagrik ke liye ₹2,500 ka \"New Year cash benefit\" approve kiya hai, aur neeche diye link par click karke ye paisa turant claim kiya ja sakta hai. Kai baar message mein ye bhi likha hota hai ki \"maine to apna paisa le liya\". Ye message fake hai. Sarkar ki PIB Fact Check unit ne 28 December 2026 ko apne official X account par saaf kaha ki ye dawa jhootha hai, aur logon ko salah di ki kisi bhi shak wale link par click na karein aur OTP ya bank detail kabhi share na karein.\n\nYe guide har us insaan ke kaam ki hai jiske phone mein WhatsApp hai - khaas kar ghar ke bade, jo family group mein aaye har message ko sach maan lete hain.\n\n## Ye scam kaise kaam karta hai\n\nMessage ka maqsad hai ki tum jaldi mein link kholo. Khabron ke mutabik (Outlook Money, Amar Ujala, 29 Dec 2026) link ek ajeeb website par jaata hai - is message mein link \".xyz\" par khatam hota hai. Wahan sarkari portal jaisa dikhne wala page khul sakta hai jo naam, mobile number, bank account detail ya OTP maangta hai. Yahi detail milte hi thag tumhare khate se paisa nikaal sakte hain ya account mein ghus sakte hain. Isliye message aage forward karne ko bhi kaha jaata hai, taaki ye zyada logon tak pahunche.\n\n## Zaroori cheezein\n\n- Tumhara phone aur WhatsApp\n- Ek browser (Chrome) - factcheck.pib.gov.in kholne ke liye\n- Report ke liye Sanchar Saathi website ya app\n\n## Step-by-step: paise wala koi bhi message aaye to 3 check\n\n**Step 1 - Link ka naam padho.** Link par click mat karo, sirf uska naam dekho. Agar naam ajeeb hai, ulte-seedhe akshar hain, ya \".xyz\" jaisi ending hai, to ise khatra samjho.\n\n**Step 2 - Bhasha dekho.** \"Abhi claim karo\", \"aaj raat tak\", \"turant paisa\" - ye jaldbaazi scam ki sabse badi nishani hai. Thag chahte hain ki tum sochne se pehle click kar do.\n\n**Step 3 - PIB Fact Check par dekho.** Browser mein factcheck.pib.gov.in kholo. PIB sarkar se jude viral daavon ki jaanch karta hai. Agar khabar wahan nahi mili aur shak hai, to wahi message ya screenshot is portal par bhej sakte ho, ya Factcheck@pib.gov.in par email kar sakte ho.\n\n## Report kaise karo (Chakshu)\n\nDepartment of Telecommunications ke Sanchar Saathi portal par \"Chakshu\" naam ki suvidha hai, jahan call, SMS aur WhatsApp ke shak wale fraud message ki shikayat hoti hai:\n\n1. sancharsaathi.gov.in kholo (ya Sanchar Saathi app).\n2. \"Citizen Centric Services\" mein Chakshu chuno.\n3. Medium mein WhatsApp chuno, category aur message ki detail daalo. Screenshot optional hai.\n4. Apna mobile number OTP se verify karo (ye OTP sirf is sarkari portal ke liye hai), naam daalo aur submit karo.\n\n## Ek safety setting\n\nDigit ki report ke mutabik WhatsApp mein media auto-download band rakhna achha hai, taaki koi file apne aap phone mein na aaye. Android par: WhatsApp > Settings > Storage and data > Media auto-download - yahan teeno option mein kuch bhi tick mat rakho.\n\n## Copy karne layak message (family group ke liye)\n\n\"Sabko bata do: WhatsApp pe PM ke naam se ₹2,500 New Year gift wala message fake hai. PIB Fact Check ne 28 December ko bataya. Link mat kholna, OTP ya bank detail kisi ko mat dena. Message aage forward mat karna.\"\n\n## 3 aam galtiyan\n\n1. **\"Dost ne bheja hai to sahi hoga.\"** Jaan-pehchaan wala bhi galti se forward kar deta hai. Bhejne wala nahi, message ki baat check karo.\n2. **\"Sirf dekh leta hoon.\"** Link kholna hi pehla kadam hai. Na kholna sabse safe hai.\n3. **\"Paise gaye to Chakshu pe likh dunga.\"** Chakshu shak wale message ke liye hai. Paisa kat gaya ho to wo galat jagah hai - neeche dekho.\n\n## FAQ\n\n**Kya ₹2,500 New Year gift wali sarkari yojana sach hai?**\nNahi. PIB Fact Check ne 28 December 2026 ko ise fake bataya. Har nagrik ko ₹2,500 dene wali koi yojana announce nahi hui hai.\n\n**Galti se link khol liya, ab kya karun?**\nAgar kuch detail nahi daali, to page band karo aur message delete karo. Agar bank detail ya OTP daal diya, to turant apne bank ko call karke card/UPI block karwao aur 1930 par shikayat karo.\n\n**Paise kat gaye to shikayat kahan karein?**\nTurant 1930 (National Cyber Crime Helpline) par call karo ya cybercrime.gov.in par shikayat darj karo. Jitni jaldi report karoge, utna achha.\n\n## Sach / limit\n\nYe guide sirf is ek viral message aur aam bachav ke tareeke batati hai. Har nayi sarkari yojana ki asli jaankari sirf us mantralay ki official website ya PIB par hi milegi. Report karne se paisa wapas milne ki guarantee nahi hai - sabse badi suraksha yahi hai ki link na kholo aur OTP kisi ko na do."
+}
