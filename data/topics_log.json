@@ -707,5 +707,12 @@
   "pillar": "ai_banao",
   "topic": "English application (chhutti/leave, bank, school, office) Hindi mein bol ke free Gemini app se 1 minute mein (ai_banao, broad: students, parents, office, bank). Steps: Gemini app > Microphone button > Hindi mein bolo (mic 70+ languages, Hindi-English mix - Android Authority; Gemini India 9 Indian languages incl. Hindi, type/talk - Google India blog 18 Jun 2024, upd 14 Aug 2025; mic steps Microphone > bolo > Send - Gemini Apps Help 14554984), prompt 'Principal sir ko 2 din ki chhutti, bukhaar hai. Iski English application banao'; parts To/Date/Subject/Reason/Name (Naukri leave application guide); re-hook: 'iska Hindi matlab bhi batao'; naam/class/date khud milao; copy > WhatsApp/email, kaagaz pe haath se. Sach: AI galti kar sakta, jhoothi wajah nahi, manzoori boss/sir ki, guarantee nahi. Evergreen (koi strong 24-72h niche trend nahi mila; UPI SMS/WhatsApp SIM/e-commerce 1 Jan pehle cover). Hook 'Stop!' format, '2 minute free' template nahi. Koi naya part promise nahi.",
   "hook": "Stop! English application kisi se mat likhwao"
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "noon",
+  "pillar": "free_tools",
+  "topic": "Phone kho gaya/chori - New Year 2027 bheed se pehle taiyaari + kho jaane par 2 free kaam: Google Find Hub aur Sanchar Saathi CEIR block (free_tools, har phone user). Taiyaari: Settings > Find Hub > 'Allow device to be located' ON + Location ON (support.google.com/android 3265955), iPhone Find My; *#06# se IMEI (sancharsaathi.gov.in), photo ghar bhejo; card/Aadhaar photo phone mein nahi (Hyderabad CP Sajjanar, Telangana Today 26 Aug 2026: chori ke phone se gallery ke card photo + SIM OTP se UPI/bank reset, advice SIM block, bank freeze, CEIR). Kho jaane par: google.com/android/find > login > Play sound (5 min, silent pe bhi) > Mark as lost (lock) (support.google.com/android 6160491). Re-hook 'asli taala': SIM band + bank se UPI roko, police shikayat + usi number ka naya SIM (OTP ke liye zaroori), sancharsaathi.gov.in > Block Your Lost/Stolen Mobile: IMEI, police report copy, ID, OTP, 18-digit request ID (CEIR user manual, Digit 2 Dec 2026); 24 ghante mein Indian network pe block, use karne pe SMS traceability (sancharsaathi.gov.in). Unblock: police ko batao + Un-Block Found Mobile (article mein). Sach: band/reset phone Find Hub mein nahi, wapsi ki guarantee nahi. Holiday season snatching (Lokmat, DCP). Koi naya part promise nahi. Morning ai_banao se alag pillar.",
+  "hook": "Phone kho gaya? Ye 2 kaam karo, warna bank khatre mein"
  }
 ]
