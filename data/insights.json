@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 51,
-    "media_count": 111,
+    "media_count": 112,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -914,6 +914,15 @@
       "posted_at": "2026-12-30T03:28:48.369434Z",
       "permalink": "https://www.instagram.com/reel/Dhjr7KgNvoe/",
       "error": "GET https://graph.facebook.com/v22.0/18018106862767987/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-30-noon",
+      "title": "Phone kho gaya? Find Hub + Sanchar Saathi se lock aur block, free",
+      "hook": "Phone kho gaya? Ye 2 kaam karo, warna bank khatre mein",
+      "topic": "Phone kho gaya/chori - New Year 2027 bheed se pehle taiyaari + kho jaane par 2 free kaam: Google Find Hub aur Sanchar Saathi CEIR block (free_tools, har phone user). Taiyaari: Settings > Find Hub > 'Allow device to be located' ON + Location ON (support.google.com/android 3265955), iPhone Find My; *#06# se IMEI (sancharsaathi.gov.in), photo ghar bhejo; card/Aadhaar photo phone mein nahi (Hyderabad CP Sajjanar, Telangana Today 26 Aug 2026: chori ke phone se gallery ke card photo + SIM OTP se UPI/bank reset, advice SIM block, bank freeze, CEIR). Kho jaane par: google.com/android/find > login > Play sound (5 min, silent pe bhi) > Mark as lost (lock) (support.google.com/android 6160491). Re-hook 'asli taala': SIM band + bank se UPI roko, police shikayat + usi number ka naya SIM (OTP ke liye zaroori), sancharsaathi.gov.in > Block Your Lost/Stolen Mobile: IMEI, police report copy, ID, OTP, 18-digit request ID (CEIR user manual, Digit 2 Dec 2026); 24 ghante mein Indian network pe block, use karne pe SMS traceability (sancharsaathi.gov.in). Unblock: police ko batao + Un-Block Found Mobile (article mein). Sach: band/reset phone Find Hub mein nahi, wapsi ki guarantee nahi. Holiday season snatching (Lokmat, DCP). Koi naya part promise nahi. Morning ai_banao se alag pillar.",
+      "posted_at": "2026-12-30T07:29:09.878353Z",
+      "permalink": "https://www.instagram.com/reel/DhkHbwWxap9/",
+      "error": "GET https://graph.facebook.com/v22.0/18098064008698248/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     }
   ]
 }
