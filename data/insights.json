@@ -2,7 +2,7 @@
   "account": {
     "id": "17841451212571971",
     "followers_count": 51,
-    "media_count": 112,
+    "media_count": 113,
     "username": "jayantkeguidess"
   },
   "reels": [
@@ -905,6 +905,15 @@
       "posted_at": "2026-12-29T07:28:49.614793Z",
       "permalink": "https://www.instagram.com/reel/DhhiljMpA5H/",
       "error": "GET https://graph.facebook.com/v22.0/18121139000469674/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
+    },
+    {
+      "id": "2026-12-30-evening",
+      "title": "New Year 2027 message free AI se: naam aur yaad wala, forward nahi",
+      "hook": "Copy-paste New Year wish? Tum ye bhejo, 1 minute",
+      "topic": "New Year 2027 wish: forward/copy-paste ki jagah free ChatGPT/Gemini se har insaan (Mummy, dost, boss) ke liye naam + 2026 ki ek sachchi yaad wala Hindi message, aur 'personalised wishes' APK/link scam se bachao (ai_banao, broad, trending 31 Dec raat).",
+      "posted_at": "2026-12-30T11:01:59.664332Z",
+      "permalink": "https://www.instagram.com/reel/DhkfxTZPuSm/",
+      "error": "GET https://graph.facebook.com/v22.0/18064878071560744/insights -> 400: b'{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id"
     },
     {
       "id": "2026-12-30-morning",
