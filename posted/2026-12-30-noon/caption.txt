@@ -1,0 +1,18 @@
+Phone kho gaya ya chori ho gaya? Find Hub aur Sanchar Saathi CEIR se phone dhoondho, lock karo aur block karo, bilkul free.
+New Year 2027 ki bheed se pehle ye 1 baar zaroor kar lo.
+
+Aaj ki taiyaari:
+1. Settings mein "Find Hub" search karo, "Allow device to be located" ON, Location ON. iPhone pe Find My ON.
+2. *#06# dial karo, 15 ank ka IMEI dikhega. Uski photo ghar walon ko bhej do.
+3. Aadhaar, ATM card ki photo phone mein mat rakho.
+
+Phone kho jaye to:
+4. Dusre phone pe google.com/android/find kholo, Google login, Play sound (silent pe bhi 5 minute bajega), chori lage to Mark as lost.
+5. SIM band karao, bank ko call karke UPI/net banking ruko. Police shikayat karo, usi number ka naya SIM lo.
+6. sancharsaathi.gov.in pe "Block your lost/stolen mobile": IMEI, shikayat ki copy, ID, naye SIM pe OTP. 24 ghante mein phone Indian network pe block.
+
+Sach: phone band ya reset ho to Find Hub nahi dhoondh payega. Phone wapas milne ki guarantee nahi, par block ke baad chor ke kaam ka nahi.
+
+Reel save karo, ghar walon ko bhejo. Find Hub ON kiya? Comment mein DONE likho, sabko reply karunga.
+
+#aitools #phonesafety #sancharsaathi #lostphone #techhindi
