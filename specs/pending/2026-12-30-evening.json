@@ -1,0 +1,338 @@
+{
+ "id": "2026-12-30-evening",
+ "topic": "New Year 2027 wish: forward/copy-paste ki jagah free ChatGPT/Gemini se har insaan (Mummy, dost, boss) ke liye naam + 2026 ki ek sachchi yaad wala Hindi message, aur 'personalised wishes' APK/link scam se bachao (ai_banao, broad, trending 31 Dec raat).",
+ "title": "New Year 2027 message free AI se: naam aur yaad wala, forward nahi",
+ "hook": "Copy-paste New Year wish? Tum ye bhejo, 1 minute",
+ "benefit": "Viewer free ChatGPT/Gemini se 1 minute mein Mummy, dost aur boss ke liye alag-alag naam aur sachchi yaad wala Hindi New Year message bana payega, aur kal aane wale 'personalised wishes' APK/link scam se apna phone aur bank bacha payega",
+ "trend": "New Year 2027 wishes (31 Dec raat, 'Happy New Year 2027 wishes Hindi' search season) + India TV 28 Dec 2026 'New Year Wishes Scam: One WhatsApp download could put your bank account at risk' + cybercrimehelp.in 29 Dec 2026 'See Your 2027 New Year Card? Don't Open That Link'",
+ "handle": "Jayant Ke Guides",
+ "slot": "evening",
+ "pillar": "ai_banao",
+ "cover": "Forward wish [BAND]",
+ "cover_badge": "NEW YEAR 2027",
+ "cover_sub": "Naam + yaad wala msg",
+ "seo_title": "New Year Wishes 2027 Hindi Mein Kaise Likhe - Free AI Se Apna Message",
+ "seo_desc": "Copy-paste New Year message ki jagah free ChatGPT ya Gemini se Mummy, dost aur boss ke liye naam aur yaad wala Hindi message banao. Ready prompt aur scam se bachne ke tips.",
+ "sources": [
+  "https://www.indiatvnews.com/technology/news/new-year-wishes-scam-one-whatsapp-download-could-put-your-bank-account-at-risk-here-s-how-to-stay-safe-2026-12-28-1063042",
+  "https://cybercrimehelp.in/link",
+  "https://chatgpt.com/plans/free/",
+  "https://blog.google/intl/en-in/company-news/technology/gemini-in-india-now-on-mobile-multilingual-and-more-powerful-for-your-everyday-tasks/",
+  "https://support.google.com/gemini/answer/14554984?hl=en"
+ ],
+ "lines": [
+  {
+   "hi": "कॉपी-पेस्ट न्यू ईयर विश? तुम ये भेजो, एक मिनट में।",
+   "cap": "Copy-paste [Wish] mat bhejo"
+  },
+  {
+   "hi": "कल रात बारह बजे, सबके फ़ोन पे वही फ़ॉरवर्ड मैसेज आएगा।",
+   "cap": "Kal raat [12 baje] wahi forward"
+  },
+  {
+   "hi": "पर उनके नाम और याद वाला मैसेज, अलग ही लगता है।",
+   "cap": "Naam wala [Message] alag"
+  },
+  {
+   "hi": "स्टेप वन: फ़ोन में फ़्री चैटजीपीटी या जेमिनी ऐप खोलो।",
+   "cap": "Step 1: Free [ChatGPT] kholo"
+  },
+  {
+   "hi": "स्टेप टू: हिंदी में टाइप करो, या माइक दबा के बोलो।",
+   "cap": "Step 2: Hindi mein [Bolo]"
+  },
+  {
+   "hi": "मम्मी के लिए न्यू ईयर मैसेज लिखो, चार लाइन, हिंदी में, प्यार से।",
+   "cap": "Mummy ke liye [4 line]"
+  },
+  {
+   "hi": "मैसेज तैयार है, पर अभी भेजना मत।",
+   "cap": "Abhi [Bhejna] mat"
+  },
+  {
+   "hi": "क्योंकि असली ट्रिक अब आती है।",
+   "cap": "Ab [Asli Trick]"
+  },
+  {
+   "hi": "उसी चैट में लिखो: इसमें दो हज़ार छब्बीस की, ये सच्ची याद जोड़ो।",
+   "cap": "Ek sachchi [Yaad] jodo"
+  },
+  {
+   "hi": "जैसे, मेरे बुखार में, तुमने पूरी रात जाग के ख़याल रखा।",
+   "cap": "Jaise: [Bukhaar] wali raat"
+  },
+  {
+   "hi": "अब ये मैसेज सिर्फ़ तुम्हारा है, कोई और ऐसा नहीं भेज सकता।",
+   "cap": "Ab message [Tumhara]"
+  },
+  {
+   "hi": "दोस्त के लिए बोलो: थोड़ा मज़ेदार, हमारी पहली ट्रिप वाली बात डालो।",
+   "cap": "Dost: [Mazedaar] wala"
+  },
+  {
+   "hi": "बॉस के लिए बोलो: छोटा, इज़्ज़त वाला, बिना इमोजी।",
+   "cap": "Boss: chhota, [Izzat] wala"
+  },
+  {
+   "hi": "हर इंसान के लिए बस एक लाइन बदली, और नया मैसेज तैयार।",
+   "cap": "Har insaan [Alag]"
+  },
+  {
+   "hi": "भेजने से पहले नाम पढ़ो, और दो शब्द अपने अंदाज़ में बदलो।",
+   "cap": "Naam padho, [Apna] badlo"
+  },
+  {
+   "hi": "फिर सीधा टेक्स्ट में भेजो, चाहो तो अपनी फ़ोटो के साथ।",
+   "cap": "Plain [Text] bhejo"
+  },
+  {
+   "hi": "और सावधान: कल, डाउनलोड योर पर्सनलाइज़्ड विशेज़, जैसे मैसेज भी आएँगे।",
+   "cap": "Scam: [Download] wish",
+   "v": {
+    "type": "no",
+    "sym": "!"
+   }
+  },
+  {
+   "hi": "ऐसी ए पी के फ़ाइल या लिंक मत खोलो, चाहे किसी अपने ने भेजी हो।",
+   "cap": "[APK] mat kholo",
+   "v": {
+    "type": "no",
+    "sym": "x"
+   }
+  },
+  {
+   "hi": "असली ग्रीटिंग कभी ऐप नहीं होती, और ओटीपी नहीं माँगती।",
+   "cap": "Greeting [App] nahi hoti"
+  },
+  {
+   "hi": "सच भी: ए आई ग़लती कर सकता है, और झूठी याद मत लिखवाना।",
+   "cap": "AI ki [Galti] check",
+   "v": {
+    "type": "no",
+    "sym": "!"
+   }
+  },
+  {
+   "hi": "रील सेव करो, और घर के ग्रुप में भेजो।",
+   "cap": "Reel [Save] + share"
+  },
+  {
+   "hi": "तुम पहला मैसेज किसे भेजोगे? कमेंट करो, सबको रिप्लाई करूँगा।",
+   "cap": "Pehla message [Kise] bhejoge"
+  },
+  {
+   "hi": "ऐसे ही ट्रिक्स के लिए, जयंत के गाइड्स को फ़ॉलो करना न भूलें।",
+   "cap": "Aise tricks ke liye [Follow] karo"
+  }
+ ],
+ "sections": [
+  {
+   "lines": [
+    0,
+    2
+   ],
+   "card": "hero",
+   "params": {
+    "window": "New Year 2027",
+    "title": "Apna New Year msg",
+    "subtitle": "Naam + yaad wala",
+    "badge": "FREE AI",
+    "stat_label": "Minute",
+    "stat_from": 0,
+    "stat_to": 1,
+    "stat_style": "plain",
+    "stat_at": "l1",
+    "stat_chip": "CHATGPT / GEMINI",
+    "checklist_title": "Kiske liye",
+    "items": [
+     "01  Mummy-Papa",
+     "02  Dost",
+     "03  Boss"
+    ],
+    "check_at": "l2+0.3",
+    "phone": {
+     "title": "2027",
+     "subtitle": "WISH",
+     "cta": "Apna banao",
+     "line": "Forward nahi"
+    }
+   }
+  },
+  {
+   "lines": [
+    3,
+    5
+   ],
+   "card": "chat",
+   "params": {
+    "label": "Free ChatGPT / Gemini",
+    "contact": "ChatGPT",
+    "status": "online",
+    "phone": {
+     "title": "CHAT",
+     "subtitle": "FREE",
+     "cta": "Bhejo",
+     "line": "Hindi mein likho"
+    },
+    "messages": [
+     {
+      "text": "Mummy ke liye New Year message",
+      "mine": true,
+      "at": "l2+0.3"
+     },
+     {
+      "text": "4 line, Hindi mein, pyaar se",
+      "mine": true,
+      "at": "l2+1.6"
+     }
+    ],
+    "stamp": "SEND",
+    "stamp_at": "l2+3.0"
+   }
+  },
+  {
+   "lines": [
+    6,
+    10
+   ],
+   "card": "terminal",
+   "params": {
+    "label": "Asli trick",
+    "window": "Usi chat mein",
+    "prompts": [
+     {
+      "text": "> 2026 ki ye sachchi yaad jodo",
+      "at": "l2+0.5"
+     },
+     {
+      "text": "> Bukhaar mein poori raat jaagi",
+      "at": "l3+0.4"
+     }
+    ],
+    "results": [
+     {
+      "text": "Sirf tumhara message ✓",
+      "at": "l4+0.6"
+     }
+    ],
+    "cards": [
+     {
+      "title": "Forward",
+      "sub": "Sabka same"
+     },
+     {
+      "chip": "✓",
+      "title": "Tumhara",
+      "sub": "Naam + yaad",
+      "green": true
+     }
+    ]
+   }
+  },
+  {
+   "lines": [
+    11,
+    13
+   ],
+   "card": "list_scan",
+   "params": {
+    "window": "Ek line badlo",
+    "heading": "Sabke liye alag",
+    "counter_fmt": "{n}/3 ready",
+    "items": [
+     {
+      "name": "Mummy",
+      "from": "Baaki",
+      "to": "Pyaar",
+      "flip_at": "l0+0.4"
+     },
+     {
+      "name": "Dost",
+      "from": "Baaki",
+      "to": "Mazedaar",
+      "flip_at": "l0+2.5"
+     },
+     {
+      "name": "Boss",
+      "from": "Baaki",
+      "to": "Izzat",
+      "flip_at": "l1+1.5"
+     }
+    ]
+   }
+  },
+  {
+   "lines": [
+    14,
+    15
+   ],
+   "card": "steps",
+   "params": {
+    "window": "Bhejne se pehle",
+    "items": [
+     {
+      "title": "Naam padho",
+      "sub": "Khud check",
+      "at": "l0+0.3"
+     },
+     {
+      "title": "Apne shabd",
+      "sub": "Apna andaaz",
+      "at": "l0+2.5"
+     },
+     {
+      "title": "Plain text bhejo",
+      "sub": "Ya apni photo",
+      "at": "l1+0.3"
+     }
+    ]
+   }
+  },
+  {
+   "lines": [
+    16,
+    19
+   ],
+   "card": "crosses",
+   "params": {
+    "items": [
+     {
+      "title": "APK / link",
+      "sub": "Mat kholo"
+     },
+     {
+      "title": "OTP maange",
+      "sub": "Scam hai"
+     }
+    ],
+    "cross_at": [
+     "l1+0.4",
+     "l2+0.6"
+    ],
+    "final": {
+     "title": "Khud ka message",
+     "sub": "Safe + apna",
+     "bar_label": "Surakshit",
+     "at": "l3+1.5"
+    }
+   }
+  },
+  {
+   "lines": [
+    20,
+    22
+   ],
+   "card": "cta",
+   "params": {
+    "keyword": "SAVE",
+    "name": "Jayant Ke Guides",
+    "initials": "JK",
+    "dm_text": "Pehla message kise?",
+    "dm_sub": "Comment karo, reply milega"
+   }
+  }
+ ],
+ "caption": "New Year wishes copy-paste mat karo. Free ChatGPT se New Year 2027 message Hindi mein, naam aur sachchi yaad ke saath.\nMummy, dost, boss: sabke liye alag message, 1 minute mein.\n\nTarika:\n1. Phone mein free ChatGPT ya Gemini app kholo.\n2. Likho: \"Mummy ke liye New Year message likho, 4 line, Hindi mein, pyaar se.\"\n3. Asli trick: usi chat mein likho \"isme 2026 ki ye sachchi yaad jodo\" aur apni baat likho.\n4. Dost ke liye \"thoda mazedaar\", boss ke liye \"chhota, izzat wala, bina emoji\".\n5. Bhejne se pehle naam padho, 2 shabd apne andaaz mein badlo, plain text mein bhejo.\n\nSavdhaan: \"Download your personalised wishes\" wali APK file ya link mat kholo, chahe kisi apne ne bheji ho. Asli greeting kabhi app nahi hoti, OTP nahi maangti. Paise gaye to 1930 ya cybercrime.gov.in.\n\nSach: AI galti kar sakta hai, jhoothi yaad mat likhwao.\n\nReel save karo. Tum pehla message kise bhejoge? Comment karo, sabko reply karunga.\n\n#aitools #chatgpthindi #aitoolsforfree #newyear2027 #happynewyear2027",
+ "article": "Ye guide kya hai aur kiske kaam ki hai\n\n31 December ki raat 12 baje lagbhag har phone pe ek jaisa forward message aata hai - wahi shayari, wahi GIF, wahi \"Happy New Year in advance\". Log use padhte bhi nahi, bas aage bhej dete hain. Is guide mein tum seekhoge ki free ChatGPT ya Gemini app se apni Mummy, Papa, dost ya boss ke liye ek alag, chhota Hindi New Year message kaise banao, jismein unka naam ho aur 2026 ki koi sachchi yaad ho. Saath mein ye bhi jaano ki New Year ke naam pe aane wale \"personalised wishes\" scam se apna phone kaise bachao.\n\nYe tarika har us insaan ke kaam ka hai jiske phone mein WhatsApp hai - students, ghar sambhalne wale, naukri karne wale, aur bade-buzurg bhi, jinko bachche ye sikha sakte hain.\n\nZaroori cheezein\n\n1. Smartphone mein ChatGPT ya Gemini app (Android par Google Play Store, iPhone par App Store). Dono ka free plan hai, sign in karna padta hai.\n2. Internet.\n3. Har insaan ke liye 1 sachchi baat: 2026 mein unhone tumhare liye kya kiya, ya tum dono ki koi yaad. Jaise \"bukhaar mein poori raat jaag ke dhyaan rakha\" ya \"pehli baar saath mein trip pe gaye\".\n\nGoogle ke mutabik Gemini app Hindi samet kai Bharatiya bhashaon mein chalta hai, aur tum type karke ya mic se bol ke baat kar sakte ho.\n\nStep-by-step tarika\n\nStep 1: ChatGPT ya Gemini app kholo. Neeche likhne wale box mein type karo, ya mic ka button dabake bolo.\n\nStep 2: Pehla prompt bhejo. Neeche wala prompt copy karo, naam aur rishta badal do.\n\nStep 3: Message aa jaaye to turant mat bhejo. Usi chat mein apni sachchi yaad jodo. Yahi asli trick hai - AI ke paas tumhari yaadein nahi hain, isliye bina yaad ke message wahi aam forward jaisa lagta hai. Ek yaad jodte hi message sirf tumhara ho jaata hai.\n\nStep 4: Agle insaan ke liye bas tone badlo. Dost ke liye \"thoda mazedaar\", boss ya teacher ke liye \"chhota, izzat wala, bina emoji\".\n\nStep 5: Bhejne se pehle khud padho. Naam sahi hai? Baat sach hai? Do-teen shabd apne andaaz mein badal do. Phir WhatsApp pe seedha text ki tarah bhejo, chaho to apni ek photo ke saath.\n\nCopy karne layak prompts\n\nMummy/Papa ke liye:\n\"Meri Mummy ke liye New Year 2027 ka message likho. 4 line, aasaan Hindi mein, pyaar se. Unka naam ___ hai.\"\n\nYaad jodne ke liye (usi chat mein):\n\"Isme 2026 ki ye sachchi yaad jodo: ___. Koi nayi baat apni taraf se mat jodo.\"\n\nDost ke liye:\n\"Mere dost ___ ke liye New Year message likho, 3 line, thoda mazedaar, Hinglish mein. Hamari ye baat daalo: ___.\"\n\nBoss/teacher ke liye:\n\"Mere manager ___ ke liye New Year 2027 ka chhota message likho, 2 line, izzat wala, bina emoji.\"\n\n3 aam galtiyan\n\n1. Bina yaad ke message bhejna. Tab wo bhi forward jaisa hi lagta hai. Ek sachchi chhoti baat sabse zaroori hai.\n2. AI ko jhoothi yaad ya badi-badi baatein likhne dena. Prompt mein likho \"apni taraf se kuch mat jodo\" aur message padh ke jo galat ho wo hatao.\n3. Sabko ek hi message bhejna. Mummy, dost aur boss ka andaaz alag hota hai - har ek ke liye bas ek line badlo.\n\nNew Year scam se savdhaan\n\nIs saal bhi \"Download your personalised wishes\" ya \"See your 2027 New Year card\" jaise messages aa rahe hain. India TV ki 28 December ki report ke mutabik aise greeting ke naam pe APK file ya link bheje jaate hain, aur app install hote hi phone ki zaroori jaankari tak pahunch mil sakti hai. Ye message kisi jaan-pehchaan wale ke number se bhi aa sakta hai, kyunki uska phone hack ho chuka ho sakta hai.\n\nYaad rakho: asli greeting kabhi app nahi hoti, na login maangti hai, na OTP. Anjaan APK mat kholo, Android mein \"Install unknown apps\" band rakho, aur shak ho to bhejne wale ko call karke poochho. Paise kat gaye hon to turant 1930 pe call karo ya cybercrime.gov.in pe shikayat karo.\n\nFAQ\n\nKya ChatGPT aur Gemini sach mein free hain?\nHaan, dono ka free plan hai. Free plan mein kuch limit hoti hai, lekin chhote message likhne ke liye kaafi hai.\n\nKya Hindi mein bol ke message banwa sakte hain?\nHaan. Gemini app mein mic dabake Hindi mein bol sakte ho. ChatGPT mein bhi Hindi mein type ya bol sakte ho.\n\nKya AI wala message bhejna theek hai?\nMessage ka idea AI deta hai, par yaad aur bhaavna tumhari hai. Isliye khud padho, apne shabd jodo, tab bhejo.\n\nLimit aur sach\n\nAI galti kar sakta hai - naam, rishta ya baat galat likh sakta hai, isliye bhejne se pehle zaroor padho. Jo hua nahi, wo yaad mat likhwao. Ye guide kisi app ka promotion nahi hai, aur koi app tumhare message ki \"guarantee\" nahi deta - asli asar tumhari sachchi baat ka hota hai."
+}
